@@ -4,9 +4,9 @@
 
 本地目录为 `/Users/alexander/Documents/Codex/2026-10-23/xia/outputs/hydrogel_pogo_v3`。这是原V3工程，已添加协作文件。以后让Codex直接打开此目录；不要只打开某个STL子目录。
 
-当前GitHub远端是否建立以PROJECT_STATE为准。首次发布方案：用户已选择私有仓库hydrogel-electrode-platform。可在GitHub网页新建空私有仓库（不勾选初始化README、gitignore或License），随后用GitHub Desktop添加现有本地仓库并发布/关联；保持私有。不要再创建与本地无关的一套README历史。
+私有远端与本地Git已建立，首次发布由GitHub连接器完成。不要重复新建仓库、git init或remote add。Mac后续先完成本机Git登录和个人署名（T008）。GitHub Desktop可添加现有仓库并登录；若Python脚本调用独立Git时仍提示认证，按官方GitHub CLI或Git Credential Manager的浏览器登录流程配置该Git。安装GitHub CLI后可运行 gh auth login 并选择HTTPS与浏览器登录；需要时 gh auth setup-git。不要将密码或token粘贴到项目文件或聊天。
 
-若使用命令行（先在本机完成Git身份与GitHub登录）：
+仅当接入另一个尚无origin的新本地仓库时，下面是首次关联示例（当前Mac已经完成，不要再执行）：
 
 ```text
 git remote add origin https://github.com/alexzandada/hydrogel-electrode-platform.git
@@ -21,7 +21,7 @@ git push -u origin main
 
 1. 安装GitHub Desktop并登录alexzandada（或获得仓库访问权限的账户）；选择File → Clone repository，URL为 `https://github.com/alexzandada/hydrogel-electrode-platform.git`。本地放 `C:/Projects/hydrogel-electrode-platform` 等普通目录，避开OneDrive；目录已有内容时另选空目录。
 2. 安装Git与Python 3.9+，确认 `git --version`、`py -3 --version`；模型编辑另装Blender 5.x。Python/Git用于协作，不能据此声称建模环境已复现。
-3. 在Codex选择打开克隆目录。打开终端，运行 `py -3 scripts/project.py status` 和 `py -3 scripts/project.py verify`，核对远端与交接SHA。根目录“检查项目_Windows.ps1”也可显示状态；若系统阻止脚本，使用上述Python命令，不调整系统安全策略。
+3. 确认命令行Git也可认证：在仓库目录运行 git ls-remote origin。若只有Desktop已登录而该命令失败，用GitHub CLI的 gh auth login / gh auth setup-git 或Git Credential Manager完成命令行Git登录。然后在Codex选择打开克隆目录。打开终端，运行 `py -3 scripts/project.py status` 和 `py -3 scripts/project.py verify`，核对远端与交接SHA。根目录“检查项目_Windows.ps1”也可显示状态；若系统阻止脚本，使用上述Python命令，不调整系统安全策略。
 4. 把当前任务从Mac交接到Windows；按GIT_WORKFLOW的resume接续。第一次必须测试一次真实往返后，才标记T003完成。
 
 ## 日常操作（GitHub Desktop）
@@ -37,3 +37,5 @@ git push -u origin main
 ## 第一次往返验收（T003）
 
 Mac在任务分支新增一条真实交接并推送 → Windows fetch/resume核对同一SHA → Windows在同一分支新增接收记录并提交推送 → Mac resume核对该SHA。两端verify通过、文件可打开、没有未保存改动，再把T003完成证据写入TASKS。只生成zip或只登录ChatGPT不能算完成往返。
+
+原CSV保留原始CRLF字节（.gitattributes中*.csv -text），保证两台设备的原始文件校验一致。其他新协作文本统一LF。工程快照zip不含.git历史，适合离线查看；长期双机工作请克隆GitHub仓库。

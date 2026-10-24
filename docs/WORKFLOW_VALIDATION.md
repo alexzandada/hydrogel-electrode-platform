@@ -20,3 +20,5 @@
 复核：在任意新机器运行 `python3 scripts/project.py verify`（Windows用 `py -3`）；后续有意改动模型时旧基线可能不再一致，先审阅实际差异再另记新版本证据，不用更新哈希掩盖差异。
 
 流程回归测试源：scripts/tests/test_workflow.py。运行 `python3 scripts/tests/test_workflow.py`，临时仓库位于项目work/，测试结束自动清理。
+
+远端发布实证：私有仓库已创建，72文件基线树bf8306a85fb018a0f4eb3b046fc3f2e7dbc67100逐文件Git blob SHA及权限匹配。原CSV使用CRLF，已配置字节保留，避免跨平台检出后校验误报。真实Mac/Windows网络往返仍归T003/T008。

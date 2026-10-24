@@ -2,7 +2,8 @@
 *.md text eol=lf
 *.py text eol=lf
 *.json text eol=lf
-*.csv text eol=lf
+# Keep original CSV bytes, including CRLF, identical on both platforms.
+*.csv -text
 *.command text eol=lf
 *.ps1 text eol=lf
 *.blend binary
