@@ -22,3 +22,5 @@
 流程回归测试源：scripts/tests/test_workflow.py。运行 `python3 scripts/tests/test_workflow.py`，临时仓库位于项目work/，测试结束自动清理。
 
 远端发布实证：私有仓库已创建，72文件基线树bf8306a85fb018a0f4eb3b046fc3f2e7dbc67100逐文件Git blob SHA及权限匹配。原CSV使用CRLF，已配置字节保留，避免跨平台检出后校验误报。真实Mac/Windows网络往返仍归T003/T008。
+
+跨平台检出补充：在隔离仓库分别以core.autocrlf=false与true全新克隆，均通过49个原始文件SHA256校验且工作区干净。默认文本检出LF，原CSV禁用换行转换。此测试覆盖Git检出规则，仍不等于真实Windows已安装和登录。
