@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1280" viewBox="0 0 1400 1280">
+<rect width="1400" height="1280" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="60" y="60" font-size="32" fill="#172534" text-anchor="start" font-weight="700">HYDROGEL V3 / TOP PCB</text>
+<text x="60" y="96" font-size="22" fill="#b23c34" text-anchor="start" font-weight="700">MECHANICAL INTERFACE ONLY — NOT A PCB FABRICATION RELEASE</text>
+<text x="60" y="133" font-size="20" fill="#172534" text-anchor="start" font-weight="400">All dimensions mm · FR4 1.60 · Pogo mounted on BOTTOM face · World XY / top view</text>
+<path d="M60 158 H1340" stroke="#c8d2df"/>
+<polygon points="320,766 1040,766 1040,382 600,382 600,254 320,254" fill="#e8eef4" stroke="#1f3d57" stroke-width="3"/>
+<rect x="400.0" y="676.0" width="560" height="20.0" rx="0" fill="#ead6e5" stroke="#a45397" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="400.0" y="580.0" width="560" height="20.0" rx="0" fill="#ead6e5" stroke="#a45397" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="400.0" y="484.0" width="560" height="20.0" rx="0" fill="#ead6e5" stroke="#a45397" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="360" cy="726" r="40.0" fill="#ead6e5" stroke="#a45397" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="360" cy="726" r="22.0" fill="none" stroke="#b96e8c" stroke-width="1.1" stroke-dasharray="2 3"/>
+<circle cx="360" cy="726" r="12.8" fill="#fff" stroke="#b23c34" stroke-width="1.8" stroke-dasharray=""/>
+<circle cx="360" cy="430" r="40.0" fill="#ead6e5" stroke="#a45397" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="360" cy="430" r="22.0" fill="none" stroke="#b96e8c" stroke-width="1.1" stroke-dasharray="2 3"/>
+<circle cx="360" cy="430" r="12.8" fill="#fff" stroke="#b23c34" stroke-width="1.8" stroke-dasharray=""/>
+<circle cx="1000" cy="726" r="40.0" fill="#ead6e5" stroke="#a45397" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="1000" cy="726" r="22.0" fill="none" stroke="#b96e8c" stroke-width="1.1" stroke-dasharray="2 3"/>
+<rect x="983.2" y="713.2" width="33.6" height="25.6" rx="12.8" fill="#fff" stroke="#b23c34" stroke-width="1.6" stroke-dasharray=""/>
+<circle cx="1000" cy="430" r="40.0" fill="#ead6e5" stroke="#a45397" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="1000" cy="430" r="22.0" fill="none" stroke="#b96e8c" stroke-width="1.1" stroke-dasharray="2 3"/>
+<circle cx="1000" cy="430" r="12.8" fill="#fff" stroke="#b23c34" stroke-width="1.8" stroke-dasharray=""/>
+<rect x="420.0" y="610.0" width="40" height="40" rx="0" fill="none" stroke="#94a5b4" stroke-width="1.6" stroke-dasharray="3 3"/>
+<circle cx="440" cy="630" r="10.56" fill="#e9c76d" stroke="#907022" stroke-width="1.6" stroke-dasharray=""/>
+<circle cx="440" cy="630" r="4.0" fill="#fff" stroke="#94613c" stroke-width="1.3" stroke-dasharray=""/>
+<text x="440" y="601.2" font-size="15" fill="#172534" text-anchor="middle" font-weight="700">T01</text>
+<rect x="500.0" y="610.0" width="40" height="40" rx="0" fill="none" stroke="#94a5b4" stroke-width="1.6" stroke-dasharray="3 3"/>
+<circle cx="520" cy="630" r="10.56" fill="#e9c76d" stroke="#907022" stroke-width="1.6" stroke-dasharray=""/>
+<circle cx="520" cy="630" r="4.0" fill="#fff" stroke="#94613c" stroke-width="1.3" stroke-dasharray=""/>
+<text x="520" y="601.2" font-size="15" fill="#172534" text-anchor="middle" font-weight="700">T02</text>
+<rect x="580.0" y="610.0" width="40" height="40" rx="0" fill="none" stroke="#94a5b4" stroke-width="1.6" stroke-dasharray="3 3"/>
+<circle cx="600" cy="630" r="10.56" fill="#e9c76d" stroke="#907022" stroke-width="1.6" stroke-dasharray=""/>
+<circle cx="600" cy="630" r="4.0" fill="#fff" stroke="#94613c" stroke-width="1.3" stroke-dasharray=""/>
+<text x="600" y="601.2" font-size="15" fill="#172534" text-anchor="middle" font-weight="700">T03</text>
+<rect x="660.0" y="610.0" width="40" height="40" rx="0" fill="none" stroke="#94a5b4" stroke-width="1.6" stroke-dasharray="3 3"/>
+<circle cx="680" cy="630" r="10.56" fill="#e9c76d" stroke="#907022" stroke-width="1.6" stroke-dasharray=""/>
+<circle cx="680" cy="630" r="4.0" fill="#fff" stroke="#94613c" stroke-width="1.3" stroke-dasharray=""/>
+<text x="680" y="601.2" font-size="15" fill="#172534" text-anchor="middle" font-weight="700">T04</text>
+<rect x="740.0" y="610.0" width="40" height="40" rx="0" fill="none" stroke="#94a5b4" stroke-width="1.6" stroke-dasharray="3 3"/>
+<circle cx="760" cy="630" r="10.56" fill="#e9c76d" stroke="#907022" stroke-width="1.6" stroke-dasharray=""/>
+<circle cx="760" cy="630" r="4.0" fill="#fff" stroke="#94613c" stroke-width="1.3" stroke-dasharray=""/>
+<text x="760" y="601.2" font-size="15" fill="#172534" text-anchor="middle" font-weight="700">T05</text>
+<rect x="820.0" y="610.0" width="40" height="40" rx="0" fill="none" stroke="#94a5b4" stroke-width="1.6" stroke-dasharray="3 3"/>
+<circle cx="840" cy="630" r="10.56" fill="#e9c76d" stroke="#907022" stroke-width="1.6" stroke-dasharray=""/>
+<circle cx="840" cy="630" r="4.0" fill="#fff" stroke="#94613c" stroke-width="1.3" stroke-dasharray=""/>
+<text x="840" y="601.2" font-size="15" fill="#172534" text-anchor="middle" font-weight="700">T06</text>
+<rect x="900.0" y="610.0" width="40" height="40" rx="0" fill="none" stroke="#94a5b4" stroke-width="1.6" stroke-dasharray="3 3"/>
+<circle cx="920" cy="630" r="10.56" fill="#e9c76d" stroke="#907022" stroke-width="1.6" stroke-dasharray=""/>
+<circle cx="920" cy="630" r="4.0" fill="#fff" stroke="#94613c" stroke-width="1.3" stroke-dasharray=""/>
+<text x="920" y="601.2" font-size="15" fill="#172534" text-anchor="middle" font-weight="700">T07</text>
+<rect x="420.0" y="530.0" width="40" height="40" rx="0" fill="none" stroke="#94a5b4" stroke-width="1.6" stroke-dasharray="3 3"/>
+<circle cx="440" cy="550" r="10.56" fill="#e9c76d" stroke="#907022" stroke-width="1.6" stroke-dasharray=""/>
+<circle cx="440" cy="550" r="4.0" fill="#fff" stroke="#94613c" stroke-width="1.3" stroke-dasharray=""/>
+<text x="440" y="521.2" font-size="15" fill="#172534" text-anchor="middle" font-weight="700">T08</text>
+<rect x="500.0" y="530.0" width="40" height="40" rx="0" fill="none" stroke="#94a5b4" stroke-width="1.6" stroke-dasharray="3 3"/>
+<circle cx="520" cy="550" r="10.56" fill="#e9c76d" stroke="#907022" stroke-width="1.6" stroke-dasharray=""/>
+<circle cx="520" cy="550" r="4.0" fill="#fff" stroke="#94613c" stroke-width="1.3" stroke-dasharray=""/>
+<text x="520" y="521.2" font-size="15" fill="#172534" text-anchor="middle" font-weight="700">T09</text>
+<rect x="580.0" y="530.0" width="40" height="40" rx="0" fill="none" stroke="#94a5b4" stroke-width="1.6" stroke-dasharray="3 3"/>
+<circle cx="600" cy="550" r="10.56" fill="#e9c76d" stroke="#907022" stroke-width="1.6" stroke-dasharray=""/>
+<circle cx="600" cy="550" r="4.0" fill="#fff" stroke="#94613c" stroke-width="1.3" stroke-dasharray=""/>
+<text x="600" y="521.2" font-size="15" fill="#172534" text-anchor="middle" font-weight="700">T10</text>
+<rect x="660.0" y="530.0" width="40" height="40" rx="0" fill="none" stroke="#94a5b4" stroke-width="1.6" stroke-dasharray="3 3"/>
+<circle cx="680" cy="550" r="10.56" fill="#e9c76d" stroke="#907022" stroke-width="1.6" stroke-dasharray=""/>
+<circle cx="680" cy="550" r="4.0" fill="#fff" stroke="#94613c" stroke-width="1.3" stroke-dasharray=""/>
+<text x="680" y="521.2" font-size="15" fill="#172534" text-anchor="middle" font-weight="700">T11</text>
+<rect x="740.0" y="530.0" width="40" height="40" rx="0" fill="none" stroke="#94a5b4" stroke-width="1.6" stroke-dasharray="3 3"/>
+<circle cx="760" cy="550" r="10.56" fill="#e9c76d" stroke="#907022" stroke-width="1.6" stroke-dasharray=""/>
+<circle cx="760" cy="550" r="4.0" fill="#fff" stroke="#94613c" stroke-width="1.3" stroke-dasharray=""/>
+<text x="760" y="521.2" font-size="15" fill="#172534" text-anchor="middle" font-weight="700">T12</text>
+<rect x="820.0" y="530.0" width="40" height="40" rx="0" fill="none" stroke="#94a5b4" stroke-width="1.6" stroke-dasharray="3 3"/>
+<circle cx="840" cy="550" r="10.56" fill="#e9c76d" stroke="#907022" stroke-width="1.6" stroke-dasharray=""/>
+<circle cx="840" cy="550" r="4.0" fill="#fff" stroke="#94613c" stroke-width="1.3" stroke-dasharray=""/>
+<text x="840" y="521.2" font-size="15" fill="#172534" text-anchor="middle" font-weight="700">T13</text>
+<rect x="900.0" y="530.0" width="40" height="40" rx="0" fill="none" stroke="#94a5b4" stroke-width="1.6" stroke-dasharray="3 3"/>
+<circle cx="920" cy="550" r="10.56" fill="#e9c76d" stroke="#907022" stroke-width="1.6" stroke-dasharray=""/>
+<circle cx="920" cy="550" r="4.0" fill="#fff" stroke="#94613c" stroke-width="1.3" stroke-dasharray=""/>
+<text x="920" y="521.2" font-size="15" fill="#172534" text-anchor="middle" font-weight="700">T14</text>
+<rect x="326.0" y="282.0" width="268.0" height="72.0" rx="0" fill="#d8eaf8" stroke="#2e77a0" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="460.0" y="315" font-size="16" fill="#172534" text-anchor="middle" font-weight="700">CONNECTOR</text>
+<text x="460.0" y="336" font-size="13" fill="#172534" text-anchor="middle" font-weight="400">ENVELOPE ONLY</text>
+<path d="M670 590h20 M680 580v20" stroke="#263f53"/>
+<text x="692" y="615" font-size="15" fill="#172534" text-anchor="start" font-weight="400">(0,0)</text>
+<path d="M320 254L320 206" fill="none" stroke="#64788b" stroke-width="1.3"/>
+<path d="M1040 254L1040 206" fill="none" stroke="#64788b" stroke-width="1.3"/>
+<path d="M320 214L1040 214" fill="none" stroke="#64788b" stroke-width="1.3"/>
+<path d="M314.4 219.60000000000002L325.6 208.39999999999998" fill="none" stroke="#64788b" stroke-width="1.3"/>
+<path d="M1034.4 219.60000000000002L1045.6 208.39999999999998" fill="none" stroke="#64788b" stroke-width="1.3"/>
+<text x="680" y="207.60000000000002" font-size="18" fill="#172534" text-anchor="middle" font-weight="700">90.00</text>
+<path d="M1040 766L1088 766" fill="none" stroke="#64788b" stroke-width="1.3"/>
+<path d="M1040 254L1088 254" fill="none" stroke="#64788b" stroke-width="1.3"/>
+<path d="M1080 766L1080 254" fill="none" stroke="#64788b" stroke-width="1.3"/>
+<path d="M1074.4 771.6L1085.6 760.4" fill="none" stroke="#64788b" stroke-width="1.3"/>
+<path d="M1074.4 259.6L1085.6 248.39999999999998" fill="none" stroke="#64788b" stroke-width="1.3"/>
+<text x="1088" y="382" font-size="18" fill="#172534" text-anchor="start" font-weight="700">64.00</text>
+<text x="65" y="270" font-size="19" fill="#172534" text-anchor="start" font-weight="400">+Y = REAR</text>
+<text x="65" y="299" font-size="19" fill="#172534" text-anchor="start" font-weight="400">PCB wing: 35 × 16</text>
+<text x="65" y="328" font-size="19" fill="#172534" text-anchor="start" font-weight="400">Main body: 90 × 48</text>
+<text x="65" y="357" font-size="19" fill="#172534" text-anchor="start" font-weight="400">Outer extents:</text>
+<text x="65" y="386" font-size="19" fill="#172534" text-anchor="start" font-weight="400">X = -45 … +45</text>
+<text x="65" y="415" font-size="19" fill="#172534" text-anchor="start" font-weight="400">Y = -22 … +42</text>
+<text x="65" y="500" font-size="19" fill="#172534" text-anchor="start" font-weight="400">3 × Ø3.20</text>
+<text x="65" y="529" font-size="19" fill="#172534" text-anchor="start" font-weight="400">1 × 4.20 × 3.20</text>
+<text x="65" y="558" font-size="19" fill="#172534" text-anchor="start" font-weight="400">Slot axis along X</text>
+<text x="65" y="587" font-size="19" fill="#172534" text-anchor="start" font-weight="400">Centres: X = ±40</text>
+<text x="65" y="616" font-size="19" fill="#172534" text-anchor="start" font-weight="400">Y = -17 and +20</text>
+<text x="65" y="645" font-size="19" fill="#172534" text-anchor="start" font-weight="400">Slot at (+40,-17)</text>
+<path d="M145 764 H235 M145 764 V674" stroke="#263f53" stroke-width="2"/>
+<text x="240" y="772" font-size="18" fill="#172534" text-anchor="start" font-weight="400">+X</text>
+<text x="126" y="663" font-size="18" fill="#172534" text-anchor="start" font-weight="400">+Y</text>
+<text x="1088" y="500" font-size="17" fill="#172534" text-anchor="start" font-weight="400">Pogo hole Ø1.00 ±0.05</text>
+<text x="1088" y="528" font-size="17" fill="#172534" text-anchor="start" font-weight="400">Pogo pad Ø2.64 ref.</text>
+<text x="1088" y="556" font-size="17" fill="#172534" text-anchor="start" font-weight="400">Contact square 5 × 5 ref.</text>
+<text x="1088" y="584" font-size="17" fill="#172534" text-anchor="start" font-weight="400">Centres on 10 mm pitch</text>
+<text x="680" y="812" font-size="20" fill="#172534" text-anchor="middle" font-weight="700">CONTACT ARRAY ENVELOPE: 65 × 15 (14 contacts)</text>
+<path d="M60 840 H1340" stroke="#c8d2df"/>
+<text x="60" y="878" font-size="16" fill="#415b70" text-anchor="start" font-weight="700">MAGENTA</text>
+<text x="235" y="878" font-size="18" fill="#172534" text-anchor="start" font-weight="400">Back-face contact lands: no components or protruding solder / vias.</text>
+<text x="60" y="909" font-size="16" fill="#415b70" text-anchor="start" font-weight="700"></text>
+<text x="235" y="909" font-size="18" fill="#172534" text-anchor="start" font-weight="400">Strips X=-35…+35, width 2.50; mounting-boss keepout circles Ø10.00.</text>
+<text x="60" y="940" font-size="16" fill="#415b70" text-anchor="start" font-weight="700"></text>
+<text x="235" y="940" font-size="18" fill="#172534" text-anchor="start" font-weight="400">M3 pan-head envelope Ø5.50 is shown on pogo face; maintain clearance.</text>
+<text x="60" y="971" font-size="16" fill="#415b70" text-anchor="start" font-weight="700">BLUE</text>
+<text x="235" y="971" font-size="18" fill="#172534" text-anchor="start" font-weight="400">33.50 × 9.00 connector + mated plug projection envelope; height ≤18.00 from pogo face.</text>
+<text x="60" y="1002" font-size="16" fill="#415b70" text-anchor="start" font-weight="700"></text>
+<text x="235" y="1002" font-size="18" fill="#172534" text-anchor="start" font-weight="400">Connector part, footprint and physical pin numbering are not selected.</text>
+<text x="60" y="1033" font-size="16" fill="#415b70" text-anchor="start" font-weight="700">COORDINATES</text>
+<text x="235" y="1033" font-size="18" fill="#172534" text-anchor="start" font-weight="400">Both boards use the same world XY view. Upper pogo face is BOTTOM; lower is TOP.</text>
+<text x="60" y="1064" font-size="16" fill="#415b70" text-anchor="start" font-weight="700"></text>
+<text x="235" y="1064" font-size="18" fill="#172534" text-anchor="start" font-weight="400">Assign copper / parts to the correct face. Do not mirror the supplied XY coordinates manually.</text>
+<text x="60" y="1095" font-size="16" fill="#415b70" text-anchor="start" font-weight="700">HANDOFF</text>
+<text x="235" y="1095" font-size="18" fill="#172534" text-anchor="start" font-weight="400">CSV signal index is a logical channel ID, not a physical connector pin assignment.</text>
+<text x="60" y="1126" font-size="16" fill="#415b70" text-anchor="start" font-weight="700"></text>
+<text x="235" y="1126" font-size="18" fill="#172534" text-anchor="start" font-weight="400">Dry-side component height ≤3.00 outside support lands. Verify every selected component in CAD.</text>
+<text x="60" y="1157" font-size="16" fill="#415b70" text-anchor="start" font-weight="700">RELEASE</text>
+<text x="235" y="1157" font-size="18" fill="#172534" text-anchor="start" font-weight="400">No circuit, tracks, Gerber, plated-hole process or connector footprint is supplied.</text>
+<text x="60" y="1188" font-size="16" fill="#415b70" text-anchor="start" font-weight="700"></text>
+<text x="235" y="1188" font-size="18" fill="#172534" text-anchor="start" font-weight="400">PCB design, manufacturing review and first-article dimensional / continuity checks are required.</text>
+<text x="60" y="1243" font-size="17" fill="#172534" text-anchor="start" font-weight="400">Reference pogo: Harwin P70-2100045R · Ref. installed height 4.60 · acceptance 4.50–4.70 after measurement</text>
+</g>
+</svg>

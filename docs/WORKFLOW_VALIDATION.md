@@ -1,0 +1,22 @@
+# 协作流程验证记录
+
+日期：2026-10-24。环境：当前Mac、Python标准库、Git 2.39.3；在隔离临时目录建立两个克隆与一个裸远端，未对真实工程执行冲突或破坏测试。
+
+- PASS: status and original-file verification
+- PASS: new task starts from latest origin/main
+- PASS: handoff records Unicode, base SHA, and next step
+- PASS: dirty workspace rejected without losing files
+- PASS: second clone resumes exactly the sent commit
+- PASS: return handoff fast-forwards first clone
+- PASS: context generated and ignored by Git
+- PASS: mismatched handoff task rejected
+- PASS: invalid branch input rejected
+- PASS: divergent history rejected with HEAD preserved
+- PASS: intentional or accidental original-model changes detected
+- PASS: existing task branch rejected
+
+12项通过。该测试模拟Mac/Windows接力语义，没有在真实Windows运行，也没有证明两台真实设备已同步。原V3的49个原文件由SHA256逐项确认未变；本次未重跑CAD检查、未修改设计、未验证实物。
+
+复核：在任意新机器运行 `python3 scripts/project.py verify`（Windows用 `py -3`）；后续有意改动模型时旧基线可能不再一致，先审阅实际差异再另记新版本证据，不用更新哈希掩盖差异。
+
+流程回归测试源：scripts/tests/test_workflow.py。运行 `python3 scripts/tests/test_workflow.py`，临时仓库位于项目work/，测试结束自动清理。

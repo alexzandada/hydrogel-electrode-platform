@@ -1,0 +1,5480 @@
+{
+  "status": "PASS_FINITE_SAMPLING",
+  "sample_count": 456,
+  "failures": [],
+  "checks": [
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825016498565674,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        0.35000000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        0.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        1.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        1.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        1.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        2.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        2.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        3.1500000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        3.5500000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        3.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        4.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        4.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        5.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813438892364502,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        5.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        5.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        6.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        6.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        7.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.8499999046325684,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        7.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.4499998092651367,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        17,
+        7.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.05000019073486328,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825016498565674,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        0.9275
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        1.905
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        2.8825000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        3.8600000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        4.8375
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        5.815
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        6.7924999999999995
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813438892364502,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        7.7700000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        8.7475
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        9.725
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        10.7025
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        11.68
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        12.657499999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        13.634999999999998
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        14.612499999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        15.59
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        16.5675
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        17.545
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        18.522499999999997
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0275001525878906,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        -17,
+        19.5
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.049999237060546875,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825016498565674,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        0.35000000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        0.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        1.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        1.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        1.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        2.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        2.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        3.1500000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        3.5500000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        3.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        4.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        4.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        5.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        5.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        5.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        6.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        6.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        7.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.8499999046325684,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        7.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.4499998092651367,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -37.9,
+        -20,
+        7.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.05000019073486328,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825016498565674,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        0.9275
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        1.905
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        2.8825000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        3.8600000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        4.8375
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        5.815
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        6.7924999999999995
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813438892364502,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        7.7700000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        8.7475
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        9.725
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        10.7025
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        11.68
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        12.657499999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        13.634999999999998
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        14.612499999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        15.59
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        16.5675
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        17.545
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        18.522499999999997
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0275001525878906,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -37.9,
+        20,
+        19.5
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.049999237060546875,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825026035308838,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        0.35000000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        0.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        1.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        1.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        1.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        2.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        2.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        3.1500000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        3.5500000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        3.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        4.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        4.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        5.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        5.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        5.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        6.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        6.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        7.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.8499999046325684,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        7.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.4499998092651367,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        17,
+        7.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.05000019073486328,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825026035308838,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        0.9275
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        1.905
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        2.8825000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        3.8600000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        4.8375
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        5.815
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        6.7924999999999995
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081348180770874,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        7.7700000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        8.7475
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        9.725
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        10.7025
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        11.68
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        12.657499999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        13.634999999999998
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        14.612499999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        15.59
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        16.5675
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        17.545
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        18.522499999999997
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0275001525878906,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        -17,
+        19.5
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.049999237060546875,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825026035308838,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        0.35000000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        0.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        1.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        1.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        1.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        2.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        2.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        3.1500000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        3.5500000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        3.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        4.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        4.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        5.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        5.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        5.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        6.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        6.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        7.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.8499999046325684,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        7.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.4499998092651367,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        42.1,
+        -20,
+        7.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.05000019073486328,
+      "label": "upper PCB nut accessible from dry outside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825026035308838,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        0.9275
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        1.905
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        2.8825000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        3.8600000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        4.8375
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        5.815
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        6.7924999999999995
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081348180770874,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        7.7700000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        8.7475
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        9.725
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        10.7025
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        11.68
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        12.657499999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        13.634999999999998
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        14.612499999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        15.59
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        16.5675
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        17.545
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813472270965576,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        18.522499999999997
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0275001525878906,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        42.1,
+        20,
+        19.5
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.049999237060546875,
+      "label": "lower PCB nut accessible from base underside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825016498565674,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        0.22500000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        0.5
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        0.7749999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        1.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        1.325
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        1.5999999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        1.875
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        2.1500000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        2.4250000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        2.7
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        2.975
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        3.25
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        3.5250000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        3.8000000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        4.075
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        4.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        4.625
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.875,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        4.9
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.5999999046325684,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        5.175
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.3249998092651367,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        40,
+        5.45
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.05000019073486328,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825016498565674,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        0.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        1.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        2.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        3.1500000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        3.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        4.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        5.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        6.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        7.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        7.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        8.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        9.549999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        10.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        11.149999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        11.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        12.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        13.549999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        14.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        15.149999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.8500003814697266,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        15.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.05000019073486328,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825016498565674,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        0.22500000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        0.5
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        0.7749999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        1.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        1.325
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        1.5999999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        1.875
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        2.1500000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        2.4250000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        2.7
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        2.975
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        3.25
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        3.5250000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        3.8000000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        4.075
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        4.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        4.625
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.875,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        4.9
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.5999999046325684,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        5.175
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.3249998092651367,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -61.9,
+        -40,
+        5.45
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.05000019073486328,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825016498565674,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        0.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        1.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        2.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        3.1500000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        3.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        4.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        5.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        6.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        7.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        7.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        8.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        9.549999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        10.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        11.149999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        11.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        12.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        13.549999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        14.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813462734222412,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        15.149999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.8500003814697266,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -61.9,
+        40,
+        15.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.05000019073486328,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825002193450928,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        0.22500000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        0.5
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        0.7749999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        1.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        1.325
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813496112823486,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        1.5999999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813515186309814,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        1.875
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        2.1500000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        2.4250000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        2.7
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813515186309814,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        2.975
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813515186309814,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        3.25
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        3.5250000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        3.8000000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        4.075
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        4.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        4.625
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.875,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        4.9
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.5999999046325684,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        5.175
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.3249998092651367,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        40,
+        5.45
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.05000019073486328,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825002193450928,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        0.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        1.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        2.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        3.1500000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        3.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        4.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        5.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        6.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        7.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        7.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        8.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        9.549999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        10.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        11.149999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        11.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        12.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        13.549999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        14.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        15.149999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.8500003814697266,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        -40,
+        15.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.05000019073486328,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825002193450928,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        0.22500000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        0.5
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        0.7749999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        1.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        1.325
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        1.5999999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        1.875
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        2.1500000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        2.4250000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        2.7
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        2.975
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        3.25
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        3.5250000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        3.8000000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        4.075
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        4.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        4.625
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.875,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        4.9
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.5999999046325684,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        5.175
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.3249998092651367,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        66.1,
+        -40,
+        5.45
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.05000019073486328,
+      "label": "upper carrier nut dry insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0825002193450928,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        0.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        1.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        2.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        3.1500000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        3.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        4.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        5.55
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        6.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        7.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813430547714233,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        7.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        8.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        9.549999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        10.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        11.149999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        11.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        12.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        13.549999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        14.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813448429107666,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        15.149999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.8500003814697266,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        66.1,
+        40,
+        15.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.05000019073486328,
+      "label": "lower carrier nut underside insertion"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        3.7
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.04999995231628418,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        4.24
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.5899996757507324,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        4.78
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081344485282898,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        5.32
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        5.86
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813438892364502,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        6.4
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        6.940000000000001
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        7.48
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        8.02
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813510417938232,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        8.56
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        9.100000000000001
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813510417938232,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        9.64
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813438892364502,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        10.180000000000001
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        10.72
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813510417938232,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        11.260000000000002
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813438892364502,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        11.8
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        12.34
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        12.880000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        13.420000000000002
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        13.96
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        -11,
+        14.5
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.1365820169448853,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        3.7
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.04999995231628418,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        4.24
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.5899996757507324,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        4.78
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081344485282898,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        5.32
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        5.86
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813438892364502,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        6.4
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        6.940000000000001
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        7.48
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        8.02
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813510417938232,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        8.56
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        9.100000000000001
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813510417938232,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        9.64
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813438892364502,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        10.180000000000001
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        10.72
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813510417938232,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        11.260000000000002
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813438892364502,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        11.8
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        12.34
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        12.880000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        13.420000000000002
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        13.96
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        -67.9,
+        11,
+        14.5
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.1365820169448853,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -70,
+        0,
+        0.5
+      ],
+      "expected_inside": true,
+      "actual_inside": true,
+      "nearest_distance_mm": 0.5,
+      "label": "guide socket floor"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -70,
+        0,
+        1.1
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.10000002384185791,
+      "label": "guide socket opening"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -64,
+        0,
+        15.8
+      ],
+      "expected_inside": true,
+      "actual_inside": true,
+      "nearest_distance_mm": 0.10000038146972656,
+      "label": "collar recess floor"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        -64,
+        0,
+        16.1
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.19999980926513672,
+      "label": "collar radial recess"
+    },
+    {
+      "part": "P02",
+      "local_point_mm": [
+        -64,
+        0,
+        0.1
+      ],
+      "expected_inside": true,
+      "actual_inside": true,
+      "nearest_distance_mm": 0.10000000149011612,
+      "label": "collar captured by lower carrier underside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        3.7
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.04999995231628418,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        4.24
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.5899996757507324,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        4.78
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081344485282898,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        5.32
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        5.86
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813438892364502,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        6.4
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        6.940000000000001
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        7.48
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        8.02
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813510417938232,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        8.56
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        9.100000000000001
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813510417938232,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        9.64
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813438892364502,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        10.180000000000001
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        10.72
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813510417938232,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        11.260000000000002
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813438892364502,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        11.8
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        12.34
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        12.880000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        13.420000000000002
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        13.96
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        -11,
+        14.5
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.1365820169448853,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        3.7
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.04999995231628418,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        4.24
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.5899996757507324,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        4.78
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081344485282898,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        5.32
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        5.86
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813438892364502,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        6.4
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        6.940000000000001
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        7.48
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        8.02
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813510417938232,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        8.56
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        9.100000000000001
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813510417938232,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        9.64
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813438892364502,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        10.180000000000001
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        10.72
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813510417938232,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        11.260000000000002
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.0813438892364502,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        11.8
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        12.34
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        12.880000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        13.420000000000002
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        13.96
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.081350564956665,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        72.1,
+        11,
+        14.5
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.1365820169448853,
+      "label": "sleeve nut inserted before carrier closes cavity"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        70,
+        0,
+        0.5
+      ],
+      "expected_inside": true,
+      "actual_inside": true,
+      "nearest_distance_mm": 0.5,
+      "label": "guide socket floor"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        70,
+        0,
+        1.1
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.10000002384185791,
+      "label": "guide socket opening"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        76,
+        0,
+        15.8
+      ],
+      "expected_inside": true,
+      "actual_inside": true,
+      "nearest_distance_mm": 0.10000038146972656,
+      "label": "collar recess floor"
+    },
+    {
+      "part": "P01",
+      "local_point_mm": [
+        76,
+        0,
+        16.1
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.19999980926513672,
+      "label": "collar radial recess"
+    },
+    {
+      "part": "P02",
+      "local_point_mm": [
+        76,
+        0,
+        0.1
+      ],
+      "expected_inside": true,
+      "actual_inside": true,
+      "nearest_distance_mm": 0.10000000149011612,
+      "label": "collar captured by lower carrier underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        -0.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.9097580909729004,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        0.25
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.9091033935546875,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        0.5499999999999999
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.9091031551361084,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        0.85
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.9091033935546875,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        1.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.9091033935546875,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        1.45
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.909103274345398,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        1.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.9091033935546875,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        2.0500000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.909103274345398,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        2.35
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.909103274345398,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        2.6500000000000004
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.9091033935546875,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        2.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.9091033935546875,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        3.25
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.9091033935546875,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        3.5500000000000003
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.909103274345398,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        3.85
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.9091033935546875,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        4.15
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.8499999046325684,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        4.45
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.5500001907348633,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        4.75
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 1.25,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        5.05
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.9499998092651367,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        5.3500000000000005
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.6500000953674316,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        5.65
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.34999990463256836,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P05",
+      "local_point_mm": [
+        3.8,
+        0,
+        5.95
+      ],
+      "expected_inside": false,
+      "actual_inside": false,
+      "nearest_distance_mm": 0.05000019073486328,
+      "label": "M6 beam nut accessible underside"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        0,
+        0,
+        0.1
+      ],
+      "expected_inside": true,
+      "actual_inside": true,
+      "nearest_distance_mm": 0.10000000149011612,
+      "label": "continuous central8mm thrust floor"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        0,
+        0,
+        2
+      ],
+      "expected_inside": true,
+      "actual_inside": true,
+      "nearest_distance_mm": 2.0,
+      "label": "continuous central8mm thrust floor"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        0,
+        0,
+        4
+      ],
+      "expected_inside": true,
+      "actual_inside": true,
+      "nearest_distance_mm": 4.0,
+      "label": "continuous central8mm thrust floor"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        0,
+        0,
+        6
+      ],
+      "expected_inside": true,
+      "actual_inside": true,
+      "nearest_distance_mm": 2.3584952354431152,
+      "label": "continuous central8mm thrust floor"
+    },
+    {
+      "part": "P04",
+      "local_point_mm": [
+        0,
+        0,
+        7.9
+      ],
+      "expected_inside": true,
+      "actual_inside": true,
+      "nearest_distance_mm": 1.2539936304092407,
+      "label": "continuous central8mm thrust floor"
+    }
+  ],
+  "scope": "Finite normal-based solid samples at nut-entry paths, collar-retaining floors, and central thrust floor; no insertion force, stress, manufacturing or tolerance certification."
+}

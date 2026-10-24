@@ -1,0 +1,21 @@
+﻿file,role,quantity,bbox_mm,notes
+STL_mm/01_basic/P01_base_lower_dry_housing.stl,底座及下PCB干腔,1,170.0 x 112.0 x 24.0,Open chamber up; top-open collar pockets and underside nut pockets already modelled. Two backing rails do not touch pogo tails.
+STL_mm/01_basic/P02_lower_5_electrode_carrier.stl,下5电极载板,1,160.0 x 100.0 x 6.6,Rigid seat depth1.95mm for2mm blocks; side bond cured with PCB removed. Rear right connector bay; front drain.
+STL_mm/01_basic/P03_upper_14_electrode_carrier.stl,上14电极载板,1,160.0 x 100.0 x 6.0,Printed wet seats up; flip for assembly. Two guide sleeves pass through14.4mm bores.
+STL_mm/01_basic/P04_upper_moving_dry_housing.stl,上移动干腔及承压板,1,170.0 x 112.0 x 14.15,Inside cavity up on bed;8mm closed pressure floor;Four upper PCB bosses and three backing rails have electronic keepouts.
+STL_mm/01_basic/P05_M6_crossbar.stl,固定横梁,1,170.0 x 40.0 x 16.0,M6 nut pocket is underneath. Sandwich beam between two shaft collars on each rod.
+STL_mm/01_basic/P06_guide_sleeve_round.stl,圆孔导向套,1,18.0 x 30.0 x 23.0,"Print flange on bed. Bores are clearances, not precision bearing claims. Ream/fit to actual8mm shafts. Right sleeve relieved along X to avoid binding."
+STL_mm/01_basic/P07_guide_sleeve_relief_X.stl,X放松导向套,1,18.0 x 30.0 x 23.0,"Print flange on bed. Bores are clearances, not precision bearing claims. Ream/fit to actual8mm shafts. Right sleeve relieved along X to avoid binding."
+STL_mm/01_basic/P08_gap6_stop_height12p1.stl,6mm接触间距等高限位块,3,14.0 x 14.0 x 12.1,Print three; measure and match heights. Bottom sits on baseZ24 through lower carrier. Contact gap = stopheight -6.10mm.
+STL_mm/02_choose_one_stop_height/G01_stop_gap1_height7p1.stl,可选1mm间距等高限位块,3,14.0 x 14.0 x 7.1,Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated.
+STL_mm/02_choose_one_stop_height/G02_stop_gap2_height8p1.stl,可选2mm间距等高限位块,3,14.0 x 14.0 x 8.1,Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated.
+STL_mm/02_choose_one_stop_height/G03_stop_gap3_height9p1.stl,可选3mm间距等高限位块,3,14.0 x 14.0 x 9.1,Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated.
+STL_mm/02_choose_one_stop_height/G04_stop_gap4_height10p1.stl,可选4mm间距等高限位块,3,14.0 x 14.0 x 10.1,Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated.
+STL_mm/02_choose_one_stop_height/G05_stop_gap5_height11p1.stl,可选5mm间距等高限位块,3,14.0 x 14.0 x 11.1,Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated.
+STL_mm/02_choose_one_stop_height/G07_stop_gap7_height13p1.stl,可选7mm间距等高限位块,3,14.0 x 14.0 x 13.1,Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated.
+STL_mm/02_choose_one_stop_height/G08_stop_gap8_height14p1.stl,可选8mm间距等高限位块,3,14.0 x 14.0 x 14.1,Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated.
+STL_mm/02_choose_one_stop_height/G09_stop_gap9_height15p1.stl,可选9mm间距等高限位块,3,14.0 x 14.0 x 15.1,Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated.
+STL_mm/02_choose_one_stop_height/G10_stop_gap10_height16p1.stl,可选10mm间距等高限位块,3,14.0 x 14.0 x 16.1,Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated.
+STL_mm/01_basic/P09_M6_hand_knob.stl,M6手拧旋钮,1,32.0 x 28.9186 x 13.0,"Closed face on bed, open hex pocket up. TwoM6nuts jam directly on spindle; knob hex walls transmit torque. Small adhesive only retains knob axially, never carries clamp load."
+STL_mm/03_optional/A01_controller_tie_tray.stl,可选主控板扎带托板,1,85.0 x 60.0 x 6.0,Only an example65x40mm mainboard; mount>=50mm behind fixture outside spill path. No active controller circuit is provided.
+STL_mm/03_optional/A02_fit_coupon.stl,建议先打的电极导向限位试配片,1,60.0 x 30.0 x 6.0,"Checks5.3mm seat,1.95mm depth,2.4mm pogo passage,8.3mm guide and14.4mm stop fit. Not a full pogo compression test without PCB."
