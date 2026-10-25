@@ -1,0 +1,40 @@
+{
+  "task": "T013",
+  "result": "PASS",
+  "data_sources": 676,
+  "unique_tables": 610,
+  "duplicate_aliases": 66,
+  "independent_stat_spot_checks": [
+    {
+      "source": "code/20251216_1812_extracted_csv_files/20251216_1812_segment_round_15_test_extracted.csv",
+      "rows": 20,
+      "result": "independent_csv_math_match"
+    },
+    {
+      "source": "code/20251216_1812_extracted_csv_files/20251216_1812_segment_round_7_test_extracted.csv",
+      "rows": 20,
+      "result": "independent_csv_math_match"
+    },
+    {
+      "source": "experiment.zip::CNN/python/数据处理/特征提取/同字母（测）/输出值_12.csv",
+      "rows": 15,
+      "result": "independent_csv_math_match"
+    },
+    {
+      "source": "experiment.zip::CNN/python/数据处理/特征提取/同字母（测）/输出值_14.csv",
+      "rows": 15,
+      "result": "independent_csv_math_match"
+    }
+  ],
+  "summary_file_hashes_checked": 11,
+  "adc_mapping": "24 unique channels; 3 ADCs x 8",
+  "analytical_design_checks": [
+    "72-byte frame;72kB/s at1k;360kB/s at5k",
+    "100/1k/10k/100k feedback chain;power-off100ohm",
+    "34 relay coils <=35 driver channels",
+    "0.576W conservative resistor fault budget <1W selected"
+  ],
+  "source_integrity": "scripts/project.py verify PASS49; scripts/verify_imports.py --include-local-data PASS729",
+  "visual_review": "framework diagram and representative scientific plots inspected",
+  "physical_electronics_validation": "NOT PERFORMED; no schematic/PCB/firmware generated"
+}

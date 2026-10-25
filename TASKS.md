@@ -9,13 +9,22 @@
 | T003 | 完成 | Codex / Mac → Windows → Mac | Windows接收Mac基准66b83ed后推回T009；Mac接收9d5900a、核对159项及49个V3原件，并提交T010接收交接 | docs/SYNC_STATUS.md；不表示Windows已拉取T010最终main |
 | T004 | 待用户 | 用户 / ChatGPT | 选择项目，粘贴项目指令，上传context快照并让ChatGPT复述当前版本与待办 | docs/CHATGPT_PROJECT_SETUP.md |
 | T005 | 待用户 | 用户 + Codex | 确认V3是否继续作基线；补原实验流程与真实器件/材料参数，决策记录获确认 | task/T005-mac-baseline-review（拟用） |
-| T006 | 待办 | Codex / 设备待定 | 先形成电气需求表：激励/采集/限流/保护/连接器/校准/安全边界；用户确认后再建电路 | 依赖T005 |
+| T006 | 待用户 | Codex / Windows，用户复核材料参数 | T013已给出电气架构与选型提案、建议范围、保护/记录规范；待真实材料/量程/连接器参数冻结后再出原理图PCB | electronics/architecture/T013-v1/；范围为提案，未进行实物验证 |
 | T007 | 待办 | 用户 / 实物 | 依首件验收.md完成试配、平面/间隙、密封、粘接、材料相容性等验收并记录测量 | 不把CAD报告当实物结果 |
 | T008 | 完成 | 用户授权 + Codex / Mac | GitHub CLI登录、钥匙串凭据、隐私署名、私有仓库fetch与任务分支push均通过 | task/T008-mac-git-login；5b0b02a；T008交接 |
 | T009 | 完成 | Codex / Windows | 导入旧实验文档/代码/LM317参考工程，数据本地归档，逐文件SHA256一致，更新入口与交接；来源与范围已在Mac复核，随T010汇总纳入main | task/T009-win-import-legacy-experiments；docs/imports/T009-WINDOWS_IMPORT.md；docs/imports/T009-windows-import-manifest.json |
 | T010 | 完成 | Codex / Mac | 汇总T008/T009有效信息；归档Mac三套历史机械方案；来源与V3原件校验；通过PR同步main及本机 | task/T010-mac-reconcile-cloud-history；docs/SYNC_STATUS.md；T010交接 |
 | T012 | 完成 | Codex / Mac | 按用户说明将个人LM317资料移出当前项目；本机独立保留，修正范围与校验清单，PR同步云端main | task/T012-mac-remove-personal-lm317；D010及T012交接 |
 | T011 | 待办 | 用户 + Codex / Windows → Mac | 选定传输与独立备份位置，复制所需实验数据，按清单核验大小/SHA256并登记覆盖范围 | 466项约6.56 GiB尚在Windows；不通过普通Git推送 |
+| T013 | 完成 | Codex / Windows | 扫描目录及压缩包CSV，生成小体积摘要；提出完整14+5电路/PCB框架、主芯片、记录与验证规范；分支提交并提供PR | task/T013-win-data-summary-pcb-architecture；data/summaries/T013-v1/；electronics/architecture/T013-v1/ |
+
+## T013 范围与完成条件
+
+- 用户授权：总结数据后上传，基于暂定顶针方案设计清晰完整电路PCB框架，不画原理图；芯片由Codex选择，电压电流范围先给建议。
+- 基准：origin/main 087c18e，已接收Mac的T010/T012合并；LM317不重新导入。
+- 完成条件：目录和ZIP内CSV覆盖/去重有证据；统计可复查、体积小、原件不删；模块/通道/芯片/供电/保护/数据格式/边界明确，引用厂家资料；来源/原V3校验；独立分支PR。
+- 修改范围：新增数据摘要与只读分析脚本、electronics/architecture/T013-v1以及协作入口/状态；不改V3机械源、前人代码或原始数据。
+- 待续：材料允许条件、目标精度、具体连接器封装及预算复核；单路原型/台架/热测试；原理图、布板、生产、上电与固件实现均未开展。
 
 ## T009 范围与完成条件
 
@@ -28,7 +37,7 @@
 
 ## 新任务卡（复制后填写）
 
-- ID / 标题：T013 / …（开工前核对远端任务占用）
+- ID / 标题：T014 / …（开工前核对远端任务占用）
 - 状态、执行者、设备：…
 - 目标与完成条件：…
 - 输入（文件/提交/用户确认）：…

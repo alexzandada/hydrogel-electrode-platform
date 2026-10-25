@@ -1,0 +1,22 @@
+﻿function,selected_series_or_part,budget_quantity,preferred_package,selection_notes,manufacturer_source,status
+MCU,STM32F407VGT6,1,LQFP-100,USB/SDIO/SPI/DMA/timers; no internal ADC substitution,https://www.st.com/en/microcontrollers-microprocessors/stm32f407vg.html,architecture_selection_not_production_BOM
+DAC,DAC8568ICPW,2,TSSOP-16,C grade gain2; external1.25V; TSSOP16 LDAC;14 active +2 self-test,https://www.ti.com/lit/gpn/DAC8568,architecture_selection_not_production_BOM
+Reference,REF5025,1,SOIC-8,2.5V shared reference; buffer 1.25V for DAC/reference shift,https://www.ti.com/product/REF5025,architecture_selection_not_production_BOM
+Drive/sense/protection op amps,OPA4197,11,SOIC-14,4 packages drive/reference;5 voltage sense;2 fault scaling,https://www.ti.com/product/OPA4197,architecture_selection_not_production_BOM
+Slow monitor op amp,OPA2197,1,SOIC-8,MUX buffer and level shift,https://www.ti.com/lit/ds/symlink/opa4197.pdf,architecture_selection_not_production_BOM
+Bottom TIA,OPA551,5,SOIC-8 or TO-263,One per B port; heat/stability to be verified,https://www.ti.com/lit/gpn/OPA551,architecture_selection_not_production_BOM
+Fast simultaneous ADC,AD7606B,3,LQFP-64,24 channels; common CONVST; separate BUSY/CS,https://www.analog.com/en/products/ad7606b.html,architecture_selection_not_production_BOM
+Slow monitor MUX,MUX506,1,TSSOP-28,16:1 buffered drive-monitor only; not pulse acquisition,https://www.ti.com/product/MUX506,architecture_selection_not_production_BOM
+Slow ADC,ADS1115,1,VSSOP-10,3.3V supply; scaled nonnegative inputs; per-sample timestamps,https://www.ti.com/product/ADS1115,architecture_selection_not_production_BOM
+Signal and feedback relay,G6K-2F-Y 5V non-latching,34,SMT relay,19 force+sense disconnect;15 NC feedback bypass; suffix/footprint pending,https://components.omron.com/us-en/products/relays/G6K,architecture_selection_not_production_BOM
+Relay logic,SN74HC595,5,SOIC-16,3.3V supply; OE defaults disabled;40 control bits,https://www.ti.com/product/SN74HC595,architecture_selection_not_production_BOM
+Relay driver,TPL7407L,5,SOIC-16,35 low-side outputs; return clamps to coil supply,https://www.ti.com/product/TPL7407L,architecture_selection_not_production_BOM
+Protection comparator,LM339B,4,SOIC-14,5V_D supply; scaled positive inputs;3.3V output pullups,https://www.ti.com/product/LM339B,architecture_selection_not_production_BOM
+External watchdog,TPS3431,1,VSON-8,Approximately200ms heartbeat timeout; reflow assembly exception,https://www.ti.com/product/TPS3431,architecture_selection_not_production_BOM
+Bipolar DC/DC,DKE15B-15,1,Through-hole module,24V input class; +/-15V;minimum load/thermal derating,https://www.meanwell.com/Upload/PDF/DKE15/DKE15-SPEC.PDF,architecture_selection_not_production_BOM
+Positive regulator,L7812CV,1,TO-220,+12V; heat and input margin,https://www.st.com/resource/en/datasheet/l78.pdf,architecture_selection_not_production_BOM
+Negative regulator,L7912CV,1,TO-220,-12V; pinout differs from positive regulator,https://www.st.com/resource/en/datasheet/l79.pdf,architecture_selection_not_production_BOM
+Buck regulator,TPS5430,2,SO PowerPAD,Separate analog pre-reg and digital/coil rails,https://www.ti.com/product/TPS5430,architecture_selection_not_production_BOM
+Analog5V LDO,TLV76150,1,SOT-223,From6.5-7V pre-reg; not directly from24V,https://www.ti.com/product/TLV761,architecture_selection_not_production_BOM
+Digital3.3V LDO,TLV76133,1,SOT-223,MCU/logic rail;heat review,https://www.ti.com/product/TLV761,architecture_selection_not_production_BOM
+Pogo,P70-2100045R,19,SMT with peg,Mechanical reference retained;4.6mm assembly target,https://www.harwin.com/products/P70-2100045R,architecture_selection_not_production_BOM

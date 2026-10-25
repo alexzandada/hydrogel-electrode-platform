@@ -46,3 +46,8 @@ python3 scripts/project.py context
 ```
 
 Windows 将 `python3` 换为 `py -3`。模型重建使用 Blender 5.x 内置 Python，协作脚本仅需标准 Python 库。原模型的 CAD 检查结果不等于实物已制造、已通电或实验已完成。
+
+## 数据摘要与电路框架（T013）
+
+- [前人参考实验数据摘要（约3.34MB）](data/summaries/T013-v1/README.md)：全表统计、条件摘录、重复索引与代表曲线，保留来源与局限。
+- [完整电路与PCB框架提案](electronics/architecture/T013-v1/README.md)：六块板、主芯片、通道、建议范围、保护与数据记录。尚未绘制原理图或布板，参数为工程提案。
