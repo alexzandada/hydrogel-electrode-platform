@@ -69,3 +69,7 @@ ChatGPT Project设置及附件没有随Git改变。请将本轮生成的上下�
 ## T013 Windows 接续与新交付
 
 Windows本轮已实际fetch并从origin/main 087c18e建立task/T013-win-data-summary-pcb-architecture，接收T010/T012内容；运行49项V3及729项来源/本地数据严格校验通过。新增约3.34MB数据摘要和电路框架提案，均在任务分支；是否已合并以PR/当前main为准。Mac可接续该分支查看，无需取得原6.56GiB即可阅读摘要；重跑分析仍需原数据。
+
+## T013 V2续订入口
+
+同一任务分支及PR #5已续订±12V可调框架，最新文件为electronics/architecture/T013-v2/，T013-v1保留历史。原《实验流程(1).docx》已从历史附件取回并附来源/哈希，位于docs/requirements/；此前“原流程尚缺”的记录保留为当时状态。数据摘要仍为data/summaries/T013-v1/。是否已推送及最终提交见本轮交接和远端分支，是否合并以PR为准。

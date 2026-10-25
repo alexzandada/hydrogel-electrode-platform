@@ -8,4 +8,6 @@ V3已有[PCB机械接口](../PCB_mechanical_only/)和[逻辑通道表](../electr
 
 ## T013 架构提案
 
-[完整电路与六板框架](architecture/T013-v1/README.md)、[器件选择表](architecture/T013-v1/component_selection.csv)、[24路通道表](architecture/T013-v1/channel_map.csv)、[记录/固件规范](architecture/T013-v1/DATA_AND_FIRMWARE.md)已形成。主方案为14路独立DAC激励、5路独立TIA电流接收、同步记录5路电流及19路端口电压。建议范围与验证边界在正文中明确；当前没有绘制原理图或PCB。
+[完整电路与六板框架](architecture/T013-v2/README.md)、[器件选择表](architecture/T013-v2/component_selection.csv)、[24路通道表](architecture/T013-v2/channel_map.csv)、[记录/固件规范](architecture/T013-v2/DATA_AND_FIRMWARE.md)已形成。主方案为14路独立DAC激励、5路独立TIA电流接收、同步记录5路电流及19路端口电压。建议范围与验证边界在正文中明确；当前没有绘制原理图或PCB。
+
+最新V2目标为约−12～+12V连续可调，默认±1V，可选±5/±12V软件幅度限制；[可选方案和参数表](architecture/T013-v2/SELECTABLE_VOLTAGE.md)集中说明供电、源设定、实际端口电压及实验电阻。V1保留历史。
