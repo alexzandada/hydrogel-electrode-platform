@@ -1,13 +1,13 @@
 # Mac与云端同步入口
 
-更新：2026-10-25，Asia/Shanghai。任务T010，汇总分支`task/T010-mac-reconcile-cloud-history`。最终发布提交以GitHub `main`及本机`git rev-parse HEAD`核对；本文件不自引用最终提交。
+更新：2026-10-25，Asia/Shanghai。T012已按用户说明移除LM317个人学习资料；T010汇总历史保留。最终发布提交以GitHub `main`及本机`git rev-parse HEAD`核对；本文件不自引用最终提交。
 
 ## 本轮已核对的内容
 
 | 来源 | 接收与校验 | 同步范围 |
 |---|---|---|
 | Mac配置T008 | `5b0b02a6ae64a05f6b862659540d7c7e26c5e011` | Mac Git登录、隐私署名和工作流状态；凭据仅在本机 |
-| Windows资料T009 | `9d5900accfff5d9145f817d656cb334c75282fa4` | 159份来源文件逐项大小/SHA256一致，含参考代码、说明和LM317工程 |
+| Windows资料T009 | `9d5900accfff5d9145f817d656cb334c75282fa4` | 最初159份均已核对；T012移出22份LM317来源后，当前保留137份参考代码与说明 |
 | Mac历史机械 | 本轮复制126份，共32,270,258字节 | 三套独立快照进入`mechanical/archive/`；原目录不动 |
 | 当前V3 | 原49份逐项SHA256一致 | 根目录源、模型、参数、STL及原报告保持原样 |
 
@@ -43,7 +43,7 @@ git rev-parse origin/main
 两个SHA相同且工作区干净才表示Windows也接收了本轮main。原T009分支保留，不继续在已汇总的旧分支新增工作。新任务从最新main建立独立分支，例如（开工前核对ID是否占用）：
 
 ```text
-py -3 scripts/project.py start --task T012 --device win --slug next-task
+py -3 scripts/project.py start --task T013 --device win --slug next-task
 ```
 
 Mac相同流程将`py -3`换为`python3`。本机main已由本轮执行者核对；未来开工仍需fetch。服务器分支保护尚未设置，继续执行任务分支、差异审阅、PR合并及只快进接收规则。
@@ -58,7 +58,7 @@ T011应先选择传输及独立备份位置，按相对路径复制所需数据�
 python3 scripts/verify_imports.py --include-local-data
 ```
 
-Windows使用`py -3`。该模式要求清单内全部625项Windows来源文件及126项Mac来源文件存在并匹配；缺文件会失败，不会因为缺少数据而通过。默认模式核验285项已同步来源文件，并明确排除466项本地数据。两种模式均只读文件，不执行参考代码、不修改数据，也不建立备份。
+Windows使用`py -3`。该模式要求清单内全部603项当前Windows来源文件及126项Mac来源文件存在并匹配；缺文件会失败，不会因为缺少数据而通过。默认模式核验263项已同步来源文件，并明确排除466项本地数据。两种模式均只读文件，不执行参考代码、不修改数据，也不建立备份。
 
 ChatGPT Project设置及附件没有随Git改变。请将本轮生成的上下文快照上传到最终选定项目，并使用`docs/CHATGPT_PROJECT_INSTRUCTIONS.md`内指令；最终项目选择仍待用户。GitHub连接器的可访问权限取决于其账户授权，本机Git登录不会自动授予ChatGPT连接器权限。
 

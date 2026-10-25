@@ -18,4 +18,6 @@ work/
 *.tmp
 *.log
 data/local/
+# Personal learning project excluded by user (T012).
+/electronics/reference/LM317_DC_Adjust_20261023/
 outputs/handoffs/

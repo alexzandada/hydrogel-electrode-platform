@@ -29,8 +29,8 @@
 
 ## Windows 旧实验资料（T009，2026-10-25）
 
-已从 Windows 的“物理神经网络”复制 625 个文件并逐个核对 SHA256；原目录保持不变。实验说明/记录/条件表在 `docs/legacy/physical-neural-network/`，历史代码在 `software/legacy/physical-neural-network/`，LM317 独立参考工程在 `electronics/reference/LM317_DC_Adjust_20261023/`。
+已从 Windows 的“物理神经网络”复制 625 个文件并逐个核对 SHA256；原目录保持不变。实验说明/记录/条件表在 `docs/legacy/physical-neural-network/`，历史代码在 `software/legacy/physical-neural-network/`。T009曾导入的LM317个人学习资料已按用户要求于T012移出当前项目；其22份来源文件不再计入当前导入清单。当前Windows清单603项，其中137项由Git同步、466项仍仅在本地。
 
 466 个原始/处理 CSV、HTML 及历史 ZIP 仅保存于 `data/local/physical-neural-network/`（Git 忽略，约 6.56 GiB）；Mac 克隆不会获得这部分内容。[清单](imports/T009-windows-import-manifest.json) 记录每个文件的位置、大小、哈希与同步范围。未建立外部备份。详细验证边界见 [导入报告](imports/T009-WINDOWS_IMPORT.md)。
 
-本批资料没有找到原《实验流程.docx》；旧实验固件与 LM317 板尚未适配或验证为 V3 电气方案。
+本批资料没有找到原《实验流程.docx》；前人参考代码尚未适配或验证为V3软件；LM317不属于本项目范围。
