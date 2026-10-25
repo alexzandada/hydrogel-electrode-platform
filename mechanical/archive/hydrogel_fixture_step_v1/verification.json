@@ -1,0 +1,346 @@
+{
+  "units": "mm",
+  "parameters": {
+    "gel_length": 75.0,
+    "gel_width": 25.0,
+    "electrode_size": 5.0,
+    "electrode_pitch": 10.0,
+    "upper_columns": 7,
+    "upper_rows": 2,
+    "lower_columns": 5,
+    "contact_height": 2.0,
+    "flange_size": 7.0,
+    "flange_thickness": 1.0,
+    "socket_clearance": 0.2,
+    "flange_clearance": 0.3,
+    "pad_compressed": 0.2,
+    "cover_thickness": 4.0,
+    "cassette_length": 96.0,
+    "cassette_width": 44.0,
+    "mount_x": 43.0,
+    "mount_y": 17.0,
+    "mount_bore": 3.4,
+    "counterbore_diameter": 6.4,
+    "counterbore_depth": 2.0,
+    "base_length": 156.0,
+    "base_width": 74.0,
+    "base_thickness": 10.0,
+    "rod_diameter": 8.0,
+    "rod_length": 100.0,
+    "rod_pitch": 116.0,
+    "rod_embed": 6.0,
+    "fixed_rod_bore": 8.2,
+    "guide_bore": 8.4,
+    "floating_guide_length": 9.2,
+    "guide_boss_diameter": 16.0,
+    "guide_boss_height": 12.0,
+    "base_boss_diameter": 20.0,
+    "base_boss_height": 12.0,
+    "carriage_length": 140.0,
+    "carriage_width": 54.0,
+    "carriage_thickness": 8.0,
+    "bridge_length": 140.0,
+    "bridge_width": 36.0,
+    "bridge_thickness": 12.0,
+    "m3_nut_af": 5.8,
+    "m4_slot_width": 7.4,
+    "m4_slot_depth": 3.6,
+    "m6_nut_af": 10.4,
+    "m6_nut_depth": 5.5,
+    "wire_bore": 3.2,
+    "wire_channel_width": 2.2,
+    "wire_channel_depth": 2.0,
+    "screw_length": 80.0,
+    "screw_pitch": 1.0,
+    "spring_free_length": 55.0,
+    "spring_rate_each": 0.15,
+    "spring_solid_height_max": 24.0,
+    "assembly_gap": 5.0,
+    "loading_gap": 20.0
+  },
+  "derived": {
+    "face_thickness": 3.2,
+    "cassette_thickness": 7.2,
+    "rod_z": 4.0,
+    "bridge_z": 92.0,
+    "lower_face_z": 17.2
+  },
+  "parts": {
+    "01_base": {
+      "valid_brep": true,
+      "solids": 1,
+      "volume_mm3": 119828.5810498875,
+      "bbox_mm": [
+        156.00000020000007,
+        74.00000020000009,
+        22.001976902299372
+      ],
+      "stl_watertight": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 119827.26056700549
+    },
+    "02_bridge": {
+      "valid_brep": true,
+      "solids": 1,
+      "volume_mm3": 57593.44831144897,
+      "bbox_mm": [
+        140.0,
+        36.0,
+        12.000000199999999
+      ],
+      "stl_watertight": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 57593.896364071166
+    },
+    "03_upper_carriage": {
+      "valid_brep": true,
+      "solids": 1,
+      "volume_mm3": 62129.56324974268,
+      "bbox_mm": [
+        140.00000020000004,
+        54.00000020000006,
+        20.00241177680522
+      ],
+      "stl_watertight": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 62129.013054832
+    },
+    "04_upper_face_14": {
+      "valid_brep": true,
+      "solids": 1,
+      "volume_mm3": 11523.99397953684,
+      "bbox_mm": [
+        96.00419647120974,
+        44.000000200000045,
+        3.2041964712097393
+      ],
+      "stl_watertight": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 11524.15817123757
+    },
+    "05_upper_cover_14": {
+      "valid_brep": true,
+      "solids": 1,
+      "volume_mm3": 15293.933539825965,
+      "bbox_mm": [
+        96.00419647120974,
+        44.00000020000007,
+        4.00419647120974
+      ],
+      "stl_watertight": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 15294.165076474039
+    },
+    "06_lower_face_5": {
+      "valid_brep": true,
+      "solids": 1,
+      "volume_mm3": 12586.245979536845,
+      "bbox_mm": [
+        96.00419647120974,
+        44.000000200000045,
+        3.2041964712097393
+      ],
+      "stl_watertight": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 12586.410113813501
+    },
+    "07_lower_cover_5": {
+      "valid_brep": true,
+      "solids": 1,
+      "volume_mm3": 16088.726679233498,
+      "bbox_mm": [
+        96.00419647120974,
+        44.00000020000005,
+        4.00419647120974
+      ],
+      "stl_watertight": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 16088.901975855131
+    },
+    "08_knob": {
+      "valid_brep": true,
+      "solids": 1,
+      "volume_mm3": 6246.757413864069,
+      "bbox_mm": [
+        29.588741443529372,
+        29.588741443529376,
+        12.00540811019604
+      ],
+      "stl_watertight": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 6246.405114130779
+    },
+    "09_thrust_cup": {
+      "valid_brep": true,
+      "solids": 1,
+      "volume_mm3": 378.1063838227996,
+      "bbox_mm": [
+        14.002767583219084,
+        14.000000200000002,
+        4.002767583219084
+      ],
+      "stl_watertight": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 378.00673683398236
+    },
+    "10_spacer_1mm": {
+      "valid_brep": true,
+      "solids": 1,
+      "volume_mm3": 156.0,
+      "bbox_mm": [
+        6.0000002000000014,
+        26.000000200000002,
+        1.000000200000002
+      ],
+      "stl_watertight": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 156.0
+    },
+    "11_spacer_5mm": {
+      "valid_brep": true,
+      "solids": 1,
+      "volume_mm3": 780.0,
+      "bbox_mm": [
+        6.0000002000000014,
+        26.000000200000002,
+        5.000000200000002
+      ],
+      "stl_watertight": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 780.0
+    },
+    "12_spacer_10mm": {
+      "valid_brep": true,
+      "solids": 1,
+      "volume_mm3": 1560.0,
+      "bbox_mm": [
+        6.0000002000000014,
+        26.000000200000002,
+        10.000000200000002
+      ],
+      "stl_watertight": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 1560.0
+    },
+    "13_fit_coupon": {
+      "valid_brep": true,
+      "solids": 1,
+      "volume_mm3": 8186.577345311655,
+      "bbox_mm": [
+        64.00000020000003,
+        26.000000200000024,
+        6.001700163977437
+      ],
+      "stl_watertight": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 8186.844863448892
+    }
+  },
+  "sweep": [
+    {
+      "gap": 1,
+      "overlaps": [],
+      "candidates": 152,
+      "spring_seat_length": 46.6,
+      "spring_solid_clearance": 22.6,
+      "knob_bridge_clearance": 7.400000000000006,
+      "spring_force_total_estimate": 2.5199999999999996
+    },
+    {
+      "gap": 2,
+      "overlaps": [],
+      "candidates": 135,
+      "spring_seat_length": 45.6,
+      "spring_solid_clearance": 21.6,
+      "knob_bridge_clearance": 8.400000000000006,
+      "spring_force_total_estimate": 2.8199999999999994
+    },
+    {
+      "gap": 3,
+      "overlaps": [],
+      "candidates": 135,
+      "spring_seat_length": 44.6,
+      "spring_solid_clearance": 20.6,
+      "knob_bridge_clearance": 9.400000000000006,
+      "spring_force_total_estimate": 3.1199999999999997
+    },
+    {
+      "gap": 4,
+      "overlaps": [],
+      "candidates": 135,
+      "spring_seat_length": 43.6,
+      "spring_solid_clearance": 19.6,
+      "knob_bridge_clearance": 10.400000000000006,
+      "spring_force_total_estimate": 3.4199999999999995
+    },
+    {
+      "gap": 5,
+      "overlaps": [],
+      "candidates": 118,
+      "spring_seat_length": 42.6,
+      "spring_solid_clearance": 18.6,
+      "knob_bridge_clearance": 11.400000000000006,
+      "spring_force_total_estimate": 3.7199999999999993
+    },
+    {
+      "gap": 6,
+      "overlaps": [],
+      "candidates": 116,
+      "spring_seat_length": 41.6,
+      "spring_solid_clearance": 17.6,
+      "knob_bridge_clearance": 12.400000000000006,
+      "spring_force_total_estimate": 4.02
+    },
+    {
+      "gap": 7,
+      "overlaps": [],
+      "candidates": 116,
+      "spring_seat_length": 40.6,
+      "spring_solid_clearance": 16.6,
+      "knob_bridge_clearance": 13.400000000000006,
+      "spring_force_total_estimate": 4.319999999999999
+    },
+    {
+      "gap": 8,
+      "overlaps": [],
+      "candidates": 116,
+      "spring_seat_length": 39.6,
+      "spring_solid_clearance": 15.600000000000001,
+      "knob_bridge_clearance": 14.400000000000006,
+      "spring_force_total_estimate": 4.619999999999999
+    },
+    {
+      "gap": 9,
+      "overlaps": [],
+      "candidates": 116,
+      "spring_seat_length": 38.6,
+      "spring_solid_clearance": 14.600000000000001,
+      "knob_bridge_clearance": 15.400000000000006,
+      "spring_force_total_estimate": 4.919999999999999
+    },
+    {
+      "gap": 10,
+      "overlaps": [],
+      "candidates": 118,
+      "spring_seat_length": 37.6,
+      "spring_solid_clearance": 13.600000000000001,
+      "knob_bridge_clearance": 16.400000000000006,
+      "spring_force_total_estimate": 5.22
+    },
+    {
+      "gap": 20.0,
+      "overlaps": [],
+      "candidates": 116,
+      "spring_seat_length": 27.599999999999994,
+      "spring_solid_clearance": 3.5999999999999943,
+      "knob_bridge_clearance": 26.400000000000006,
+      "spring_force_total_estimate": 8.22
+    }
+  ],
+  "designed_clearances_mm": {
+    "cassette_to_20mm_base_boss_radial": 1.0,
+    "gel_end_to_spacer": 2.5,
+    "spacer_end_to_mount_counterbore": 0.8000000000000007,
+    "adjacent_flange_pocket_web": 2.7
+  }
+}

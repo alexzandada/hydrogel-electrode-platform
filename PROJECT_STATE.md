@@ -4,11 +4,13 @@
 
 ## 当前事实
 
-- 已接入本机现有 hydrogel_pogo_v3 工程；没有迁移或覆盖其文件。历史 V1/V2 仍在原位置，见 docs/ASSET_INDEX.md。
+- 已接入本机现有 hydrogel_pogo_v3 工程；没有迁移或覆盖其文件。历史 V1/V2 及另一套 STEP 夹具已按来源复制到 mechanical/archive/，原目录保留，见 docs/ASSET_INDEX.md。
 - 机械候选基线：V3 双导向柱、中央M6、三点等高限位、上下独立PCB与背面顶针；依据是原 README_先读.md 的“最新确认方案”，本次未重新审定工程设计。
 - 现有文件覆盖：可编辑 Blender 总装、20种STL、生成脚本、参数、通道、BOM、PDF和CAD检查报告；本次只校验文件保留与协作流程，没有重跑CAD或审阅PDF布局。
 - 上14/下5独立通道；样品75×25mm、厚1–10mm等为原资料设计输入，具体约束见原说明与参数。实际电极厚度、材料、器件和实物公差仍须核对。
-- PCB目前只有机械DXF/SVG、孔位、禁布区和逻辑通道；没有已确认原理图、布线、Gerber、主动驱动/采集电路、固件或实验结果。
+- V3 PCB目前只有机械DXF/SVG、孔位、禁布区和逻辑通道；尚无经确认的 V3 驱动/切换/采集电路或固件。Windows 已补旧实验代码、记录、条件表和独立 LM317 参考工程；不代表它们已经适配 V3。
+- 用户明确说明：导入代码是前人的参考代码，原项目与当前项目不完全相同；不作为本项目已实现/已验证软件的证据。来源备注见 software/legacy/physical-neural-network/README.md。
+- T009 已分类复制 Windows 旧实验资料并逐文件核对；代码/文档/参考板纳入任务分支，数 GB 数据保留 data/local/ 且不随 Git 同步。详见 docs/imports/T009-WINDOWS_IMPORT.md。
 - 已建立根目录协作文件、分区入口、交接模板、跨平台脚本和Git规则。脚本验证证据见 docs/WORKFLOW_VALIDATION.md。
 
 ## 连接与设备
@@ -18,20 +20,20 @@
 | GitHub连接 | 已读取 alexzandada 账户及可访问仓库；连接器登录与本机Git登录是两回事 |
 | 现有可访问仓库 | ielts-vocab-trainer / GPT_Robot；后者README为RoboDojo工程，未接入或改写 |
 | 本项目远端 | 用户已选择新建私有 alexzandada/hydrogel-electrode-platform；已创建且核实private；完整工程已由连接器发布并逐文件核对，本机已对齐同一Git提交 |
-| Mac | 已完成T008：GitHub CLI登录alexzandada，凭据在macOS钥匙串；全局隐私署名已配置；真实fetch及任务分支push通过 |
-| Windows | 未连接，未克隆、未验证；不能宣称双机同步已完成 |
+| Mac | T008已完成：GitHub CLI登录alexzandada、钥匙串保存凭据、隐私署名及真实fetch/push通过；T010接收Windows提交9d5900a并核对159份来源文件 |
+| Windows | 已克隆到 G:/codex_project/hydrogel-electrode-platform；Git 2.44.0、Python 3.10.11、远端读取/fetch及49文件verify通过；T009提交9d5900a已由Mac接收并核验，首次Mac→Windows→Mac交接完成；Windows尚需按docs/SYNC_STATUS.md拉取本轮汇总main，不能视为已远程操作Windows |
 | ChatGPT Project | 未创建或修改；发现已有“物理神经网络”，可手动选择复用 |
 
 ## 下一步（按顺序）
 
-1. T003：Windows登录GitHub并克隆；对同一提交运行 verify，做一次实际交接往返。
-2. T004：在已选ChatGPT Project粘贴项目指令，并上传当前上下文快照；记录对应提交。
-3. T005：用户复核V3基线、真实电极/顶针/连接器参数及缺少的原始实验流程资料。
-4. T006：整理电气实验输入后再设计电路，T007落实机械首件验收。
+1. Windows工作区干净时切到main并执行`git pull --ff-only origin main`，运行两种校验；命令和接续提示见 docs/SYNC_STATUS.md。
+2. T004：在已选ChatGPT Project粘贴项目指令、上传本轮上下文快照，记录快照提交。Project尚未操作，附件不会自动跟随Git更新。
+3. T011：从Windows另行传输所需实验数据到Mac并建立独立备份；按625项清单中466项本地数据的SHA256核验。数据目前仍仅在Windows。
+4. T005：复核V3候选基线、真实器件参数与原《实验流程.docx》；T006随后整理电气需求，T007落实实物验收。
 
 ## 尚缺的信息或操作
 
-Windows环境与Git登录；ChatGPT项目最终选择；完整原始实验流程文件；样品/电极材料与实测厚度；连接器型号；激励、采集、保护与校准指标。未经用户确认不从参考工程推断电气额定值。
+Windows拉取本轮汇总提交；约6.56 GiB数据传输及独立备份；ChatGPT项目最终选择及设置；原《实验流程.docx》；样品/电极材料及实测厚度、连接器型号、激励/采集/保护/校准指标。旧实验记录已归档，不能替代当前项目实测或批准规格。
 
 ## 更新约定
 
@@ -43,6 +45,6 @@ Windows环境与Git登录；ChatGPT项目最终选择；完整原始实验流程
 
 本轮为空仓库首次导入，直接建立main基线；后续工程任务按独立分支＋PR执行。服务器分支保护未设置；本机pull.ff=only已配置。连接器发布成功不意味着命令行Git已登录。
 
-## Mac登录完成（2026-10-25）
+## T010 两端资料汇总（2026-10-25）
 
-T008已在独立分支task/T008-mac-git-login完成真实读取、fetch及push验证。GitHub CLI v2.103.2通过官方发行包校验；Git使用HTTPS凭据助手，凭据保存在macOS钥匙串。默认提交署名alexzandada及GitHub隐私邮箱已生效。本轮未验证Windows，也未修改模型或电路。详细记录见最新T008交接。
+已审阅并纳入Mac登录分支5b0b02a与Windows资料分支9d5900a，手工合并两份状态/任务记录，保留双方提交历史。159份Windows来源文件哈希一致；Mac新增历史机械来源文件126份，约32.27 MB，逐项清单见docs/imports/T010-mac-history-manifest.json。V3原49份文件未改；没有执行参考程序或重跑CAD。验证与同步边界见docs/SYNC_STATUS.md及T010交接；最终云端提交以实际main HEAD为准。

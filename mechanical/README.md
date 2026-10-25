@@ -11,3 +11,5 @@ blender -b --python source/build_v3.py -- /absolute/new-output-directory
 ```
 
 Windows使用新建本地目录的绝对路径，例如 `C:/Projects/hydrogel-rebuild/T005-v1`。具体检查命令和依赖应先阅读原 source 脚本；本次未执行建模或修改设计。
+
+历史V1、V2及另一套STEP夹具已按来源保存在[archive/](archive/README.md)，原文件字节不变；不替换根目录当前V3。

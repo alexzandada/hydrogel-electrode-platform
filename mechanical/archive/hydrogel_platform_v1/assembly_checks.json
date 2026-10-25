@@ -1,0 +1,78 @@
+{
+  "scope": "Saved .blend checks. Curve tubes are routing references, not a manufactured harness. No physical or electrical validation.",
+  "top_coupon_count": 14,
+  "bottom_coupon_count": 5,
+  "measured_CAD_contact_gap_mm": 5.999999,
+  "P17_end_bores": [
+    {
+      "x_mm": -39,
+      "y_mm": 0,
+      "through": true
+    },
+    {
+      "x_mm": 39,
+      "y_mm": 0,
+      "through": true
+    }
+  ],
+  "wire_curve_lengths_mm": {
+    "B01 output sense lead": 214.69,
+    "B01 external instrument lead": 80.13,
+    "B02 output sense lead": 197.05,
+    "B02 external instrument lead": 67.03,
+    "B03 output sense lead": 181.01,
+    "B03 external instrument lead": 54.92,
+    "B04 output sense lead": 160.54,
+    "B04 external instrument lead": 45.83,
+    "B05 output sense lead": 150.49,
+    "B05 external instrument lead": 45.18,
+    "T01 input lead": 363.99,
+    "T01 external instrument lead": 92.31,
+    "T02 input lead": 355.13,
+    "T02 external instrument lead": 90.13,
+    "T03 input lead": 357.12,
+    "T03 external instrument lead": 91.16,
+    "T04 input lead": 364.04,
+    "T04 external instrument lead": 95.24,
+    "T05 input lead": 381.81,
+    "T05 external instrument lead": 101.88,
+    "T06 input lead": 406.73,
+    "T06 external instrument lead": 110.48,
+    "T07 input lead": 431.81,
+    "T07 external instrument lead": 120.48,
+    "T08 input lead": 278.01,
+    "T08 external instrument lead": 84.32,
+    "T09 input lead": 260.95,
+    "T09 external instrument lead": 75.14,
+    "T10 input lead": 247.09,
+    "T10 external instrument lead": 68.93,
+    "T11 input lead": 238.37,
+    "T11 external instrument lead": 67.13,
+    "T12 input lead": 251.45,
+    "T12 external instrument lead": 70.28,
+    "T13 input lead": 268.66,
+    "T13 external instrument lead": 77.46,
+    "T14 input lead": 287.7,
+    "T14 external instrument lead": 87.25
+  },
+  "wire_vs_print_sampled_vertices_inside": [],
+  "print_part_intersections_mm3_above_0p001": {
+    "BASE_6MM": [],
+    "BASE_1MM": [],
+    "PCB_6MM": [],
+    "PRINT_VS_HARDWARE": []
+  },
+  "STL_binary_checks": {
+    "files": 31,
+    "dimensions": "all match report to 0.001 mm",
+    "bed_z_mm": 0,
+    "file_byte_lengths": "all match triangle counts"
+  },
+  "wire_outer_diameter_checked_mm": 1.5,
+  "check_limits": [
+    "Nominal CAD geometry only; FDM tolerance, leakage, chemical compatibility, load and electronics were not tested.",
+    "Wire checks sample tube vertices against printed surfaces; flexible routing and bend radii must be checked during assembly.",
+    "Simplified countersunk screw heads are excluded from purchased-solid intersection checks.",
+    "Optional PCB check uses the illustrated 100 x 64 x 1.6 mm board envelope."
+  ]
+}
