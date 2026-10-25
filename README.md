@@ -49,5 +49,6 @@ Windows 将 `python3` 换为 `py -3`。模型重建使用 Blender 5.x 内置 Pyt
 
 ## 数据摘要与电路框架（T013）
 
+- [硬件工程总方案：供上传ChatGPT讨论](outputs/T013/v2-review/硬件工程总方案_供ChatGPT讨论.md)：约83KB单文件，整合V3机械、V2电路、选型、记录、验证及待确认问题，附完整方案正文。
 - [前人参考实验数据摘要（约3.34MB）](data/summaries/T013-v1/README.md)：全表统计、条件摘录、重复索引与代表曲线，保留来源与局限。
 - [完整电路与PCB框架提案](electronics/architecture/T013-v2/README.md)：六块板、主芯片、通道、建议范围、保护与数据记录。尚未绘制原理图或布板，参数为工程提案。
