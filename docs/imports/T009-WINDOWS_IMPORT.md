@@ -1,5 +1,7 @@
 # T009：Windows 旧实验资料导入
 
+> T012范围更正：用户说明LM317仅为个人学习资料，已从当前仓库移除。下文625/159等为首次导入历史；当前清单为603项，其中137项由Git同步、466项仅本地。
+
 日期：2026-10-25，Asia/Hong_Kong。分支：`task/T009-win-import-legacy-experiments`。基准：`66b83ed43ae787383ab6121926386c85240c3b5d`。
 
 ## 目标与范围
@@ -19,7 +21,7 @@
 
 - [实验说明及记录](../legacy/physical-neural-network/)：PNN_Readme.md、调整思路.doc、实验记录与分析.docx、实验条件表_物理神经网络.xlsx，保留原始格式。
 - [历史代码](../../software/legacy/physical-neural-network/)：保留 arduino_code、arduino_code_standardized 和 code 的原有代码层级，包含两份既有 artdaq 包；没有复制虚拟环境与缓存。
-- [LM317 参考工程](../../electronics/reference/LM317_DC_Adjust_20261023/)：完整现有工程、Gerber、BOM、预览、检查记录及追溯文件，原样保留。
+- LM317个人学习工程：T009曾导入，T012已按用户说明移出当前仓库，本机另存独立副本。
 - `data/local/physical-neural-network/`：保留原相对路径的 CSV、HTML、experiment.zip、code/1newcode.zip。此目录不会随克隆或推送传到 Mac。
 - [逐文件清单](T009-windows-import-manifest.json)：相对来源路径、仓库位置、大小、SHA256、是否提交；包括本地数据，便于后续传输核对。
 

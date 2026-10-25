@@ -33,10 +33,6 @@
     "local_experiment_data": {
       "files": 466,
       "bytes": 7047674238
-    },
-    "pcb_reference": {
-      "files": 22,
-      "bytes": 729111
     }
   },
   "files": [
@@ -4841,182 +4837,6 @@
       "sha256": "02be69830e84ba74e393dc9e5f2e0cdf1d977659cc3cd599f0d021f3143fafed"
     },
     {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/FlyingProbeTesting.json",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/FlyingProbeTesting.json",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 7418,
-      "sha256": "94d9942456c4403664fa2cd7ed09f5a102ef9bfaf208edebd5a21852a8f76fab"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/LM317.enet",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/LM317.enet",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 18996,
-      "sha256": "d5fec3f3516a2e8b4b7201cffce48ea06c308e3809e48393915fd9a0f01358c5"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/LM317.epcb",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/LM317.epcb",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 57257,
-      "sha256": "2544743270f07d130cceb51d3e05190a9add1c94a6fddfef2d3d66d368951a17"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/LM317.esch",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/LM317.esch",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 100649,
-      "sha256": "91d18f78c3b31563793a95f8c0e3bd0a36b05ff354be9620c12dd30e30a46fcc"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/LM317_BOM.csv",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/LM317_BOM.csv",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 843,
-      "sha256": "3726ff5bd0eae361e1b3c5b76a8aca14fa000b142190581c97d9bbdeadc7ed66"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/LM317_DC_Adjust.epro2",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/LM317_DC_Adjust.epro2",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 171068,
-      "sha256": "2c7d821182c6ef64f1f34eb7bc6cac6730dafcd265c1b026d1cc5d3fdb823e39"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/LM317_Gerber.zip",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/LM317_Gerber.zip",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 15958,
-      "sha256": "1cf29a258aaa711ecb698e3b0fc5e806b8482073a633e1aa4eb0ac54c2e38c8e"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/LM317_PCB.png",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/LM317_PCB.png",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 94130,
-      "sha256": "70c9cfb32c8472690a458dc33e29a3b92e70b0f20d5dc2eafc0e5aaba66aab8b"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/LM317_Schematic.png",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/LM317_Schematic.png",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 48315,
-      "sha256": "920cabde91a84924890daec6f7734a975d37056d5f62c1b2b36aeaf3fb4842ea"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/README.md",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/README.md",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 3134,
-      "sha256": "81e611e42bfd00708f31881c9efa5be65321794e93b6e1fa7913deb46f12d6cc"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/connectivity-validation.json",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/connectivity-validation.json",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 494,
-      "sha256": "dacf949b963641e875b27651f4407872d3131c4a1c3a1997b44d29c36097cd4f"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/diode-footprint-original.efoo",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/diode-footprint-original.efoo",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 31755,
-      "sha256": "2d70ce587da775211cbfb3f1a0e6069609839fde2327d7a3ae26a6eab680f408"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/drc-before-fixes.json",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/drc-before-fixes.json",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 10186,
-      "sha256": "021bf6082b9cfa74e37ec43128caf66d991c76ec6998dbe92b465f043cc84068"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/pcb-drc.json",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/pcb-drc.json",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 2,
-      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/pcb-import.json",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/pcb-import.json",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 6607,
-      "sha256": "3fbdcb38f566629cf44e65c775c899faa7a07bc52e1bfb678a0c962fad81222b"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/pcb-layout.json",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/pcb-layout.json",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 6390,
-      "sha256": "a491fb6da94a47801d53d518ac27fbc3ee61da9bbc09499292376c3e31af4cd1"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/pcb-source-before-routing.epcb",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/pcb-source-before-routing.epcb",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 45581,
-      "sha256": "4fe660726982cc7c19c9c6c63267812c99d80cb93b265e5f65e49d932c1e85aa"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/pcb-traces.json",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/pcb-traces.json",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 4699,
-      "sha256": "992f21e722b59fdb7f976ef52e55da2a56e4ca1cebf5a6546cf6fa020458a390"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/routing-plan.json",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/routing-plan.json",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 2841,
-      "sha256": "e8966cd9db7a42ccb2180ddff661a2aeb2891aafb6f4b7b096c11a696dab077f"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/schematic-before-cleanup.esch",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/schematic-before-cleanup.esch",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 100150,
-      "sha256": "2ec31ab11ce6b6bad36fbc9a099c2cb8fcefd8efe587e0d859dbe8d7a3533bd8"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/schematic-drc.json",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/schematic-drc.json",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 2,
-      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
-    },
-    {
-      "source_relative_path": "pcb/LM317_DC_Adjust_20261023/verify-connectivity.mjs",
-      "repository_path": "electronics/reference/LM317_DC_Adjust_20261023/verify-connectivity.mjs",
-      "category": "pcb_reference",
-      "tracked": true,
-      "bytes": 2636,
-      "sha256": "e110e4348318543f241b742ba310e300e5a17a99e2f9cf3a802e984c45fe2273"
-    },
-    {
       "source_relative_path": "实验条件表_物理神经网络.xlsx",
       "repository_path": "docs/legacy/physical-neural-network/实验条件表_物理神经网络.xlsx",
       "category": "experiment_documents",
@@ -5040,5 +4860,15 @@
       "bytes": 38912,
       "sha256": "9148a7914b4e8806f9f20d0dff5c95a1245eb0b10290ca07477e44d24e34cc28"
     }
-  ]
+  ],
+  "scope_update": {
+    "task": "T012",
+    "date": "2026-10-25",
+    "reason": "User clarified LM317 is personal learning material, outside this project",
+    "removed_category": "pcb_reference",
+    "removed_source_files": 22,
+    "removed_source_bytes": 729111,
+    "active_tracked_files": 137,
+    "active_local_data_files": 466
+  }
 }
