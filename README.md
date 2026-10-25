@@ -2,6 +2,10 @@
 
 这里是在原有 **hydrogel_pogo_v3** 工程上接入的 ChatGPT + Codex + GitHub 跨 Mac/Windows 工作流。原有源文件、模型、打印资料和校验报告保留原路径，未被重建或改写。工程状态见 [PROJECT_STATE.md](PROJECT_STATE.md)。
 
+Windows 已接入并导入参考资料。**导入代码来自前人的参考项目，与当前项目不完全相同，尚未适配或验证为本项目软件。** 来源与适用范围见 [参考代码说明](software/legacy/physical-neural-network/README.md)。
+
+本轮两端汇总、Windows更新命令与数据边界见[同步状态](docs/SYNC_STATUS.md)。Mac历史机械方案见[归档入口](mechanical/archive/README.md)。
+
 ## 每次只记住三件事
 
 1. 开工：打开本地项目目录，先同步，再让 Codex 读 AGENTS.md、PROJECT_STATE.md、TASKS.md、DECISIONS.md 与最新交接。
@@ -25,6 +29,8 @@
 | [mechanical/](mechanical/README.md) | 机械工程入口，指向现有文件 |
 | [electronics/](electronics/README.md) | 电路与PCB工作入口 |
 | [software/](software/README.md) | 控制、采集、分析软件工作入口 |
+| [Windows 接入](docs/WINDOWS_SETUP.md) | 本机统一目录、旧资料导入与 Mac 接续 |
+| [旧实验资料导入](docs/imports/T009-WINDOWS_IMPORT.md) | 文件位置、数据边界与逐文件校验清单 |
 | [outputs/](outputs/README.md) | 新生成交付与上下文包 |
 
 GitHub 目标：`alexzandada/hydrogel-electrode-platform`（私有；实际接通状态见 PROJECT_STATE.md）。本地工程和 GitHub 是工程文件的版本来源；ChatGPT 中的附件是上传时的快照。已有 ChatGPT Project“物理神经网络”可由用户选择复用；本次没有建立或更改 ChatGPT Project。

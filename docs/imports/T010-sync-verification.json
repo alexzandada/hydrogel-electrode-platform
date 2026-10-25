@@ -1,0 +1,47 @@
+{
+  "task": "T010",
+  "date": "2026-10-25",
+  "reviewed_source_heads": {
+    "T008": "5b0b02a6ae64a05f6b862659540d7c7e26c5e011",
+    "T009": "9d5900accfff5d9145f817d656cb334c75282fa4"
+  },
+  "tested_integration_commit": "8fb80e9c3d582ed6687ed34698fe4a36e82ca632",
+  "v3_original_files_unchanged": 49,
+  "windows_source_files_matched": 159,
+  "mac_archive_source_files_matched": 126,
+  "staged_source_blobs_matched": 285,
+  "local_data_excluded": {
+    "files": 466,
+    "bytes": 7047674238,
+    "transferred_to_mac": false
+  },
+  "new_verifier_isolated_tests": {
+    "passed": 6,
+    "failed": 0
+  },
+  "fresh_checkout_tests": [
+    {
+      "core.autocrlf": "false",
+      "checked_commit": "8fb80e9c3d582ed6687ed34698fe4a36e82ca632",
+      "results": [
+        "PASS: 49 original V3 files unchanged.",
+        "PASS: 285 matched; 466 local-data entries excluded by default; 0 errors."
+      ],
+      "worktree_clean": true
+    },
+    {
+      "core.autocrlf": "true",
+      "checked_commit": "8fb80e9c3d582ed6687ed34698fe4a36e82ca632",
+      "results": [
+        "PASS: 49 original V3 files unchanged.",
+        "PASS: 285 matched; 466 local-data entries excluded by default; 0 errors."
+      ],
+      "worktree_clean": true
+    }
+  ],
+  "limits": [
+    "Checkout tests on Mac with both Git conversion settings, not a new Windows execution",
+    "No CAD rebuild, hardware test, predecessor program execution, data transfer or ChatGPT Project settings change",
+    "Final cloud main commit recorded in delivery receipt outside this self-referencing report"
+  ]
+}
