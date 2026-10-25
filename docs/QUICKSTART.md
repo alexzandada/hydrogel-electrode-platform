@@ -4,7 +4,7 @@
 
 本地目录为 `/Users/alexander/Documents/Codex/2026-10-23/xia/outputs/hydrogel_pogo_v3`。这是原V3工程，已添加协作文件。以后让Codex直接打开此目录；不要只打开某个STL子目录。
 
-私有远端与本地Git已建立，首次发布由GitHub连接器完成。不要重复新建仓库、git init或remote add。Mac后续先完成本机Git登录和个人署名（T008）。GitHub Desktop可添加现有仓库并登录；若Python脚本调用独立Git时仍提示认证，按官方GitHub CLI或Git Credential Manager的浏览器登录流程配置该Git。安装GitHub CLI后可运行 gh auth login 并选择HTTPS与浏览器登录；需要时 gh auth setup-git。不要将密码或token粘贴到项目文件或聊天。
+私有远端与本地Git已建立，首次发布由GitHub连接器完成。不要重复新建仓库、git init或remote add。Mac已于2026-10-25完成本机Git登录和个人署名（T008）：账户alexzandada，GitHub CLI v2.103.2，凭据存放macOS钥匙串；读取、fetch及任务分支push已通过。默认署名使用alexzandada和GitHub隐私邮箱。以后可直接按任务流程同步。GitHub Desktop可添加现有仓库并登录；若Python脚本调用独立Git时仍提示认证，按官方GitHub CLI或Git Credential Manager的浏览器登录流程配置该Git。安装GitHub CLI后可运行 gh auth login 并选择HTTPS与浏览器登录；需要时 gh auth setup-git。不要将密码或token粘贴到项目文件或聊天。
 
 仅当接入另一个尚无origin的新本地仓库时，下面是首次关联示例（当前Mac已经完成，不要再执行）：
 

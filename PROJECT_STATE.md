@@ -1,6 +1,6 @@
 # 项目当前状态
 
-更新：2026-10-24（Asia/Shanghai）。维护者：当前任务执行者；开始下一任务前核对 Git 分支、提交和最新交接。
+更新：2026-10-25（Asia/Shanghai）。维护者：当前任务执行者；开始下一任务前核对 Git 分支、提交和最新交接。
 
 ## 当前事实
 
@@ -18,21 +18,20 @@
 | GitHub连接 | 已读取 alexzandada 账户及可访问仓库；连接器登录与本机Git登录是两回事 |
 | 现有可访问仓库 | ielts-vocab-trainer / GPT_Robot；后者README为RoboDojo工程，未接入或改写 |
 | 本项目远端 | 用户已选择新建私有 alexzandada/hydrogel-electrode-platform；已创建且核实private；完整工程已由连接器发布并逐文件核对，本机已对齐同一Git提交 |
-| Mac | 当前V3目录已建立Git仓库并对齐远端；Git与Python可用；本机Git登录和个人署名仍待配置（T008） |
+| Mac | 已完成T008：GitHub CLI登录alexzandada，凭据在macOS钥匙串；全局隐私署名已配置；真实fetch及任务分支push通过 |
 | Windows | 未连接，未克隆、未验证；不能宣称双机同步已完成 |
 | ChatGPT Project | 未创建或修改；发现已有“物理神经网络”，可手动选择复用 |
 
 ## 下一步（按顺序）
 
-1. T008：Mac完成本机Git登录及个人署名，验证日常fetch/push；本轮首次发布已通过连接器完成。
-2. T003：Windows登录GitHub并克隆；对同一提交运行 verify，做一次实际交接往返。
-3. T004：在已选ChatGPT Project粘贴项目指令，并上传当前上下文快照；记录对应提交。
-4. T005：用户复核V3基线、真实电极/顶针/连接器参数及缺少的原始实验流程资料。
-5. T006：整理电气实验输入后再设计电路，T007落实机械首件验收。
+1. T003：Windows登录GitHub并克隆；对同一提交运行 verify，做一次实际交接往返。
+2. T004：在已选ChatGPT Project粘贴项目指令，并上传当前上下文快照；记录对应提交。
+3. T005：用户复核V3基线、真实电极/顶针/连接器参数及缺少的原始实验流程资料。
+4. T006：整理电气实验输入后再设计电路，T007落实机械首件验收。
 
 ## 尚缺的信息或操作
 
-Mac本机Git登录和署名；Windows环境与Git登录；ChatGPT项目最终选择；完整原始实验流程文件；样品/电极材料与实测厚度；连接器型号；激励、采集、保护与校准指标。未经用户确认不从参考工程推断电气额定值。
+Windows环境与Git登录；ChatGPT项目最终选择；完整原始实验流程文件；样品/电极材料与实测厚度；连接器型号；激励、采集、保护与校准指标。未经用户确认不从参考工程推断电气额定值。
 
 ## 更新约定
 
@@ -43,3 +42,7 @@ Mac本机Git登录和署名；Windows环境与Git登录；ChatGPT项目最终选
 私有仓库：https://github.com/alexzandada/hydrogel-electrode-platform 。完整V3及协作基线提交 ebf570bb6a8269ebfc2d27e8478f089d1cb49733，远端树 bf8306a85fb018a0f4eb3b046fc3f2e7dbc67100 的72个文件逐个匹配本地Git内容哈希与权限。49个原始文件SHA256未变。初始化收尾提交增加交接并修正CSV换行保留规则，最终提交以实际main HEAD及最新交接为准。
 
 本轮为空仓库首次导入，直接建立main基线；后续工程任务按独立分支＋PR执行。服务器分支保护未设置；本机pull.ff=only已配置。连接器发布成功不意味着命令行Git已登录。
+
+## Mac登录完成（2026-10-25）
+
+T008已在独立分支task/T008-mac-git-login完成真实读取、fetch及push验证。GitHub CLI v2.103.2通过官方发行包校验；Git使用HTTPS凭据助手，凭据保存在macOS钥匙串。默认提交署名alexzandada及GitHub隐私邮箱已生效。本轮未验证Windows，也未修改模型或电路。详细记录见最新T008交接。
