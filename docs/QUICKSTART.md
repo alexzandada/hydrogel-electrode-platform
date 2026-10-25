@@ -1,5 +1,7 @@
 # 两台设备快速开始
 
+所有方案、设计、代码与文件改动先在 ChatGPT 详细说明内容、理由、备选方案、影响、拟改文件和验证方法。以下提交、上传、推送、创建/更新PR或合并步骤，均须取得用户对具体内容、目标分支及操作的明确确认；换机、WIP与交接不例外。未确认只做只读检查、本地草案和必要验证。以 [AGENTS.md](../AGENTS.md) 和 [GIT_WORKFLOW.md](GIT_WORKFLOW.md) 为准。
+
 ## Mac当前工程
 
 本地目录为 `/Users/alexander/Documents/Codex/2026-10-23/xia/outputs/hydrogel_pogo_v3`。这是原V3工程，已添加协作文件。以后让Codex直接打开此目录；不要只打开某个STL子目录。
@@ -26,13 +28,13 @@ git push -u origin main
 
 ## 日常操作（GitHub Desktop）
 
-开工Fetch origin，核对任务分支，再Pull origin（有本地更改先保存提交，不能直接Discard）。新任务从最新main选择New branch；接续任务选择交接中的原分支。完成后Changes检查文件 → Commit到任务分支 → Push origin → 在GitHub提PR；换机时确认推送成功。
+开工Fetch origin，核对任务分支，再Pull origin（有本地更改先本地保存并报告，获明确确认后才提交，不能直接Discard）。新任务从最新main选择New branch；接续任务选择交接中的原分支。完成后Changes检查文件 → 在ChatGPT展示具体差异、影响和验证 → 用户明确确认提交/推送/PR范围 → 在获准范围内Commit到任务分支、Push origin、提PR；合并另按明确确认范围执行。换机时核对推送结果，未获确认则报告仅本地。
 
 脚本只辅助开工、接续、状态、交接与上下文，不代替审阅和提交。详细规范见GIT_WORKFLOW。Mac双击“检查项目_Mac.command”可查看状态。
 
 ## 给Codex的一句话
 
-> 先读根目录AGENTS.md、PROJECT_STATE.md、TASKS.md、DECISIONS.md和最新交接，核对分支和改动。接续任务Txxx，按任务完成条件实际修改并验证，更新状态后生成交接。遇到未保存工作或分叉先保留现场。
+> 先读根目录AGENTS.md、PROJECT_STATE.md、TASKS.md、DECISIONS.md和最新交接，核对分支和改动。接续任务Txxx，先在ChatGPT详细解释方案、理由、备选方案、影响、拟改文件与验证方法；未确认只准备本地草案与验证。用户明确确认具体内容、目标分支及操作后，才可提交、上传、推送或创建/更新PR；合并须获明确授权。更新状态后生成交接。遇到未保存工作或分叉先保留现场。
 
 ## 第一次往返验收（T003）
 
