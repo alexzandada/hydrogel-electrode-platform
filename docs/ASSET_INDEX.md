@@ -26,3 +26,11 @@
 历史文件留在原位置。Windows不会因克隆本仓库得到这些历史方案；若需要，另开导入任务并在新目录保留版本与来源，不覆盖当前文件。
 
 原说明提到《实验流程.docx》，本次未取得该原始文档；其参数仅按原说明记录，待T005补齐。上一轮参考聊天只能读取用户文字与助手占位引用，未作为完整方案依据。
+
+## Windows 旧实验资料（T009，2026-10-25）
+
+已从 Windows 的“物理神经网络”复制 625 个文件并逐个核对 SHA256；原目录保持不变。实验说明/记录/条件表在 `docs/legacy/physical-neural-network/`，历史代码在 `software/legacy/physical-neural-network/`，LM317 独立参考工程在 `electronics/reference/LM317_DC_Adjust_20261023/`。
+
+466 个原始/处理 CSV、HTML 及历史 ZIP 仅保存于 `data/local/physical-neural-network/`（Git 忽略，约 6.56 GiB）；Mac 克隆不会获得这部分内容。[清单](imports/T009-windows-import-manifest.json) 记录每个文件的位置、大小、哈希与同步范围。未建立外部备份。详细验证边界见 [导入报告](imports/T009-WINDOWS_IMPORT.md)。
+
+本批资料没有找到原《实验流程.docx》；旧实验固件与 LM317 板尚未适配或验证为 V3 电气方案。

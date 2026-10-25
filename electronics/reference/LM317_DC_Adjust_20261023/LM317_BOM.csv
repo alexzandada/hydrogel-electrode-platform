@@ -1,0 +1,8 @@
+﻿"No.","Quantity","Comment","Designator","Footprint","Value","Manufacturer Part","Manufacturer","Supplier Part","Supplier"
+"1","1","100nF","C1","C1206","100nF","CL31B104KBCNNNC","SAMSUNG(三星)","C24497","LCSC"
+"2","1","10uF","C2","C1206","10uF","CL31A106KBHNNNE","SAMSUNG(三星)","C13585","LCSC"
+"3","1","1N4007S","D1","DO-41_BD2.8-L4.2-P8.00-D0.7-RD","","1N4007S","R+O(宏嘉诚)","C53664485","LCSC"
+"4","2","KF301-2P接线端子","J1,J2","CONN-TH_XY301V-A-5.0-2P","","KF301-2P接线端子","","C9900016950","LCSC"
+"5","1","120Ω","R1","R1206","120Ω","1206W4F1200T5E","UNI-ROYAL(厚声)","C17909","LCSC"
+"6","1","1kΩ","RV1","RES-ADJ-TH_3P-L10.0-W10.0-P2.50-BL-BS","1kΩ","3296W-1-102","BOCHEN(博晨)","C118949","LCSC"
+"7","1","LM317T-DG","U1","TO-220-3_L10.0-W4.5-P2.54-L","","LM317T-DG","ST(意法半导体)","C18718","LCSC"
