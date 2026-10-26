@@ -4,6 +4,7 @@
 
 | ID | 状态 | 执行者/设备 | 任务与完成条件 | 分支/证据 |
 |---|---|---|---|---|
+| T017 | 进行中 | Codex / Windows | 发布本轮三板STM32F407硬件方案、复核与电流精度补充；新任务分支及PR，不合并main；小电流量程设计边界明确 | task/T017-win-reviewed-hardware-plan；electronics/architecture/T017-v1/ |
 | T001 | 完成 | Codex / Mac | 接入现有V3，五个根文件、目录入口、双机说明及交接脚本可用；原文件哈希不变；隔离测试通过 | 当前初始化；docs/WORKFLOW_VALIDATION.md |
 | T002 | 完成 | Codex / GitHub连接器 | 创建私有hydrogel-electrode-platform，完整初始基线上传并读回确认，记录SHA与可见性 | 基线ebf570b；远端72文件逐项哈希/权限核对，private已核实 |
 | T003 | 完成 | Codex / Mac → Windows → Mac | Windows接收Mac基准66b83ed后推回T009；Mac接收9d5900a、核对159项及49个V3原件，并提交T010接收交接 | docs/SYNC_STATUS.md；不表示Windows已拉取T010最终main |
@@ -26,9 +27,18 @@
 - T012更正：LM317为用户个人学习资料，已从当前工程移除，T009导入描述保留为历史。
 - 本任务原交接中的Mac接收与审阅由T010补齐；仍缺数据传输、独立备份、T005/T006工程确认。
 
+## T017：复核硬件方案与测量精度发布
+
+- 任务授权：2026-10-26（Asia/Hong_Kong），用户明确要求“把这一整套硬件电路方案上传github”。本授权覆盖本轮文档整理、提交、推送和PR，不包含合并main。
+- 基准：origin/main `087c18e9573cf332a0be2c34a27a4a3e421e2629`；分支 `task/T017-win-reviewed-hardware-plan`。
+- 范围：electronics/architecture/T017-v1/、电子/根入口、PROJECT_STATE/TASKS/DECISIONS及交接；保留机械、旧参考代码和本地原始数据。
+- 完成条件：完整方案与电流精度补充可读；PDF与Markdown一致；小电流量程方向与未冻结项区分；算术/链接/来源哈希/原V3检查；任务分支推送及远端核验；创建并附加PR。
+- 验证边界：文档与名义计算，不含仿真、原理图ERC、PCB DRC、制造、固件或实物验证。
+- 其他任务：T013/PR #5为旧电气和数据摘要，T014/PR #6及T016/PR #8为独立机械工作；本轮不合并或覆盖这些分支。
+
 ## 新任务卡（复制后填写）
 
-- ID / 标题：T013 / …（开工前核对远端任务占用）
+- ID / 标题：T018 / …（开工前核对远端任务占用）
 - 状态、执行者、设备：…
 - 目标与完成条件：…
 - 输入（文件/提交/用户确认）：…

@@ -1,0 +1,45 @@
+{
+  "task": "T017",
+  "version": "R2",
+  "date": "2026-10-26",
+  "sources": [
+    {
+      "role": "reviewed_R1_markdown",
+      "sha256": "fa25a23ecfcebf4f945f45b97afa9bc53f2db2ab605af6757aeafef52d1525a7",
+      "bytes": 29985
+    },
+    {
+      "role": "reviewed_R1_pdf",
+      "sha256": "569ed854696a21e322028ada0f3ef6608b2892fb525c41f097269b329ada9cc8",
+      "bytes": 215347
+    }
+  ],
+  "scope": "architecture and measurement budget; no raw data or manufacturing files",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 2535,
+      "sha256": "2c267e045ca65e1b2a8e375c104d953cbd633badd33d1c9a19331175251d8a48"
+    },
+    {
+      "path": "review_checks.json",
+      "bytes": 3107,
+      "sha256": "d3c2901b341136e4686e29158e1d24c122f90516b701dc7200d24675192f8a59"
+    },
+    {
+      "path": "完整硬件方案_R2.md",
+      "bytes": 38865,
+      "sha256": "7ccba5adc4a77411bcf0c3af1789d4f95df681e1a15c0e6ac0462523b311cacb"
+    },
+    {
+      "path": "完整硬件方案_R2.pdf",
+      "bytes": 234395,
+      "sha256": "1582ecb18d10dc1470c73072576622b2c75250ceb4faee3de20c7520a1d5d881"
+    },
+    {
+      "path": "电流精度与小电流量程补充.md",
+      "bytes": 8144,
+      "sha256": "3dae94ef33254655490a7f73c35d04628cc68e1d657cda043be1735aff6b6367"
+    }
+  ]
+}

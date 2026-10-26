@@ -1,0 +1,107 @@
+{
+  "date": "2026-10-26",
+  "version": "R2",
+  "status": "architecture_review_not_hardware_validation",
+  "files": {
+    "完整硬件方案_R2.md": {
+      "bytes": 38865,
+      "sha256": "7ccba5adc4a77411bcf0c3af1789d4f95df681e1a15c0e6ac0462523b311cacb"
+    },
+    "完整硬件方案_R2.pdf": {
+      "bytes": 234395,
+      "sha256": "1582ecb18d10dc1470c73072576622b2c75250ceb4faee3de20c7520a1d5d881"
+    }
+  },
+  "pdf_pages": 16,
+  "pdf_text_characters": 17118,
+  "calculation_checks": {
+    "bottom_shunt_voltage_2A_V": 0.1,
+    "bottom_shunt_power_2A_W": 0.2,
+    "each_total_shunt_voltage_2A_V": 0.02,
+    "each_total_shunt_power_2A_W": 0.04,
+    "ina229_low_range_current_A": 0.8192,
+    "ina229_high_range_current_A": 3.2768,
+    "ina301_limit_voltage_1p5A_V": 0.75,
+    "ina301_limit_voltage_1p8A_V": 0.9000000000000001,
+    "ina301_limit_resistor_1p5A_ohm": 9375.0,
+    "ina301_limit_resistor_1p8A_ohm": 11250.0,
+    "ldo_loss_1A_W": 2.5,
+    "ldo_loss_2A_W": 5.0,
+    "si8751_budget_15_mA": 255,
+    "spi1_start_MHz": 5.25,
+    "energy_470uF_15V_J": 0.052875
+  },
+  "checks": {
+    "normal_current_below_1A_in_text": true,
+    "two_separate_10mohm_shunts_in_text": true,
+    "ahct244_selected": true,
+    "no_negative_auxiliary_supply": true,
+    "all_sections_present": true,
+    "not_manufacturing_validated": true
+  },
+  "hardware_tests_performed": [],
+  "github_actions_performed": [],
+  "visual_review": {
+    "status": "passed",
+    "pages": 16,
+    "scope": "all pages rendered; full-size accuracy and noise tables inspected; no clipping or missing units observed"
+  },
+  "record_scope": "local_document_generation_and_validation; publication recorded in T017 handoff",
+  "source_integrity": {
+    "original_V3_files_unchanged": 49,
+    "archived_sources_matching": 263,
+    "local_data_entries_excluded": 466
+  },
+  "relative_links_check": {
+    "passed": true,
+    "errors": []
+  },
+  "accuracy_budget_check": [
+    {
+      "current_A": 1,
+      "R10_error_A": 0.0016,
+      "R50_error_A": 0.00152
+    },
+    {
+      "current_A": 0.1,
+      "R10_error_A": 0.00025,
+      "R50_error_A": 0.00017
+    },
+    {
+      "current_A": 0.01,
+      "R10_error_A": 0.00011499999999999999,
+      "R50_error_A": 3.5e-05
+    },
+    {
+      "current_A": 0.001,
+      "R10_error_A": 0.00010149999999999999,
+      "R50_error_A": 2.1499999999999997e-05
+    },
+    {
+      "current_A": 0.0004,
+      "R10_error_A": 0.00010059999999999999,
+      "R50_error_A": 2.06e-05
+    }
+  ],
+  "noise_check": [
+    {
+      "ct_us": 540,
+      "avg": 1,
+      "enob": 14.2,
+      "R10_noise_App": 0.0017411011265922494,
+      "R50_noise_App": 0.0003482202253184499
+    },
+    {
+      "ct_us": 1052,
+      "avg": 16,
+      "enob": 16.5,
+      "R10_noise_App": 0.00035355339059327376,
+      "R50_noise_App": 7.071067811865475e-05
+    }
+  ],
+  "document_review": {
+    "independent_read_only_check": "passed",
+    "status_boundary": "power-range proposal plus small-current-range direction; implementation not frozen",
+    "markdown_pdf_consistency": "same R2 source; Section15 includes standalone accuracy addendum"
+  }
+}
