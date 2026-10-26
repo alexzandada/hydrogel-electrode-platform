@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "rear_checks": 214,
+  "rear_ray_samples": 2228,
+  "pair_checks": 6336,
+  "access_samples": 456,
+  "delivery_checks": 131,
+  "physical_verified": false
+}

@@ -1,0 +1,11 @@
+﻿文件,零件,数量,外包络mm,备注
+01_默认6mm_必打10种12件/P01_base_lower_dry_housing.stl,底座及下PCB干腔,1,170 × 112 × 24,STL已按打印朝向放平；单位mm
+01_默认6mm_必打10种12件/P02_lower_5_electrode_carrier.stl,下5电极载板,1,160 × 100 × 9,STL已按打印朝向放平；单位mm
+01_默认6mm_必打10种12件/P03_upper_14_electrode_carrier.stl,上14电极载板,1,160 × 100 × 9,STL已按打印朝向放平；单位mm
+01_默认6mm_必打10种12件/P04_upper_moving_dry_housing.stl,上移动干腔及承压板,1,170 × 112 × 14.15,STL已按打印朝向放平；单位mm
+01_默认6mm_必打10种12件/P05_M6_crossbar.stl,固定横梁,1,170 × 40 × 16,STL已按打印朝向放平；单位mm
+01_默认6mm_必打10种12件/P06_guide_sleeve_round.stl,圆孔导向套,1,18 × 30 × 23,STL已按打印朝向放平；单位mm
+01_默认6mm_必打10种12件/P07_guide_sleeve_relief_X.stl,X放松导向套,1,18 × 30 × 23,STL已按打印朝向放平；单位mm
+01_默认6mm_必打10种12件/P08_gap6_stop_height15p1.stl,6mm接触间距等高限位块,3,14 × 14 × 15.1,P08三只同高；其余各一只
+01_默认6mm_必打10种12件/P09_M6_hand_knob.stl,M6手拧旋钮,1,32 × 28.9186 × 13,STL已按打印朝向放平；单位mm
+01_默认6mm_必打10种12件/P10_removable_sample_frame.stl,可拆卸样品定位框,1,80 × 30 × 1.8,STL已按打印朝向放平；单位mm

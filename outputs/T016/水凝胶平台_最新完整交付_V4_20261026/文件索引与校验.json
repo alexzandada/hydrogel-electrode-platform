@@ -1,0 +1,996 @@
+{
+  "version": "T016 V4 / 暂用方案",
+  "file_count_excluding_this_index": 198,
+  "files": [
+    {
+      "path": "00_先读与总清单.md",
+      "bytes": 2661,
+      "sha256": "d890f80e16a38b9a5fcb154536a7ac0ed8e0baaab669417f6fc128655da8b6a7"
+    },
+    {
+      "path": "00_暂用方案说明.md",
+      "bytes": 1038,
+      "sha256": "4bc6c4520dcd408276a7314df9e81440f0e73f499291c3bfd189bef413449639"
+    },
+    {
+      "path": "01_完整Blender模型/完整机械总装_V4.blend",
+      "bytes": 1035246,
+      "sha256": "2be57ff9460dec1718c7cfde83d3db4d791fac582f7febc3805b3a81cfab1843"
+    },
+    {
+      "path": "02_需要打印/01_默认6mm_必打10种12件/P01_base_lower_dry_housing.stl",
+      "bytes": 176784,
+      "sha256": "ef8fca72f313966ec08187aa5b611f1024d7ea6b48bd03978aba0f3cc123bf3d"
+    },
+    {
+      "path": "02_需要打印/01_默认6mm_必打10种12件/P02_lower_5_electrode_carrier.stl",
+      "bytes": 382084,
+      "sha256": "e7a676427971d81a4a842ef8b89969b1de2ca7dd98e40727634eec5dba3b3d6b"
+    },
+    {
+      "path": "02_需要打印/01_默认6mm_必打10种12件/P03_upper_14_electrode_carrier.stl",
+      "bytes": 632284,
+      "sha256": "de98a5c94abaa7bef33030aaf2378da458177b71071a2095ff2b80c7bc8ed233"
+    },
+    {
+      "path": "02_需要打印/01_默认6mm_必打10种12件/P04_upper_moving_dry_housing.stl",
+      "bytes": 192884,
+      "sha256": "9b0abe252c2d7e2209844f1d9524bbf3bd3e3390269f3a8dee638a4fb6153cc8"
+    },
+    {
+      "path": "02_需要打印/01_默认6mm_必打10种12件/P05_M6_crossbar.stl",
+      "bytes": 28284,
+      "sha256": "ac0b05bdbe7eb2e34f3ed3ad97b7b9578554fd451dc53723e4b8d951040befa0"
+    },
+    {
+      "path": "02_需要打印/01_默认6mm_必打10种12件/P06_guide_sleeve_round.stl",
+      "bytes": 59484,
+      "sha256": "f72526ee35562f457567197fc192931b72920871fa240fefa84c96c20cec19e3"
+    },
+    {
+      "path": "02_需要打印/01_默认6mm_必打10种12件/P07_guide_sleeve_relief_X.stl",
+      "bytes": 60084,
+      "sha256": "a61e1b3bff0b060cfb95d5f2c932607de820858e59d2e29ec5d9bd313eaae1f4"
+    },
+    {
+      "path": "02_需要打印/01_默认6mm_必打10种12件/P08_gap6_stop_height15p1.stl",
+      "bytes": 9484,
+      "sha256": "28827c74ba3392208a2712a25ebfc9fe93d916a33cd48a189c2638bb8ad6de47"
+    },
+    {
+      "path": "02_需要打印/01_默认6mm_必打10种12件/P09_M6_hand_knob.stl",
+      "bytes": 93084,
+      "sha256": "ada2a6ba5a62ef3843106815ddff425f33f786f588879406fbc3bff4917c774b"
+    },
+    {
+      "path": "02_需要打印/01_默认6mm_必打10种12件/P10_removable_sample_frame.stl",
+      "bytes": 16884,
+      "sha256": "6013cc9a17bb6b77ed59dda5938691d7e6f3f01c419969d937a8def0081c5db1"
+    },
+    {
+      "path": "02_需要打印/02_试配片_建议先打1件/A02_5mm_fit_coupon.stl",
+      "bytes": 63784,
+      "sha256": "6cd48513472ff5a1eac420589f9f39ccae9a32ed3429abc0747faa01feff2b42"
+    },
+    {
+      "path": "02_需要打印/03_其他间距限位_按需选一档/G01_stop_gap1_height10p1.stl",
+      "bytes": 9484,
+      "sha256": "7b175fc8822c80714bd10aa84abca0b71eb4a01c85d846336c53ce56484192e1"
+    },
+    {
+      "path": "02_需要打印/03_其他间距限位_按需选一档/G02_stop_gap2_height11p1.stl",
+      "bytes": 9484,
+      "sha256": "f0c08d73acacbd8b027913bf1028ba1bd213ca02e35d8905f33e260558416a6f"
+    },
+    {
+      "path": "02_需要打印/03_其他间距限位_按需选一档/G03_stop_gap3_height12p1.stl",
+      "bytes": 9484,
+      "sha256": "3c6c2897d9aa16683a1e6a1dc752cac4c51c4f69202665bbffa4b6c66d63eabb"
+    },
+    {
+      "path": "02_需要打印/03_其他间距限位_按需选一档/G04_stop_gap4_height13p1.stl",
+      "bytes": 9484,
+      "sha256": "f8c3b08aa200119aa4be105e5a203dec9a803f394a3c7bdfd017a69a9236d986"
+    },
+    {
+      "path": "02_需要打印/03_其他间距限位_按需选一档/G05_stop_gap5_height14p1.stl",
+      "bytes": 9484,
+      "sha256": "ab3510cc40de93d167ee7e62ba657969ed59ce57b819690da6613c78cafc6e29"
+    },
+    {
+      "path": "02_需要打印/03_其他间距限位_按需选一档/G07_stop_gap7_height16p1.stl",
+      "bytes": 9484,
+      "sha256": "c706611df2af0742d29de602c7525155a5a6274532270b54aa32c64bd8ab296d"
+    },
+    {
+      "path": "02_需要打印/03_其他间距限位_按需选一档/G08_stop_gap8_height17p1.stl",
+      "bytes": 9484,
+      "sha256": "12024ffd2ff20b610f97ba50bb5bc21d1145c25ef02602ecab9da4b937936ef9"
+    },
+    {
+      "path": "02_需要打印/03_其他间距限位_按需选一档/G09_stop_gap9_height18p1.stl",
+      "bytes": 9484,
+      "sha256": "3e5f33cde99dd6dfb6acaabea7b0324deee41174a02070c02cc7edf8046bad43"
+    },
+    {
+      "path": "02_需要打印/03_其他间距限位_按需选一档/G10_stop_gap10_height19p1.stl",
+      "bytes": 9484,
+      "sha256": "5a96e0635b2fda07336e34e4eb8b522922cc4e3d6d4f058b2f62fc6c9d9fa9a0"
+    },
+    {
+      "path": "02_需要打印/仅打印件_V4.blend",
+      "bytes": 756579,
+      "sha256": "5c301bb8fc663ac5ca49200b31745827f0bf16999682dd63280b0995a4f9bbab"
+    },
+    {
+      "path": "02_需要打印/先打试配片.csv",
+      "bytes": 228,
+      "sha256": "632a1dd478e999e7f6219f85164a380f042d35332e386c4ca6495775d4098ec2"
+    },
+    {
+      "path": "02_需要打印/其他间距限位_每档三只.csv",
+      "bytes": 1630,
+      "sha256": "979c83af6a0242d8c369a100311873ba42754b2d0c5fc85d26e8943a557dd5ee"
+    },
+    {
+      "path": "02_需要打印/单件示意/A02_5mm_fit_coupon.png",
+      "bytes": 211316,
+      "sha256": "873d286310fc8d0cae659cab033cc1a827771582b06021ffdc2da5eec5ebbad3"
+    },
+    {
+      "path": "02_需要打印/单件示意/P01_base_lower_dry_housing.png",
+      "bytes": 258323,
+      "sha256": "5b0b632f0fc4e74f41fc1dfb0f39f5956308bddea0904f0269efc0dc7c3bbdab"
+    },
+    {
+      "path": "02_需要打印/单件示意/P02_lower_5_electrode_carrier.png",
+      "bytes": 221946,
+      "sha256": "390a69d47accb0317a7d7666d10d357d5baf3151500e69f42ab7330fe1eb4b1b"
+    },
+    {
+      "path": "02_需要打印/单件示意/P03_upper_14_electrode_carrier.png",
+      "bytes": 212029,
+      "sha256": "22c5d5e6a27717083867c118ab6de0f897a03d679a207c9e8b9789e1c89dd223"
+    },
+    {
+      "path": "02_需要打印/单件示意/P04_upper_moving_dry_housing.png",
+      "bytes": 243471,
+      "sha256": "ebced499cec896f9e61d157d11e4b5930578b1a16d9958b43eb10791724b03b2"
+    },
+    {
+      "path": "02_需要打印/单件示意/P05_M6_crossbar.png",
+      "bytes": 155009,
+      "sha256": "15befbf8535c78e5b411a1802df032987235131a9ad6c6d3154eeeda0137de2f"
+    },
+    {
+      "path": "02_需要打印/单件示意/P06_guide_sleeve_round.png",
+      "bytes": 179201,
+      "sha256": "98d8114e27152c079bc1e583f297405f6cc3b1a3e9f13f5c9a6331d69052511e"
+    },
+    {
+      "path": "02_需要打印/单件示意/P07_guide_sleeve_relief_X.png",
+      "bytes": 179795,
+      "sha256": "eea6e5050bf5a534c09b071e3772f79bfb42aee7a030536a88212fd8ee7b1bb5"
+    },
+    {
+      "path": "02_需要打印/单件示意/P08_gap6_stop_height15p1.png",
+      "bytes": 220419,
+      "sha256": "5c7f990fb5214b6cb22aed2aa5c915dacdcac980c84ce1f50aaeb55aa80d1849"
+    },
+    {
+      "path": "02_需要打印/单件示意/P09_M6_hand_knob.png",
+      "bytes": 196578,
+      "sha256": "0eff04f9c618a97bb3d3cc4e85e221d4e2a13f6b8ffbf3173a08272e8dbbf945"
+    },
+    {
+      "path": "02_需要打印/单件示意/P10_removable_sample_frame.png",
+      "bytes": 149487,
+      "sha256": "3ba67f3a761b912df4e6b9f98d2802a24a3de8768658391dd7e0f6f0302ad972"
+    },
+    {
+      "path": "02_需要打印/只打印这些_默认6mm.csv",
+      "bytes": 1420,
+      "sha256": "0df38414ec71ee796b65f9c97d6f94487a219a5e7b49934ec56fd8e3ad48b6aa"
+    },
+    {
+      "path": "02_需要打印/打印件示意图.png",
+      "bytes": 852816,
+      "sha256": "92ae95dea389327aac0d8bbe24ecb56c71541ca75afacdea1e4944ae62285c7d"
+    },
+    {
+      "path": "02_需要打印/打印清单.md",
+      "bytes": 2814,
+      "sha256": "9ef3dcca27af493e0397ab7108dce368a14f4dda1cdc5bdae47ec28388db0a2a"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B01.png",
+      "bytes": 144265,
+      "sha256": "ca0ba437ec39dbb59a4ffe7a2ccf83055925d974d2f9eb90fd9b29cf7e321832"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B02.png",
+      "bytes": 247352,
+      "sha256": "4909db6882ee7d2e681e48c786be28cff0dba691b4761c064d32f2628b6d0283"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B03.png",
+      "bytes": 142685,
+      "sha256": "5dc911ee5e72d8c62eec34b654d6f9299e40e20f3ad9a478efcffd678e88da13"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B04.png",
+      "bytes": 237575,
+      "sha256": "e519e114ec8364597e668bf74561a0a46c6a0330efad4a5cebab5d2f3969aa53"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B05.png",
+      "bytes": 232339,
+      "sha256": "8fb4ef259492e27a0be2ce6a44ee4cfee67162b6d96ae648e5144980449bc7cc"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B06.png",
+      "bytes": 166708,
+      "sha256": "1bb09758aa40eadd7b0b90919d8a1677f52d9d19cd502fc32f0f1b74b1058cfd"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B07.png",
+      "bytes": 191325,
+      "sha256": "78c512637c2896a254d440021ebc3efe206b723f6dad3b258b3743e796d9b34e"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B08.png",
+      "bytes": 177340,
+      "sha256": "7400dcc271d1de6c866d251310fb9b2567e2273fc58cdee2449511a6f12e53d9"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B09.png",
+      "bytes": 214124,
+      "sha256": "eaae6449763f00b3b6cf546cf5e6fb76ec2748a1a09b2f90d0174d6e29bee1e8"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B10.png",
+      "bytes": 212642,
+      "sha256": "f8630bc32356d7d272f68876f5fe3d6a34254326c7a86ab47e1df6741b22877a"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B11.png",
+      "bytes": 185521,
+      "sha256": "07775e81c78040094f62f50f582442e677ca202bc39f24fa0766a7e05974cbd6"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B12.png",
+      "bytes": 217110,
+      "sha256": "df61cd6c5aa063a6c9a66bdf9f87062c6409b9274f06fbebc022be7ac5a3f063"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B13.png",
+      "bytes": 201031,
+      "sha256": "d302cfd2741010628631380134ce76a14e2c5475084149e5d009dbccb280264c"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B14.png",
+      "bytes": 218308,
+      "sha256": "25fea1510b517470c68a6affa077a6cebb71c2a90f6f9f5bd03d54d042ba64c4"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B15.png",
+      "bytes": 215458,
+      "sha256": "aadc7856f2fb03add26076f2ea59c9e497d3e9887d307859cd4f306dc49872bb"
+    },
+    {
+      "path": "03_需要购买或定制/单件示意/B16.png",
+      "bytes": 190917,
+      "sha256": "123aec429f627d8c1950a3f35045ee398d128a49f1985ba038008c1b5a8300e9"
+    },
+    {
+      "path": "03_需要购买或定制/采购件示意图.png",
+      "bytes": 897018,
+      "sha256": "e1fa4a59da115eceaeff2babb9ba43f4b8b98801335b1fc698a402b74a0d024b"
+    },
+    {
+      "path": "03_需要购买或定制/采购清单.json",
+      "bytes": 3964,
+      "sha256": "b524af5585b5243eb991b10b5a7dd946b34a82fb2b970b6aafc6065c660905fa"
+    },
+    {
+      "path": "03_需要购买或定制/采购清单.md",
+      "bytes": 3795,
+      "sha256": "3bf9a2bad8742f5e0f34e04b66941bba784dddf0ae1fc087060df67a2c8cdca5"
+    },
+    {
+      "path": "04_PCB机械接口_非制板文件/PCB_lower5_mechanical_mm.dxf",
+      "bytes": 7559,
+      "sha256": "d99a75da0aafc6d55b55bc42dfbd6caf6c70600a4b9263911a180b7269410193"
+    },
+    {
+      "path": "04_PCB机械接口_非制板文件/PCB_lower5_mechanical_mm.svg",
+      "bytes": 11902,
+      "sha256": "912cb5bae5a66614c96925af680a66eacaad4b518cbed3236eab5bde191df77d"
+    },
+    {
+      "path": "04_PCB机械接口_非制板文件/PCB_upper14_mechanical_mm.dxf",
+      "bytes": 11217,
+      "sha256": "c3baa9ead6999a08d12b9a4d2980467893e01d89fa334d24d4562cbcbe1437f4"
+    },
+    {
+      "path": "04_PCB机械接口_非制板文件/PCB_upper14_mechanical_mm.svg",
+      "bytes": 16053,
+      "sha256": "384cd9f783de4f69139eb65bbfbfae3190bbc3fbd4228d96e6d91f173096a4ea"
+    },
+    {
+      "path": "04_PCB机械接口_非制板文件/electrode_channels.csv",
+      "bytes": 935,
+      "sha256": "b0cdc303787b84ffbb106c24d8a6e3b8c7d0401366742cea61916e09924c515f"
+    },
+    {
+      "path": "04_PCB机械接口_非制板文件/interfaces.json",
+      "bytes": 3709,
+      "sha256": "1c78c79aa1c93c5415c78e46b395b9d2567d719a55680da4d88bf0bf4d2408c1"
+    },
+    {
+      "path": "04_PCB机械接口_非制板文件/mechanical_holes_and_channels.csv",
+      "bytes": 1286,
+      "sha256": "fc499c28caf4502f451d58c43922784e774902799b38ee5be5c385cbb550e601"
+    },
+    {
+      "path": "04_PCB机械接口_非制板文件/mechanical_interface_checks.json",
+      "bytes": 1655,
+      "sha256": "4e31319248210c8c96b5597308a45d602f664c447af3ba7f5e4ae5fceba44db3"
+    },
+    {
+      "path": "04_PCB机械接口_非制板文件/先读.md",
+      "bytes": 818,
+      "sha256": "5cdc436c8b232e8cdb4478afcf02ffd17d17d0636661f68dc22cc4cc17d8e509"
+    },
+    {
+      "path": "04_PCB机械接口_非制板文件/机械接口使用说明.txt",
+      "bytes": 2963,
+      "sha256": "e71533c710efdbc5e8cf58297bfc74454d6f826a7f6514e0d3e95b8d03429fcd"
+    },
+    {
+      "path": "05_装配说明与示意/PCB焊点避空示意.png",
+      "bytes": 501261,
+      "sha256": "a11da96666139eac043ea043acf75f97fdebe67bfc32bddff1dd735d66036278"
+    },
+    {
+      "path": "05_装配说明与示意/PCB背面避空_Blender.png",
+      "bytes": 986428,
+      "sha256": "4c6a67254b228d3afc5d4c63cf587c5fc4b5141ee597cdb897928232bac87635"
+    },
+    {
+      "path": "05_装配说明与示意/sample_frame_installed.png",
+      "bytes": 2522003,
+      "sha256": "8cb921676b67c546ce2b3d0b8015434b40b06f6b5476a93edca6310e4e5e2313"
+    },
+    {
+      "path": "05_装配说明与示意/sample_frame_removed.png",
+      "bytes": 2562700,
+      "sha256": "09d486dd8f873b0c3a642d02e1a58ed6a37291f2aeac2fea732d603eae468cfe"
+    },
+    {
+      "path": "05_装配说明与示意/sample_frame_slot.png",
+      "bytes": 2518642,
+      "sha256": "2e25150ef4824fd8040de52f5926e9e74798227d3edf9f66c9752915094bf250"
+    },
+    {
+      "path": "05_装配说明与示意/整机分解_V4.png",
+      "bytes": 2210044,
+      "sha256": "4a35ab0a64a6579e23909d779f1d7c2155be08c589014b994c42f0f9f6bce683"
+    },
+    {
+      "path": "05_装配说明与示意/整机总装_V4.png",
+      "bytes": 2151564,
+      "sha256": "fd0630cf84dde88deefc14a05791c0daf6dc5aa83190d659cd611fc42507ceeb"
+    },
+    {
+      "path": "05_装配说明与示意/样品框装拆展示.png",
+      "bytes": 1182797,
+      "sha256": "78a84ff71a76130f09a3282be6d1b4bb2d1452d3f477cecc1f04eae881d36896"
+    },
+    {
+      "path": "05_装配说明与示意/装配与首件检查.md",
+      "bytes": 1828,
+      "sha256": "83b3df56917a190647a2dc32bbc85e451e04dd8b7c20bd4ffaaa3283790adec3"
+    },
+    {
+      "path": "06_参数与验证/design_parameters.json",
+      "bytes": 2605,
+      "sha256": "679cc00a3313d1781c77f788d4407f0800550ecd554a2c677ab4b6c674ee6483"
+    },
+    {
+      "path": "06_参数与验证/print_inventory.json",
+      "bytes": 1354,
+      "sha256": "62ce168a23c64d6ae71528ec071d9c8b9350112f7ff16e4d26efa85cd9dda772"
+    },
+    {
+      "path": "06_参数与验证/print_manifest.csv",
+      "bytes": 4788,
+      "sha256": "ed053c555060cc73e0e55c696f0919e1e28dbdc8275c49f2b39d3f3313b1f497"
+    },
+    {
+      "path": "06_参数与验证/validation_report.json",
+      "bytes": 9163,
+      "sha256": "4dba8746d35c3ccb8fea31dca3b95912ed6583cbc351f1b56e2250b166ac6e5b"
+    },
+    {
+      "path": "06_参数与验证/先读.md",
+      "bytes": 821,
+      "sha256": "09a44fefb4f3e4e3e0c392fd48b15cbcbed63263fa818eec8b71a2b14089b751"
+    },
+    {
+      "path": "06_参数与验证/验证报告/build_changes.json",
+      "bytes": 13700,
+      "sha256": "ca76e741f51b1ebe6d134ca2f3f539654c6db20a0d629ba45b0a86bb4da54295"
+    },
+    {
+      "path": "06_参数与验证/验证报告/delivery_audit.json",
+      "bytes": 25403,
+      "sha256": "1d6303a97ae2d96332190219ba5e22b7f07602ba6e73a111fdd9c18add7fd2e9"
+    },
+    {
+      "path": "06_参数与验证/验证报告/independent_access_qa_5mm.json",
+      "bytes": 128502,
+      "sha256": "f2b6fcfce7283029e6d821f05c42b6ff10c587f327d9d1275750d1db5f9523d4"
+    },
+    {
+      "path": "06_参数与验证/验证报告/independent_geometry_qa_5mm.json",
+      "bytes": 1485197,
+      "sha256": "486c8e5ba83bce9575620e92f6765e008ef6d64567d0e25eeb12807da6a505b1"
+    },
+    {
+      "path": "06_参数与验证/验证报告/pcb_rear_clearance_audit.json",
+      "bytes": 306355,
+      "sha256": "154c10022497d241706c7a5cf5f8d01d655c3e2df8c10c5bbcfe1bde1a4a009a"
+    },
+    {
+      "path": "06_参数与验证/验证报告/stl_changes.json",
+      "bytes": 124,
+      "sha256": "c37f7a9325c7a9ff7a1f0f52522f6a75e8fd506b8aa097e7de2e9dc7c98b1df4"
+    },
+    {
+      "path": "06_参数与验证/验证报告/summary.json",
+      "bytes": 176,
+      "sha256": "02462b9e3042945f351e84b92d081ed2161bb3c00146a6c45db5a997f8c50788"
+    },
+    {
+      "path": "06_参数与验证/验证摘要.md",
+      "bytes": 324,
+      "sha256": "4f92dd746a4523e35e49723ad7f52c47199f4051734c2e8bf75c3754d24e7db8"
+    },
+    {
+      "path": "07_源文件与重建/先读.md",
+      "bytes": 1208,
+      "sha256": "74cae8409b0cc33d43b8b569be326f5759b8f01c9307f555abf24f2fbb048dda"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/PCB_mechanical_only/PCB_lower5_mechanical_mm.dxf",
+      "bytes": 7559,
+      "sha256": "d99a75da0aafc6d55b55bc42dfbd6caf6c70600a4b9263911a180b7269410193"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/PCB_mechanical_only/PCB_lower5_mechanical_mm.svg",
+      "bytes": 11902,
+      "sha256": "912cb5bae5a66614c96925af680a66eacaad4b518cbed3236eab5bde191df77d"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/PCB_mechanical_only/PCB_upper14_mechanical_mm.dxf",
+      "bytes": 11217,
+      "sha256": "c3baa9ead6999a08d12b9a4d2980467893e01d89fa334d24d4562cbcbe1437f4"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/PCB_mechanical_only/PCB_upper14_mechanical_mm.svg",
+      "bytes": 16053,
+      "sha256": "384cd9f783de4f69139eb65bbfbfae3190bbc3fbd4228d96e6d91f173096a4ea"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/PCB_mechanical_only/interfaces.json",
+      "bytes": 3709,
+      "sha256": "1c78c79aa1c93c5415c78e46b395b9d2567d719a55680da4d88bf0bf4d2408c1"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/PCB_mechanical_only/mechanical_holes_and_channels.csv",
+      "bytes": 1286,
+      "sha256": "fc499c28caf4502f451d58c43922784e774902799b38ee5be5c385cbb550e601"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/PCB_mechanical_only/mechanical_interface_checks.json",
+      "bytes": 1655,
+      "sha256": "4e31319248210c8c96b5597308a45d602f664c447af3ba7f5e4ae5fceba44db3"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/PCB_mechanical_only/机械接口使用说明.txt",
+      "bytes": 2963,
+      "sha256": "e71533c710efdbc5e8cf58297bfc74454d6f826a7f6514e0d3e95b8d03429fcd"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/PCB焊点避空示意.png",
+      "bytes": 501261,
+      "sha256": "a11da96666139eac043ea043acf75f97fdebe67bfc32bddff1dd735d66036278"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/PCB背面避空_Blender.png",
+      "bytes": 986428,
+      "sha256": "4c6a67254b228d3afc5d4c63cf587c5fc4b5141ee597cdb897928232bac87635"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/QA_recheck/build_changes.json",
+      "bytes": 13700,
+      "sha256": "ca76e741f51b1ebe6d134ca2f3f539654c6db20a0d629ba45b0a86bb4da54295"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/QA_recheck/delivery_audit.json",
+      "bytes": 25403,
+      "sha256": "1d6303a97ae2d96332190219ba5e22b7f07602ba6e73a111fdd9c18add7fd2e9"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/QA_recheck/independent_access_qa_5mm.json",
+      "bytes": 128502,
+      "sha256": "f2b6fcfce7283029e6d821f05c42b6ff10c587f327d9d1275750d1db5f9523d4"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/QA_recheck/independent_geometry_qa_5mm.json",
+      "bytes": 1485197,
+      "sha256": "486c8e5ba83bce9575620e92f6765e008ef6d64567d0e25eeb12807da6a505b1"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/QA_recheck/pcb_rear_clearance_audit.json",
+      "bytes": 306355,
+      "sha256": "154c10022497d241706c7a5cf5f8d01d655c3e2df8c10c5bbcfe1bde1a4a009a"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/QA_recheck/stl_changes.json",
+      "bytes": 124,
+      "sha256": "c37f7a9325c7a9ff7a1f0f52522f6a75e8fd506b8aa097e7de2e9dc7c98b1df4"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/QA_recheck/summary.json",
+      "bytes": 176,
+      "sha256": "02462b9e3042945f351e84b92d081ed2161bb3c00146a6c45db5a997f8c50788"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/SHA256SUMS.json",
+      "bytes": 11054,
+      "sha256": "10f9e5ce73fcdca03183c77aafa4d39cb3d1d8cc115bae0f3e7dd8c7af70cdb0"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/01_basic/P01_base_lower_dry_housing.stl",
+      "bytes": 176784,
+      "sha256": "ef8fca72f313966ec08187aa5b611f1024d7ea6b48bd03978aba0f3cc123bf3d"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/01_basic/P02_lower_5_electrode_carrier.stl",
+      "bytes": 382084,
+      "sha256": "e7a676427971d81a4a842ef8b89969b1de2ca7dd98e40727634eec5dba3b3d6b"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/01_basic/P03_upper_14_electrode_carrier.stl",
+      "bytes": 632284,
+      "sha256": "de98a5c94abaa7bef33030aaf2378da458177b71071a2095ff2b80c7bc8ed233"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/01_basic/P04_upper_moving_dry_housing.stl",
+      "bytes": 192884,
+      "sha256": "9b0abe252c2d7e2209844f1d9524bbf3bd3e3390269f3a8dee638a4fb6153cc8"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/01_basic/P05_M6_crossbar.stl",
+      "bytes": 28284,
+      "sha256": "ac0b05bdbe7eb2e34f3ed3ad97b7b9578554fd451dc53723e4b8d951040befa0"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/01_basic/P06_guide_sleeve_round.stl",
+      "bytes": 59484,
+      "sha256": "f72526ee35562f457567197fc192931b72920871fa240fefa84c96c20cec19e3"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/01_basic/P07_guide_sleeve_relief_X.stl",
+      "bytes": 60084,
+      "sha256": "a61e1b3bff0b060cfb95d5f2c932607de820858e59d2e29ec5d9bd313eaae1f4"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/01_basic/P08_gap6_stop_height15p1.stl",
+      "bytes": 9484,
+      "sha256": "28827c74ba3392208a2712a25ebfc9fe93d916a33cd48a189c2638bb8ad6de47"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/01_basic/P09_M6_hand_knob.stl",
+      "bytes": 93084,
+      "sha256": "ada2a6ba5a62ef3843106815ddff425f33f786f588879406fbc3bff4917c774b"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/01_basic/P10_removable_sample_frame.stl",
+      "bytes": 16884,
+      "sha256": "6013cc9a17bb6b77ed59dda5938691d7e6f3f01c419969d937a8def0081c5db1"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/02_choose_one_stop_height/G01_stop_gap1_height10p1.stl",
+      "bytes": 9484,
+      "sha256": "7b175fc8822c80714bd10aa84abca0b71eb4a01c85d846336c53ce56484192e1"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/02_choose_one_stop_height/G02_stop_gap2_height11p1.stl",
+      "bytes": 9484,
+      "sha256": "f0c08d73acacbd8b027913bf1028ba1bd213ca02e35d8905f33e260558416a6f"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/02_choose_one_stop_height/G03_stop_gap3_height12p1.stl",
+      "bytes": 9484,
+      "sha256": "3c6c2897d9aa16683a1e6a1dc752cac4c51c4f69202665bbffa4b6c66d63eabb"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/02_choose_one_stop_height/G04_stop_gap4_height13p1.stl",
+      "bytes": 9484,
+      "sha256": "f8c3b08aa200119aa4be105e5a203dec9a803f394a3c7bdfd017a69a9236d986"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/02_choose_one_stop_height/G05_stop_gap5_height14p1.stl",
+      "bytes": 9484,
+      "sha256": "ab3510cc40de93d167ee7e62ba657969ed59ce57b819690da6613c78cafc6e29"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/02_choose_one_stop_height/G07_stop_gap7_height16p1.stl",
+      "bytes": 9484,
+      "sha256": "c706611df2af0742d29de602c7525155a5a6274532270b54aa32c64bd8ab296d"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/02_choose_one_stop_height/G08_stop_gap8_height17p1.stl",
+      "bytes": 9484,
+      "sha256": "12024ffd2ff20b610f97ba50bb5bc21d1145c25ef02602ecab9da4b937936ef9"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/02_choose_one_stop_height/G09_stop_gap9_height18p1.stl",
+      "bytes": 9484,
+      "sha256": "3e5f33cde99dd6dfb6acaabea7b0324deee41174a02070c02cc7edf8046bad43"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/02_choose_one_stop_height/G10_stop_gap10_height19p1.stl",
+      "bytes": 9484,
+      "sha256": "5a96e0635b2fda07336e34e4eb8b522922cc4e3d6d4f058b2f62fc6c9d9fa9a0"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/STL_mm/03_optional/A02_5mm_fit_coupon.stl",
+      "bytes": 63784,
+      "sha256": "6cd48513472ff5a1eac420589f9f39ccae9a32ed3429abc0747faa01feff2b42"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B01.png",
+      "bytes": 144265,
+      "sha256": "ca0ba437ec39dbb59a4ffe7a2ccf83055925d974d2f9eb90fd9b29cf7e321832"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B02.png",
+      "bytes": 247352,
+      "sha256": "4909db6882ee7d2e681e48c786be28cff0dba691b4761c064d32f2628b6d0283"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B03.png",
+      "bytes": 142685,
+      "sha256": "5dc911ee5e72d8c62eec34b654d6f9299e40e20f3ad9a478efcffd678e88da13"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B04.png",
+      "bytes": 237575,
+      "sha256": "e519e114ec8364597e668bf74561a0a46c6a0330efad4a5cebab5d2f3969aa53"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B05.png",
+      "bytes": 232339,
+      "sha256": "8fb4ef259492e27a0be2ce6a44ee4cfee67162b6d96ae648e5144980449bc7cc"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B06.png",
+      "bytes": 166708,
+      "sha256": "1bb09758aa40eadd7b0b90919d8a1677f52d9d19cd502fc32f0f1b74b1058cfd"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B07.png",
+      "bytes": 191325,
+      "sha256": "78c512637c2896a254d440021ebc3efe206b723f6dad3b258b3743e796d9b34e"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B08.png",
+      "bytes": 177340,
+      "sha256": "7400dcc271d1de6c866d251310fb9b2567e2273fc58cdee2449511a6f12e53d9"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B09.png",
+      "bytes": 214124,
+      "sha256": "eaae6449763f00b3b6cf546cf5e6fb76ec2748a1a09b2f90d0174d6e29bee1e8"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B10.png",
+      "bytes": 212642,
+      "sha256": "f8630bc32356d7d272f68876f5fe3d6a34254326c7a86ab47e1df6741b22877a"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B11.png",
+      "bytes": 185521,
+      "sha256": "07775e81c78040094f62f50f582442e677ca202bc39f24fa0766a7e05974cbd6"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B12.png",
+      "bytes": 217110,
+      "sha256": "df61cd6c5aa063a6c9a66bdf9f87062c6409b9274f06fbebc022be7ac5a3f063"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B13.png",
+      "bytes": 201031,
+      "sha256": "d302cfd2741010628631380134ce76a14e2c5475084149e5d009dbccb280264c"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B14.png",
+      "bytes": 218308,
+      "sha256": "25fea1510b517470c68a6affa077a6cebb71c2a90f6f9f5bd03d54d042ba64c4"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B15.png",
+      "bytes": 215458,
+      "sha256": "aadc7856f2fb03add26076f2ea59c9e497d3e9887d307859cd4f306dc49872bb"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/buy_previews/B16.png",
+      "bytes": 190917,
+      "sha256": "123aec429f627d8c1950a3f35045ee398d128a49f1985ba038008c1b5a8300e9"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/design_parameters.json",
+      "bytes": 2605,
+      "sha256": "679cc00a3313d1781c77f788d4407f0800550ecd554a2c677ab4b6c674ee6483"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/electrode_channels.csv",
+      "bytes": 935,
+      "sha256": "b0cdc303787b84ffbb106c24d8a6e3b8c7d0401366742cea61916e09924c515f"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/inputs/architecture_parameters.json",
+      "bytes": 2785,
+      "sha256": "30cf183460668f4faef3bfa70a641bfb36a91874a3f6bc3391fde3244d8cb451"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/inputs/dimension_chain.csv",
+      "bytes": 2219,
+      "sha256": "099b2a29a75c37eb9cc6d2a1ba6cd642aba4f3c677b969969d6f5f23168846e2"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/inputs/mechanical_architecture.png",
+      "bytes": 194192,
+      "sha256": "d4cb0c7ffe3c7458a181f59d3b9b86a495ab20c12300c7c2d9e1881d7f9cee2a"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/inputs/mechanical_architecture.svg",
+      "bytes": 6754,
+      "sha256": "93d2c37168ea274873285413198c81decb6c7cb40f6df77885bd24113be686ab"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/inputs/v3_complete_before_clearance.blend",
+      "bytes": 1001252,
+      "sha256": "3aa1366794f4d904608f27e8cc3f8fd86a300154a04cc30c1aba937d88036a57"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/inputs/v3_stl_sha256.json",
+      "bytes": 2514,
+      "sha256": "b860459b488d97c254e5038016f3eb6e9501b0c18734309e7c65d18316b90cb8"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/inputs/完整机械架构_5mm电极.md",
+      "bytes": 20207,
+      "sha256": "6f717ebe2926277af7e84e6666ba683a52e81973f055c818f200404ebd91bd3a"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/part_previews/A02_5mm_fit_coupon.png",
+      "bytes": 211316,
+      "sha256": "873d286310fc8d0cae659cab033cc1a827771582b06021ffdc2da5eec5ebbad3"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/part_previews/P01_base_lower_dry_housing.png",
+      "bytes": 258323,
+      "sha256": "5b0b632f0fc4e74f41fc1dfb0f39f5956308bddea0904f0269efc0dc7c3bbdab"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/part_previews/P02_lower_5_electrode_carrier.png",
+      "bytes": 221946,
+      "sha256": "390a69d47accb0317a7d7666d10d357d5baf3151500e69f42ab7330fe1eb4b1b"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/part_previews/P03_upper_14_electrode_carrier.png",
+      "bytes": 212029,
+      "sha256": "22c5d5e6a27717083867c118ab6de0f897a03d679a207c9e8b9789e1c89dd223"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/part_previews/P04_upper_moving_dry_housing.png",
+      "bytes": 243471,
+      "sha256": "ebced499cec896f9e61d157d11e4b5930578b1a16d9958b43eb10791724b03b2"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/part_previews/P05_M6_crossbar.png",
+      "bytes": 155009,
+      "sha256": "15befbf8535c78e5b411a1802df032987235131a9ad6c6d3154eeeda0137de2f"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/part_previews/P06_guide_sleeve_round.png",
+      "bytes": 179201,
+      "sha256": "98d8114e27152c079bc1e583f297405f6cc3b1a3e9f13f5c9a6331d69052511e"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/part_previews/P07_guide_sleeve_relief_X.png",
+      "bytes": 179795,
+      "sha256": "eea6e5050bf5a534c09b071e3772f79bfb42aee7a030536a88212fd8ee7b1bb5"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/part_previews/P08_gap6_stop_height15p1.png",
+      "bytes": 220419,
+      "sha256": "5c7f990fb5214b6cb22aed2aa5c915dacdcac980c84ce1f50aaeb55aa80d1849"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/part_previews/P09_M6_hand_knob.png",
+      "bytes": 196578,
+      "sha256": "0eff04f9c618a97bb3d3cc4e85e221d4e2a13f6b8ffbf3173a08272e8dbbf945"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/part_previews/P10_removable_sample_frame.png",
+      "bytes": 149487,
+      "sha256": "3ba67f3a761b912df4e6b9f98d2802a24a3de8768658391dd7e0f6f0302ad972"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/print_inventory.json",
+      "bytes": 1354,
+      "sha256": "62ce168a23c64d6ae71528ec071d9c8b9350112f7ff16e4d26efa85cd9dda772"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/print_manifest.csv",
+      "bytes": 4788,
+      "sha256": "ed053c555060cc73e0e55c696f0919e1e28dbdc8275c49f2b39d3f3313b1f497"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/sample_frame_installed.png",
+      "bytes": 2522003,
+      "sha256": "8cb921676b67c546ce2b3d0b8015434b40b06f6b5476a93edca6310e4e5e2313"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/sample_frame_removed.png",
+      "bytes": 2562700,
+      "sha256": "09d486dd8f873b0c3a642d02e1a58ed6a37291f2aeac2fea732d603eae468cfe"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/sample_frame_slot.png",
+      "bytes": 2518642,
+      "sha256": "2e25150ef4824fd8040de52f5926e9e74798227d3edf9f66c9752915094bf250"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/source/audit_delivery.py",
+      "bytes": 3845,
+      "sha256": "d4a7e879457e43df01ebde9263fbe92d24d5ff73d843b84297413faa79fdcacf"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/source/audit_pcb_clearance.py",
+      "bytes": 7204,
+      "sha256": "0610696bf8c7f3c59189d3ad3691b59c9b9a4dcb4f57f664db1721e7a113b9bd"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/source/audit_sample_frame.py",
+      "bytes": 5582,
+      "sha256": "d7a73b2b8cf48b6dddcbef35916830782a8569e4f00b3a94bd2ba93884d41de2"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/source/build_pcb_clearance.py",
+      "bytes": 12920,
+      "sha256": "c168b1f632f37b1eea2853ef88237362fbc4bbfcd4580d97093dc3d6012e87c0"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/source/independent_access_qa_5mm.py",
+      "bytes": 2617,
+      "sha256": "1c98f021c8e75be2a875660bceba3aa2412ac7ae0c46cc615c62c366e49df340"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/source/independent_geometry_qa_5mm.py",
+      "bytes": 8208,
+      "sha256": "e5a6c84c10f56b946f7c16ab5f187eb7aea1f590f8940f8b0a31cb6cd5491b93"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/source/make_pcb_interfaces.py",
+      "bytes": 19100,
+      "sha256": "2d53c6706506173cb575d16d8e9a54f80b466d40829df60620a157df0ed6be55"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/source/package_clearance.py",
+      "bytes": 17204,
+      "sha256": "7ee12f7fc6df6c1f1b67030c4f0536c45150555eb7d7ad2d345b75d7a779f040"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/validation_report.json",
+      "bytes": 9163,
+      "sha256": "4dba8746d35c3ccb8fea31dca3b95912ed6583cbc351f1b56e2250b166ac6e5b"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/仅打印件.blend",
+      "bytes": 756579,
+      "sha256": "5c301bb8fc663ac5ca49200b31745827f0bf16999682dd63280b0995a4f9bbab"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/先打试配片.csv",
+      "bytes": 217,
+      "sha256": "a4412f74f546c893f6db9f4e3a53d201042092c54b894dca228cad08335b0d21"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/其他间距限位_每档三只.csv",
+      "bytes": 1585,
+      "sha256": "03c056832a4ce0bbefe63549e2fed382c4b91b3a3e445d01d78266d8db60380e"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/只打印这些_默认6mm.csv",
+      "bytes": 1280,
+      "sha256": "141e51d2aabf14b9ce8ee3b01865b2a41067590078910183900db2bb08ed9197"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/完整总装与分解示意_V3外观参考.png",
+      "bytes": 2052009,
+      "sha256": "ad14f61686b4948c631b8f6ad0786a84498a11de50b2d149b117cdfcf9a14cde"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/完整机械总装_PCB焊点避空.blend",
+      "bytes": 1035246,
+      "sha256": "2be57ff9460dec1718c7cfde83d3db4d791fac582f7febc3805b3a81cfab1843"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/打印与装配说明.md",
+      "bytes": 5651,
+      "sha256": "dcce554d855f9906e0ac4a0f5249c3fe35a317dd0d8abda93da578d03809992f"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/打印件示意图.png",
+      "bytes": 852816,
+      "sha256": "92ae95dea389327aac0d8bbe24ecb56c71541ca75afacdea1e4944ae62285c7d"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/打印包_先读.md",
+      "bytes": 2657,
+      "sha256": "f5411e7e9dcf9503a936992668f3fa2ed86da158aaf519fbb6f038643c639419"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/样品框装拆展示.png",
+      "bytes": 1182797,
+      "sha256": "78a84ff71a76130f09a3282be6d1b4bb2d1452d3f477cecc1f04eae881d36896"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/清单与使用说明.md",
+      "bytes": 9647,
+      "sha256": "e84e975e34e78894aa656285a9c8b1f88db636d2cd95f029c5a2a5865bea0dd5"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/焊点避空修改说明.md",
+      "bytes": 4624,
+      "sha256": "dc52d88109484f889d87ea065c10de42298e159b218db971890afd86aab44e60"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/采购件示意图.png",
+      "bytes": 897018,
+      "sha256": "e1fa4a59da115eceaeff2babb9ba43f4b8b98801335b1fc698a402b74a0d024b"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/采购清单.json",
+      "bytes": 3964,
+      "sha256": "b524af5585b5243eb991b10b5a7dd946b34a82fb2b970b6aafc6065c660905fa"
+    },
+    {
+      "path": "07_源文件与重建/完整可重建工程_V4/验证摘要.md",
+      "bytes": 324,
+      "sha256": "4f92dd746a4523e35e49723ad7f52c47199f4051734c2e8bf75c3754d24e7db8"
+    },
+    {
+      "path": "07_源文件与重建/整理工具/finalize_delivery.py",
+      "bytes": 15385,
+      "sha256": "b06875692923f83d6a6e295e2a0be81424aebcb20bf5a75ccec3861792d96344"
+    },
+    {
+      "path": "07_源文件与重建/整理工具/render_latest_v4.py",
+      "bytes": 1054,
+      "sha256": "32482ac59a97b2398b967b48c03e7c029fbc156fdd45283bc34bb558b77d83e3"
+    },
+    {
+      "path": "整理检查.json",
+      "bytes": 18935,
+      "sha256": "45b1b33432def5e44c83218af8f36e89057e9b068fcab9ae75d9ad9241019ff4"
+    }
+  ]
+}
