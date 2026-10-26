@@ -29,7 +29,13 @@
 
 ## 远端状态
 
-当前交接为发布准备记录。完成推送和PR创建后，在此追加可核验的远端结果，不以文档生成代替上传成功。
+内容提交：`bb1f8cfd5d71fb0488a135eeeb2efa5d7a7fa8ac`。已成功推送至 `origin/task/T017-win-reviewed-hardware-plan`，`git ls-remote`读回远端分支SHA与本地内容提交一致。GitHub连接器已读回方案目录README，文件可访问。
+
+已创建并附加[草稿PR #9](https://github.com/alexzandada/hydrogel-electrode-platform/pull/9)，目标main，未合并。仓库私有状态已通过连接器核实。
+
+本轮12项改动包含R2完整Markdown、16页PDF、独立精度补充、来源和验证记录、入口及项目状态/任务/决策与交接。49项原V3和263项已归档来源一致；466项本地数据排除；相对链接、PDF排版、误差/噪声、源文件与Git暂存对象字节/哈希及差异格式检查通过。
+
+本交接的发布结果通过收尾提交追加，不自引用该收尾提交的SHA；最终HEAD以本地和PR实际值为准。
 
 ## 接续
 

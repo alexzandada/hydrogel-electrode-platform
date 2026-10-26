@@ -4,7 +4,7 @@
 
 | ID | 状态 | 执行者/设备 | 任务与完成条件 | 分支/证据 |
 |---|---|---|---|---|
-| T017 | 进行中 | Codex / Windows | 发布本轮三板STM32F407硬件方案、复核与电流精度补充；新任务分支及PR，不合并main；小电流量程设计边界明确 | task/T017-win-reviewed-hardware-plan；electronics/architecture/T017-v1/ |
+| T017 | 完成 | Codex / Windows | 本轮硬件方案与精度补充已发布，R2含16页PDF；小电流量程方向已采纳，具体电路仍待设计；未合并main | task/T017-win-reviewed-hardware-plan；PR #9；内容提交bb1f8cf及T017交接 |
 | T001 | 完成 | Codex / Mac | 接入现有V3，五个根文件、目录入口、双机说明及交接脚本可用；原文件哈希不变；隔离测试通过 | 当前初始化；docs/WORKFLOW_VALIDATION.md |
 | T002 | 完成 | Codex / GitHub连接器 | 创建私有hydrogel-electrode-platform，完整初始基线上传并读回确认，记录SHA与可见性 | 基线ebf570b；远端72文件逐项哈希/权限核对，private已核实 |
 | T003 | 完成 | Codex / Mac → Windows → Mac | Windows接收Mac基准66b83ed后推回T009；Mac接收9d5900a、核对159项及49个V3原件，并提交T010接收交接 | docs/SYNC_STATUS.md；不表示Windows已拉取T010最终main |
@@ -35,6 +35,7 @@
 - 完成条件：完整方案与电流精度补充可读；PDF与Markdown一致；小电流量程方向与未冻结项区分；算术/链接/来源哈希/原V3检查；任务分支推送及远端核验；创建并附加PR。
 - 验证边界：文档与名义计算，不含仿真、原理图ERC、PCB DRC、制造、固件或实物验证。
 - 其他任务：T013/PR #5为旧电气和数据摘要，T014/PR #6及T016/PR #8为独立机械工作；本轮不合并或覆盖这些分支。
+- 完成证据：12项方案/入口/状态/交接文件已随bb1f8cf推送；GitHub分支ref与本地内容提交相同，方案入口已由连接器读回；草稿PR https://github.com/alexzandada/hydrogel-electrode-platform/pull/9 已创建并附加当前聊天。49项V3及263项来源核验通过，466项本地数据未上传，16页PDF和误差/噪声计算、相对链接及暂存哈希检查通过。收尾状态记录由后续提交补充，不自引用最终SHA。
 
 ## 新任务卡（复制后填写）
 

@@ -4,7 +4,7 @@
 
 ## 本轮T017：硬件方案发布
 
-用户已于2026-10-26明确授权将整套硬件电路方案上传GitHub。本轮从main `087c18e`建立 `task/T017-win-reviewed-hardware-plan`，发布入口为 `electronics/architecture/T017-v1/README.md`，含完整Markdown、PDF及电流精度/小电流量程补充。此处为发布准备状态，远端成功证据见后续交接及实际PR。
+用户已于2026-10-26明确授权将整套硬件电路方案上传GitHub。本轮从main `087c18e`建立 `task/T017-win-reviewed-hardware-plan`，发布入口为 `electronics/architecture/T017-v1/README.md`，含完整Markdown、16页PDF及电流精度/小电流量程补充。内容提交 `bb1f8cfd5d71fb0488a135eeeb2efa5d7a7fa8ac` 已推送并核对远端ref，GitHub入口读回通过；已创建[草稿PR #9](https://github.com/alexzandada/hydrogel-electrode-platform/pull/9)，未合并main。交接见 `docs/handoffs/20261026-T017-win-reviewed-hardware-plan.md`，收尾提交以PR实际HEAD为准。
 
 当前电气方向：三块板、STM32F407、公共正电压最高15V、正常总电流低于1A、标称1.5/1.8A硬件跳闸、2A通路核算；0V执行上端断开。保留实体总使能，取消负辅助电源、外部TPS3431和NTC。五个下端分别经采样电阻回公共地，线束和顶针板仍独立。
 
