@@ -1,0 +1,62 @@
+{
+  "task": "T013",
+  "source_bytes": 7047674238,
+  "summary_bytes_excluding_this_manifest": 3337396,
+  "files": [
+    {
+      "path": "analysis_environment.json",
+      "bytes": 116,
+      "sha256": "1d5e506dfe6f4b7eb0971836dd8a7e1a8083e3b6b9be174fab132958602eb0a8"
+    },
+    {
+      "path": "archive_inventory.csv",
+      "bytes": 199,
+      "sha256": "a98f21eb6822a64ad4c6a88c73a9f013782881836d7445a8cd73572e6c2892d8"
+    },
+    {
+      "path": "channel_statistics.csv",
+      "bytes": 785666,
+      "sha256": "6567cc2a0b726f5bdbb53019a4eeea9e7fba94bc597a80e3d6a1eee9119862ba"
+    },
+    {
+      "path": "dataset_summary.csv",
+      "bytes": 192418,
+      "sha256": "c4de6574aeb72515e8a8541634c104929bf08ff04690fa31d4593d17fd78f89b"
+    },
+    {
+      "path": "duplicate_aliases.csv",
+      "bytes": 17725,
+      "sha256": "d995d1ee2a3db9236e19248e8837ff64fed0275e3227e1acfbfe5ecf8fec45c2"
+    },
+    {
+      "path": "experiment_conditions.csv",
+      "bytes": 3181,
+      "sha256": "3f709f8fcdb423b0d14a4ae057d3c31056786852c5c8a3ed18c41e00deda3c49"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5040,
+      "sha256": "9109468c903d148e92acbb0d0110a40f74ead3ba636e4d8467e360bf89ab5aaf"
+    },
+    {
+      "path": "representative_envelopes.csv",
+      "bytes": 1663666,
+      "sha256": "744b98ac24de64e5bb9e98a9968955653d31cac81554424bbff88474c9e0780d"
+    },
+    {
+      "path": "representative_signals.png",
+      "bytes": 518391,
+      "sha256": "37781a45f93b0bd6aa2bb0671666682b3b416746421be4bd3709caf10baed8b4"
+    },
+    {
+      "path": "source_inventory.csv",
+      "bytes": 149404,
+      "sha256": "1472e1fe06ec3a1304029599a927f5a9048b12d3169d4c11547191e382d2d095"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 1590,
+      "sha256": "7d4246618a519c502b2b8c5b95631f7ae03ad341a9696ef261fe523bb64103f3"
+    }
+  ]
+}

@@ -7,3 +7,7 @@
 这些代码对应既有实验设备，尚未适配 V3 的 14+5 独立通道，也未完成驱动或依赖环境验证。本次没有运行采集、刷写固件或处理原始数据。原始 CSV、HTML 和历史压缩包位于 Git 忽略的 `data/local/physical-neural-network/`，另见 [导入报告](../docs/imports/T009-WINDOWS_IMPORT.md)。
 
 协作脚本在 scripts/，机械生成与检查脚本在 source/。新平台后续软件按 firmware/、acquisition/、analysis/ 分区，记录平台、依赖版本、启动方式、数据格式、单位与校准版本。实验参数确认后再形成运行配置。
+
+## 历史实验数据摘要工具
+
+`analysis/summarize_reference_data.py` 与 `analysis/requirements-summary.txt` 源自 T013，用于历史参考数据整理，不是新三板 STM32 硬件的采集驱动或经过验证的固件。查看 `data/summaries/T013-v1/` 中来源和环境说明后再复用。

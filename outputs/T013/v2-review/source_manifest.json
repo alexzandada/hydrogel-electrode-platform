@@ -1,0 +1,63 @@
+{
+  "task": "T013",
+  "kind": "hardware_discussion_snapshot",
+  "source_base_commit": "2fe7c7300fac682af01fa379e5aea0a0d71e777f",
+  "note": "Based on current V2 documents;includes clarification of20-vs16 connector proposal;not a new hardware approval",
+  "files": [
+    {
+      "path": "README_先读.md",
+      "bytes": 7558,
+      "sha256": "ff5d95e4704c06f900f3f1f0a2d100ccf2998a55a86d4e4c3a0497a78debaa8f"
+    },
+    {
+      "path": "electronics/architecture/T013-v2/README.md",
+      "bytes": 25064,
+      "sha256": "0c3a7ce1540761c9c39839ff6d2208b8ee91da920e20449700f6754215da0afe"
+    },
+    {
+      "path": "electronics/architecture/T013-v2/SELECTABLE_VOLTAGE.md",
+      "bytes": 6559,
+      "sha256": "9f12d455f235fa61a148c3c52b158c6a67bab8b8078199093e05fef274b8b38e"
+    },
+    {
+      "path": "electronics/architecture/T013-v2/DATA_AND_FIRMWARE.md",
+      "bytes": 7839,
+      "sha256": "793962ded1a0b28aad84b66c8def7ce4e31d652b562eb42f7dc6f149570fd14d"
+    },
+    {
+      "path": "electronics/architecture/T013-v2/VALIDATION.md",
+      "bytes": 4724,
+      "sha256": "035a122b4d2521930157077ae35baa416f9a705929654ed24406f1f058eb9c8b"
+    },
+    {
+      "path": "docs/requirements/T013-SOURCE_REVIEW.md",
+      "bytes": 3526,
+      "sha256": "345a256e339d847df067841a5c3b2f01ac13a291d7763b5f9d2119006825b100"
+    },
+    {
+      "path": "electronics/architecture/T013-v2/component_selection.csv",
+      "bytes": 5640,
+      "sha256": "29074843d220b6c129de78112ab4d4ce57c713c5bb20b56f56942bc199b0d262"
+    },
+    {
+      "path": "electronics/architecture/T013-v2/channel_map.csv",
+      "bytes": 3306,
+      "sha256": "bde7e1ee4cd3b728c9df0e9ea1a23af8468d5940741d3564b98701375464d8d7"
+    },
+    {
+      "path": "electronics/architecture/T013-v2/validation_record.json",
+      "bytes": 3195,
+      "sha256": "4b6a5026256f6443932d9f1653d8b8282266407c0e368e4ae41deecc7c4ac2c9"
+    },
+    {
+      "path": "PCB_mechanical_only/interfaces.json",
+      "bytes": 2929,
+      "sha256": "ce57d287766519d565b520322b46e2bf099c3c4e64797382b9bc431e8b0301e5"
+    }
+  ],
+  "packet": {
+    "path": "硬件工程总方案_供ChatGPT讨论.md",
+    "bytes": 82615,
+    "sha256": "b490d629b994fa586c1c4e5f55425099d7a4062e4f2033b2cfda1127b22433ae"
+  }
+}
