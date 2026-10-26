@@ -1,0 +1,389 @@
+{
+  "status": "名义算术与一维包络核算通过",
+  "checks": [
+    {
+      "name": "槽底材料厚度保留原V3",
+      "passed": true,
+      "evidence": "两版均4.05 mm，中央针孔除外"
+    },
+    {
+      "name": "默认下PCB针面保留原坐标",
+      "passed": true,
+      "evidence": "Z23.45"
+    },
+    {
+      "name": "上模块相对原版上移6 mm",
+      "passed": true,
+      "evidence": "g6壳顶Z62.25"
+    },
+    {
+      "name": "g1电极面距",
+      "passed": true,
+      "evidence": "1 mm"
+    },
+    {
+      "name": "g1上下顶针各4.60",
+      "passed": true,
+      "evidence": "背面到针面，不含PCB厚度"
+    },
+    {
+      "name": "g1三点限位建立上基准",
+      "passed": true,
+      "evidence": "H=10.1"
+    },
+    {
+      "name": "g1导向套轴向余量",
+      "passed": true,
+      "evidence": "仅Z包络，未做3D干涉"
+    },
+    {
+      "name": "g1M6螺纹覆盖横梁螺母",
+      "passed": true,
+      "evidence": "83–88 mm螺母；简化包络"
+    },
+    {
+      "name": "g1上载板M3x22覆盖螺母且不顶出",
+      "passed": true,
+      "evidence": "2.4 mm螺母；壳顶余1.15"
+    },
+    {
+      "name": "g2电极面距",
+      "passed": true,
+      "evidence": "2 mm"
+    },
+    {
+      "name": "g2上下顶针各4.60",
+      "passed": true,
+      "evidence": "背面到针面，不含PCB厚度"
+    },
+    {
+      "name": "g2三点限位建立上基准",
+      "passed": true,
+      "evidence": "H=11.1"
+    },
+    {
+      "name": "g2导向套轴向余量",
+      "passed": true,
+      "evidence": "仅Z包络，未做3D干涉"
+    },
+    {
+      "name": "g2M6螺纹覆盖横梁螺母",
+      "passed": true,
+      "evidence": "83–88 mm螺母；简化包络"
+    },
+    {
+      "name": "g2上载板M3x22覆盖螺母且不顶出",
+      "passed": true,
+      "evidence": "2.4 mm螺母；壳顶余1.15"
+    },
+    {
+      "name": "g3电极面距",
+      "passed": true,
+      "evidence": "3 mm"
+    },
+    {
+      "name": "g3上下顶针各4.60",
+      "passed": true,
+      "evidence": "背面到针面，不含PCB厚度"
+    },
+    {
+      "name": "g3三点限位建立上基准",
+      "passed": true,
+      "evidence": "H=12.1"
+    },
+    {
+      "name": "g3导向套轴向余量",
+      "passed": true,
+      "evidence": "仅Z包络，未做3D干涉"
+    },
+    {
+      "name": "g3M6螺纹覆盖横梁螺母",
+      "passed": true,
+      "evidence": "83–88 mm螺母；简化包络"
+    },
+    {
+      "name": "g3上载板M3x22覆盖螺母且不顶出",
+      "passed": true,
+      "evidence": "2.4 mm螺母；壳顶余1.15"
+    },
+    {
+      "name": "g4电极面距",
+      "passed": true,
+      "evidence": "4 mm"
+    },
+    {
+      "name": "g4上下顶针各4.60",
+      "passed": true,
+      "evidence": "背面到针面，不含PCB厚度"
+    },
+    {
+      "name": "g4三点限位建立上基准",
+      "passed": true,
+      "evidence": "H=13.1"
+    },
+    {
+      "name": "g4导向套轴向余量",
+      "passed": true,
+      "evidence": "仅Z包络，未做3D干涉"
+    },
+    {
+      "name": "g4M6螺纹覆盖横梁螺母",
+      "passed": true,
+      "evidence": "83–88 mm螺母；简化包络"
+    },
+    {
+      "name": "g4上载板M3x22覆盖螺母且不顶出",
+      "passed": true,
+      "evidence": "2.4 mm螺母；壳顶余1.15"
+    },
+    {
+      "name": "g5电极面距",
+      "passed": true,
+      "evidence": "5 mm"
+    },
+    {
+      "name": "g5上下顶针各4.60",
+      "passed": true,
+      "evidence": "背面到针面，不含PCB厚度"
+    },
+    {
+      "name": "g5三点限位建立上基准",
+      "passed": true,
+      "evidence": "H=14.1"
+    },
+    {
+      "name": "g5导向套轴向余量",
+      "passed": true,
+      "evidence": "仅Z包络，未做3D干涉"
+    },
+    {
+      "name": "g5M6螺纹覆盖横梁螺母",
+      "passed": true,
+      "evidence": "83–88 mm螺母；简化包络"
+    },
+    {
+      "name": "g5上载板M3x22覆盖螺母且不顶出",
+      "passed": true,
+      "evidence": "2.4 mm螺母；壳顶余1.15"
+    },
+    {
+      "name": "g6电极面距",
+      "passed": true,
+      "evidence": "6 mm"
+    },
+    {
+      "name": "g6上下顶针各4.60",
+      "passed": true,
+      "evidence": "背面到针面，不含PCB厚度"
+    },
+    {
+      "name": "g6三点限位建立上基准",
+      "passed": true,
+      "evidence": "H=15.1"
+    },
+    {
+      "name": "g6导向套轴向余量",
+      "passed": true,
+      "evidence": "仅Z包络，未做3D干涉"
+    },
+    {
+      "name": "g6M6螺纹覆盖横梁螺母",
+      "passed": true,
+      "evidence": "83–88 mm螺母；简化包络"
+    },
+    {
+      "name": "g6上载板M3x22覆盖螺母且不顶出",
+      "passed": true,
+      "evidence": "2.4 mm螺母；壳顶余1.15"
+    },
+    {
+      "name": "g7电极面距",
+      "passed": true,
+      "evidence": "7 mm"
+    },
+    {
+      "name": "g7上下顶针各4.60",
+      "passed": true,
+      "evidence": "背面到针面，不含PCB厚度"
+    },
+    {
+      "name": "g7三点限位建立上基准",
+      "passed": true,
+      "evidence": "H=16.1"
+    },
+    {
+      "name": "g7导向套轴向余量",
+      "passed": true,
+      "evidence": "仅Z包络，未做3D干涉"
+    },
+    {
+      "name": "g7M6螺纹覆盖横梁螺母",
+      "passed": true,
+      "evidence": "83–88 mm螺母；简化包络"
+    },
+    {
+      "name": "g7上载板M3x22覆盖螺母且不顶出",
+      "passed": true,
+      "evidence": "2.4 mm螺母；壳顶余1.15"
+    },
+    {
+      "name": "g8电极面距",
+      "passed": true,
+      "evidence": "8 mm"
+    },
+    {
+      "name": "g8上下顶针各4.60",
+      "passed": true,
+      "evidence": "背面到针面，不含PCB厚度"
+    },
+    {
+      "name": "g8三点限位建立上基准",
+      "passed": true,
+      "evidence": "H=17.1"
+    },
+    {
+      "name": "g8导向套轴向余量",
+      "passed": true,
+      "evidence": "仅Z包络，未做3D干涉"
+    },
+    {
+      "name": "g8M6螺纹覆盖横梁螺母",
+      "passed": true,
+      "evidence": "83–88 mm螺母；简化包络"
+    },
+    {
+      "name": "g8上载板M3x22覆盖螺母且不顶出",
+      "passed": true,
+      "evidence": "2.4 mm螺母；壳顶余1.15"
+    },
+    {
+      "name": "g9电极面距",
+      "passed": true,
+      "evidence": "9 mm"
+    },
+    {
+      "name": "g9上下顶针各4.60",
+      "passed": true,
+      "evidence": "背面到针面，不含PCB厚度"
+    },
+    {
+      "name": "g9三点限位建立上基准",
+      "passed": true,
+      "evidence": "H=18.1"
+    },
+    {
+      "name": "g9导向套轴向余量",
+      "passed": true,
+      "evidence": "仅Z包络，未做3D干涉"
+    },
+    {
+      "name": "g9M6螺纹覆盖横梁螺母",
+      "passed": true,
+      "evidence": "83–88 mm螺母；简化包络"
+    },
+    {
+      "name": "g9上载板M3x22覆盖螺母且不顶出",
+      "passed": true,
+      "evidence": "2.4 mm螺母；壳顶余1.15"
+    },
+    {
+      "name": "g10电极面距",
+      "passed": true,
+      "evidence": "10 mm"
+    },
+    {
+      "name": "g10上下顶针各4.60",
+      "passed": true,
+      "evidence": "背面到针面，不含PCB厚度"
+    },
+    {
+      "name": "g10三点限位建立上基准",
+      "passed": true,
+      "evidence": "H=19.1"
+    },
+    {
+      "name": "g10导向套轴向余量",
+      "passed": true,
+      "evidence": "仅Z包络，未做3D干涉"
+    },
+    {
+      "name": "g10M6螺纹覆盖横梁螺母",
+      "passed": true,
+      "evidence": "83–88 mm螺母；简化包络"
+    },
+    {
+      "name": "g10上载板M3x22覆盖螺母且不顶出",
+      "passed": true,
+      "evidence": "2.4 mm螺母；壳顶余1.15"
+    },
+    {
+      "name": "g14电极面距",
+      "passed": true,
+      "evidence": "14 mm"
+    },
+    {
+      "name": "g14上下顶针各4.60",
+      "passed": true,
+      "evidence": "背面到针面，不含PCB厚度"
+    },
+    {
+      "name": "g14三点限位建立上基准",
+      "passed": true,
+      "evidence": "H=23.1"
+    },
+    {
+      "name": "g14导向套轴向余量",
+      "passed": true,
+      "evidence": "仅Z包络，未做3D干涉"
+    },
+    {
+      "name": "g14M6螺纹覆盖横梁螺母",
+      "passed": true,
+      "evidence": "83–88 mm螺母；简化包络"
+    },
+    {
+      "name": "g14上载板M3x22覆盖螺母且不顶出",
+      "passed": true,
+      "evidence": "2.4 mm螺母；壳顶余1.15"
+    },
+    {
+      "name": "下板M3x22覆盖螺母且不出底座",
+      "passed": true,
+      "evidence": "端Z11，螺母13.6–16"
+    },
+    {
+      "name": "120 mm杆完整包容全部轴环",
+      "passed": true,
+      "evidence": "最上轴环98–106；100 mm杆原端Z101不足"
+    },
+    {
+      "name": "19个独立编号",
+      "passed": true,
+      "evidence": "上14，下5，保留原CSV顺序"
+    },
+    {
+      "name": "阵列位于75x25样品内",
+      "passed": true,
+      "evidence": "完整5×5工作面在样品XY边界内"
+    },
+    {
+      "name": "未误把原STL当5mm版",
+      "passed": true,
+      "evidence": "旧V3保留，另行出新版CAD"
+    }
+  ],
+  "check_count": 74,
+  "date": "2026-10-25",
+  "not_performed": [
+    "5 mm CAD重建",
+    "STL网格/单位检查",
+    "三维装配干涉和操作可达性",
+    "打印/机加工公差实测",
+    "受力/挠曲/蠕变",
+    "顶针完整力曲线和接触测试",
+    "胶及材料相容性",
+    "浸泡防渗与防推出",
+    "实物电化学实验"
+  ],
+  "note": "通过仅针对列出的名义尺寸关系，不能作为制造或实物通过证据"
+}

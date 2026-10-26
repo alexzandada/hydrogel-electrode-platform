@@ -1,0 +1,61 @@
+{
+  "base_commit": "087c18e9573cf332a0be2c34a27a4a3e421e2629",
+  "sources": [
+    {
+      "path": "README_先读.md",
+      "bytes": 7558,
+      "sha256": "ff5d95e4704c06f900f3f1f0a2d100ccf2998a55a86d4e4c3a0497a78debaa8f",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/blob/087c18e9573cf332a0be2c34a27a4a3e421e2629/README_先读.md"
+    },
+    {
+      "path": "design_parameters.json",
+      "bytes": 1793,
+      "sha256": "4ef1f83399afb6c033fc5d7630b8387aa7596812397e4521a243b9175655a98c",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/blob/087c18e9573cf332a0be2c34a27a4a3e421e2629/design_parameters.json"
+    },
+    {
+      "path": "source/build_v3.py",
+      "bytes": 30392,
+      "sha256": "60bcb9fd45c331201b9b8f498c9749496e29f185e0e545cd73f9839b46570858",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/blob/087c18e9573cf332a0be2c34a27a4a3e421e2629/source/build_v3.py"
+    },
+    {
+      "path": "electrode_channels.csv",
+      "bytes": 935,
+      "sha256": "eb119053f51858911bc92c223b30b07ceb0dad58d92d7a2145c14209a686101a",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/blob/087c18e9573cf332a0be2c34a27a4a3e421e2629/electrode_channels.csv"
+    },
+    {
+      "path": "首件验收.md",
+      "bytes": 2895,
+      "sha256": "e9a0861850859f09abc2bd64bf028b92f3fabc8a22108d7b7d5e66b1ed6e646a",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/blob/087c18e9573cf332a0be2c34a27a4a3e421e2629/首件验收.md"
+    },
+    {
+      "path": "采购清单.csv",
+      "bytes": 1095,
+      "sha256": "cd5115e66e9fa39e932fd3ca6daa65a5b86fc8ba2b4bc71096de64a38531b35e",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/blob/087c18e9573cf332a0be2c34a27a4a3e421e2629/采购清单.csv"
+    },
+    {
+      "path": "PCB_mechanical_only/interfaces.json",
+      "bytes": 2929,
+      "sha256": "ce57d287766519d565b520322b46e2bf099c3c4e64797382b9bc431e8b0301e5",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/blob/087c18e9573cf332a0be2c34a27a4a3e421e2629/PCB_mechanical_only/interfaces.json"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 2977,
+      "sha256": "545873381d41420b65fce2d26757fece8478090b8bcb8183b356c40dad084bac",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/blob/087c18e9573cf332a0be2c34a27a4a3e421e2629/AGENTS.md"
+    }
+  ],
+  "supplemental": [
+    {
+      "commit": "388586956e886094c5564ff972663bcd4b40e5b9",
+      "path": "docs/handoffs/20261025-T013-v2-win-adjustable-voltage.md",
+      "sha256": "2a967b24e0991edb956175184ac9dcd9cb107f9d5bed7c137a86717c55ca2606",
+      "use": "仅记录电路外置与连接器20/16位待统一，不合并T013工作"
+    }
+  ]
+}
