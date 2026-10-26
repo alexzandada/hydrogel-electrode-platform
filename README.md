@@ -1,5 +1,25 @@
 # 水凝胶多电极实验平台
 
+## 最新导航（2026-10-26）
+
+**先区分“已合并主分支的基线”和“仍在开发分支的新版”。**
+
+| 模块 | `main` 已审核基线 | 当前最新候选（尚未合并 main） |
+|---|---|---|
+| 机械 | 根目录 `hydrogel_pogo_V3.blend`、`STL_mm/`，原 5×5×2 mm 电极方案 | [T016 / PR #8：完整 V4 机械交付](https://github.com/alexzandada/hydrogel-electrode-platform/pull/8)，适配 5×5×5 mm 电极，含 Blender、STL、打印/采购、PCB 机械接口与检查记录 |
+| 电路 | 仅有 V3 PCB 机械接口与通道映射；无经过验证的可生产电路 | [T017 / PR #9：三板 STM32 硬件 R2](https://github.com/alexzandada/hydrogel-electrode-platform/pull/9)：14 路上电极开关、5 路下电极测量、公共正电压最高 15V；小电流量程、保护和 PCB 尚待落实 |
+| 数据/软件 | 旧实验资料索引、历史参考代码 | T013 实验数据摘要、原始流程附件和摘要工具已转入 T017，仅为参考数据，不是本机实测或新固件 |
+
+- **机械唯一最新候选是 T016 V4**。[V4 暂用版 Release](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t016-v4-provisional-20261026) 保留原始交付 ZIP 与校验值。T014 的尺寸链、示意图及原提交历史已并入 T016；[原 PR #6](https://github.com/alexzandada/hydrogel-electrode-platform/pull/6) 已关闭，仅作历史论证。
+- **电路唯一最新候选是 T017 R2**。旧 T013 双极性六板方案被取代；其数据摘要、需求附件和历史电路资料已归入 T017，明确标记旧版本不得用于新电路实施。[原 PR #5](https://github.com/alexzandada/hydrogel-electrode-platform/pull/5) 已关闭。
+- **T015 协作审批规范已合入 main**（合并提交 `c5c9bdc`）。设计确认不等于提交、推送或合并确认；各操作按 [AGENTS.md](AGENTS.md) 和 [Git 工作流](docs/GIT_WORKFLOW.md) 执行。
+- **所有机械、电气验证仍处于设计与文档阶段**：未验证实际样品接触平整度、装配受力、板上净空、过流切换、测量精度、原理图/PCB/固件或实物实验。不得据此直接上电。
+- **数据边界**：约 6.56 GiB 前人实验原始资料仍仅在 Windows 的 Git 忽略目录，尚需异盘备份；其轻量摘要进入 T017 不等于已备份原件。
+
+**下一步建议：**先校核/首件试装 V4 的 5 mm 电极、背面顶针和间隙；与此同时冻结 T017 小电流量程、保护真值表与精度验收指标，再开展单通道低压限流验证，最后进入原理图、PCB 与固件。各项经审阅再分别合并。
+
+详尽现状与跨机接续参见 [PROJECT_STATE.md](PROJECT_STATE.md)。下面保留项目原有跨设备工作流说明。
+
 这里是在原有 **hydrogel_pogo_v3** 工程上接入的 ChatGPT + Codex + GitHub 跨 Mac/Windows 工作流。原有源文件、模型、打印资料和校验报告保留原路径，未被重建或改写。工程状态见 [PROJECT_STATE.md](PROJECT_STATE.md)。
 
 Windows 已接入并导入参考资料。**导入代码来自前人的参考项目，与当前项目不完全相同，尚未适配或验证为本项目软件。** 来源与适用范围见 [参考代码说明](software/legacy/physical-neural-network/README.md)。
