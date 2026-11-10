@@ -26,3 +26,7 @@
 先读取electronics/CURRENT，再读18节软件指引和给编码agent的说明。不要使用旧STM32或双MEGA脚表；Plus variant/CS D12/PA20时钟/DAC方向/ENA开漏状态是重点。屏幕、图案空间映射和实验阈值仍待明确。机械T016/V4的原有待验收条件及数据异盘备份待办不变。
 
 另一台设备先保留本地未提交文件，fetch后切换本任务分支并核对本轮交付的SHA；不得从旧main自动推断最新硬件仍是T017。发布/合并与本地同步状态分别记录。
+
+## 实际发布证据
+
+归档提交：485d772b3645e4f99ae4cc59f5c3a9c11a45b8c0。已推送到本任务分支并建立[PR #10](https://github.com/alexzandada/hydrogel-electrode-platform/pull/10)，53项Git blob全部与本地一致；原有349个未涉及文件SHA不变，零文件删除。该提交固定归档内容；后续交接状态文档提交不改变定稿文件。main仍未合并，待单独确认。
