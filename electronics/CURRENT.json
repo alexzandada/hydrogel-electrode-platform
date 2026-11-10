@@ -3,7 +3,7 @@
   "status": "user-design-final",
   "repository_path": "electronics/releases/2026-11-10-samd21-three-board-final",
   "task": "T018",
-  "branch": "task/T018-win-hardware-final-20261110",
+  "branch": "main",
   "date": "2026-11-10",
   "timezone": "Asia/Hong_Kong",
   "main_controller": "XIAO SAMD21 Plus / ATSAMD21G18A",
@@ -22,5 +22,21 @@
   "supersedes_hardware_candidates": [
     "T017 STM32 three-board R2",
     "T013 bipolar six-board"
+  ],
+  "merged_pr": 10,
+  "merge_commit": "6ae959f71042587995af986607af183a5e9fc582",
+  "retired_hardware_branches": [
+    {
+      "branch": "task/T013-win-data-summary-pcb-architecture",
+      "last_commit": "388586956e886094c5564ff972663bcd4b40e5b9",
+      "pr": 5,
+      "deleted": true
+    },
+    {
+      "branch": "task/T017-win-reviewed-hardware-plan",
+      "last_commit": "1be1c5c749575d1f624a6f788662860167444ecd",
+      "pr": 9,
+      "deleted": true
+    }
   ]
 }
