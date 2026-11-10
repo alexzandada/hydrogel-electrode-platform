@@ -1,0 +1,174 @@
+{
+  "archive-validation.json": {
+    "bytes": 1185,
+    "sha256": "eac5829e40bafd6a471a66b7840b5ead6fc6c97e3ab99ffd88fb85690ed6825a"
+  },
+  "capture_metadata.json": {
+    "bytes": 2179,
+    "sha256": "10df01fddff9a250d7683256c3a4bdf378503d475ca8326fe1f9ef0ed3b06f45"
+  },
+  "components.csv": {
+    "bytes": 11328,
+    "sha256": "a881bf33b5a3acc2c31dd3dea6cca3593061bc3cd743ce2f47af69a51f3de3c0"
+  },
+  "eda/hardware-final-20261110.epro2": {
+    "bytes": 1690809,
+    "sha256": "355cf064d39af8bd5dfc8234803e4aa637789095359786ec17331974b4488af7"
+  },
+  "exports/buck-cbb-schematic.pdf": {
+    "bytes": 47098,
+    "sha256": "739536611290a4b58af880679c9fb61b6a9ef8a96388101f32b6046319a19479"
+  },
+  "exports/lower-schematic.pdf": {
+    "bytes": 44510,
+    "sha256": "877b619a8f177864352a4248a62056a585b7a587a321e2c068a97752793f6c46"
+  },
+  "exports/main-schematic.pdf": {
+    "bytes": 751177,
+    "sha256": "8aa4d6f2fae4494e6f0f89a671702a2c17d774e1e8eb0b48002f339afa4458e1"
+  },
+  "exports/upper-schematic.pdf": {
+    "bytes": 69256,
+    "sha256": "76eaf24056b193dac593240f3ef46194155945cc738a9103354709fc0723d00d"
+  },
+  "firmware-handoff/adc_channel_map.csv": {
+    "bytes": 663,
+    "sha256": "53ae37f42921206b2c3bbc398c8d56c72536d004b3d4a980e9ae617acd0e4fb1"
+  },
+  "firmware-handoff/electrode_map.csv": {
+    "bytes": 3292,
+    "sha256": "1751fa433c6cb911c0f04a13c539d9e40b1014cf4e511ea334a8df8866fb9698"
+  },
+  "firmware-handoff/hardware_map.json": {
+    "bytes": 167042,
+    "sha256": "e12a863aafcc2ded77ca16038131d08138847aa7efe3868295bb0fc49039c4f6"
+  },
+  "firmware-handoff/mcu_pinmap.csv": {
+    "bytes": 1369,
+    "sha256": "a1fc1e7d7bcc3a6b81062a49016a03afd4498236518b668695d8c8676bcf6d98"
+  },
+  "firmware-handoff/README.md": {
+    "bytes": 668,
+    "sha256": "7a244e5420ae70b6c4fea3b4a5a8bfb7a8eb720a048dfc403f1fe789eda966f0"
+  },
+  "firmware-handoff/references/boards.txt": {
+    "bytes": 20944,
+    "sha256": "fe3745965ca1be81ff47eeaca6e5106c466dca9f1e12ede7d13f41c21a3fbf66"
+  },
+  "firmware-handoff/references/sources.json": {
+    "bytes": 2200,
+    "sha256": "2cd5c03d5b95e3d39c1f87b3d6a70cdd643b080626c406e8a780929c7aa5e2d8"
+  },
+  "firmware-handoff/references/variant_plus.cpp": {
+    "bytes": 7804,
+    "sha256": "5a86aa7987bf62486c8b55bd51b3aaf402da2a4f376c5941488986e952759749"
+  },
+  "firmware-handoff/references/variant_plus.h": {
+    "bytes": 7122,
+    "sha256": "c1089bdc720544450fd7761e12150bbd138f655edfb6a43d09459d4d3cb6b5ba"
+  },
+  "firmware-handoff/source/buck_cbb.txt": {
+    "bytes": 78594,
+    "sha256": "d0d9d4dd5ca0931f05669f08d45e5bb604174a41f98206c199627532b5e63473"
+  },
+  "firmware-handoff/source/final_netlist_verification.json": {
+    "bytes": 494659,
+    "sha256": "e348f72d9c24cc132a70c029f8f9a7184b378021dd46bda95ac34e9868b4bf35"
+  },
+  "firmware-handoff/source/lower/89e5dc580a1a6202.txt": {
+    "bytes": 78862,
+    "sha256": "4e0a80a4644d7dd8df391ed0f715c14536ef75d683092b538d300d430e25b3bf"
+  },
+  "firmware-handoff/source/lower/netlist.enet": {
+    "bytes": 15010,
+    "sha256": "89b47616359f8248466ba366288ebc1320e800a2fe271257558542b331754dab"
+  },
+  "firmware-handoff/source/main/3633ba222f3dc355.txt": {
+    "bytes": 419929,
+    "sha256": "de5cd533c3e147267b39778cb2d4045adab9b8eec801e979a77389e532a2e8c0"
+  },
+  "firmware-handoff/source/main/405e56d9718d0687.txt": {
+    "bytes": 810620,
+    "sha256": "6e35f3cfb09b0c9ea4cf9652c4812a165e9fc941e0c732beb25c0c24d0e6b6ce"
+  },
+  "firmware-handoff/source/main/559970fcf9ca08df.txt": {
+    "bytes": 623824,
+    "sha256": "84c96041f0b0752bde6cd50b6c48579943ef25437bcca7372535b079344169cb"
+  },
+  "firmware-handoff/source/main/netlist.enet": {
+    "bytes": 402976,
+    "sha256": "63e07c3f0f47577356be0ba37f83a2e2e8095038c06ccc976a795ff55ec19daf"
+  },
+  "firmware-handoff/source/project.json": {
+    "bytes": 1109,
+    "sha256": "1d6cb27cacf8b595d71056367afe49301b9333c1010770114efaf416818eee73"
+  },
+  "firmware-handoff/source/upper/ac881f153cbb642b.txt": {
+    "bytes": 134747,
+    "sha256": "9cb897cff87e566aacfbaa1571d922e35d07e88d63fb7a6aa5b8d0fac6425392"
+  },
+  "firmware-handoff/source/upper/netlist.enet": {
+    "bytes": 29101,
+    "sha256": "81a9ce4342700a14997f3c2babf2cf63769fd415fa1f3a6ddd63759b69804c4e"
+  },
+  "firmware-handoff/validation_report.json": {
+    "bytes": 6192,
+    "sha256": "73637c3f1269d12d50b18b6ce1f7d6650d29936b768c19c1ef3d4c50f2a279ae"
+  },
+  "firmware-handoff/三板硬件与软件开发指引.md": {
+    "bytes": 44275,
+    "sha256": "8a1d0fa98a612e2555969b29c437f06b66889e10781b368feb69f44140f64787"
+  },
+  "firmware-handoff/给编码agent的任务说明.md": {
+    "bytes": 2263,
+    "sha256": "7ea05be1701e22e68217e0354c564ceb1eeab485e2ad8d97183176ae51d5a46a"
+  },
+  "netlists/lower.enet": {
+    "bytes": 15009,
+    "sha256": "11948b6b2ea9f6542d9e7d415b26c7f9d2307d0171a59f9d1314b9ac0d9b6397"
+  },
+  "netlists/main.enet": {
+    "bytes": 402975,
+    "sha256": "291e0109b5961dc8e54a5ca77256909c52edb11e93ed1b07b76517e9e57fd2e8"
+  },
+  "netlists/upper.enet": {
+    "bytes": 29100,
+    "sha256": "b6a19c166a610ed8ba10985e17c398ce2909073ff508e186736d0e42cab2a8b9"
+  },
+  "README.md": {
+    "bytes": 5031,
+    "sha256": "de890ecd752c15c9f8461ddcc70e1c15116cc708c4d42c535a301c7918365590"
+  },
+  "snapshots/lower.epcb": {
+    "bytes": 109431,
+    "sha256": "91c21085956dc6925ec0de3e5827899921a27dd6c4c62cdd067173f7c2af9813"
+  },
+  "snapshots/lower_P1.esch": {
+    "bytes": 78861,
+    "sha256": "9e682bbedb3c4e1de18ff2e0e355d2422cce94100087b3b533a0952e5c6ecbc4"
+  },
+  "snapshots/main.epcb": {
+    "bytes": 1043565,
+    "sha256": "e8c077964615eb53600eac1bb94a8a7941aaabc9dada0cf288dffba7c92db98f"
+  },
+  "snapshots/main_P1.esch": {
+    "bytes": 419928,
+    "sha256": "9ea4c37fdf2b4f285fb9120837b124615588bf9dbcf8793a8eeb02fc75124e0b"
+  },
+  "snapshots/main_P2.esch": {
+    "bytes": 623823,
+    "sha256": "9b0423d2f0b2c9bdbffdb9f54500d62915dc2c4ddd68bd42fae52a4a6756030a"
+  },
+  "snapshots/main_P3.esch": {
+    "bytes": 810619,
+    "sha256": "b6800bd82ec606022697d14222c5d1e6f84ee1a1e33a2a633b08281b146e719f"
+  },
+  "snapshots/upper.epcb": {
+    "bytes": 155545,
+    "sha256": "52a88e4896af6aa4af2cf64daede265cdd9769b2ee0a841d436bf5462d765e3e"
+  },
+  "snapshots/upper_P1.esch": {
+    "bytes": 134746,
+    "sha256": "5117d59baae708e85e279eadf81df9e424c178290517a4d58a45217aeeca9f8f"
+  }
+}
