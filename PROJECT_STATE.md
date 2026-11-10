@@ -4,10 +4,10 @@
 
 - 用户本轮明确要求：“把当前的硬件方案放入github这个项目里面去，当作目前硬件项目的定稿”。本轮执行范围为当前嘉立创EDA三板设计及刚完成的软件交接的归档与发布；不修改EDA、机械模型或旧代码。
 - 当前设计版本：**HW-FINAL-2026-11-10**，入口[ electronics/CURRENT.md](electronics/CURRENT.md)，完整归档[electronics/releases/2026-11-10-samd21-three-board-final/](electronics/releases/2026-11-10-samd21-three-board-final/README.md)。主控XIAO SAMD21 Plus；上14路/下5路；ADS131M08、MCP23017、ULN2803A、GAQW212G2EH。
-- 当前硬件依据取代T017 STM32 R2/T013六板候选；旧内容保留历史，未自动关闭旧PR或改写分支。不得再按STM32/双MEGA旧脚表开发当前固件。
+- 当前硬件依据取代T017 STM32 R2/T013六板候选；旧候选不再保留远端分支或开放的电路PR，原PR/提交供追溯。不得按STM32/双MEGA旧脚表开发当前固件。
 - 交付范围：可导入epro2、三板原理图/PCB文本快照、8页PDF（主板5页、上下板各1页、Buck复用块1页）、172项器件表、三板网表和完整软件交接。
 - 已核验：工程ZIP CRC、PDF可解析、142/20/10器件计数、三板网表与软件指引一致、文件SHA256。无实板测试、固件编译、生产放行或新的DRC/ERC结论。
-- 仓库发布：T018独立分支`task/T018-win-hardware-final-20261110`，基于main `bbb52bf05a616d5f778d41b897f18595f35be8eb`。发布成功以后以实际提交/PR读回为证据；main合并需另行确认，不能把当前分支写成已合并。
+- 仓库发布：[PR #10](https://github.com/alexzandada/hydrogel-electrode-platform/pull/10)已按用户授权合入main，合并提交`6ae959f71042587995af986607af183a5e9fc582`。当前硬件定稿现已在主分支；关闭PR #9并删除T013/T017旧硬件远端分支，PR #5原已关闭。机械PR #8、T014/T016分支及旧提交记录保留。
 - 下一步：按18节软件指引实现BSP/驱动与上位机，先正确Plus引脚和禁用激励，再逐路、ADC、调压与标定；补屏幕型号/图案坐标/实验阈值。机械T016/V4与原始数据备份待办仍按历史约定继续，不因本次归档自动完成。
 
 ## 以下为2026-10-26及更早历史快照

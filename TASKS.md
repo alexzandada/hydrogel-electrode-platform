@@ -41,7 +41,7 @@
 
 ## T018 / 当前SAMD21三板硬件定稿归档（2026-11-10）
 
-- 状态：完成（硬件定稿归档已提交/上传，PR #10已建立；main合并待用户单独确认）。
+- 状态：完成（硬件定稿归档已提交/上传，PR #10已按后续明确授权合入main）。
 - 执行设备：Codex / Windows；仅只读导出EDA，未取得或占用二进制设计修改权。
 - 用户授权：本轮明确要求将当前硬件方案放入本GitHub项目，作为当前硬件定稿。按此完成新目录、入口/状态文档、提交、任务分支上传及PR；不包含合并main、关闭旧PR、改硬件或机械。
 - 分支：`task/T018-win-hardware-final-20261110`，基准main `bbb52bf05a616d5f778d41b897f18595f35be8eb`。
@@ -49,4 +49,14 @@
 - 文件范围：`electronics/releases/2026-11-10-samd21-three-board-final/**`、`electronics/CURRENT.md/json`、`electronics/README.md`、根README/PROJECT_STATE/TASKS/DECISIONS及本任务交接。
 - 交接：[20261110-T018-win-hardware-final.md](docs/handoffs/20261110-T018-win-hardware-final.md)。
 
-- 实际发布证据：归档提交485d772b3645e4f99ae4cc59f5c3a9c11a45b8c0；[PR #10](https://github.com/alexzandada/hydrogel-electrode-platform/pull/10)，目标main，尚未合并。53项Git blob逐项一致，原有349个未涉及文件SHA保留。
+- 实际发布证据：归档提交485d772b3645e4f99ae4cc59f5c3a9c11a45b8c0；[PR #10](https://github.com/alexzandada/hydrogel-electrode-platform/pull/10)，已合入main，合并提交`6ae959f71042587995af986607af183a5e9fc582`。53项Git blob逐项一致，原有349个未涉及文件SHA保留。
+
+
+## T019 / 合并当前硬件并淘汰旧硬件候选（2026-11-10）
+
+- 状态：完成；执行设备：Codex / Windows。
+- 授权：用户明确要求“将PR #10合并，并且删除之前没合并的硬件方案”。本轮覆盖PR #10合并、关闭旧硬件PR、删除对应旧硬件远端分支及同步状态记录；未改硬件或机械内容。
+- 结果：PR #10已合并（`6ae959f71042587995af986607af183a5e9fc582`）；PR #9关闭；T013/T017两个旧硬件分支已删除，删除前逐项匹配最后提交，远端读回确认不存在。PR #5原已关闭，保留历史。
+- 保护范围：T014/T016机械分支、PR #8、全部当前定稿源文件及历史提交保留；原始实验数据未动。
+- 状态文档分支：`task/T019-win-retire-hardware-candidates`；基于PR #10合并提交，只有导航/状态/任务/决策/交接文字变化。
+- 交接：[20261110-T019-win-hardware-merge-cleanup.md](docs/handoffs/20261110-T019-win-hardware-merge-cleanup.md)。
