@@ -37,3 +37,16 @@
 - 产物路径和验证方法：…
 - 完成证据（提交/报告/测量）：…
 - 接续交接文件：…
+
+
+## T018 / 当前SAMD21三板硬件定稿归档（2026-11-10）
+
+- 状态：完成（硬件定稿归档已提交/上传，PR #10已建立；main合并待用户单独确认）。
+- 执行设备：Codex / Windows；仅只读导出EDA，未取得或占用二进制设计修改权。
+- 用户授权：本轮明确要求将当前硬件方案放入本GitHub项目，作为当前硬件定稿。按此完成新目录、入口/状态文档、提交、任务分支上传及PR；不包含合并main、关闭旧PR、改硬件或机械。
+- 分支：`task/T018-win-hardware-final-20261110`，基准main `bbb52bf05a616d5f778d41b897f18595f35be8eb`。
+- 完成条件：导出当前三板原生工程/源码/PDF/网表，合并软件交接，校验SHA256与映射，发布到任务分支并创建可审阅PR，提供提交链接；不声称实板验证或生产放行。
+- 文件范围：`electronics/releases/2026-11-10-samd21-three-board-final/**`、`electronics/CURRENT.md/json`、`electronics/README.md`、根README/PROJECT_STATE/TASKS/DECISIONS及本任务交接。
+- 交接：[20261110-T018-win-hardware-final.md](docs/handoffs/20261110-T018-win-hardware-final.md)。
+
+- 实际发布证据：归档提交485d772b3645e4f99ae4cc59f5c3a9c11a45b8c0；[PR #10](https://github.com/alexzandada/hydrogel-electrode-platform/pull/10)，目标main，尚未合并。53项Git blob逐项一致，原有349个未涉及文件SHA保留。

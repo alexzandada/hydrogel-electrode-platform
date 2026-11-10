@@ -1,0 +1,44 @@
+{
+  "hardware_version": "HW-FINAL-2026-11-10",
+  "archive_crc": "passed",
+  "archive_entries": [
+    "IMAGE/",
+    "IMAGE/3633ba222f3dc355.webp",
+    "IMAGE/f219f436848c1e20.webp",
+    "IMAGE/d08bf68d2c82c634.webp",
+    "IMAGE/405e56d9718d0687.webp",
+    "IMAGE/559970fcf9ca08df.webp",
+    "IMAGE/4049711cfb3699fc.webp",
+    "IMAGE/ac881f153cbb642b.webp",
+    "IMAGE/efc71be28ba93efb.webp",
+    "IMAGE/89e5dc580a1a6202.webp",
+    "IMAGE/e1677c5cd09bcb79.webp",
+    "project2.json",
+    "物理神经网络.epru"
+  ],
+  "pdf_pages": {
+    "buck-cbb-schematic.pdf": 1,
+    "lower-schematic.pdf": 1,
+    "main-schematic.pdf": 5,
+    "upper-schematic.pdf": 1
+  },
+  "netlists_match_software_handoff": {
+    "main": true,
+    "upper": true,
+    "lower": true
+  },
+  "component_counts": {
+    "main": 142,
+    "upper": 20,
+    "lower": 10
+  },
+  "source_files": {
+    "schematic_pages": 5,
+    "pcb_documents": 3
+  },
+  "hardware_tests_run": false,
+  "firmware_compilation_run": false,
+  "new_drc_erc_run": false,
+  "import_roundtrip_test_run": false,
+  "scope": "Read-only live EDA snapshot and documentation archive, no circuit modifications"
+}

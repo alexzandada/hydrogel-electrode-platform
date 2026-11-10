@@ -1,0 +1,26 @@
+{
+  "hardware_version": "HW-FINAL-2026-11-10",
+  "status": "user-design-final",
+  "repository_path": "electronics/releases/2026-11-10-samd21-three-board-final",
+  "task": "T018",
+  "branch": "task/T018-win-hardware-final-20261110",
+  "date": "2026-11-10",
+  "timezone": "Asia/Hong_Kong",
+  "main_controller": "XIAO SAMD21 Plus / ATSAMD21G18A",
+  "boards": [
+    "Board1",
+    "上极板",
+    "下极板"
+  ],
+  "upper_electrodes": 14,
+  "lower_electrodes": 5,
+  "adc": "ADS131M08IPBS",
+  "gpio_expander": "MCP23017T-E/SS",
+  "hardware_tested": false,
+  "firmware_compiled": false,
+  "manufacturing_release": false,
+  "supersedes_hardware_candidates": [
+    "T017 STM32 three-board R2",
+    "T013 bipolar six-board"
+  ]
+}
