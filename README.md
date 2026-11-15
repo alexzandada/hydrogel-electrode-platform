@@ -13,7 +13,7 @@
 **[PR #10](https://github.com/alexzandada/hydrogel-electrode-platform/pull/10)已按用户确认合入main，合并提交`6ae959f71042587995af986607af183a5e9fc582`。PR #9已关闭，T013/T017旧硬件分支已删除。****下方2026-10-26导航为历史状态，不再用于选择当前硬件方案。**
 
 
-## 最新导航（2026-10-26）
+## 历史导航（2026-10-26）
 
 **先区分“已合并主分支的基线”和“仍在开发分支的新版”。**
 
@@ -23,7 +23,7 @@
 | 电路 | 仅有 V3 PCB 机械接口与通道映射；无经过验证的可生产电路 | [T017 / PR #9：三板 STM32 硬件 R2](https://github.com/alexzandada/hydrogel-electrode-platform/pull/9)：14 路上电极开关、5 路下电极测量、公共正电压最高 15V；小电流量程、保护和 PCB 尚待落实 |
 | 数据/软件 | 旧实验资料索引、历史参考代码 | T013 实验数据摘要、原始流程附件和摘要工具已转入 T017，仅为参考数据，不是本机实测或新固件 |
 
-- **机械唯一最新候选是 T016 V4**。[V4 暂用版 Release](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t016-v4-provisional-20261026) 保留原始交付 ZIP 与校验值。T014 的尺寸链、示意图及原提交历史已并入 T016；[原 PR #6](https://github.com/alexzandada/hydrogel-electrode-platform/pull/6) 已关闭，仅作历史论证。
+- **当时的 5 mm 电极机械候选是 T016 V4**。[V4 暂用版 Release](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t016-v4-provisional-20261026) 保留原始交付 ZIP 与校验值。T014 的尺寸链、示意图及原提交历史已并入 T016；[原 PR #6](https://github.com/alexzandada/hydrogel-electrode-platform/pull/6) 已关闭，仅作历史论证。
 - **电路唯一最新候选是 T017 R2**。旧 T013 双极性六板方案被取代；其数据摘要、需求附件和历史电路资料已归入 T017，明确标记旧版本不得用于新电路实施。[原 PR #5](https://github.com/alexzandada/hydrogel-electrode-platform/pull/5) 已关闭。
 - **T015 协作审批规范已合入 main**（合并提交 `c5c9bdc`）。设计确认不等于提交、推送或合并确认；各操作按 [AGENTS.md](AGENTS.md) 和 [Git 工作流](docs/GIT_WORKFLOW.md) 执行。
 - **所有机械、电气验证仍处于设计与文档阶段**：未验证实际样品接触平整度、装配受力、板上净空、过流切换、测量精度、原理图/PCB/固件或实物实验。不得据此直接上电。
