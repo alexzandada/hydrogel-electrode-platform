@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="890" viewBox="0 0 1320 890">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8Z" fill="#225a75"/></marker></defs>
+<style>text{font-family:"PingFang SC","Arial",sans-serif;fill:#16354b} .p{font-size:17px}.label{font-weight:600;font-size:20px}.s{font-size:15px}.hdr{font-size:29px;font-weight:bold}.dim{stroke:#225a75;stroke-width:1.5;fill:none}.axis{stroke:#657988;stroke-width:1;stroke-dasharray:5 5;fill:none}</style>
+<rect width="1320" height="890" fill="#f5f8fa"/><rect x="36" y="124" width="620" height="663" rx="16" fill="#fff" stroke="#cfdae1"/><rect x="676" y="124" width="608" height="663" rx="16" fill="#fff" stroke="#cfdae1"/>
+<text class="hdr" x="38" y="57">四螺杆平台 V2.4 · XH 弯插接口布局</text><text class="p" x="40" y="91">单位：mm　｜　整机坐标，+Y 为后侧，PCB 后缘 Y=35　｜　电极面之间名义间隙 1</text>
+<text class="label" x="64" y="163">俯视 · PCB / 托板共用坐标</text><text class="label" x="704" y="163">侧视 · 后开口中心剖示意</text>
+
+<polygon points="90,645 600,645 600,271 467.4,271 467.4,373 222.6,373 222.6,271 90,271" fill="#dde8ee" stroke="#7596a8" stroke-width="2"/>
+<rect x="205.6" y="403.6" width="278.8" height="108.8" rx="6" fill="white" stroke="#90a8b4" stroke-dasharray="4 4"/>
+<rect x="181.8" y="339" width="326.4" height="238" fill="#c7e0d1" fill-opacity=".7" stroke="#418267" stroke-width="2"/>
+<circle cx="130.8" cy="604.2" r="11.22" fill="white" stroke="#395f74" stroke-width="2"/>
+<circle cx="130.8" cy="311.8" r="11.22" fill="white" stroke="#395f74" stroke-width="2"/>
+<circle cx="559.2" cy="604.2" r="11.22" fill="white" stroke="#395f74" stroke-width="2"/>
+<circle cx="559.2" cy="311.8" r="11.22" fill="white" stroke="#395f74" stroke-width="2"/>
+<circle cx="215.8" cy="536.2" r="5.44" fill="white" stroke="#b65f2d" stroke-width="2"/>
+<circle cx="215.8" cy="379.8" r="5.44" fill="white" stroke="#b65f2d" stroke-width="2"/>
+<circle cx="474.2" cy="536.2" r="5.44" fill="white" stroke="#b65f2d" stroke-width="2"/>
+<circle cx="474.2" cy="379.8" r="5.44" fill="white" stroke="#b65f2d" stroke-width="2"/>
+<circle cx="202.2" cy="556.6" r="5.44" fill="white" stroke="#286997" stroke-width="2"/>
+<circle cx="202.2" cy="359.4" r="5.44" fill="white" stroke="#286997" stroke-width="2"/>
+<circle cx="487.8" cy="556.6" r="5.44" fill="white" stroke="#286997" stroke-width="2"/>
+<circle cx="487.8" cy="359.4" r="5.44" fill="white" stroke="#286997" stroke-width="2"/>
+<rect x="171.6" y="319.96" width="27.2" height="10.88" rx="2" fill="#7498ab"/>
+<rect x="171.6" y="285.96" width="27.2" height="10.88" rx="2" fill="#7498ab"/>
+<rect x="491.2" y="319.96" width="27.2" height="10.88" rx="2" fill="#7498ab"/>
+<rect x="491.2" y="285.96" width="27.2" height="10.88" rx="2" fill="#7498ab"/>
+<path d="M175,458h340 M345,294v328" class="axis"/>
+<rect x="246.4" y="308.4" width="61.2" height="68" fill="#276ab3" fill-opacity="0.25" stroke="#276ab3" stroke-width="2" />
+<circle cx="277" cy="358.55" r="3.5" fill="#276ab3"/>
+<text class="s" x="277" y="206" text-anchor="middle" style="fill:#276ab3">A · 上5P</text><path d="M277,214V305" stroke="#276ab3" fill="none"/>
+<rect x="341.6" y="308.4" width="95.2" height="68" fill="#b45724" fill-opacity="0.25" stroke="#b45724" stroke-width="2" />
+<circle cx="389.2" cy="358.55" r="3.5" fill="#b45724"/>
+<text class="s" x="389.2" y="206" text-anchor="middle" style="fill:#b45724">B · 上9P</text><path d="M389.2,214V305" stroke="#b45724" fill="none"/>
+<rect x="314.4" y="308.4" width="61.2" height="68" fill="#8050a1" fill-opacity="0.09" stroke="#8050a1" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="345" cy="358.55" r="3.5" fill="#8050a1"/>
+<text class="s" x="345" y="220" text-anchor="middle" style="fill:#8050a1">C · 下5P</text><path d="M345,228V305" stroke="#8050a1" fill="none"/>
+<text x="90" y="690" class="p">针脚行中心：A(-20,29.25)　B(13,29.25)　C(0,29.25)</text>
+<text x="90" y="724" class="p">U 口 72 宽，从 Y=25 起；两耳各 2 个绑带槽</text>
+<text x="90" y="758" class="p">固定孔：橙色为上板，蓝色为下板；紫虚线为下接口</text>
+<rect x="748" y="523.8" width="198" height="31.2" fill="#a8c0cd" stroke="#7596a8"/>
+<rect x="748" y="237.8" width="198" height="31.2" fill="#a8c0cd" stroke="#7596a8"/>
+<rect x="748" y="409.4" width="242" height="10.4" fill="#68a98d" stroke="#418267"/>
+<rect x="748" y="373" width="242" height="10.4" fill="#68a98d" stroke="#418267"/>
+<rect x="796.4" y="399" width="22" height="10.4" fill="#d1a557"/>
+<rect x="796.4" y="383.4" width="22" height="10.4" fill="#d1a557"/>
+<rect x="787.6" y="393.8" width="57.2" height="5.2" fill="#6dcbd6"/>
+<rect x="941.6" y="336.6" width="88" height="36.4" fill="#f3eddc" stroke="#977f54"/>
+<rect x="941.6" y="419.8" width="88" height="36.4" fill="#f3eddc" stroke="#977f54"/>
+<path d="M1029.6,354.8H1139.6" class="dim" marker-end="url(#arr)"/>
+<path d="M1029.6,438H1139.6" class="dim" marker-end="url(#arr)"/>
+<path d="M990,220v344" class="axis"/>
+<text x="983" y="568" class="s">Y=35</text>
+<text x="1072" y="349" class="p">沿 +Y 拔出</text>
+<text x="1072" y="431" class="p">沿 +Y 拔出</text>
+<text x="704" y="617" class="p">上下 PCB 背面净高各 20，由 M3 铜柱确定</text>
+<text x="704" y="651" class="p">壳体按外高 10 留位；下板插座在 PCB 下方</text>
+<text x="704" y="685" class="p">PCB 电极侧焊脚＋锡凸高 ≤1.8</text>
+<text x="704" y="719" class="p">换样开到约 9；上板绑带必须随托板升降</text>
+<text x="704" y="753" class="p">机身后缘建议再留约 50 的布线、插拔空间</text>
+<text x="38" y="840" class="p">此图用于机械布置，不是焊盘图。接口焊孔、定位柱、Pin 1 和卡扣位置以实物及厂家封装图为准。</text>
+</svg>
