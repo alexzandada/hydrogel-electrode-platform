@@ -1,5 +1,8 @@
 # 机械工程入口
 
+- **2 mm 方电极 / 四脚杯：** [V2.4 试装交付](../outputs/T020/four-post-v2-4/README_先读.md)，M6 带胶脚杯、M3 PCB 直通孔、独立沉头座、XH 接口及薄水凝胶托片。[V2.4 预发布下载](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t020-four-post-v2.4)。
+- **5 mm 方电极：** [T016 V4 暂用交付](https://github.com/alexzandada/hydrogel-electrode-platform/pull/8)，中央微调与双导向。模型、STL、安装孔位与 V2.4 分开使用。
+
 现有文件继续保留原位置：可编辑源 [V3.blend](../hydrogel_pogo_V3.blend)、[生成脚本](../source/build_v3.py)、[参数](../design_parameters.json)、[STL](../STL_mm/)、[首件验收](../首件验收.md)、[原说明](../README_先读.md)。
 
 新增机械工作按任务放入本目录子目录；原模型重建写入新的 outputs/Txxx/版本/，不要把输出路径设为本仓库根目录。改动后保留源、参数、导出与检查报告对应关系。

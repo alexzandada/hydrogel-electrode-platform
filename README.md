@@ -1,5 +1,9 @@
 # 水凝胶多电极实验平台
 
+## 机械更新（2026-11-15）
+
+**[V2.4 四脚杯机械方案](outputs/T020/four-post-v2-4/README_先读.md)**适配 2×2 mm 工作面电极、M6 带橡胶脚杯与错孔 M3 普通直通孔 PCB。配套可编辑 Blender、毫米 STL、装配与采购说明；是首件试装版。完整包和仅打印包见 [V2.4 预发布下载](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t020-four-post-v2.4)。5×5×5 mm 电极的 [T016 V4 暂用方案](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t016-v4-provisional-20261026) 继续单独保留，两套机械件和 PCB 接口不能混用。
+
 ## 当前硬件定稿更新（2026-11-10）
 
 用户已将当前实际EDA三板方案确定为硬件设计定稿：**[HW-FINAL-2026-11-10 / XIAO SAMD21 Plus三板](electronics/CURRENT.md)**。归档含可导入工程、原理图PDF、PCB源码、器件表、完整引脚映射及软件开发指引。

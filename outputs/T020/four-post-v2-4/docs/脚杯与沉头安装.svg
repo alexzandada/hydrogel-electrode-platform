@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1330" height="820" viewBox="0 0 1330 820">
+<style>text{font-family:"PingFang SC",Arial,sans-serif;fill:#1d3748}.title{font-size:31px;font-weight:650}.h{font-size:22px;font-weight:600}.p{font-size:17px}.s{font-size:15px}.line{stroke:#718999;fill:none;stroke-width:1.2}.guide{stroke:#4c7c86;fill:none;stroke-width:1.4;stroke-dasharray:5 4}</style>
+<rect width="1330" height="820" fill="#f2f6f8"/>
+<text class="title" x="40" y="58">V2.4 · M6 脚杯立柱与 PCB 独立沉头座</text>
+<text class="p" x="40" y="91">单位：mm　｜　左：四角同构　｜　右：下 PCB 一处剖面，上 PCB 的装配方向镜像</text>
+<rect x="37" y="124" width="590" height="650" rx="14" fill="white" stroke="#c6d6de"/>
+<rect x="649" y="124" width="644" height="650" rx="14" fill="white" stroke="#c6d6de"/>
+<text class="h" x="66" y="164">脚杯直接作为立柱</text>
+<text class="h" x="680" y="164">Ø3.2 直通孔穿过 PCB，锥口在 P06</text>
+<text class="s" x="680" y="202">上板孔距 76×46，下板孔距 84×58；沉头座投影错开约 0.41</text>
+
+<rect x="182" y="205.45" width="36" height="391.6" rx="0" fill="#abbcc8" stroke="#668392"/>
+<path d="M182 592.6l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 588.15l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 583.7l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 579.25l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 574.8l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 570.35l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 565.9l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 561.45l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 557l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 552.55l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 548.1l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 543.65l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 539.2l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 534.75l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 530.3l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 525.85l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 521.4l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 516.95l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 512.5l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 508.05l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 503.6l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 499.15l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 494.7l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 490.25l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 485.8l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 481.35l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 476.9l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 472.45l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 468l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 463.55l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 459.1l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 454.65l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 450.2l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 445.75l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 441.3l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 436.85l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 432.4l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 427.95l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 423.5l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 419.05l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 414.6l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 410.15l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 405.7l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 401.25l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 396.8l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 392.35l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 387.9l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 383.45l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 379l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 374.55l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 370.1l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 365.65l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 361.2l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 356.75l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 352.3l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 347.85l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 343.4l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 338.95l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 334.5l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 330.05l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 325.6l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 321.15l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 316.7l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 312.25l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 307.8l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 303.35l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 298.9l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 294.45l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 290l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 285.55l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 281.1l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 276.65l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 272.2l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 267.75l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 263.3l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 258.85l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 254.4l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 249.95l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 245.5l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 241.05l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 236.6l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 232.15l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 227.7l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 223.25l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 218.8l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 214.35l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<path d="M182 209.9l36 -2.1" stroke="#8197a4" stroke-width=".65"/>
+<rect x="95" y="688.275" width="210" height="13.35" rx="0" fill="#364e5a" stroke="#668392"/>
+<rect x="95" y="625.975" width="210" height="62.3" rx="0" fill="#d2dfe6" stroke="#668392"/>
+<rect x="161" y="597.05" width="78" height="28.925" rx="0" fill="#a5bac6" stroke="#668392"/>
+<rect x="170" y="557" width="60" height="3.56" rx="0" fill="#aabcc6" stroke="#668392"/>
+<rect x="170" y="526.74" width="60" height="3.56" rx="0" fill="#aabcc6" stroke="#668392"/>
+<rect x="170" y="312.25" width="60" height="3.56" rx="0" fill="#aabcc6" stroke="#668392"/>
+<rect x="170" y="281.99" width="60" height="3.56" rx="0" fill="#aabcc6" stroke="#668392"/>
+<rect x="170" y="560.56" width="60" height="22.25" rx="0" fill="#a3b6c2" stroke="#668392"/>
+<rect x="170" y="504.49" width="60" height="22.25" rx="0" fill="#a3b6c2" stroke="#668392"/>
+<rect x="128" y="360.31" width="144" height="22.25" rx="0" fill="#8aa2b1" stroke="#668392"/>
+<rect x="164" y="315.81" width="72" height="44.5" rx="0" fill="#a3b6c2" stroke="#668392"/>
+<rect x="140" y="259.74" width="120" height="18.69" rx="0" fill="#8aa2b1" stroke="#668392"/>
+<rect x="170" y="278.43" width="60" height="3.56" rx="0" fill="#a3b6c2" stroke="#668392"/>
+<rect x="82" y="530.3" width="98.2" height="26.7" rx="0" fill="#65849c" stroke="#61788a"/>
+<rect x="219.8" y="530.3" width="102.2" height="26.7" rx="0" fill="#65849c" stroke="#61788a"/>
+<rect x="82" y="285.55" width="98.2" height="26.7" rx="0" fill="#d39354" stroke="#61788a"/>
+<rect x="219.8" y="285.55" width="102.2" height="26.7" rx="0" fill="#d39354" stroke="#61788a"/>
+<path d="M217,205.45L338,202H355" class="line"/>
+<text x="363" y="207" class="s">螺杆端；换样开口时余约 4.2</text>
+<path d="M260,267.75L338,249H355" class="line"/>
+<text x="363" y="254" class="s">Ø20 薄手拧螺母 · 上锁</text>
+<path d="M316,303.35L338,297H355" class="line"/>
+<text x="363" y="302" class="s">P02 · 四角 Ø6.6 直孔</text>
+<path d="M267,371.435L338,365H355" class="line"/>
+<text x="363" y="370" class="s">Ø24 高手拧螺母 · 调高度</text>
+<path d="M230,516.95L338,463H355" class="line"/>
+<text x="363" y="468" class="s">P01 上侧 M6 螺母与垫片</text>
+<path d="M318,543.65L338,527H355" class="line"/>
+<text x="363" y="532" class="s">P01 · 四角 Ø6.6 直孔</text>
+<path d="M231,570.35L338,579H355" class="line"/>
+<text x="363" y="584" class="s">P01 下侧 M6 螺母与垫片</text>
+<path d="M303,659.35L338,653H355" class="line"/>
+<text x="363" y="658" class="s">Ø35 脚杯自带胶垫</text>
+<text x="86" y="739" class="s">四脚落地范围约 161×121；螺纹按订单图标称值建模。</text>
+<path d="M684 375H1256" class="guide"/>
+<text x="1002" y="340" class="s">名义电极工作面 +2.00</text>
+<rect x="684" y="375" width="32" height="58" rx="0" fill="#dab46b" stroke="#a87837"/>
+<polygon points="695.2,433 792.4,433 792.4,491 695.2,491" fill="#71a78d" stroke="#4c8370" stroke-width="1.2"/>
+<polygon points="907.6,433 1004.8,433 1004.8,491 907.6,491" fill="#71a78d" stroke="#4c8370" stroke-width="1.2"/>
+<polygon points="727.6,433 727.6,383.7 744.52,383.7 792.4,422.27 792.4,433" fill="#f3dba8" stroke="#b18a50" stroke-width="1.2"/>
+<polygon points="765.4,491 794.2,491 794.2,683.85 765.4,683.85" fill="#cfaa61" stroke="#a88045" stroke-width="1.2"/>
+<polygon points="972.4,433 972.4,383.7 955.48,383.7 907.6,422.27 907.6,433" fill="#f3dba8" stroke="#b18a50" stroke-width="1.2"/>
+<polygon points="934.6,491 905.8,491 905.8,683.85 934.6,683.85" fill="#cfaa61" stroke="#a88045" stroke-width="1.2"/>
+<polygon points="756.4,384.57 943.6,384.57 943.6,393.27 904,425.17 904,674.57 796,674.57 796,425.17 756.4,393.27" fill="#bccad2" stroke="#657d8d" stroke-width="1.2"/>
+<path d="M850 360v332" class="guide" opacity=".45"/>
+<path d="M942,386.02L984,382H1001" class="line"/>
+<text x="1008" y="387" class="s">M3×10 沉头，头顶约 +1.67</text>
+<path d="M971,408.35L984,423H1001" class="line"/>
+<text x="1008" y="428" class="s">P06 高 1.70，平底贴 PCB</text>
+<path d="M994,459.1L984,484H1001" class="line"/>
+<text x="1008" y="489" class="s">PCB 厚 2.00，仅打 Ø3.2 通孔</text>
+<path d="M934,546.1L984,566H1001" class="line"/>
+<text x="1008" y="571" class="s">M3×20 双通黄铜柱</text>
+<path d="M901,669.35L984,651H1001" class="line"/>
+<text x="1008" y="656" class="s">螺钉约进入铜柱 6.3</text>
+<text x="680" y="718" class="s">首件先干装，测量头和座的最高点；均应低于实际最低电极。</text>
+<text x="680" y="746" class="s">2.00 为模型电极凸高假设，螺钉头形和印件高度需用实物复核。</text>
+</svg>

@@ -1,0 +1,526 @@
+[
+  {
+    "name": "P01_lower_carrier_PRINT_150x110x29p5",
+    "collection": "01_PRINT_PETG"
+  },
+  {
+    "name": "P02_upper_carrier_PRINT_150x110x6",
+    "collection": "01_PRINT_PETG"
+  },
+  {
+    "name": "P06_M3_SEAT_LOWER_1",
+    "collection": "01_PRINT_PETG"
+  },
+  {
+    "name": "P06_M3_SEAT_LOWER_2",
+    "collection": "01_PRINT_PETG"
+  },
+  {
+    "name": "P06_M3_SEAT_LOWER_3",
+    "collection": "01_PRINT_PETG"
+  },
+  {
+    "name": "P06_M3_SEAT_LOWER_4",
+    "collection": "01_PRINT_PETG"
+  },
+  {
+    "name": "P06_M3_SEAT_UPPER_1",
+    "collection": "01_PRINT_PETG"
+  },
+  {
+    "name": "P06_M3_SEAT_UPPER_2",
+    "collection": "01_PRINT_PETG"
+  },
+  {
+    "name": "P06_M3_SEAT_UPPER_3",
+    "collection": "01_PRINT_PETG"
+  },
+  {
+    "name": "P06_M3_SEAT_UPPER_4",
+    "collection": "01_PRINT_PETG"
+  },
+  {
+    "name": "PCB_LOWER_96x70x2",
+    "collection": "02_PCB_REFERENCE"
+  },
+  {
+    "name": "PCB_UPPER_96x70x2",
+    "collection": "02_PCB_REFERENCE"
+  },
+  {
+    "name": "E_UP_01",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_UP_08",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_UP_02",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_UP_09",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_UP_03",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_UP_10",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_UP_04",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_UP_11",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_UP_05",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_UP_12",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_UP_06",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_UP_13",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_UP_07",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_UP_14",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_LOW_01",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_LOW_02",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_LOW_03",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_LOW_04",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "E_LOW_05",
+    "collection": "03_ELECTRODES_REFERENCE"
+  },
+  {
+    "name": "H01_M6_FOOT_SHAFT_1",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H01_M6_FOOT_STEEL_CUP_1",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H01_M6_FOOT_HEX_1",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H09_INTEGRAL_RUBBER_PAD_1",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_1_base_bottom",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_1_base_top",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_1_adjust_lower",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_1_lock_top",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H05_M6_BASE_NUT_bottom_1",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H05_M6_BASE_NUT_top_1",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H02_M6_TALL_D24_H15_1",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H03_M6_THIN_D20_H5_1",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H01_M6_FOOT_SHAFT_2",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H01_M6_FOOT_STEEL_CUP_2",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H01_M6_FOOT_HEX_2",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H09_INTEGRAL_RUBBER_PAD_2",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_2_base_bottom",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_2_base_top",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_2_adjust_lower",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_2_lock_top",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H05_M6_BASE_NUT_bottom_2",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H05_M6_BASE_NUT_top_2",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H02_M6_TALL_D24_H15_2",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H03_M6_THIN_D20_H5_2",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H01_M6_FOOT_SHAFT_3",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H01_M6_FOOT_STEEL_CUP_3",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H01_M6_FOOT_HEX_3",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H09_INTEGRAL_RUBBER_PAD_3",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_3_base_bottom",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_3_base_top",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_3_adjust_lower",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_3_lock_top",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H05_M6_BASE_NUT_bottom_3",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H05_M6_BASE_NUT_top_3",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H02_M6_TALL_D24_H15_3",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H03_M6_THIN_D20_H5_3",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H01_M6_FOOT_SHAFT_4",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H01_M6_FOOT_STEEL_CUP_4",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H01_M6_FOOT_HEX_4",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H09_INTEGRAL_RUBBER_PAD_4",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_4_base_bottom",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_4_base_top",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_4_adjust_lower",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H04_M6_WASHER_4_lock_top",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H05_M6_BASE_NUT_bottom_4",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H05_M6_BASE_NUT_top_4",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H02_M6_TALL_D24_H15_4",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H03_M6_THIN_D20_H5_4",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H06_M3_CSK_PCB_LOWER_1",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H07_M3_CSK_CARRIER_LOWER_1",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H08_M3x20_BRASS_LOWER_1",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H06_M3_CSK_PCB_LOWER_2",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H07_M3_CSK_CARRIER_LOWER_2",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H08_M3x20_BRASS_LOWER_2",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H06_M3_CSK_PCB_LOWER_3",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H07_M3_CSK_CARRIER_LOWER_3",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H08_M3x20_BRASS_LOWER_3",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H06_M3_CSK_PCB_LOWER_4",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H07_M3_CSK_CARRIER_LOWER_4",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H08_M3x20_BRASS_LOWER_4",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H06_M3_CSK_PCB_UPPER_1",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H07_M3_CSK_CARRIER_UPPER_1",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H08_M3x20_BRASS_UPPER_1",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H06_M3_CSK_PCB_UPPER_2",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H07_M3_CSK_CARRIER_UPPER_2",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H08_M3x20_BRASS_UPPER_2",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H06_M3_CSK_PCB_UPPER_3",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H07_M3_CSK_CARRIER_UPPER_3",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H08_M3x20_BRASS_UPPER_3",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H06_M3_CSK_PCB_UPPER_4",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H07_M3_CSK_CARRIER_UPPER_4",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H08_M3x20_BRASS_UPPER_4",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "H10_OPTIONAL_MAGNETIC_LEVEL_D15_H6",
+    "collection": "04_PURCHASE_HARDWARE"
+  },
+  {
+    "name": "GEL_75x25x1_REFERENCE",
+    "collection": "05_SAMPLE_REFERENCE"
+  },
+  {
+    "name": "XH_UP_A_5P_HEADER",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_A_5P_PLUG",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_A_5P_TAIL_1",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_A_5P_TAIL_2",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_A_5P_TAIL_3",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_A_5P_TAIL_4",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_A_5P_TAIL_5",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_B_9P_HEADER",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_B_9P_PLUG",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_B_9P_TAIL_1",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_B_9P_TAIL_2",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_B_9P_TAIL_3",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_B_9P_TAIL_4",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_B_9P_TAIL_5",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_B_9P_TAIL_6",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_B_9P_TAIL_7",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_B_9P_TAIL_8",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_UP_B_9P_TAIL_9",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_LOW_C_5P_HEADER",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_LOW_C_5P_PLUG",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_LOW_C_5P_TAIL_1",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_LOW_C_5P_TAIL_2",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_LOW_C_5P_TAIL_3",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_LOW_C_5P_TAIL_4",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "XH_LOW_C_5P_TAIL_5",
+    "collection": "07_XH_REFERENCE"
+  },
+  {
+    "name": "P04_LIFT_OUT_GEL_TRAY_PRINT",
+    "collection": "09_SAMPLE_TRAY"
+  }
+]

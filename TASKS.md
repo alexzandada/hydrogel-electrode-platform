@@ -60,3 +60,9 @@
 - 保护范围：T014/T016机械分支、PR #8、全部当前定稿源文件及历史提交保留；原始实验数据未动。
 - 状态文档分支：`task/T019-win-retire-hardware-candidates`；基于PR #10合并提交，只有导航/状态/任务/决策/交接文字变化。
 - 交接：[20261110-T019-win-hardware-merge-cleanup.md](docs/handoffs/20261110-T019-win-hardware-merge-cleanup.md)。
+
+## T020：四脚杯机械 V2.4
+
+- 设备：Codex / Mac；独立任务分支 `task/T020-mac-four-post-v24`。
+- 交付：[V2.4](outputs/T020/four-post-v2-4/README_先读.md)，含 Blender、6 个 STL 文件、源脚本、参数、打印采购说明和 CAD 检查。
+- 完成条件：核对远端分支提交、两个 ZIP 和 SHA256，并核对本 PR 合入 main 的提交，见 [交接](docs/handoffs/20261115-T020-four-post-v24.md)。实物首件试配另行完成。
