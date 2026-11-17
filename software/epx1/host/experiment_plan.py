@@ -1,0 +1,202 @@
+"""Normalize the four editors into explicit, ordered VEXC segments and pauses."""
+from __future__ import annotations
+
+import math
+import re
+import struct
+from datetime import datetime
+from uuid import uuid4
+
+SIGNATURE = 0x31585045
+MIN_MV, MAX_MV, STEP_MV = 2000, 12000, 1
+MIN_EDGE, MAX_ON, MAX_WAVE, MAX_REST, MAX_PULSES, MAX_STEPS = 100, 5000, 60000, 60000, 100, 1024
+MODES = {"01": "single_pair", "02": "voltage_sequence", "03": "electrode_matrix", "04": "encoded_training"}
+PHASE = {"before": 2, "training": 1, "after": 2, "excitation": 3, "scan": 3, "combination": 3}
+SEGMENT = struct.Struct("<IHHHBBHHIIIB")
+
+
+def bounded(value, low, high, label):
+    if type(value) is not int or not low <= value <= high:
+        raise ValueError(f"{label}须为 {low}～{high} 的整数")
+    return value
+
+
+def number(value, low, high, label):
+    if type(value) not in (int, float) or not low <= value <= high:
+        raise ValueError(f"{label}须为 {low}～{high} 的数值")
+    return value
+
+
+def label(value, name, maximum=80, required=False):
+    if not isinstance(value, str) or len(value.strip()) > maximum or (required and not value.strip()):
+        raise ValueError(f"{name}须为{'非空、' if required else ''}最多 {maximum} 字的文字")
+    if any(ord(c) < 32 and c not in "\n\t" for c in value):
+        raise ValueError(f"{name}含无法保存的字符")
+    return value.strip()
+
+
+def entries(value, maximum, name, minimum=1):
+    if not isinstance(value, list) or not minimum <= len(value) <= maximum:
+        raise ValueError(f"{name}需要 {minimum}～{maximum} 项")
+    return value
+
+
+def mask(value, upper, single=False):
+    ceiling, prefix = (14, "上电极") if upper else (5, "下电极")
+    values = entries(value, 1 if single else ceiling, prefix)
+    n = 0
+    for i in values:
+        bit = 1 << (bounded(i, 1, ceiling, prefix) - 1)
+        if n & bit:
+            raise ValueError(f"{prefix}不能重复")
+        n |= bit
+    return n
+
+
+def routes(d, single=False):
+    return mask(d["upper"], True, single), mask(d["lower"], False, single)
+
+
+def stimulus(d):
+    mv = d["mv"]
+    if type(mv) is not int or not MIN_MV <= mv <= MAX_MV:
+        raise ValueError("目标 VEXC 须在 2～12 V 之间，最多三位小数")
+    rest = bounded(d.get("rest_ms", 0), 0, MAX_REST, "段后休息（ms）")
+    if d["wave"] == "continuous":
+        on, off, count = bounded(d["duration_ms"], MIN_EDGE, MAX_ON, "持续时间（ms）"), 0, 1
+    elif d["wave"] == "pulse":
+        period = bounded(d["period_ms"], 2 * MIN_EDGE, MAX_WAVE, "脉冲周期（ms）")
+        duty = bounded(d["duty"], 1, 99, "占空比（%）")
+        count = bounded(d["count"], 1, MAX_PULSES, "脉冲次数")
+        on = (period * duty + 50) // 100
+        off = period - on
+        if min(on, off) < MIN_EDGE or on * count > MAX_ON or period * count > MAX_WAVE:
+            raise ValueError("每个 ON/OFF 至少 100 ms；每段累计 ON ≤ 5000 ms，脉冲全段 ≤ 60000 ms")
+    else:
+        raise ValueError("未知导通方式")
+    return dict(mv=mv, on_ms=on, off_ms=off, count=count, rest_ms=rest, wave=d["wave"])
+
+
+def _compile(d):
+    mode = d["mode"]
+    if mode not in MODES:
+        raise ValueError("未知实验")
+    sample = label(d.get("sample_id", d.get("experiment_no")), "样品编号", 48, True)
+    metadata = {k: label(d.get(k, ""), k, limit) for k, limit in (
+        ("material", 160), ("batch", 80), ("notes", 1500))}
+    actions, names = [], {}
+    segment_count = 0
+    stage_ms = 0
+
+    def add(upper, lower, wave, stage, name, repeat=1, **extra):
+        nonlocal segment_count, stage_ms
+        ident = names.setdefault(("train" if stage == "training" else "read", name), len(names) + 1)
+        for rep in range(1, repeat + 1):
+            segment_count += 1
+            if segment_count > MAX_STEPS:
+                raise ValueError(f"展开后的电气步骤不能超过 {MAX_STEPS} 段")
+            stage_ms += (wave["on_ms"] + wave["off_ms"]) * wave["count"] + wave["rest_ms"]
+            actions.append(dict(kind="segment", index=segment_count, upper=upper, lower=lower,
+                                stage=stage, pattern=ident, name=name, repeat=rep, **wave, **extra))
+
+    if mode == "01":
+        add(*routes(d, True), stimulus(d["stimulus"]), "excitation", "单对激励")
+    elif mode == "02":
+        upper, lower = routes(d, True)
+        resistance = None
+        rows = entries(d["steps"], 128, "电压序列")
+        for i, row in enumerate(rows, 1):
+            if row.get("kind") == "manual":
+                if not actions or actions[-1]["kind"] != "segment" or i == len(rows):
+                    raise ValueError("换阻操作须夹在两个激励步骤之间")
+                text = label(row.get("message", ""), "操作提示", 240) or "断电更换外接电阻"
+                actions.append(dict(kind="manual", message=text, row=i))
+                resistance = i
+            elif row.get("kind") == "segment":
+                rep = bounded(row.get("repeat", 1), 1, 200, "步骤重复次数")
+                add(upper, lower, stimulus(row), "excitation", f"电压步骤 {i}", rep,
+                    manual_row=resistance)
+            else:
+                raise ValueError("未知电压步骤")
+    elif mode == "03":
+        wave = stimulus(d["stimulus"])
+        rep = bounded(d.get("repeat", 1), 1, 20, "每组重复次数")
+        metadata["matrix_state"] = label(d.get("matrix_state", ""), "样品测量状态", 120)
+        if d.get("scan") is True:
+            for upper in range(14):
+                for lower in range(5):
+                    add(1 << upper, 1 << lower, wave, "scan",
+                        f"T{upper + 1:02d}–B{lower + 1:02d}", rep, top=upper + 1, bottom=lower + 1)
+        elif d.get("scan") is False:
+            for i, row in enumerate(entries(d["routes"], 70, "电极组合"), 1):
+                add(*routes(row), wave, "combination", f"组合 {i}", rep)
+        else:
+            raise ValueError("请选择扫描或组合")
+    else:
+        group = d.get("group")
+        if group not in ("trained", "sham", "untrained"):
+            raise ValueError("请选择训练组或对照组")
+        metadata["group"] = group
+        read_wave = stimulus(d["read_wave"])
+        read_repeat = bounded(d.get("read_repeat", 1), 1, 20, "每个读出图案的重复次数")
+        readouts, seen = [], set()
+        for row in entries(d["readouts"], 40, "读出图案"):
+            name = label(row["name"], "读出图案名", 48, True)
+            if name in seen:
+                raise ValueError("读出图案名称不能重复")
+            seen.add(name)
+            readouts.append((routes(row), name))
+        for masks, name in readouts:
+            add(*masks, read_wave, "before", name, read_repeat)
+        if group != "untrained":
+            training = []
+            names_seen = set()
+            for row in entries(d["training"], 100, "训练序列"):
+                name = label(row["name"], "训练图案名", 48, True)
+                if name in names_seen:
+                    raise ValueError("同一训练序列内的图案名称不能重复")
+                names_seen.add(name)
+                training.append((routes(row), stimulus(row), name, bounded(row.get("repeat", 1), 1, 200, "图案重复次数")))
+            for cycle in range(1, bounded(d.get("cycles", 1), 1, 200, "训练轮数") + 1):
+                for masks, wave, name, rep in training:
+                    add(*masks, wave, "training", name, rep, cycle=cycle)
+        wait_ms = bounded(d.get("wait_s", 0), 0, 600, "后测前静置秒数") * 1000
+        if wait_ms:
+            stage_ms += wait_ms
+            actions.append(dict(kind="wait", duration_ms=wait_ms, message="后测前静置（激励已关断）"))
+        for masks, name in readouts:
+            add(*masks, read_wave, "after", name, read_repeat)
+    if stage_ms > 6 * 3600 * 1000:
+        raise ValueError("计划中的波形与休息合计不能超过 6 小时")
+    return dict(schema_version=1, mode=mode, experiment=MODES[mode], sample_id=sample,
+                metadata=metadata, segments=segment_count, nominal_ms=stage_ms, actions=actions)
+
+
+def compile_plan(d):
+    try:
+        return _compile(d)
+    except (KeyError, TypeError, AttributeError, OverflowError) as exc:
+        raise ValueError(f"实验配置缺少字段或格式错误：{exc}") from exc
+
+
+def encode(run, step, last):
+    return SEGMENT.pack(run, step["index"], step["pattern"], step["upper"], step["lower"],
+                        PHASE[step["stage"]], step["mv"], step["count"],
+                        step["on_ms"], step["off_ms"], step["rest_ms"], last)
+
+
+def run_name(plan, simulated):
+    sample = re.sub(r"[^\w.-]+", "_", plan["sample_id"], flags=re.UNICODE).strip("._")[:32] or "sample"
+    stamp = datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
+    return f"{stamp}_{'SIM' if simulated else 'USB'}_{sample}_{uuid4().hex[:8]}"
+
+
+def native_calibration(d):
+    if not isinstance(d, dict) or d.get("measured") is not True:
+        raise ValueError("电流标定文件须已独立验证并标注 measured=true")
+    bounded(d.get("id"), 1, 0xFFFFFFFF, "标定编号")
+    for o in entries(d.get("offset_codes"), 5, "零点码", 5):
+        bounded(o, -8388608, 8388607, "零点码")
+    for g in entries(d.get("amps_per_code"), 5, "每码安培数", 5):
+        number(g, 1e-15, 1.0, "每码安培数")
+    return d

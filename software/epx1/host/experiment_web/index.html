@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>物理神经网络 · 四实验工作台</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell brand">
+      <div><div class="eyebrow">PNN / 实验控制</div><h1>水凝膜实验工作台</h1></div>
+      <div class="top-actions"><span id="connection" class="status">未连接</span>
+      <button id="stop" class="danger" disabled>停止激励</button></div>
+    </div>
+    <nav class="shell" aria-label="工作台导航">
+      <a href="#device">设备连接</a><a href="#01">01 单对激励</a>
+      <a href="#02">02 变压序列</a><a href="#03">03 多电极矩阵</a>
+      <a href="#04">04 编码训练</a><a href="#records">实验记录</a>
+    </nav>
+  </header>
+  <main class="shell">
+    <p id="notice" role="status" hidden></p>
+    <section id="device" data-page>
+      <div class="heading"><div class="eyebrow">SETUP / 设备连接</div><h2>连接实验主控</h2>
+        <p>只需烧录一次 <code>pnn_experiments</code>（EPX1），四个实验共用同一端口。</p></div>
+      <div class="card">
+        <h3>USB 串口</h3>
+        <div class="row">
+          <label>主控串口<select id="port"><option value="">正在读取端口</option></select></label>
+          <button id="ports">刷新端口</button><button id="connect" class="primary">连接 USB</button>
+          <button id="refresh">检查设备</button><button id="disconnect">断开</button>
+        </div>
+        <p id="device-detail" class="muted"></p>
+        <p class="muted">实板每轮开跑前，在网页启动后按住 XIAO 模块的 USER/BOOT 按钮至少 0.25 秒。运行中再次按下可停止。</p>
+      </div>
+      <div class="card"><h3>离线模拟</h3><p class="muted">模拟用于验证操作和文件结构。不会打开 USB，数据标为 SIM。</p><button id="simulate">连接模拟设备</button></div>
+    </section>
+
+    <div id="edit" hidden>
+      <div id="editors"></div>
+      <section class="card">
+        <h3>样品与运行</h3>
+        <div class="row" id="sample-fields">
+          <label>样品编号 <input id="sample" maxlength="48" placeholder="例如 HG-001" required></label>
+          <label>材料 / 配方 <input id="material" maxlength="160" placeholder="可选"></label>
+          <label>实验批次 <input id="batch" type="number" min="1" step="1" inputmode="numeric" value="1" required></label>
+        </div>
+        <label class="wide">实验备注 <textarea id="notes" rows="2" maxlength="1500" placeholder="极性、间距、厚度、接线、初始外接电阻等"></textarea></label>
+        <label id="confirmed-wrap" class="check" hidden><input id="confirmed" type="checkbox">
+          已用已知负载验证本次通道、接线与独立硬件限流</label>
+        <div class="row">
+          <button id="validate">校验计划</button><button id="start" class="primary" disabled>开始实验</button>
+          <button id="view-run" disabled>本轮记录</button>
+        </div>
+        <div id="preview" hidden></div>
+      </section>
+    </div>
+    <section id="live" class="card" hidden>
+      <div class="row spread"><div><div class="eyebrow">LIVE / 运行监视</div><h3 id="progress">等待开始</h3></div><button id="live-record">查看本轮记录</button></div>
+      <div class="metrics">
+        <div><span>设备状态</span><strong id="stage">—</strong></div>
+        <div><span>目标 / 实测 VEXC</span><strong id="vexc">—</strong></div>
+        <div><span>计划上 / 下电极</span><strong id="routes">—</strong></div>
+        <div><span>实际路由 / 采样</span><strong id="observed">—</strong></div>
+      </div>
+      <p id="run-detail" class="muted"></p>
+      <form id="manual" hidden>
+        <h3>人工换阻 · 激励已关断</h3>
+        <p>先隔离外部电源并用仪表确认无电，再更换。重新接线和限流检查后才继续。</p>
+        <div class="row"><label>实测外接电阻 Ω <input id="manual-ohm" type="number" min="0" step="any" placeholder="可选"></label>
+          <label>接法 <input id="manual-wiring" maxlength="180" placeholder="公共端 / 支路"></label>
+          <label>备注 <input id="manual-note" maxlength="800"></label></div>
+        <label class="check"><input id="manual-confirm" type="checkbox" required> 已换阻并确认接线</label>
+        <button class="primary" type="submit">保存并继续</button>
+      </form>
+      <div class="plot"><canvas id="scope" aria-label="五路采样时序图"></canvas></div>
+      <div id="channels" class="legend"></div>
+    </section>
+
+    <section id="records" data-page hidden>
+      <div class="heading"><h2>实验记录</h2></div>
+      <div class="card">
+        <div class="row">
+          <label class="grow">搜索记录<input id="record-search" type="search" placeholder="样品编号、批次或日期"></label>
+          <button id="reload-runs">刷新记录</button><button id="root-folder">打开总目录</button>
+        </div>
+        <div id="root-folder-feedback" class="folder-feedback" aria-live="polite" hidden></div>
+        <div id="record-modes" class="record-filters" role="group" aria-label="按实验筛选"></div>
+        <div id="record-sources" class="record-filters" role="group" aria-label="按数据来源筛选"></div>
+        <p id="record-count" class="muted" role="status" hidden></p>
+      </div>
+      <div class="card" id="bulk-records">
+        <div class="row">
+          <label><input id="record-all" type="checkbox" disabled> 全选筛选结果（含其他页）</label>
+          <span id="record-selected" class="muted" aria-live="polite">已选 0 条</span>
+          <button id="record-clear" disabled>取消全选</button>
+          <button id="record-export" class="primary" disabled>批量下载 CSV</button>
+          <button id="record-delete" class="danger" disabled>批量删除</button>
+        </div>
+        <div id="bulk-feedback" aria-live="polite" hidden></div>
+      </div>
+      <div id="record-list"></div>
+      <div id="record-pages" class="row record-pages" hidden>
+        <button id="record-prev">上一页</button><span id="record-page"></span><button id="record-next">下一页</button>
+      </div>
+      <div id="run-view" hidden>
+        <div class="card">
+          <p id="record-summary"></p>
+          <div id="analysis"></div><div id="downloads" class="downloads"></div>
+          <p id="record-path" class="path"></p>
+        </div>
+        <form id="readout" class="card" hidden>
+          <h3>补录独立测量</h3><p class="muted">可保存前测、后测、形变、恢复或去除电解质后的读数。软件只使用独立端压与独立电流计算表观电阻。</p>
+          <div class="row">
+            <label>样品状态<select id="read-state">
+              <option>前测</option><option>后测</option><option>形变</option><option>恢复</option><option>去除电解质后</option><option>其他</option>
+            </select></label>
+            <label>上电极<input id="read-top" type="number" min="1" max="14" value="1" required></label>
+            <label>下电极<input id="read-bottom" type="number" min="1" max="5" value="1" required></label>
+            <label>关联步骤<input id="read-step" type="number" min="1" placeholder="可选"></label>
+            <label>电表电阻 Ω<input id="read-ohm" type="number" min="0" step="any" placeholder="可选"></label>
+            <label>独立端压 V<input id="read-v" type="number" step="any" placeholder="可选"></label>
+            <label>独立电流 A<input id="read-a" type="number" step="any" placeholder="可选"></label>
+            <label>形变<input id="read-deformation" maxlength="400" placeholder="位移 / 应变"></label>
+            <label>照片编号或路径<input id="read-photo" maxlength="400"></label>
+          </div>
+          <label class="wide">备注<textarea id="read-notes" rows="2" maxlength="400"></textarea></label>
+          <button type="submit">保存到本轮记录</button>
+        </form>
+      </div>
+      <dialog id="delete-confirm" aria-labelledby="delete-title">
+        <h3 id="delete-title">永久删除所选记录</h3>
+        <p id="delete-summary"></p>
+        <ul id="delete-records"></ul>
+        <div class="row">
+          <button id="delete-cancel" autofocus>取消</button>
+          <button id="delete-submit" class="danger">永久删除</button>
+        </div>
+      </dialog>
+      <dialog id="export-confirm" aria-labelledby="export-title">
+        <h3 id="export-title">选择 CSV 保存目录</h3>
+        <label class="wide">已有目录的完整路径<input id="export-folder" placeholder="也可直接使用下方的选择文件夹"></label>
+        <div class="row">
+          <button id="export-cancel">取消</button>
+          <button id="export-picker" class="primary">选择文件夹…</button>
+          <button id="export-to-path">导出到此路径</button>
+        </div>
+      </dialog>
+    </section>
+    <footer>上电极 T01–T14 · 下电极 B01–B05 对应硬件 T15–T19 · 上电极共用 VEXC</footer>
+  </main>
+</body>
+</html>

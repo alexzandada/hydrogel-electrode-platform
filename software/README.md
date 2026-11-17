@@ -1,5 +1,7 @@
 # 软件工程入口
 
+当前 SAMD21 三板平台使用 [EPX1 四实验工作台](epx1/README.md)，含本地网页、Python 服务、批量实验记录管理和 EPX1 固件。
+
 **用户确认：以下代码是前人项目的参考代码，原项目与当前项目不完全相同。尚未适配当前项目，不作为本项目已实现或已验证功能的证据。**
 
 已导入 [前人项目参考代码](legacy/physical-neural-network/README.md)，包括 Arduino 固件、采集/分析脚本和随附 artdaq 包；目录层级与文件字节原样保留。原参考代码的主要入口为 `legacy/physical-neural-network/code/1newcode/dataprocess.py` 与 `voltage_measure.py`，标准化 Arduino 代码在 `arduino_code_standardized/`。
