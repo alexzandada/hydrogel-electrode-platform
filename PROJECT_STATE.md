@@ -4,7 +4,7 @@
 
 - [工作台源码与烧录说明](software/epx1/README.md) 已整理到 `task/T021-win-experiment-workbench`，包括网页、Python 服务、Windows 启动器、测试和 EPX1 主控固件。
 - 实验记录页支持跨页全选、批量导出到自选目录，以及确认后永久删除所选实验目录。
-- 本次发布范围为网页、电脑端软件与主控程序。当前 GitHub 发布状态和接续步骤见 [T021 交接](docs/handoffs/20261117-T021-win-experiment-workbench.md)。
+- 网页、电脑端软件与主控程序已推送至任务分支，交付提交 c577ddea。远端核验和接续步骤见 [T021 交接](docs/handoffs/20261117-T021-win-experiment-workbench.md)。
 
 ## 当前硬件定稿（2026-11-10 / Asia/Hong_Kong）
 

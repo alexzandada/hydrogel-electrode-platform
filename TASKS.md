@@ -69,6 +69,6 @@
 
 ## T021：四实验网页、电脑端软件与 EPX1 固件
 
-- 状态：已获发布确认，软件和固件验证通过。执行设备：Windows；目标分支 `task/T021-win-experiment-workbench`。
+- 状态：完成。交付提交 c577ddea 已推送并读回核验。执行设备：Windows；目标分支 `task/T021-win-experiment-workbench`。
 - 内容：[网页、Python 服务、本地启动器及主控程序](software/epx1/README.md)。
 - 完成条件：验证跨页选择、批量 CSV 导出、整目录删除及固件校验，核对 GitHub 分支和提交。见 [T021 交接](docs/handoffs/20261117-T021-win-experiment-workbench.md)。
