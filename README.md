@@ -3,8 +3,8 @@
 | 要找什么 | 从这里开始 |
 |---|---|
 | 模型、配图、STL、打印和装配 | **[当前机械方案：V2.6](mechanical/README.md)** · 2 mm 方电极四脚杯平台，首件试装版 |
-| 电路、嘉立创 EDA、PCB 和引脚映射 | **[SAMD21 三板硬件](electronics/CURRENT.md)** · [工程归档](electronics/releases/2026-11-10-samd21-three-board-final/README.md) |
-| 上位机和固件 | [软件入口](software/README.md) · [EPX1 工作台（独立分支）](https://github.com/alexzandada/hydrogel-electrode-platform/tree/task/T021-win-experiment-workbench/software/epx1) |
+| 电路、嘉立创 EDA、PCB 和引脚映射 | **[硬件：SAMD21 三板](electronics/README.md)** · EDA、PCB、器件和映射 |
+| 上位机和固件 | **[软件：上位机和固件](software/README.md)** · EPX1 分支与历史参考 |
 
 ## 当前机械：V2.6
 
@@ -17,6 +17,8 @@
 [当前 SAMD21 三板方案](electronics/CURRENT.md)中的嘉立创工程包更新为 11 月 18 日版本，包含测试板。三板引脚网络、器件型号与数值已比对一致，原有映射和软件交接继续沿用。工程下载与校验见 [硬件归档](electronics/releases/2026-11-10-samd21-three-board-final/README.md)。
 
 ## 项目资料
+
+**[目录与文件归属](docs/PROJECT_LAYOUT.md)** · 查看软件、硬件、机械、数据和交接分别放在哪里。
 
 - [项目现状](PROJECT_STATE.md) · [任务清单](TASKS.md) · [设计决策](DECISIONS.md) · [交接记录](docs/handoffs/)
 - [交付索引](outputs/README.md) · [原 V3 文件索引](docs/ASSET_INDEX.md) · [实验数据位置](data/README.md)

@@ -1,9 +1,12 @@
-# 软件工程入口
+# 软件｜上位机、固件与测试
 
-**用户确认：以下代码是前人项目的参考代码，原项目与当前项目不完全相同。尚未适配当前项目，不作为本项目已实现或已验证功能的证据。**
+| 需要什么 | 位置与状态 |
+|---|---|
+| 本项目 EPX1 四实验工作台 | [EPX1 文档、Windows 上位机、固件和测试](https://github.com/alexzandada/hydrogel-electrode-platform/tree/task/T021-win-experiment-workbench/software/epx1)在独立分支；未合入 main。可先按分支说明使用模拟模式。 |
+| 引脚、通道与硬件前提 | [SAMD21 硬件交接与映射](../electronics/releases/2026-11-10-samd21-three-board-final/firmware-handoff/)，电气定义统一由硬件目录维护。 |
+| 前人项目参考 | [legacy 参考索引](legacy/README.md)。这里保留早期 Arduino、采集和分析程序，未适配当前平台。 |
+| 实验记录和原始数据 | [数据目录说明](../data/README.md)。原始记录不进入普通 Git 同步。 |
 
-已导入 [前人项目参考代码](legacy/physical-neural-network/README.md)，包括 Arduino 固件、采集/分析脚本和随附 artdaq 包；目录层级与文件字节原样保留。原参考代码的主要入口为 `legacy/physical-neural-network/code/1newcode/dataprocess.py` 与 `voltage_measure.py`，标准化 Arduino 代码在 `arduino_code_standardized/`。
+新软件按项目放进 software/ 下独立目录；建议把 host/、firmware/、tests/ 与 README 放在同一项目根内，以 README 写明平台、依赖、启动方式、数据和验证状态。
 
-这些代码对应既有实验设备，尚未适配 V3 的 14+5 独立通道，也未完成驱动或依赖环境验证。本次没有运行采集、刷写固件或处理原始数据。原始 CSV、HTML 和历史压缩包位于 Git 忽略的 `data/local/physical-neural-network/`，另见 [导入报告](../docs/imports/T009-WINDOWS_IMPORT.md)。
-
-协作脚本在 scripts/，机械生成与检查脚本在 source/。新平台后续软件按 firmware/、acquisition/、analysis/ 分区，记录平台、依赖版本、启动方式、数据格式、单位与校准版本。实验参数确认后再形成运行配置。
+[回项目首页](../README.md) · [目录与文件归属](../docs/PROJECT_LAYOUT.md)

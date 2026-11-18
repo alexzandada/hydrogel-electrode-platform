@@ -1,16 +1,16 @@
-# 电子工程入口
+# 硬件｜电路、EDA 与 PCB
 
-嘉立创工程包于 **2026-11-18** 更新，当前下载见 [原路径](releases/2026-11-10-samd21-three-board-final/eda/hardware-final-20261110.epro2)。文件内包含测试板，三板原有引脚映射及软件交接沿用。更新记录见 [归档说明](releases/2026-11-10-samd21-three-board-final/README.md)。
+**当前：SAMD21 三板方案。** 嘉立创工程包于 2026-11-18 更新，内含主控、上下极板和测试板。主控为 XIAO SAMD21 Plus，支持 14 路上电极和 5 路下电极。引脚与通道映射继续沿用已核对的正式资料。
 
+| 要做什么 | 从这里开始 |
+|---|---|
+| 打开或继续编辑电路 | [当前硬件状态与验证边界](CURRENT.md) · [下载嘉立创 .epro2 工程](releases/2026-11-10-samd21-three-board-final/eda/hardware-final-20261110.epro2) |
+| 查原理图、PCB、网表、BOM | [硬件归档索引](releases/README.md) · [完整归档说明](releases/2026-11-10-samd21-three-board-final/README.md) |
+| 查上位机、固件用的引脚 | [SAMD21 软件交接与映射](releases/2026-11-10-samd21-three-board-final/firmware-handoff/) |
+| 查板形、安装孔、接头净空 | [机械入口与装配尺寸](../mechanical/README.md)。机械模型仅提供接口尺寸，电气定义以 EDA 为准。 |
 
-**当前硬件设计定稿：[HW-FINAL-2026-11-10 / SAMD21三板方案](CURRENT.md)。**
+11 月 18 日的原生工程是当前接续源。归档里的 11 月 10 日 PDF、网表、文本快照有自己的日期，不能当作新一次 EDA 导出。当前归档未附 Gerber，实板及生产验证以各自记录为准。
 
-从[完整归档](releases/2026-11-10-samd21-three-board-final/README.md)取得可导入工程、原理图PDF、PCB源码、器件清单和软件指引。14路上电极、5路下电极，主控XIAO SAMD21 Plus；上/下极板为被动板。
+旧 T017 STM32、T013 六板已退出当前方案，保留历史 [PR #9](https://github.com/alexzandada/hydrogel-electrode-platform/pull/9) 和 [PR #5](https://github.com/alexzandada/hydrogel-electrode-platform/pull/5)。原 V3 的 [PCB 机械图](../PCB_mechanical_only/)不作为电路接续依据。
 
-旧T017 STM32三板R2与T013六板属于历史硬件候选，不再作为当前实现依据；PR #9已关闭、T013/T017旧硬件远端分支已删除；保留原PR和历史提交，不再作为活动方案。V3的[PCB机械接口](../PCB_mechanical_only/)与[逻辑通道表](../electrode_channels.csv)是历史机械资料，不得覆盖当前EDA网表的引脚/网络定义。
-
-机械T016/V4的审核/实物状态独立，未因电路定稿自动改变。当前设计冻结不等于已制造、通过电气/热/精度验证或软件已完成，下一步按软件指引分阶段编译与限流台架验证。
-
-用户已明确LM317是个人学习资料，不属于本项目，旧资料不得重新导入。
-
-[PR #10](https://github.com/alexzandada/hydrogel-electrode-platform/pull/10)已按用户授权合入main（`6ae959f71042587995af986607af183a5e9fc582`）；本入口指向主分支当前定稿，不再处于待合并状态。
+[回项目首页](../README.md) · [目录与文件归属](../docs/PROJECT_LAYOUT.md)
