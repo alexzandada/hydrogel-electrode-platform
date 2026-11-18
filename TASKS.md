@@ -80,3 +80,9 @@
 - 工程包为用户提供的 `ProPrj_物理神经网络_2026-11-18.epro2`，使用原归档路径。补齐校验记录、工程更新日期、下载入口和交接说明。
 - 验证覆盖原工程 CRC/SHA256、577 个 PCB 引脚网络、172 个器件型号/数值属性，以及远端 Git blob。全部比对一致，24 份软件交接与映射文件沿用。
 - [PR #14](https://github.com/alexzandada/hydrogel-electrode-platform/pull/14)与 [T023 交接](docs/handoffs/20261118-T023-win-hardware-project-update.md)给出发布依据。DRC/ERC、实板和制造验证按独立记录判断。
+
+## T025：机械目录与配图统一到 V2.6
+
+- 状态：已核验本地文档，用户已明确授权提交、推送、创建 PR 和合并。任务分支 task/T025-mac-organize-mechanical。
+- 完成条件：首页与机械入口只推荐 V2.6；机械页显示新版总装、爆炸、托片和换样图；V2.4 从历史索引仍能访问；V4 不出现在当前导航。
+- 验证：相对链接、两版交付清单、8 份 Markdown 的变更范围；已发布模型、STL、图片、压缩包与当前硬件保持不变。见 [T025 交接](docs/handoffs/20261118-T025-organize-mechanical.md)。

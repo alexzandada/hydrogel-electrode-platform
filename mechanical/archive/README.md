@@ -1,4 +1,14 @@
-# 历史机械方案：来源快照
+# 历史机械方案
+
+[返回当前机械 V2.6](../README.md)
+
+| 历史版本 | 位置与状态 |
+|---|---|
+| V2.4 · 2 mm 电极四脚杯 | [原交付目录](../../outputs/T020/four-post-v2-4/) · [原下载](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t020-four-post-v2.4)。新装和升级入口统一使用 V2.6。 |
+| V3 · 原项目基线 | [原说明](../../README_先读.md) · [Blender](../../hydrogel_pogo_V3.blend) · [STL](../../STL_mm/) · [首件验收](../../首件验收.md)。 |
+| T016 V4 · 5 mm 电极 | 已下架，未合并。保留[关闭的 PR #8](https://github.com/alexzandada/hydrogel-electrode-platform/pull/8)供追溯。 |
+
+## 更早的来源快照
 
 T010于2026-10-25从Mac原输出目录分类复制，原文件未改动、未移动。126份来源文件逐项SHA256一致；目录及大小见[清单](../../docs/imports/T010-mac-history-manifest.json)。不包含外层重复ZIP。
 
@@ -8,6 +18,6 @@ T010于2026-10-25从Mac原输出目录分类复制，原文件未改动、未移
 | hydrogel_simple_v2/ | xia输出的五件简化V2，含Blender与检查源 | 34 |
 | hydrogel_fixture_step_v1/ | 另一聊天输出的CadQuery/STEP夹具V1 | 48 |
 
-这些是独立历史设计快照。相同V1名称不代表尺寸一致；不能将零件、厚度、接线或CAD报告混用于根目录V3。根目录仍是当前候选工程入口，历史README中的“最新”等词仅适用于该快照。当中脚本可能含原设备绝对路径，本轮仅归档，没有运行或改写。
+这些是独立历史设计快照。相同V1名称不代表尺寸一致；不能将零件、厚度、接线或CAD报告混用于根目录V3。根目录保留原 V3 工程文件，历史README中的“最新”等词仅适用于该快照。当中脚本可能含原设备绝对路径，本轮仅归档，没有运行或改写。
 
 本轮未重新验证历史几何、PDF布局、可制造性或实物。需继续某历史方案时，新开任务，复制所需源到独立工作目录并重新验证。来源原文件按字节保留，局部Git属性防止跨平台换行转换。

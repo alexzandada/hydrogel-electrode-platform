@@ -1,5 +1,11 @@
-# 新交付与生成结果
+# 交付文件索引
 
-按 outputs/Txxx/版本/ 保存新交付，保留可追溯的源提交和验证结果。已有V3交付继续在工程根目录及STL_mm/，此目录不重复复制。
+| 用途 | 位置 |
+|---|---|
+| **当前机械 V2.6** | [完整目录](T022/four-post-v2-6/) · [带图装配入口](../mechanical/README.md) |
+| **旧版本** | [机械历史索引](../mechanical/archive/README.md)，含 V2.4 与原 V3 的原路径 |
+| **当前 PCB / EDA** | [SAMD21 硬件入口](../electronics/CURRENT.md)，在 electronics/ 下单独归档 |
 
-scripts/project.py context 生成可上传ChatGPT的当前状态快照，放在 outputs/handoffs/（Git忽略）。快照包括生成时间、分支、基准提交及未提交改动清单，不含完整模型、密钥或原始实验数据。每次上传新快照时标明旧附件过期。
+新交付按 outputs/Txxx/版本/ 保存，保留源、参数及验证结果。已发布目录沿用原路径，这样引用与校验清单继续有效。
+
+scripts/project.py context 生成跨设备状态快照，位于 Git 忽略的 outputs/handoffs/；快照不含完整模型、密钥或原始实验数据。
