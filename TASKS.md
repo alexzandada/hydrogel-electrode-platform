@@ -72,3 +72,11 @@
 - 文件：[V2.6 交付入口](outputs/T022/four-post-v2-6/README_先读.md)；独立任务分支 `task/T022-mac-gel-tray-v26`。
 - 完成条件：GitHub 分支、发布资产（完整包、整套 STL、升级 STL）及 SHA256 均可回读。PR 合入后以 main 的机械入口为准；实物验证另行记录。
 - 记录：[T022 交接](docs/handoffs/20261118-T022-v26-deeper-guide-holes.md)。
+
+## T023 / 更新现有 SAMD21 工程包（2026-11-18）
+
+- 状态为完成，记录随 PR #14 合入 main 生效。执行设备为 Codex / Windows，分支为 `task/t023-win-hardware-20261118`。
+- 用户授权上传当前工程，随后明确要求在原三板方案内替换工程并沿用引脚映射，并确认“合并，看看有什么必要的一起上传合并了”。
+- 工程包为用户提供的 `ProPrj_物理神经网络_2026-11-18.epro2`，使用原归档路径。补齐校验记录、工程更新日期、下载入口和交接说明。
+- 验证覆盖原工程 CRC/SHA256、577 个 PCB 引脚网络、172 个器件型号/数值属性，以及远端 Git blob。全部比对一致，24 份软件交接与映射文件沿用。
+- [PR #14](https://github.com/alexzandada/hydrogel-electrode-platform/pull/14)与 [T023 交接](docs/handoffs/20261118-T023-win-hardware-project-update.md)给出发布依据。DRC/ERC、实板和制造验证按独立记录判断。

@@ -1,5 +1,8 @@
 # 电子工程入口
 
+嘉立创工程包于 **2026-11-18** 更新，当前下载见 [原路径](releases/2026-11-10-samd21-three-board-final/eda/hardware-final-20261110.epro2)。文件内包含测试板，三板原有引脚映射及软件交接沿用。更新记录见 [归档说明](releases/2026-11-10-samd21-three-board-final/README.md)。
+
+
 **当前硬件设计定稿：[HW-FINAL-2026-11-10 / SAMD21三板方案](CURRENT.md)。**
 
 从[完整归档](releases/2026-11-10-samd21-three-board-final/README.md)取得可导入工程、原理图PDF、PCB源码、器件清单和软件指引。14路上电极、5路下电极，主控XIAO SAMD21 Plus；上/下极板为被动板。
