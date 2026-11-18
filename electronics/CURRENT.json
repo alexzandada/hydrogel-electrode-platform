@@ -1,42 +1,26 @@
 {
-  "hardware_version": "HW-FINAL-2026-11-10",
-  "status": "user-design-final",
-  "repository_path": "electronics/releases/2026-11-10-samd21-three-board-final",
-  "task": "T018",
-  "branch": "main",
-  "date": "2026-11-10",
+  "hardware_version": "HW-2026-11-18",
+  "status": "user-selected-latest-design",
+  "repository_path": "electronics/releases/2026-11-18-current-project",
+  "task": "T023",
+  "branch": "task/t023-win-hardware-20261118",
+  "date": "2026-11-18",
   "timezone": "Asia/Hong_Kong",
-  "main_controller": "XIAO SAMD21 Plus / ATSAMD21G18A",
+  "source_file": "ProPrj_物理神经网络_2026-11-18.epro2",
+  "source_sha256": "91cb0a149e534b4423efebc69131a2dd91c2779c5332b6d72a5b6f11fab16c1c",
   "boards": [
-    "Board1",
+    "主控",
     "上极板",
-    "下极板"
+    "下极板",
+    "测试板"
   ],
+  "main_controller": "XIAO SAMD21 Plus / ATSAMD21G18A",
   "upper_electrodes": 14,
   "lower_electrodes": 5,
-  "adc": "ADS131M08IPBS",
-  "gpio_expander": "MCP23017T-E/SS",
   "hardware_tested": false,
-  "firmware_compiled": false,
+  "firmware_revalidated": false,
+  "drc_rechecked": false,
   "manufacturing_release": false,
-  "supersedes_hardware_candidates": [
-    "T017 STM32 three-board R2",
-    "T013 bipolar six-board"
-  ],
-  "merged_pr": 10,
-  "merge_commit": "6ae959f71042587995af986607af183a5e9fc582",
-  "retired_hardware_branches": [
-    {
-      "branch": "task/T013-win-data-summary-pcb-architecture",
-      "last_commit": "388586956e886094c5564ff972663bcd4b40e5b9",
-      "pr": 5,
-      "deleted": true
-    },
-    {
-      "branch": "task/T017-win-reviewed-hardware-plan",
-      "last_commit": "1be1c5c749575d1f624a6f788662860167444ecd",
-      "pr": 9,
-      "deleted": true
-    }
-  ]
+  "supersedes": "HW-FINAL-2026-11-10",
+  "publication_status": "hardware-update-branch"
 }

@@ -1,6 +1,15 @@
 # 项目当前状态
 
-## 当前硬件定稿（2026-11-10 / Asia/Hong_Kong）
+## 最新硬件更新（2026-11-18 / T023）
+
+- 用户明确要求将当前嘉立创项目上传 GitHub 并作为最新硬件方案，提供 `ProPrj_物理神经网络_2026-11-18.epro2` 作为工程来源。
+- 最新归档为 [HW-2026-11-18](electronics/releases/2026-11-18-current-project/README.md)，含主控、上极板、下极板、测试板和降压复用模块。PCB 器件记录分别为 142、20、10、90。
+- 已完成归档 CRC、元数据/目录和 SHA256 核验，原文件字节保持一致。没有取得新的实板测试、制造验收或固件适配结果。
+- 上传分支为 `task/t023-win-hardware-20261118`，基准 main 为 `607aa5d7130c549c6554452be0475159e7e0f869`。最新硬件入口随此分支更新，main 切换须按仓库约定获得明确合并授权。
+- 交接见 [T023](docs/handoffs/20261118-T023-win-latest-hardware.md)。11 月 10 日以下内容作为历史保留。
+
+
+## 历史硬件定稿（2026-11-10 / Asia/Hong_Kong）
 
 - 用户本轮明确要求：“把当前的硬件方案放入github这个项目里面去，当作目前硬件项目的定稿”。本轮执行范围为当前嘉立创EDA三板设计及刚完成的软件交接的归档与发布；不修改EDA、机械模型或旧代码。
 - 当前设计版本：**HW-FINAL-2026-11-10**，入口[ electronics/CURRENT.md](electronics/CURRENT.md)，完整归档[electronics/releases/2026-11-10-samd21-three-board-final/](electronics/releases/2026-11-10-samd21-three-board-final/README.md)。主控XIAO SAMD21 Plus；上14路/下5路；ADS131M08、MCP23017、ULN2803A、GAQW212G2EH。

@@ -1,5 +1,10 @@
 # 水凝胶多电极实验平台
 
+## 最新硬件更新（2026-11-18）
+
+**[HW-2026-11-18 完整工程](electronics/releases/2026-11-18-current-project/README.md)**已按用户指定文件归档，覆盖主控、上下极板与测试板的原理图和 PCB。下载入口及版本指针见 [当前硬件](electronics/CURRENT.md)。本更新通过 T023 分支提交，主分支入口以 PR 合并结果为准。
+
+
 ## 最新机械方案（2026-11-18）
 
 **[V2.6 四脚杯机械方案](outputs/T022/four-post-v2-6/README_先读.md)**面向 2 mm 电极。P04 导向孔由 V2.5 的 4.60 mm 加深到 5.20 mm，中央托面仍为 1.60 mm。已装 V2.4 的用户可成对重打 P01、P04，沿用 PCB 和五金。详见 [V2.6 下载](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t022-four-post-v2.6)。下方 V2.4 与 5 mm 电极 T016 V4 资料按原版本保留。
@@ -8,7 +13,7 @@
 
 **[V2.4 四脚杯机械方案](outputs/T020/four-post-v2-4/README_先读.md)**适配 2×2 mm 工作面电极、M6 带橡胶脚杯与错孔 M3 普通直通孔 PCB。配套可编辑 Blender、毫米 STL、装配与采购说明；是首件试装版。完整包和仅打印包见 [V2.4 预发布下载](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t020-four-post-v2.4)。5×5×5 mm 电极的 [T016 V4 暂用方案](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t016-v4-provisional-20261026) 继续单独保留，两套机械件和 PCB 接口不能混用。
 
-## 当前硬件定稿更新（2026-11-10）
+## 历史硬件定稿更新（2026-11-10）
 
 用户已将当前实际EDA三板方案确定为硬件设计定稿：**[HW-FINAL-2026-11-10 / XIAO SAMD21 Plus三板](electronics/CURRENT.md)**。归档含可导入工程、原理图PDF、PCB源码、器件表、完整引脚映射及软件开发指引。
 

@@ -72,3 +72,10 @@
 - 文件：[V2.6 交付入口](outputs/T022/four-post-v2-6/README_先读.md)；独立任务分支 `task/T022-mac-gel-tray-v26`。
 - 完成条件：GitHub 分支、发布资产（完整包、整套 STL、升级 STL）及 SHA256 均可回读。PR 合入后以 main 的机械入口为准；实物验证另行记录。
 - 记录：[T022 交接](docs/handoffs/20261118-T022-v26-deeper-guide-holes.md)。
+
+## T023 / 11 月 18 日最新硬件归档
+
+- 执行设备为 Codex / Windows，分支 `task/t023-win-hardware-20261118`。
+- 用户授权本轮上传当前工程并标记为最新硬件方案，源文件为 `ProPrj_物理神经网络_2026-11-18.epro2`。
+- 完成条件为原始工程上传、SHA256 与远端 Git blob 回读一致、CURRENT 及项目入口更新，并提供 PR 与提交链接。main 合并按仓库约定单独确认。
+- 归档位置为 [HW-2026-11-18](electronics/releases/2026-11-18-current-project/README.md)，核验和交接见 [T023](docs/handoffs/20261118-T023-win-latest-hardware.md)。远端结果以交付消息中的提交及 PR 回读为准。
