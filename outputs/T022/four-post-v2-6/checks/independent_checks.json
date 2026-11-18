@@ -1,0 +1,1733 @@
+{
+  "method": "STL reload with trimesh, manifold3d volumetric intersections after AABB broad phase; threads represented by smooth envelopes",
+  "print_files": {
+    "P01_lower_M6_long_guides_x1.stl": {
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_mm3": 74877.3084401275,
+      "bounds_mm": [
+        [
+          -75.0,
+          -55.0,
+          0.0
+        ],
+        [
+          75.0,
+          55.0,
+          34.20000076293945
+        ]
+      ],
+      "dimensions_mm": [
+        150.0,
+        110.0,
+        34.20000076293945
+      ],
+      "triangles": 9138
+    },
+    "P02_upper_M6_XH_x1.stl": {
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_mm3": 68539.25627216902,
+      "bounds_mm": [
+        [
+          -75.0,
+          -55.0,
+          0.0
+        ],
+        [
+          75.0,
+          55.0,
+          6.0
+        ]
+      ],
+      "dimensions_mm": [
+        150.0,
+        110.0,
+        6.0
+      ],
+      "triangles": 4506
+    },
+    "P03_OPTIONAL_fit_coupon_x1.stl": {
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_mm3": 3489.6485179270007,
+      "bounds_mm": [
+        [
+          -24.0,
+          -10.0,
+          0.0
+        ],
+        [
+          24.0,
+          10.0,
+          4.0
+        ]
+      ],
+      "dimensions_mm": [
+        48.0,
+        20.0,
+        4.0
+      ],
+      "triangles": 1584
+    },
+    "P04_gel_tray_deep_4guide_1p60_x1.stl": {
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_mm3": 5555.017993627026,
+      "bounds_mm": [
+        [
+          -59.0,
+          -31.0,
+          0.0
+        ],
+        [
+          59.0,
+          31.0,
+          5.200000762939453
+        ]
+      ],
+      "dimensions_mm": [
+        118.0,
+        62.0,
+        5.200000762939453
+      ],
+      "triangles": 4760
+    },
+    "P05_OPTIONAL_square_window_coupon_1p60.stl": {
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_mm3": 827.0586366551714,
+      "bounds_mm": [
+        [
+          -21.5,
+          -6.5,
+          0.0
+        ],
+        [
+          21.5,
+          6.5,
+          1.600000023841858
+        ]
+      ],
+      "dimensions_mm": [
+        43.0,
+        13.0,
+        1.600000023841858
+      ],
+      "triangles": 124
+    },
+    "P06_M3_countersunk_PCB_seat_x8.stl": {
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "volume_mm3": 36.68503324891814,
+      "bounds_mm": [
+        [
+          -3.4000000953674316,
+          -3.4000000953674316,
+          3.5762786865234375e-07
+        ],
+        [
+          3.4000000953674316,
+          3.4000000953674316,
+          1.7000004053115845
+        ]
+      ],
+      "dimensions_mm": [
+        6.800000190734863,
+        6.800000190734863,
+        1.7000000476837158
+      ],
+      "triangles": 960
+    }
+  },
+  "assembly_checks": [
+    {
+      "gap_mm": 0,
+      "checked_objects": 130,
+      "aabb_candidate_pairs": 212,
+      "intersections_above_0_01mm3": [],
+      "base_lower_nut_thread_reserve_mm": 3.1999998092651367,
+      "upper_rod_remaining_mm": 13.200004577636719,
+      "opposing_seat_vertical_plane_separation_mm": 0.6,
+      "opposing_solder_tail_clearance_mm": 0.3999999999999999,
+      "access": [
+        {
+          "connector": "XH_UP_A_5P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  24.0,
+                  34.0
+                ],
+                [
+                  -11.0,
+                  44.0,
+                  44.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  35.0,
+                  34.0
+                ],
+                [
+                  -11.0,
+                  66.0,
+                  44.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -33.5,
+                  36.0,
+                  34.0
+                ],
+                [
+                  -6.5,
+                  65.0,
+                  56.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  27.75,
+                  30.2
+                ],
+                [
+                  -11.0,
+                  30.75,
+                  32.0
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        },
+        {
+          "connector": "XH_UP_B_9P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  24.0,
+                  34.0
+                ],
+                [
+                  27.0,
+                  44.0,
+                  44.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  35.0,
+                  34.0
+                ],
+                [
+                  27.0,
+                  66.0,
+                  44.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -5.5,
+                  36.0,
+                  34.0
+                ],
+                [
+                  31.5,
+                  65.0,
+                  56.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  27.75,
+                  30.2
+                ],
+                [
+                  27.0,
+                  30.75,
+                  32.0
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        },
+        {
+          "connector": "XH_LOW_C_5P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  24.0,
+                  16.0
+                ],
+                [
+                  9.0,
+                  44.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  35.0,
+                  16.0
+                ],
+                [
+                  9.0,
+                  66.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -13.5,
+                  36.0,
+                  4.0
+                ],
+                [
+                  13.5,
+                  65.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  27.75,
+                  28.0
+                ],
+                [
+                  9.0,
+                  30.75,
+                  29.8
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        }
+      ],
+      "sample_cable_route_intersections": []
+    },
+    {
+      "gap_mm": 0.2,
+      "checked_objects": 130,
+      "aabb_candidate_pairs": 206,
+      "intersections_above_0_01mm3": [],
+      "base_lower_nut_thread_reserve_mm": 3.1999998092651367,
+      "upper_rod_remaining_mm": 13.000004577636716,
+      "opposing_seat_vertical_plane_separation_mm": 0.8,
+      "opposing_solder_tail_clearance_mm": 0.6000000000000001,
+      "access": [
+        {
+          "connector": "XH_UP_A_5P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  24.0,
+                  34.2
+                ],
+                [
+                  -11.0,
+                  44.0,
+                  44.2
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  35.0,
+                  34.2
+                ],
+                [
+                  -11.0,
+                  66.0,
+                  44.2
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -33.5,
+                  36.0,
+                  34.2
+                ],
+                [
+                  -6.5,
+                  65.0,
+                  56.2
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  27.75,
+                  30.400000000000002
+                ],
+                [
+                  -11.0,
+                  30.75,
+                  32.2
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        },
+        {
+          "connector": "XH_UP_B_9P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  24.0,
+                  34.2
+                ],
+                [
+                  27.0,
+                  44.0,
+                  44.2
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  35.0,
+                  34.2
+                ],
+                [
+                  27.0,
+                  66.0,
+                  44.2
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -5.5,
+                  36.0,
+                  34.2
+                ],
+                [
+                  31.5,
+                  65.0,
+                  56.2
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  27.75,
+                  30.400000000000002
+                ],
+                [
+                  27.0,
+                  30.75,
+                  32.2
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        },
+        {
+          "connector": "XH_LOW_C_5P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  24.0,
+                  16.0
+                ],
+                [
+                  9.0,
+                  44.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  35.0,
+                  16.0
+                ],
+                [
+                  9.0,
+                  66.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -13.5,
+                  36.0,
+                  4.0
+                ],
+                [
+                  13.5,
+                  65.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  27.75,
+                  28.0
+                ],
+                [
+                  9.0,
+                  30.75,
+                  29.8
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        }
+      ],
+      "sample_cable_route_intersections": []
+    },
+    {
+      "gap_mm": 0.5,
+      "checked_objects": 130,
+      "aabb_candidate_pairs": 206,
+      "intersections_above_0_01mm3": [],
+      "base_lower_nut_thread_reserve_mm": 3.1999998092651367,
+      "upper_rod_remaining_mm": 12.700004577636719,
+      "opposing_seat_vertical_plane_separation_mm": 1.1,
+      "opposing_solder_tail_clearance_mm": 0.8999999999999999,
+      "access": [
+        {
+          "connector": "XH_UP_A_5P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  24.0,
+                  34.5
+                ],
+                [
+                  -11.0,
+                  44.0,
+                  44.5
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  35.0,
+                  34.5
+                ],
+                [
+                  -11.0,
+                  66.0,
+                  44.5
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -33.5,
+                  36.0,
+                  34.5
+                ],
+                [
+                  -6.5,
+                  65.0,
+                  56.5
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  27.75,
+                  30.7
+                ],
+                [
+                  -11.0,
+                  30.75,
+                  32.5
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        },
+        {
+          "connector": "XH_UP_B_9P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  24.0,
+                  34.5
+                ],
+                [
+                  27.0,
+                  44.0,
+                  44.5
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  35.0,
+                  34.5
+                ],
+                [
+                  27.0,
+                  66.0,
+                  44.5
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -5.5,
+                  36.0,
+                  34.5
+                ],
+                [
+                  31.5,
+                  65.0,
+                  56.5
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  27.75,
+                  30.7
+                ],
+                [
+                  27.0,
+                  30.75,
+                  32.5
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        },
+        {
+          "connector": "XH_LOW_C_5P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  24.0,
+                  16.0
+                ],
+                [
+                  9.0,
+                  44.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  35.0,
+                  16.0
+                ],
+                [
+                  9.0,
+                  66.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -13.5,
+                  36.0,
+                  4.0
+                ],
+                [
+                  13.5,
+                  65.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  27.75,
+                  28.0
+                ],
+                [
+                  9.0,
+                  30.75,
+                  29.8
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        }
+      ],
+      "sample_cable_route_intersections": []
+    },
+    {
+      "gap_mm": 1,
+      "checked_objects": 131,
+      "aabb_candidate_pairs": 208,
+      "intersections_above_0_01mm3": [],
+      "base_lower_nut_thread_reserve_mm": 3.1999998092651367,
+      "upper_rod_remaining_mm": 12.200004577636719,
+      "opposing_seat_vertical_plane_separation_mm": 1.6,
+      "opposing_solder_tail_clearance_mm": 1.4,
+      "access": [
+        {
+          "connector": "XH_UP_A_5P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  24.0,
+                  35.0
+                ],
+                [
+                  -11.0,
+                  44.0,
+                  45.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  35.0,
+                  35.0
+                ],
+                [
+                  -11.0,
+                  66.0,
+                  45.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -33.5,
+                  36.0,
+                  35.0
+                ],
+                [
+                  -6.5,
+                  65.0,
+                  57.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  27.75,
+                  31.2
+                ],
+                [
+                  -11.0,
+                  30.75,
+                  33.0
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        },
+        {
+          "connector": "XH_UP_B_9P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  24.0,
+                  35.0
+                ],
+                [
+                  27.0,
+                  44.0,
+                  45.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  35.0,
+                  35.0
+                ],
+                [
+                  27.0,
+                  66.0,
+                  45.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -5.5,
+                  36.0,
+                  35.0
+                ],
+                [
+                  31.5,
+                  65.0,
+                  57.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  27.75,
+                  31.2
+                ],
+                [
+                  27.0,
+                  30.75,
+                  33.0
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        },
+        {
+          "connector": "XH_LOW_C_5P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  24.0,
+                  16.0
+                ],
+                [
+                  9.0,
+                  44.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  35.0,
+                  16.0
+                ],
+                [
+                  9.0,
+                  66.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -13.5,
+                  36.0,
+                  4.0
+                ],
+                [
+                  13.5,
+                  65.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  27.75,
+                  28.0
+                ],
+                [
+                  9.0,
+                  30.75,
+                  29.8
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        }
+      ],
+      "sample_cable_route_intersections": []
+    },
+    {
+      "gap_mm": 3,
+      "checked_objects": 130,
+      "aabb_candidate_pairs": 182,
+      "intersections_above_0_01mm3": [],
+      "base_lower_nut_thread_reserve_mm": 3.1999998092651367,
+      "upper_rod_remaining_mm": 10.200004577636719,
+      "opposing_seat_vertical_plane_separation_mm": 3.6,
+      "opposing_solder_tail_clearance_mm": 3.4,
+      "access": [
+        {
+          "connector": "XH_UP_A_5P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  24.0,
+                  37.0
+                ],
+                [
+                  -11.0,
+                  44.0,
+                  47.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  35.0,
+                  37.0
+                ],
+                [
+                  -11.0,
+                  66.0,
+                  47.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -33.5,
+                  36.0,
+                  37.0
+                ],
+                [
+                  -6.5,
+                  65.0,
+                  59.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  27.75,
+                  33.2
+                ],
+                [
+                  -11.0,
+                  30.75,
+                  35.0
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        },
+        {
+          "connector": "XH_UP_B_9P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  24.0,
+                  37.0
+                ],
+                [
+                  27.0,
+                  44.0,
+                  47.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  35.0,
+                  37.0
+                ],
+                [
+                  27.0,
+                  66.0,
+                  47.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -5.5,
+                  36.0,
+                  37.0
+                ],
+                [
+                  31.5,
+                  65.0,
+                  59.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  27.75,
+                  33.2
+                ],
+                [
+                  27.0,
+                  30.75,
+                  35.0
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        },
+        {
+          "connector": "XH_LOW_C_5P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  24.0,
+                  16.0
+                ],
+                [
+                  9.0,
+                  44.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  35.0,
+                  16.0
+                ],
+                [
+                  9.0,
+                  66.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -13.5,
+                  36.0,
+                  4.0
+                ],
+                [
+                  13.5,
+                  65.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  27.75,
+                  28.0
+                ],
+                [
+                  9.0,
+                  30.75,
+                  29.8
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        }
+      ],
+      "sample_cable_route_intersections": []
+    },
+    {
+      "gap_mm": 9,
+      "checked_objects": 130,
+      "aabb_candidate_pairs": 132,
+      "intersections_above_0_01mm3": [],
+      "base_lower_nut_thread_reserve_mm": 3.1999998092651367,
+      "upper_rod_remaining_mm": 4.200004577636719,
+      "opposing_seat_vertical_plane_separation_mm": 9.6,
+      "opposing_solder_tail_clearance_mm": 9.4,
+      "access": [
+        {
+          "connector": "XH_UP_A_5P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  24.0,
+                  43.0
+                ],
+                [
+                  -11.0,
+                  44.0,
+                  53.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  35.0,
+                  43.0
+                ],
+                [
+                  -11.0,
+                  66.0,
+                  53.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -33.5,
+                  36.0,
+                  43.0
+                ],
+                [
+                  -6.5,
+                  65.0,
+                  65.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -29.0,
+                  27.75,
+                  39.2
+                ],
+                [
+                  -11.0,
+                  30.75,
+                  41.0
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        },
+        {
+          "connector": "XH_UP_B_9P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  24.0,
+                  43.0
+                ],
+                [
+                  27.0,
+                  44.0,
+                  53.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  35.0,
+                  43.0
+                ],
+                [
+                  27.0,
+                  66.0,
+                  53.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -5.5,
+                  36.0,
+                  43.0
+                ],
+                [
+                  31.5,
+                  65.0,
+                  65.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -1.0,
+                  27.75,
+                  39.2
+                ],
+                [
+                  27.0,
+                  30.75,
+                  41.0
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        },
+        {
+          "connector": "XH_LOW_C_5P",
+          "checks": [
+            {
+              "name": "body_and_assembled_plug",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  24.0,
+                  16.0
+                ],
+                [
+                  9.0,
+                  44.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "axial_extraction_corridor",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  35.0,
+                  16.0
+                ],
+                [
+                  9.0,
+                  66.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "grip_and_release_probe",
+              "bounds_mm": [
+                [
+                  -13.5,
+                  36.0,
+                  4.0
+                ],
+                [
+                  13.5,
+                  65.0,
+                  26.0
+                ]
+              ],
+              "collisions": []
+            },
+            {
+              "name": "solder_tail_keepout",
+              "bounds_mm": [
+                [
+                  -9.0,
+                  27.75,
+                  28.0
+                ],
+                [
+                  9.0,
+                  30.75,
+                  29.8
+                ]
+              ],
+              "collisions": []
+            }
+          ]
+        }
+      ],
+      "sample_cable_route_intersections": []
+    }
+  ],
+  "identical_to_v25": [
+    "P02_upper_M6_XH_x1.stl",
+    "P03_OPTIONAL_fit_coupon_x1.stl",
+    "P05_OPTIONAL_square_window_coupon_1p60.stl",
+    "P06_M3_countersunk_PCB_seat_x8.stl"
+  ],
+  "countersink_checks": {
+    "gap_mm": 1,
+    "count": 8,
+    "pcb_mounting_holes": "8 straight Ø3.2 bores; no countersinks in PCB",
+    "min_head_recess_in_p06_mm": 0.029998779296875,
+    "min_seat_below_electrode_mm": 0.2999992370605469,
+    "min_head_below_electrode_mm": 0.3299999237060547,
+    "min_opposing_center_distance_mm": 7.211103344432994,
+    "min_xy_clearance_between_seats_mm": 0.4111033444329939,
+    "min_insertion_pcb_side_mm": 6.329999923706055,
+    "min_insertion_carrier_side_mm": 4.029998779296875
+  },
+  "electrode_and_tray_checks": {
+    "electrode_size_mm": [
+      2,
+      2,
+      2
+    ],
+    "upper_projection_supported": [
+      [
+        "E_UP_01",
+        -30.0,
+        -7.5,
+        1.000000000000023
+      ],
+      [
+        "E_UP_08",
+        -30.0,
+        7.5,
+        1.000000000000023
+      ],
+      [
+        "E_UP_02",
+        -20.0,
+        -7.5,
+        1.000000000000023
+      ],
+      [
+        "E_UP_09",
+        -20.0,
+        7.5,
+        1.000000000000023
+      ],
+      [
+        "E_UP_03",
+        -10.0,
+        -7.5,
+        1.0000000000000233
+      ],
+      [
+        "E_UP_10",
+        -10.0,
+        7.5,
+        1.000000000000023
+      ],
+      [
+        "E_UP_04",
+        0.0,
+        -7.5,
+        1.0000000000000226
+      ],
+      [
+        "E_UP_11",
+        0.0,
+        7.5,
+        1.000000000000023
+      ],
+      [
+        "E_UP_05",
+        10.0,
+        -7.5,
+        1.000000000000023
+      ],
+      [
+        "E_UP_12",
+        10.0,
+        7.5,
+        1.000000000000023
+      ],
+      [
+        "E_UP_06",
+        20.0,
+        -7.5,
+        1.000000000000023
+      ],
+      [
+        "E_UP_13",
+        20.0,
+        7.5,
+        1.0000000000000226
+      ],
+      [
+        "E_UP_07",
+        30.0,
+        -7.5,
+        1.000000000000023
+      ],
+      [
+        "E_UP_14",
+        30.0,
+        7.5,
+        1.0000000000000233
+      ]
+    ],
+    "lower_window_centers_and_width": [
+      [
+        "E_LOW_01",
+        -30.0,
+        0.0,
+        3.2
+      ],
+      [
+        "E_LOW_02",
+        -15.0,
+        0.0,
+        3.2
+      ],
+      [
+        "E_LOW_03",
+        0.0,
+        0.0,
+        3.2
+      ],
+      [
+        "E_LOW_04",
+        15.0,
+        0.0,
+        3.2
+      ],
+      [
+        "E_LOW_05",
+        30.0,
+        0.0,
+        3.2
+      ]
+    ],
+    "nominal_deck_to_electrode_height_mm": 0.3999999999999986
+  },
+  "guide_checks": {
+    "guides": [
+      {
+        "center_mm": [
+          -53,
+          -26
+        ],
+        "hole_type": "round",
+        "shoulder_z_mm": 28,
+        "pin_straight_engagement_mm": 5.2,
+        "axis_offsets_tested_mm": [
+          [
+            -0.25,
+            0
+          ],
+          [
+            0.25,
+            0
+          ]
+        ]
+      },
+      {
+        "center_mm": [
+          53,
+          -26
+        ],
+        "hole_type": "slot",
+        "shoulder_z_mm": 28,
+        "pin_straight_engagement_mm": 5.2,
+        "axis_offsets_tested_mm": [
+          [
+            -1.14,
+            0
+          ],
+          [
+            1.14,
+            0
+          ],
+          [
+            0,
+            0.25
+          ],
+          [
+            0,
+            -0.25
+          ]
+        ]
+      },
+      {
+        "center_mm": [
+          -53,
+          26
+        ],
+        "hole_type": "auxiliary",
+        "shoulder_z_mm": 28,
+        "pin_straight_engagement_mm": 5.2,
+        "axis_offsets_tested_mm": [
+          [
+            -0.77,
+            0
+          ],
+          [
+            0.77,
+            0
+          ]
+        ]
+      },
+      {
+        "center_mm": [
+          53,
+          26
+        ],
+        "hole_type": "auxiliary",
+        "shoulder_z_mm": 27.8,
+        "pin_straight_engagement_mm": 5.2,
+        "axis_offsets_tested_mm": [
+          [
+            -0.77,
+            0
+          ],
+          [
+            0.77,
+            0
+          ]
+        ]
+      }
+    ],
+    "seated_lateral_offsets_mm": [
+      [
+        -0.2,
+        -0.2
+      ],
+      [
+        -0.2,
+        0.2
+      ],
+      [
+        0.2,
+        -0.2
+      ],
+      [
+        0.2,
+        0.2
+      ]
+    ],
+    "sleeve_clearance_from_pcb_side_mm": 0.75,
+    "premature_withdrawal_5p8_lift_and_3mm_translation_intersection_mm3": 9.282726173066722
+  },
+  "tray_service_motion": {
+    "upper_work_gap_mm": 9,
+    "poses_checked": 124,
+    "vertical_lift_mm": 7.0,
+    "front_travel_mm": 95,
+    "shift_direction": "-Y",
+    "intersection_hits": [],
+    "pin_clearance_at_release_mm": 0.7999992370605469,
+    "sample_to_upper_electrodes_mm": 1.0
+  }
+}

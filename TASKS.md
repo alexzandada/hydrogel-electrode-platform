@@ -66,3 +66,9 @@
 - 设备：Codex / Mac；独立任务分支 `task/T020-mac-four-post-v24`。
 - 交付：[V2.4](outputs/T020/four-post-v2-4/README_先读.md)，含 Blender、6 个 STL 文件、源脚本、参数、打印采购说明和 CAD 检查。
 - 完成条件：核对远端分支提交、两个 ZIP 和 SHA256，并核对本 PR 合入 main 的提交，见 [交接](docs/handoffs/20261115-T020-four-post-v24.md)。实物首件试配另行完成。
+
+## T022：V2.6 加深导向孔
+
+- 文件：[V2.6 交付入口](outputs/T022/four-post-v2-6/README_先读.md)；独立任务分支 `task/T022-mac-gel-tray-v26`。
+- 完成条件：GitHub 分支、发布资产（完整包、整套 STL、升级 STL）及 SHA256 均可回读。PR 合入后以 main 的机械入口为准；实物验证另行记录。
+- 记录：[T022 交接](docs/handoffs/20261118-T022-v26-deeper-guide-holes.md)。
