@@ -1,5 +1,10 @@
 # 水凝胶多电极实验平台
 
+## 硬件工程包更新（2026-11-18）
+
+[当前 SAMD21 三板方案](electronics/CURRENT.md)中的嘉立创工程包更新为 11 月 18 日版本，包含测试板。三板引脚网络、器件型号与数值已比对一致，原有映射和软件交接继续沿用。工程下载与校验见 [硬件归档](electronics/releases/2026-11-10-samd21-three-board-final/README.md)。
+
+
 ## 最新机械方案（2026-11-18）
 
 **[V2.6 四脚杯机械方案](outputs/T022/four-post-v2-6/README_先读.md)**面向 2 mm 电极。P04 导向孔由 V2.5 的 4.60 mm 加深到 5.20 mm，中央托面仍为 1.60 mm。已装 V2.4 的用户可成对重打 P01、P04，沿用 PCB 和五金。详见 [V2.6 下载](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t022-four-post-v2.6)。下方 V2.4 与 5 mm 电极 T016 V4 资料按原版本保留。

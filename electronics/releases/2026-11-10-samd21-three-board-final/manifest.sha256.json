@@ -1,7 +1,7 @@
 {
   "archive-validation.json": {
-    "bytes": 1185,
-    "sha256": "eac5829e40bafd6a471a66b7840b5ead6fc6c97e3ab99ffd88fb85690ed6825a"
+    "bytes": 2551,
+    "sha256": "c3c8c6f84f1fc590e824127f2a6211e061f60d47bcafac56314707b1d64cdb5d"
   },
   "capture_metadata.json": {
     "bytes": 2179,
@@ -12,8 +12,8 @@
     "sha256": "a881bf33b5a3acc2c31dd3dea6cca3593061bc3cd743ce2f47af69a51f3de3c0"
   },
   "eda/hardware-final-20261110.epro2": {
-    "bytes": 1690809,
-    "sha256": "355cf064d39af8bd5dfc8234803e4aa637789095359786ec17331974b4488af7"
+    "bytes": 2462859,
+    "sha256": "91cb0a149e534b4423efebc69131a2dd91c2779c5332b6d72a5b6f11fab16c1c"
   },
   "exports/buck-cbb-schematic.pdf": {
     "bytes": 47098,
@@ -136,8 +136,8 @@
     "sha256": "b6a19c166a610ed8ba10985e17c398ce2909073ff508e186736d0e42cab2a8b9"
   },
   "README.md": {
-    "bytes": 5031,
-    "sha256": "de890ecd752c15c9f8461ddcc70e1c15116cc708c4d42c535a301c7918365590"
+    "bytes": 5933,
+    "sha256": "a2fe814fcc46d5cd97776004a8ed110dbb5414e697ed8d709d8830c13c6b7022"
   },
   "snapshots/lower.epcb": {
     "bytes": 109431,
