@@ -119,4 +119,4 @@ Windows拉取本轮汇总提交；约6.56 GiB数据传输及独立备份；ChatG
 
 ## T027：仿水凝胶测试板子（2026-11-22）
 
-[配套测试板归档](electronics/releases/2026-11-22-hydrogel-simulator-test-board/README.md)包含 75×25 mm 双层 PCB、39 只 0603 并联电阻、清晰原理图和扩大接触区工程。任务分支上传及读回进行中；尚未合入 main。原生 DRC 0 违规，独立几何审计保留 17 项 WARN，实物与生产数据验证待完成。
+[配套测试板归档](electronics/releases/2026-11-22-hydrogel-simulator-test-board/README.md)包含 75×25 mm 双层 PCB、39 只 0603 并联电阻、清晰原理图和扩大接触区工程。已上传 `task/T027-mac-hydrogel-test-board` 并逐项读回，见 [PR #17](https://github.com/alexzandada/hydrogel-electrode-platform/pull/17)；尚未合入 main。原生 DRC 0 违规，独立几何审计保留 17 项 WARN，实物与生产数据验证待完成。

@@ -95,7 +95,7 @@
 
 ## T027：仿水凝胶测试板子归档（2026-11-22）
 
-- 状态：进行中；执行：Codex / Mac；任务分支 `task/T027-mac-hydrogel-test-board`。
+- 状态：完成（上传已读回，PR 未合并）；执行：Codex / Mac；任务分支 `task/T027-mac-hydrogel-test-board`。
 - 完成条件：最新版原生工程、导出、清单、设计源和检查记录上传到硬件归档，完整 ZIP 与文件校验通过，远端 Git blob 逐项读回。
 - 授权：用户明确要求“把这一份工程完整上传到github硬件方案里面去，命名为仿水凝胶测试板子”；按此范围提交、推送任务分支并建 PR，合并 main 另行授权。
 - 证据：[T027 交接](docs/handoffs/20261122-T027-hydrogel-test-board.md)。实物与制造验收不属于本次上传完成条件。
