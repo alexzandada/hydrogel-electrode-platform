@@ -1,0 +1,656 @@
+{
+  "verified": true,
+  "applied": 0,
+  "unchanged": 18,
+  "documentId": "df8ac58f5304a195",
+  "frames": [
+    {
+      "id": "bank-01",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 180,
+        "id": "385d5dc19b97d220",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 300,
+        "x": 0,
+        "y": 545
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 279.6266174316406,
+          "maxY": 535,
+          "minX": 150,
+          "minY": 519
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "上E01→下E15 500Ω",
+        "fontSize": 16,
+        "id": "422d83d000e39a0c",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 150,
+        "y": 535
+      }
+    },
+    {
+      "id": "bank-02",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 140,
+        "id": "505f280db00a7a20",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 300,
+        "x": 310,
+        "y": 545
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 597.4183044433594,
+          "maxY": 535,
+          "minX": 460,
+          "minY": 519
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "上E02→下E16 1000Ω",
+        "fontSize": 16,
+        "id": "d43bbe1b7f3af332",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 460,
+        "y": 535
+      }
+    },
+    {
+      "id": "bank-03",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 220,
+        "id": "372a6ff489238f05",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 300,
+        "x": 620,
+        "y": 545
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 911.3107299804688,
+          "maxY": 535,
+          "minX": 770,
+          "minY": 519
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "上E03→下E17 333.3Ω",
+        "fontSize": 16,
+        "id": "dd31ce3a230fc1cb",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 770,
+        "y": 535
+      }
+    },
+    {
+      "id": "bank-04",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 260,
+        "id": "fd39e576d64c1b80",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 300,
+        "x": 930,
+        "y": 545
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 1209.6266174316406,
+          "maxY": 535,
+          "minX": 1080,
+          "minY": 519
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "上E04→下E18 250Ω",
+        "fontSize": 16,
+        "id": "f9e4a95d21b40509",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 1080,
+        "y": 535
+      }
+    },
+    {
+      "id": "bank-05",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 220,
+        "id": "d452d9f7a041c839",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 300,
+        "x": 1240,
+        "y": 545
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 1531.3107299804688,
+          "maxY": 535,
+          "minX": 1390,
+          "minY": 519
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "上E05→下E19 333.3Ω",
+        "fontSize": 16,
+        "id": "d6d3f6961e87cd99",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 1390,
+        "y": 535
+      }
+    },
+    {
+      "id": "bank-06",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 195,
+        "id": "d606dd668705430e",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 300,
+        "x": 1550,
+        "y": 545
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 1841.3107299804688,
+          "maxY": 535,
+          "minX": 1700,
+          "minY": 519
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "上E06→下E15 142.9Ω",
+        "fontSize": 16,
+        "id": "5fd5f2ece3e892e3",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 1700,
+        "y": 535
+      }
+    },
+    {
+      "id": "bank-07",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 155,
+        "id": "b5570787cfe00a9b",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 300,
+        "x": 1860,
+        "y": 545
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 2151.3107299804688,
+          "maxY": 535,
+          "minX": 2010,
+          "minY": 519
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "上E07→下E16 166.7Ω",
+        "fontSize": 16,
+        "id": "8fff30edcef624b1",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 2010,
+        "y": 535
+      }
+    },
+    {
+      "id": "bank-08",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 195,
+        "id": "30d5f1a36b500eb0",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 300,
+        "x": 0,
+        "y": 275
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 291.31072998046875,
+          "maxY": 265,
+          "minX": 150,
+          "minY": 249
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "上E08→下E17 142.9Ω",
+        "fontSize": 16,
+        "id": "20168ba7a35cdcf4",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 150,
+        "y": 265
+      }
+    },
+    {
+      "id": "bank-09",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 155,
+        "id": "b34adf092c14432d",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 300,
+        "x": 310,
+        "y": 275
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 601.3107299804688,
+          "maxY": 265,
+          "minX": 460,
+          "minY": 249
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "上E09→下E18 166.7Ω",
+        "fontSize": 16,
+        "id": "a8c42b2bff50d657",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 460,
+        "y": 265
+      }
+    },
+    {
+      "id": "bank-10",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 155,
+        "id": "21aa3f7082495673",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 300,
+        "x": 620,
+        "y": 275
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 911.3107299804688,
+          "maxY": 265,
+          "minX": 770,
+          "minY": 249
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "上E10→下E19 166.7Ω",
+        "fontSize": 16,
+        "id": "2b30a09baeb64662",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 770,
+        "y": 265
+      }
+    },
+    {
+      "id": "bank-11",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 155,
+        "id": "039de81ae9577c06",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 300,
+        "x": 930,
+        "y": 275
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 1208.5868072509766,
+          "maxY": 265,
+          "minX": 1080,
+          "minY": 249
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "上E11→下E15 100Ω",
+        "fontSize": 16,
+        "id": "5541cbcbddb3c7e0",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 1080,
+        "y": 265
+      }
+    },
+    {
+      "id": "bank-12",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 155,
+        "id": "2fd8c2b43ff0f91c",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 300,
+        "x": 1240,
+        "y": 275
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 1519.6266174316406,
+          "maxY": 265,
+          "minX": 1390,
+          "minY": 249
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "上E12→下E16 100Ω",
+        "fontSize": 16,
+        "id": "75da78f06a79f940",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 1390,
+        "y": 265
+      }
+    },
+    {
+      "id": "bank-13",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 275,
+        "id": "c1c4cfec81680e92",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 300,
+        "x": 1550,
+        "y": 275
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 1839.2311096191406,
+          "maxY": 265,
+          "minX": 1700,
+          "minY": 249
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "上E13→下E17 111.1Ω",
+        "fontSize": 16,
+        "id": "b14032018b12eed6",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 1700,
+        "y": 265
+      }
+    },
+    {
+      "id": "bank-14",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 275,
+        "id": "1c611afffd6c922f",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 300,
+        "x": 1860,
+        "y": 275
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 2149.2311096191406,
+          "maxY": 265,
+          "minX": 2010,
+          "minY": 249
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "上E14→下E18 111.1Ω",
+        "fontSize": 16,
+        "id": "26a72300bff521ce",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 2010,
+        "y": 265
+      }
+    },
+    {
+      "id": "legend-1",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 35,
+        "id": "5fbe7fc8cdf7a75a",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 2160,
+        "x": 0,
+        "y": 820
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 986.7042236328125,
+          "maxY": 815,
+          "minX": 10,
+          "minY": 795
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "水凝胶电阻模拟片：上板14路输入 → 电阻并联网络 → 下板5路回路。每个方框内所有电阻均并联，框标题显示标称等效阻值。",
+        "fontSize": 20,
+        "id": "4759dd130fa591f4",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 10,
+        "y": 815
+      }
+    },
+    {
+      "id": "legend-2",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 35,
+        "id": "527f4bff67bb22a2",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 2160,
+        "x": 0,
+        "y": 775
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 1044.210205078125,
+          "maxY": 770,
+          "minX": 10,
+          "minY": 750
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "E 为触点位号，T 为实际网络。上板 E01～E14 对模拟片顶面同号触点；下板 E15～E19 对底面同号触点；同名 T15～T19 跨框相连。",
+        "fontSize": 20,
+        "id": "3e92baa4624d66c6",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 10,
+        "y": 770
+      }
+    },
+    {
+      "id": "legend-3",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 35,
+        "id": "cb4f8472700512bf",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 2160,
+        "x": 0,
+        "y": 730
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 792.1275634765625,
+          "maxY": 725,
+          "minX": 10,
+          "minY": 705
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "仅装39只0603电阻；E01～E19为裸铜接触区，不安装实体测试点、不上锡。初测每路差分电压≤2V。",
+        "fontSize": 20,
+        "id": "80e71b6d7666ec69",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 10,
+        "y": 725
+      }
+    },
+    {
+      "id": "legend-4",
+      "rectangle": {
+        "color": "#AA00AA",
+        "cornerRadius": 0,
+        "fillColor": "none",
+        "fillStyle": null,
+        "height": 35,
+        "id": "71881373d1c09dbb",
+        "lineType": 1,
+        "lineWidth": 1,
+        "rotation": 0,
+        "width": 2160,
+        "x": 0,
+        "y": 685
+      },
+      "title": {
+        "alignMode": 2,
+        "bbox": {
+          "maxX": 931.2843017578125,
+          "maxY": 680,
+          "minX": 10,
+          "minY": 660
+        },
+        "bold": false,
+        "color": "#AA00AA",
+        "content": "安装：元件面朝上；E08～E14排朝后侧接插件。接触面间距约0.6mm，夹具按实测调整；底面实物观察图需左右镜像。",
+        "fontSize": 20,
+        "id": "3ac34436d4d57516",
+        "italic": false,
+        "rotation": 0,
+        "underLine": false,
+        "x": 10,
+        "y": 680
+      }
+    }
+  ]
+}

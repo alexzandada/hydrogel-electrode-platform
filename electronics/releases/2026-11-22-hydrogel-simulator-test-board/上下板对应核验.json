@@ -1,0 +1,683 @@
+{
+  "source_revision": "3ab3ab361990a29feef60aa1a68da6b563e16e8b",
+  "coordinate_system": "shared assembly, centered on 96x70 source electrode PCBs and 75x25 simulator; +X right,+Y rear; bottom projection NOT mirrored",
+  "scope": "native net and pad-coordinate comparison + nominal mechanical model; no physical trial",
+  "all_19_net_names_match": true,
+  "all_19_facing_layers_correct": true,
+  "all_19_xy_errors_below_0p01_mm": true,
+  "max_center_error_mm": 0.0014036840698656687,
+  "source_electrode_face_mm": [
+    2,
+    2
+  ],
+  "full_electrode_face_covered": true,
+  "nominal_overlap_fraction_of_2x2_face": 1.0,
+  "simulator_pocket_clearance_total_xy_mm": [
+    1,
+    1
+  ],
+  "nominal_gap_adjustment_mm": {
+    "original_mechanical_gap": 1,
+    "simulator_contact_face_gap": 0.6,
+    "estimated_component_envelope": [
+      1,
+      1.2
+    ],
+    "tray_below_lower_contact": 0.4
+  },
+  "rows": [
+    {
+      "electrode": "E01",
+      "net": "T01",
+      "mating_board": "upper",
+      "simulator_copper_layer": 1,
+      "original_board_copper_layer": 2,
+      "source_electrode_xy_mm": [
+        -30.00000044,
+        -7.499999119999998
+      ],
+      "simulator_pad_xy_mm": [
+        -29.999380000000002,
+        -7.49874
+      ],
+      "mechanical_xy_mm": [
+        -30,
+        -7.5
+      ],
+      "error_xy_mm": [
+        0.0006204399999987231,
+        0.0012591199999985037
+      ],
+      "error_norm_mm": 0.0014036840698656687,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        8.0,
+        2.5
+      ]
+    },
+    {
+      "electrode": "E02",
+      "net": "T02",
+      "mating_board": "upper",
+      "simulator_copper_layer": 1,
+      "original_board_copper_layer": 2,
+      "source_electrode_xy_mm": [
+        -20.00000012,
+        -7.499999119999998
+      ],
+      "simulator_pad_xy_mm": [
+        -19.9994,
+        -7.49874
+      ],
+      "mechanical_xy_mm": [
+        -20,
+        -7.5
+      ],
+      "error_xy_mm": [
+        0.0006001199999978724,
+        0.0012591199999985037
+      ],
+      "error_norm_mm": 0.0013948215616320528,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        8.0,
+        2.5
+      ]
+    },
+    {
+      "electrode": "E03",
+      "net": "T03",
+      "mating_board": "upper",
+      "simulator_copper_layer": 1,
+      "original_board_copper_layer": 2,
+      "source_electrode_xy_mm": [
+        -9.999999799999998,
+        -7.499999119999998
+      ],
+      "simulator_pad_xy_mm": [
+        -9.99942,
+        -7.49874
+      ],
+      "mechanical_xy_mm": [
+        -10,
+        -7.5
+      ],
+      "error_xy_mm": [
+        0.0005797999999970216,
+        0.0012591199999985037
+      ],
+      "error_norm_mm": 0.0013862002793221398,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        8.0,
+        2.5
+      ]
+    },
+    {
+      "electrode": "E04",
+      "net": "T04",
+      "mating_board": "upper",
+      "simulator_copper_layer": 1,
+      "original_board_copper_layer": 2,
+      "source_electrode_xy_mm": [
+        5.199999932870014e-07,
+        -7.499999119999998
+      ],
+      "simulator_pad_xy_mm": [
+        0.000560000000000116,
+        -7.49874
+      ],
+      "mechanical_xy_mm": [
+        0,
+        -7.5
+      ],
+      "error_xy_mm": [
+        0.000559480000006829,
+        0.0012591199999985037
+      ],
+      "error_norm_mm": 0.0013778247511218083,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        8.0,
+        2.5
+      ]
+    },
+    {
+      "electrode": "E05",
+      "net": "T05",
+      "mating_board": "upper",
+      "simulator_copper_layer": 1,
+      "original_board_copper_layer": 2,
+      "source_electrode_xy_mm": [
+        10.000000839999991,
+        -7.499999119999998
+      ],
+      "simulator_pad_xy_mm": [
+        10.000539999999994,
+        -7.49874
+      ],
+      "mechanical_xy_mm": [
+        10,
+        -7.5
+      ],
+      "error_xy_mm": [
+        0.0005391600000024255,
+        0.0012591199999985037
+      ],
+      "error_norm_mm": 0.001369699485288232,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        8.0,
+        2.5
+      ]
+    },
+    {
+      "electrode": "E06",
+      "net": "T06",
+      "mating_board": "upper",
+      "simulator_copper_layer": 1,
+      "original_board_copper_layer": 2,
+      "source_electrode_xy_mm": [
+        20.000001159999997,
+        -7.499999119999998
+      ],
+      "simulator_pad_xy_mm": [
+        20.00052,
+        -7.49874
+      ],
+      "mechanical_xy_mm": [
+        20,
+        -7.5
+      ],
+      "error_xy_mm": [
+        0.0005188400000051274,
+        0.0012591199999985037
+      ],
+      "error_norm_mm": 0.0013618289613609898,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        8.0,
+        2.5
+      ]
+    },
+    {
+      "electrode": "E07",
+      "net": "T07",
+      "mating_board": "upper",
+      "simulator_copper_layer": 1,
+      "original_board_copper_layer": 2,
+      "source_electrode_xy_mm": [
+        29.999998939999998,
+        -7.499999119999998
+      ],
+      "simulator_pad_xy_mm": [
+        30.000500000000002,
+        -7.49874
+      ],
+      "mechanical_xy_mm": [
+        30,
+        -7.5
+      ],
+      "error_xy_mm": [
+        0.0005010600000048271,
+        0.0012591199999985037
+      ],
+      "error_norm_mm": 0.0013551547136770286,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        8.0,
+        2.5
+      ]
+    },
+    {
+      "electrode": "E08",
+      "net": "T08",
+      "mating_board": "upper",
+      "simulator_copper_layer": 1,
+      "original_board_copper_layer": 2,
+      "source_electrode_xy_mm": [
+        -30.00000044,
+        7.499998819999995
+      ],
+      "simulator_pad_xy_mm": [
+        -29.999380000000002,
+        7.499959999999998
+      ],
+      "mechanical_xy_mm": [
+        -30,
+        7.5
+      ],
+      "error_xy_mm": [
+        0.0006204399999987231,
+        -3.881999999677532e-05
+      ],
+      "error_norm_mm": 0.0006216532683081182,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        8.0,
+        2.5
+      ]
+    },
+    {
+      "electrode": "E09",
+      "net": "T09",
+      "mating_board": "upper",
+      "simulator_copper_layer": 1,
+      "original_board_copper_layer": 2,
+      "source_electrode_xy_mm": [
+        -20.00000012,
+        7.499998819999995
+      ],
+      "simulator_pad_xy_mm": [
+        -19.9994,
+        7.499959999999998
+      ],
+      "mechanical_xy_mm": [
+        -20,
+        7.5
+      ],
+      "error_xy_mm": [
+        0.0006001199999978724,
+        -3.881999999677532e-05
+      ],
+      "error_norm_mm": 0.0006013742651603874,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        8.0,
+        2.5
+      ]
+    },
+    {
+      "electrode": "E10",
+      "net": "T10",
+      "mating_board": "upper",
+      "simulator_copper_layer": 1,
+      "original_board_copper_layer": 2,
+      "source_electrode_xy_mm": [
+        -9.999999799999998,
+        7.499998819999995
+      ],
+      "simulator_pad_xy_mm": [
+        -9.99942,
+        7.499959999999998
+      ],
+      "mechanical_xy_mm": [
+        -10,
+        7.5
+      ],
+      "error_xy_mm": [
+        0.0005797999999970216,
+        -3.881999999677532e-05
+      ],
+      "error_norm_mm": 0.0005810981263059586,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        8.0,
+        2.5
+      ]
+    },
+    {
+      "electrode": "E11",
+      "net": "T11",
+      "mating_board": "upper",
+      "simulator_copper_layer": 1,
+      "original_board_copper_layer": 2,
+      "source_electrode_xy_mm": [
+        5.199999932870014e-07,
+        7.499998819999995
+      ],
+      "simulator_pad_xy_mm": [
+        0.000560000000000116,
+        7.499959999999998
+      ],
+      "mechanical_xy_mm": [
+        0,
+        7.5
+      ],
+      "error_xy_mm": [
+        0.000559480000006829,
+        -3.881999999677532e-05
+      ],
+      "error_norm_mm": 0.0005608251624235409,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        8.0,
+        2.5
+      ]
+    },
+    {
+      "electrode": "E12",
+      "net": "T12",
+      "mating_board": "upper",
+      "simulator_copper_layer": 1,
+      "original_board_copper_layer": 2,
+      "source_electrode_xy_mm": [
+        10.000000839999991,
+        7.499998819999995
+      ],
+      "simulator_pad_xy_mm": [
+        10.000539999999994,
+        7.499959999999998
+      ],
+      "mechanical_xy_mm": [
+        10,
+        7.5
+      ],
+      "error_xy_mm": [
+        0.0005391600000024255,
+        -3.881999999677532e-05
+      ],
+      "error_norm_mm": 0.0005405557307090222,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        8.0,
+        2.5
+      ]
+    },
+    {
+      "electrode": "E13",
+      "net": "T13",
+      "mating_board": "upper",
+      "simulator_copper_layer": 1,
+      "original_board_copper_layer": 2,
+      "source_electrode_xy_mm": [
+        20.000001159999997,
+        7.499998819999995
+      ],
+      "simulator_pad_xy_mm": [
+        20.00052,
+        7.499959999999998
+      ],
+      "mechanical_xy_mm": [
+        20,
+        7.5
+      ],
+      "error_xy_mm": [
+        0.0005188400000051274,
+        -3.881999999677532e-05
+      ],
+      "error_norm_mm": 0.0005202902440033546,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        8.0,
+        2.5
+      ]
+    },
+    {
+      "electrode": "E14",
+      "net": "T14",
+      "mating_board": "upper",
+      "simulator_copper_layer": 1,
+      "original_board_copper_layer": 2,
+      "source_electrode_xy_mm": [
+        29.999998939999998,
+        7.499998819999995
+      ],
+      "simulator_pad_xy_mm": [
+        30.000500000000002,
+        7.499959999999998
+      ],
+      "mechanical_xy_mm": [
+        30,
+        7.5
+      ],
+      "error_xy_mm": [
+        0.0005010600000048271,
+        -3.881999999677532e-05
+      ],
+      "error_norm_mm": 0.0005025615544434203,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        8.0,
+        2.5
+      ]
+    },
+    {
+      "electrode": "E15",
+      "net": "T15",
+      "mating_board": "lower",
+      "simulator_copper_layer": 2,
+      "original_board_copper_layer": 1,
+      "source_electrode_xy_mm": [
+        -30.00000044,
+        1.1200000002986599e-06
+      ],
+      "simulator_pad_xy_mm": [
+        -29.999380000000002,
+        -0.0006599999999998829
+      ],
+      "mechanical_xy_mm": [
+        -30,
+        0
+      ],
+      "error_xy_mm": [
+        0.0006204399999987231,
+        -0.0006611200000001816
+      ],
+      "error_norm_mm": 0.0009066561906250106,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        4.2,
+        4.1
+      ]
+    },
+    {
+      "electrode": "E16",
+      "net": "T16",
+      "mating_board": "lower",
+      "simulator_copper_layer": 2,
+      "original_board_copper_layer": 1,
+      "source_electrode_xy_mm": [
+        -14.999999959999997,
+        1.1200000002986599e-06
+      ],
+      "simulator_pad_xy_mm": [
+        -15.000680000000003,
+        -0.0006599999999998829
+      ],
+      "mechanical_xy_mm": [
+        -15,
+        0
+      ],
+      "error_xy_mm": [
+        -0.0006800400000059881,
+        -0.0006611200000001816
+      ],
+      "error_norm_mm": 0.0009484376922119788,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        4.2,
+        4.1
+      ]
+    },
+    {
+      "electrode": "E17",
+      "net": "T17",
+      "mating_board": "lower",
+      "simulator_copper_layer": 2,
+      "original_board_copper_layer": 1,
+      "source_electrode_xy_mm": [
+        5.199999932870014e-07,
+        1.1200000002986599e-06
+      ],
+      "simulator_pad_xy_mm": [
+        0.000560000000000116,
+        -0.0006599999999998829
+      ],
+      "mechanical_xy_mm": [
+        0,
+        0
+      ],
+      "error_xy_mm": [
+        0.000559480000006829,
+        -0.0006611200000001816
+      ],
+      "error_norm_mm": 0.0008660817079282308,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        4.2,
+        4.1
+      ]
+    },
+    {
+      "electrode": "E18",
+      "net": "T18",
+      "mating_board": "lower",
+      "simulator_copper_layer": 2,
+      "original_board_copper_layer": 1,
+      "source_electrode_xy_mm": [
+        15.000000999999997,
+        1.1200000002986599e-06
+      ],
+      "simulator_pad_xy_mm": [
+        14.99926,
+        -0.0006599999999998829
+      ],
+      "mechanical_xy_mm": [
+        15,
+        0
+      ],
+      "error_xy_mm": [
+        -0.0007409999999978822,
+        -0.0006611200000001816
+      ],
+      "error_norm_mm": 0.0009930562191523204,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        4.2,
+        4.1
+      ]
+    },
+    {
+      "electrode": "E19",
+      "net": "T19",
+      "mating_board": "lower",
+      "simulator_copper_layer": 2,
+      "original_board_copper_layer": 1,
+      "source_electrode_xy_mm": [
+        29.999998939999998,
+        1.1200000002986599e-06
+      ],
+      "simulator_pad_xy_mm": [
+        30.000500000000002,
+        -0.0006599999999998829
+      ],
+      "mechanical_xy_mm": [
+        30,
+        0
+      ],
+      "error_xy_mm": [
+        0.0005010600000048271,
+        -0.0006611200000001816
+      ],
+      "error_norm_mm": 0.0008295425112705662,
+      "contact_overlap_at_nominal_mm2": 4,
+      "base_pad_size_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "effective_contact_size_mm": [
+        4.2,
+        4.1
+      ]
+    }
+  ],
+  "base_footprint_pad_mm": [
+    3.44932,
+    1.8491199999999999
+  ],
+  "contact_implementation": "original electrical pad plus same-net solid copper extension and positive solder-mask opening",
+  "exposed_contact_mm": {
+    "upper": [
+      8,
+      2.5
+    ],
+    "lower": [
+      4.2,
+      4.1
+    ]
+  },
+  "full_2x2_coverage_translation_margin_mm": {
+    "upper_xy": [
+      3,
+      0.25
+    ],
+    "lower_xy": [
+      1.1,
+      1.05
+    ]
+  },
+  "physical_positioning_note": "top complete face coverage needs Y registration within nominal ±0.25 mm; tray pocket alone has nominal ±0.5 mm play, so center and secure board before pressing; usable contact can remain with partial overlap beyond this margin"
+}

@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "windowId": "e5b3122e-9275-4b80-8b69-c448ceca6e33",
+  "target": "df8ac58f5304a195",
+  "documentType": "schematic",
+  "saved": true,
+  "closed": true,
+  "reloaded": "df8ac58f5304a195",
+  "activeRestored": "df8ac58f5304a195",
+  "startedAt": "2026-11-22T15:04:36.750074Z",
+  "completedAt": "2026-11-22T15:04:38.858615Z",
+  "timeSource": "cli-host-observation",
+  "targetContext": {
+    "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+    "projectName": "模拟膜_200R_1K_文件复查_20261122",
+    "documentUuid": "df8ac58f5304a195",
+    "documentType": "schematic",
+    "tabId": "df8ac58f5304a195@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+  },
+  "finalContext": {
+    "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+    "projectName": "模拟膜_200R_1K_文件复查_20261122",
+    "documentUuid": "df8ac58f5304a195",
+    "documentType": "schematic",
+    "tabId": "df8ac58f5304a195@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+  },
+  "readiness": {
+    "ready": true,
+    "scope": "component-inventory-readiness",
+    "active": {
+      "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+      "projectName": "模拟膜_200R_1K_文件复查_20261122",
+      "documentUuid": "df8ac58f5304a195",
+      "documentType": "schematic",
+      "tabId": "df8ac58f5304a195@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+    },
+    "componentCount": 86,
+    "componentSha256": "74aed26892141ee5570c4fd51530e1edc9bb514974f6457097145b3669c99052",
+    "samples": 2,
+    "stableSamples": 2,
+    "requestIds": [
+      "req_1992",
+      "req_1993",
+      "req_1994",
+      "req_1995",
+      "req_1996"
+    ],
+    "observedAt": "2026-11-22T15:04:38.858614Z"
+  },
+  "steps": [
+    {
+      "stage": "inspect",
+      "action": "document.current",
+      "startedAt": "2026-11-22T15:04:36.750075Z",
+      "completedAt": "2026-11-22T15:04:36.754872Z",
+      "requestId": "req_1987",
+      "responseCreatedAt": "2026-11-22T15:04:36.754466Z",
+      "context": {
+        "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+        "projectName": "模拟膜_200R_1K_文件复查_20261122",
+        "documentUuid": "df8ac58f5304a195",
+        "documentType": "schematic",
+        "tabId": "df8ac58f5304a195@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+      },
+      "ok": true
+    },
+    {
+      "stage": "save",
+      "action": "schematic.save",
+      "startedAt": "2026-11-22T15:04:36.754876Z",
+      "completedAt": "2026-11-22T15:04:36.760651Z",
+      "requestId": "req_1988",
+      "responseCreatedAt": "2026-11-22T15:04:36.760271Z",
+      "context": {
+        "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+        "projectName": "模拟膜_200R_1K_文件复查_20261122",
+        "documentUuid": "df8ac58f5304a195",
+        "documentType": "schematic",
+        "tabId": "df8ac58f5304a195@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+      },
+      "ok": true
+    },
+    {
+      "stage": "close",
+      "action": "document.close",
+      "startedAt": "2026-11-22T15:04:36.760654Z",
+      "completedAt": "2026-11-22T15:04:36.871752Z",
+      "requestId": "req_1989",
+      "responseCreatedAt": "2026-11-22T15:04:36.871154Z",
+      "context": {
+        "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+        "projectName": "模拟膜_200R_1K_文件复查_20261122",
+        "documentUuid": "8c35406eb253a96a",
+        "documentType": "pcb",
+        "tabId": "8c35406eb253a96a@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+      },
+      "ok": true
+    },
+    {
+      "stage": "close-settle",
+      "action": "document.current",
+      "startedAt": "2026-11-22T15:04:36.871756Z",
+      "completedAt": "2026-11-22T15:04:37.058737Z",
+      "requestId": "req_1990",
+      "responseCreatedAt": "2026-11-22T15:04:37.058087Z",
+      "context": {
+        "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+        "projectName": "模拟膜_200R_1K_文件复查_20261122",
+        "documentUuid": "8c35406eb253a96a",
+        "documentType": "pcb",
+        "tabId": "8c35406eb253a96a@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+      },
+      "ok": true
+    },
+    {
+      "stage": "reopen",
+      "action": "document.open",
+      "startedAt": "2026-11-22T15:04:37.058743Z",
+      "completedAt": "2026-11-22T15:04:38.197802Z",
+      "requestId": "req_1991",
+      "responseCreatedAt": "2026-11-22T15:04:38.197079Z",
+      "context": {
+        "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+        "projectName": "模拟膜_200R_1K_文件复查_20261122",
+        "documentUuid": "df8ac58f5304a195",
+        "documentType": "schematic",
+        "tabId": "df8ac58f5304a195@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+      },
+      "ok": true
+    },
+    {
+      "stage": "ready",
+      "startedAt": "2026-11-22T15:04:38.197808Z",
+      "completedAt": "2026-11-22T15:04:38.858615Z",
+      "context": {
+        "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+        "projectName": "模拟膜_200R_1K_文件复查_20261122",
+        "documentUuid": "df8ac58f5304a195",
+        "documentType": "schematic",
+        "tabId": "df8ac58f5304a195@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+      },
+      "ok": true
+    }
+  ]
+}

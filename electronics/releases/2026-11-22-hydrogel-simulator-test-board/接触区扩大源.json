@@ -1,0 +1,1394 @@
+{
+  "schemaVersion": 1,
+  "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+  "documentUuid": "8c35406eb253a96a",
+  "units": "mil",
+  "method": "static copper extensions, original electrical pads retained",
+  "constraints": {
+    "foreign_copper_min_mm": 0.20827999999999997,
+    "resistor_body_min_mm": 0.5,
+    "edge_min_mm": 0.5,
+    "search_width_mm": [
+      3.5,
+      8
+    ],
+    "search_height_mm": [
+      2.4,
+      6
+    ],
+    "step_mm": 0.1,
+    "same_rectangle_per_face": true
+  },
+  "contacts": [
+    {
+      "ref": "E01",
+      "net": "T01",
+      "layer": 1,
+      "mask_layer": 5,
+      "center_mil": [
+        295.3,
+        196.9
+      ],
+      "size_mm": [
+        8.0,
+        2.5
+      ],
+      "points_mil": [
+        [
+          137.8197,
+          147.6874
+        ],
+        [
+          452.7803,
+          147.6874
+        ],
+        [
+          452.7803,
+          246.1126
+        ],
+        [
+          137.8197,
+          246.1126
+        ],
+        [
+          137.8197,
+          147.6874
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.21811999999999934,
+      "limiting_obstacle": [
+        "E04",
+        "track d58eb4faa5110851"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          135.8512,
+          145.7189
+        ],
+        [
+          454.7488,
+          145.7189
+        ],
+        [
+          454.7488,
+          248.0811
+        ],
+        [
+          135.8512,
+          248.0811
+        ],
+        [
+          135.8512,
+          145.7189
+        ]
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ],
+      "existing_copper_primitiveId": "d1ab787a099b500c"
+    },
+    {
+      "ref": "E02",
+      "net": "T02",
+      "layer": 1,
+      "mask_layer": 5,
+      "center_mil": [
+        689,
+        196.9
+      ],
+      "size_mm": [
+        8.0,
+        2.5
+      ],
+      "points_mil": [
+        [
+          531.5197,
+          147.6874
+        ],
+        [
+          846.4803,
+          147.6874
+        ],
+        [
+          846.4803,
+          246.1126
+        ],
+        [
+          531.5197,
+          246.1126
+        ],
+        [
+          531.5197,
+          147.6874
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.21811999999999934,
+      "limiting_obstacle": [
+        "E04",
+        "track d58eb4faa5110851"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          529.5512,
+          145.7189
+        ],
+        [
+          848.4488,
+          145.7189
+        ],
+        [
+          848.4488,
+          248.0811
+        ],
+        [
+          529.5512,
+          248.0811
+        ],
+        [
+          529.5512,
+          145.7189
+        ]
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "ref": "E03",
+      "net": "T03",
+      "layer": 1,
+      "mask_layer": 5,
+      "center_mil": [
+        1082.7,
+        196.9
+      ],
+      "size_mm": [
+        8.0,
+        2.5
+      ],
+      "points_mil": [
+        [
+          925.2197,
+          147.6874
+        ],
+        [
+          1240.1803,
+          147.6874
+        ],
+        [
+          1240.1803,
+          246.1126
+        ],
+        [
+          925.2197,
+          246.1126
+        ],
+        [
+          925.2197,
+          147.6874
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.21811999999999934,
+      "limiting_obstacle": [
+        "E04",
+        "track d58eb4faa5110851"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          923.2512,
+          145.7189
+        ],
+        [
+          1242.1488,
+          145.7189
+        ],
+        [
+          1242.1488,
+          248.0811
+        ],
+        [
+          923.2512,
+          248.0811
+        ],
+        [
+          923.2512,
+          145.7189
+        ]
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "ref": "E04",
+      "net": "T04",
+      "layer": 1,
+      "mask_layer": 5,
+      "center_mil": [
+        1476.4,
+        196.9
+      ],
+      "size_mm": [
+        8.0,
+        2.5
+      ],
+      "points_mil": [
+        [
+          1318.9197,
+          147.6874
+        ],
+        [
+          1633.8803,
+          147.6874
+        ],
+        [
+          1633.8803,
+          246.1126
+        ],
+        [
+          1318.9197,
+          246.1126
+        ],
+        [
+          1318.9197,
+          147.6874
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.21811999999999934,
+      "limiting_obstacle": [
+        "E04",
+        "track d58eb4faa5110851"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          1316.9512,
+          145.7189
+        ],
+        [
+          1635.8488,
+          145.7189
+        ],
+        [
+          1635.8488,
+          248.0811
+        ],
+        [
+          1316.9512,
+          248.0811
+        ],
+        [
+          1316.9512,
+          145.7189
+        ]
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "ref": "E05",
+      "net": "T05",
+      "layer": 1,
+      "mask_layer": 5,
+      "center_mil": [
+        1870.1,
+        196.9
+      ],
+      "size_mm": [
+        8.0,
+        2.5
+      ],
+      "points_mil": [
+        [
+          1712.6197,
+          147.6874
+        ],
+        [
+          2027.5803,
+          147.6874
+        ],
+        [
+          2027.5803,
+          246.1126
+        ],
+        [
+          1712.6197,
+          246.1126
+        ],
+        [
+          1712.6197,
+          147.6874
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.21811999999999934,
+      "limiting_obstacle": [
+        "E04",
+        "track d58eb4faa5110851"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          1710.6512,
+          145.7189
+        ],
+        [
+          2029.5488,
+          145.7189
+        ],
+        [
+          2029.5488,
+          248.0811
+        ],
+        [
+          1710.6512,
+          248.0811
+        ],
+        [
+          1710.6512,
+          145.7189
+        ]
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "ref": "E06",
+      "net": "T06",
+      "layer": 1,
+      "mask_layer": 5,
+      "center_mil": [
+        2263.8,
+        196.9
+      ],
+      "size_mm": [
+        8.0,
+        2.5
+      ],
+      "points_mil": [
+        [
+          2106.3197,
+          147.6874
+        ],
+        [
+          2421.2803,
+          147.6874
+        ],
+        [
+          2421.2803,
+          246.1126
+        ],
+        [
+          2106.3197,
+          246.1126
+        ],
+        [
+          2106.3197,
+          147.6874
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.21811999999999934,
+      "limiting_obstacle": [
+        "E04",
+        "track d58eb4faa5110851"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          2104.3512,
+          145.7189
+        ],
+        [
+          2423.2488,
+          145.7189
+        ],
+        [
+          2423.2488,
+          248.0811
+        ],
+        [
+          2104.3512,
+          248.0811
+        ],
+        [
+          2104.3512,
+          145.7189
+        ]
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "ref": "E07",
+      "net": "T07",
+      "layer": 1,
+      "mask_layer": 5,
+      "center_mil": [
+        2657.5,
+        196.9
+      ],
+      "size_mm": [
+        8.0,
+        2.5
+      ],
+      "points_mil": [
+        [
+          2500.0197,
+          147.6874
+        ],
+        [
+          2814.9803,
+          147.6874
+        ],
+        [
+          2814.9803,
+          246.1126
+        ],
+        [
+          2500.0197,
+          246.1126
+        ],
+        [
+          2500.0197,
+          147.6874
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.21811999999999934,
+      "limiting_obstacle": [
+        "E04",
+        "track d58eb4faa5110851"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          2498.0512,
+          145.7189
+        ],
+        [
+          2816.9488,
+          145.7189
+        ],
+        [
+          2816.9488,
+          248.0811
+        ],
+        [
+          2498.0512,
+          248.0811
+        ],
+        [
+          2498.0512,
+          145.7189
+        ]
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "ref": "E08",
+      "net": "T08",
+      "layer": 1,
+      "mask_layer": 5,
+      "center_mil": [
+        295.3,
+        787.4
+      ],
+      "size_mm": [
+        8.0,
+        2.5
+      ],
+      "points_mil": [
+        [
+          137.8197,
+          738.1874
+        ],
+        [
+          452.7803,
+          738.1874
+        ],
+        [
+          452.7803,
+          836.6126
+        ],
+        [
+          137.8197,
+          836.6126
+        ],
+        [
+          137.8197,
+          738.1874
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.21811999999999934,
+      "limiting_obstacle": [
+        "E04",
+        "track d58eb4faa5110851"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          135.8512,
+          736.2189
+        ],
+        [
+          454.7488,
+          736.2189
+        ],
+        [
+          454.7488,
+          838.5811
+        ],
+        [
+          135.8512,
+          838.5811
+        ],
+        [
+          135.8512,
+          736.2189
+        ]
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "ref": "E09",
+      "net": "T09",
+      "layer": 1,
+      "mask_layer": 5,
+      "center_mil": [
+        689,
+        787.4
+      ],
+      "size_mm": [
+        8.0,
+        2.5
+      ],
+      "points_mil": [
+        [
+          531.5197,
+          738.1874
+        ],
+        [
+          846.4803,
+          738.1874
+        ],
+        [
+          846.4803,
+          836.6126
+        ],
+        [
+          531.5197,
+          836.6126
+        ],
+        [
+          531.5197,
+          738.1874
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.21811999999999934,
+      "limiting_obstacle": [
+        "E04",
+        "track d58eb4faa5110851"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          529.5512,
+          736.2189
+        ],
+        [
+          848.4488,
+          736.2189
+        ],
+        [
+          848.4488,
+          838.5811
+        ],
+        [
+          529.5512,
+          838.5811
+        ],
+        [
+          529.5512,
+          736.2189
+        ]
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "ref": "E10",
+      "net": "T10",
+      "layer": 1,
+      "mask_layer": 5,
+      "center_mil": [
+        1082.7,
+        787.4
+      ],
+      "size_mm": [
+        8.0,
+        2.5
+      ],
+      "points_mil": [
+        [
+          925.2197,
+          738.1874
+        ],
+        [
+          1240.1803,
+          738.1874
+        ],
+        [
+          1240.1803,
+          836.6126
+        ],
+        [
+          925.2197,
+          836.6126
+        ],
+        [
+          925.2197,
+          738.1874
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.21811999999999934,
+      "limiting_obstacle": [
+        "E04",
+        "track d58eb4faa5110851"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          923.2512,
+          736.2189
+        ],
+        [
+          1242.1488,
+          736.2189
+        ],
+        [
+          1242.1488,
+          838.5811
+        ],
+        [
+          923.2512,
+          838.5811
+        ],
+        [
+          923.2512,
+          736.2189
+        ]
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "ref": "E11",
+      "net": "T11",
+      "layer": 1,
+      "mask_layer": 5,
+      "center_mil": [
+        1476.4,
+        787.4
+      ],
+      "size_mm": [
+        8.0,
+        2.5
+      ],
+      "points_mil": [
+        [
+          1318.9197,
+          738.1874
+        ],
+        [
+          1633.8803,
+          738.1874
+        ],
+        [
+          1633.8803,
+          836.6126
+        ],
+        [
+          1318.9197,
+          836.6126
+        ],
+        [
+          1318.9197,
+          738.1874
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.21811999999999934,
+      "limiting_obstacle": [
+        "E04",
+        "track d58eb4faa5110851"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          1316.9512,
+          736.2189
+        ],
+        [
+          1635.8488,
+          736.2189
+        ],
+        [
+          1635.8488,
+          838.5811
+        ],
+        [
+          1316.9512,
+          838.5811
+        ],
+        [
+          1316.9512,
+          736.2189
+        ]
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "ref": "E12",
+      "net": "T12",
+      "layer": 1,
+      "mask_layer": 5,
+      "center_mil": [
+        1870.1,
+        787.4
+      ],
+      "size_mm": [
+        8.0,
+        2.5
+      ],
+      "points_mil": [
+        [
+          1712.6197,
+          738.1874
+        ],
+        [
+          2027.5803,
+          738.1874
+        ],
+        [
+          2027.5803,
+          836.6126
+        ],
+        [
+          1712.6197,
+          836.6126
+        ],
+        [
+          1712.6197,
+          738.1874
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.21811999999999934,
+      "limiting_obstacle": [
+        "E04",
+        "track d58eb4faa5110851"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          1710.6512,
+          736.2189
+        ],
+        [
+          2029.5488,
+          736.2189
+        ],
+        [
+          2029.5488,
+          838.5811
+        ],
+        [
+          1710.6512,
+          838.5811
+        ],
+        [
+          1710.6512,
+          736.2189
+        ]
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "ref": "E13",
+      "net": "T13",
+      "layer": 1,
+      "mask_layer": 5,
+      "center_mil": [
+        2263.8,
+        787.4
+      ],
+      "size_mm": [
+        8.0,
+        2.5
+      ],
+      "points_mil": [
+        [
+          2106.3197,
+          738.1874
+        ],
+        [
+          2421.2803,
+          738.1874
+        ],
+        [
+          2421.2803,
+          836.6126
+        ],
+        [
+          2106.3197,
+          836.6126
+        ],
+        [
+          2106.3197,
+          738.1874
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.21811999999999934,
+      "limiting_obstacle": [
+        "E04",
+        "track d58eb4faa5110851"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          2104.3512,
+          736.2189
+        ],
+        [
+          2423.2488,
+          736.2189
+        ],
+        [
+          2423.2488,
+          838.5811
+        ],
+        [
+          2104.3512,
+          838.5811
+        ],
+        [
+          2104.3512,
+          736.2189
+        ]
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "ref": "E14",
+      "net": "T14",
+      "layer": 1,
+      "mask_layer": 5,
+      "center_mil": [
+        2657.5,
+        787.4
+      ],
+      "size_mm": [
+        8.0,
+        2.5
+      ],
+      "points_mil": [
+        [
+          2500.0197,
+          738.1874
+        ],
+        [
+          2814.9803,
+          738.1874
+        ],
+        [
+          2814.9803,
+          836.6126
+        ],
+        [
+          2500.0197,
+          836.6126
+        ],
+        [
+          2500.0197,
+          738.1874
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.21811999999999934,
+      "limiting_obstacle": [
+        "E04",
+        "track d58eb4faa5110851"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          2498.0512,
+          736.2189
+        ],
+        [
+          2816.9488,
+          736.2189
+        ],
+        [
+          2816.9488,
+          838.5811
+        ],
+        [
+          2498.0512,
+          838.5811
+        ],
+        [
+          2498.0512,
+          736.2189
+        ]
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "ref": "E15",
+      "net": "T15",
+      "layer": 2,
+      "mask_layer": 6,
+      "center_mil": [
+        295.3,
+        492.1
+      ],
+      "size_mm": [
+        4.2,
+        4.1
+      ],
+      "points_mil": [
+        [
+          212.6228,
+          411.3913
+        ],
+        [
+          377.9772,
+          411.3913
+        ],
+        [
+          377.9772,
+          572.8087
+        ],
+        [
+          212.6228,
+          572.8087
+        ],
+        [
+          212.6228,
+          411.3913
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.2301621123254387,
+      "limiting_obstacle": [
+        "E17",
+        "track 1d640725e10fc3d6"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          210.6543,
+          409.4228
+        ],
+        [
+          379.9457,
+          409.4228
+        ],
+        [
+          379.9457,
+          574.7772
+        ],
+        [
+          210.6543,
+          574.7772
+        ],
+        [
+          210.6543,
+          409.4228
+        ]
+      ],
+      "mask_size_mm": [
+        4.3,
+        4.199999999999999
+      ]
+    },
+    {
+      "ref": "E16",
+      "net": "T16",
+      "layer": 2,
+      "mask_layer": 6,
+      "center_mil": [
+        885.8,
+        492.1
+      ],
+      "size_mm": [
+        4.2,
+        4.1
+      ],
+      "points_mil": [
+        [
+          803.1228,
+          411.3913
+        ],
+        [
+          968.4772,
+          411.3913
+        ],
+        [
+          968.4772,
+          572.8087
+        ],
+        [
+          803.1228,
+          572.8087
+        ],
+        [
+          803.1228,
+          411.3913
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.2301621123254387,
+      "limiting_obstacle": [
+        "E17",
+        "track 1d640725e10fc3d6"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          801.1543,
+          409.4228
+        ],
+        [
+          970.4457,
+          409.4228
+        ],
+        [
+          970.4457,
+          574.7772
+        ],
+        [
+          801.1543,
+          574.7772
+        ],
+        [
+          801.1543,
+          409.4228
+        ]
+      ],
+      "mask_size_mm": [
+        4.3,
+        4.199999999999999
+      ]
+    },
+    {
+      "ref": "E17",
+      "net": "T17",
+      "layer": 2,
+      "mask_layer": 6,
+      "center_mil": [
+        1476.4,
+        492.1
+      ],
+      "size_mm": [
+        4.2,
+        4.1
+      ],
+      "points_mil": [
+        [
+          1393.7228,
+          411.3913
+        ],
+        [
+          1559.0772,
+          411.3913
+        ],
+        [
+          1559.0772,
+          572.8087
+        ],
+        [
+          1393.7228,
+          572.8087
+        ],
+        [
+          1393.7228,
+          411.3913
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.2301621123254387,
+      "limiting_obstacle": [
+        "E17",
+        "track 1d640725e10fc3d6"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          1391.7543,
+          409.4228
+        ],
+        [
+          1561.0457,
+          409.4228
+        ],
+        [
+          1561.0457,
+          574.7772
+        ],
+        [
+          1391.7543,
+          574.7772
+        ],
+        [
+          1391.7543,
+          409.4228
+        ]
+      ],
+      "mask_size_mm": [
+        4.3,
+        4.199999999999999
+      ]
+    },
+    {
+      "ref": "E18",
+      "net": "T18",
+      "layer": 2,
+      "mask_layer": 6,
+      "center_mil": [
+        2066.9,
+        492.1
+      ],
+      "size_mm": [
+        4.2,
+        4.1
+      ],
+      "points_mil": [
+        [
+          1984.2228,
+          411.3913
+        ],
+        [
+          2149.5772,
+          411.3913
+        ],
+        [
+          2149.5772,
+          572.8087
+        ],
+        [
+          1984.2228,
+          572.8087
+        ],
+        [
+          1984.2228,
+          411.3913
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.2301621123254387,
+      "limiting_obstacle": [
+        "E17",
+        "track 1d640725e10fc3d6"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          1982.2543,
+          409.4228
+        ],
+        [
+          2151.5457,
+          409.4228
+        ],
+        [
+          2151.5457,
+          574.7772
+        ],
+        [
+          1982.2543,
+          574.7772
+        ],
+        [
+          1982.2543,
+          409.4228
+        ]
+      ],
+      "mask_size_mm": [
+        4.3,
+        4.199999999999999
+      ]
+    },
+    {
+      "ref": "E19",
+      "net": "T19",
+      "layer": 2,
+      "mask_layer": 6,
+      "center_mil": [
+        2657.5,
+        492.1
+      ],
+      "size_mm": [
+        4.2,
+        4.1
+      ],
+      "points_mil": [
+        [
+          2574.8228,
+          411.3913
+        ],
+        [
+          2740.1772,
+          411.3913
+        ],
+        [
+          2740.1772,
+          572.8087
+        ],
+        [
+          2574.8228,
+          572.8087
+        ],
+        [
+          2574.8228,
+          411.3913
+        ]
+      ],
+      "foreign_copper_clearance_mm": 0.2301621123254387,
+      "limiting_obstacle": [
+        "E17",
+        "track 1d640725e10fc3d6"
+      ],
+      "type": "net-bound static copper extension plus matching solder-mask opening",
+      "base_pad_mm": [
+        3.44932,
+        1.8491199999999999
+      ],
+      "mask_points_mil": [
+        [
+          2572.8543,
+          409.4228
+        ],
+        [
+          2742.1457,
+          409.4228
+        ],
+        [
+          2742.1457,
+          574.7772
+        ],
+        [
+          2572.8543,
+          574.7772
+        ],
+        [
+          2572.8543,
+          409.4228
+        ]
+      ],
+      "mask_size_mm": [
+        4.3,
+        4.199999999999999
+      ]
+    }
+  ],
+  "host_geometry_quantization_mil": 0.0001
+}

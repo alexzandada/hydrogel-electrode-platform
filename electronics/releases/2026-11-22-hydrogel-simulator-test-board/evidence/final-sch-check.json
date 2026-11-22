@@ -1,0 +1,38 @@
+{
+  "id": "req_2006",
+  "ok": true,
+  "result": {
+    "passed": true,
+    "summary": {
+      "floatingPins": 0,
+      "componentsWithFloating": 0,
+      "geomNetMismatches": 0,
+      "netMarkerMismatches": 0,
+      "multiNetWires": 0,
+      "wireCrossings": 0,
+      "wireOverPins": 0,
+      "zeroLengthWires": 0,
+      "danglingWires": 0,
+      "duplicateNetMarkers": 0,
+      "titleblockOverlaps": 0,
+      "outOfSheet": 0,
+      "markerOverlaps": 0,
+      "missingPartitions": 0,
+      "redundantNetMarkers": 0,
+      "foldedNetLabels": 0,
+      "reversedNetFlags": 0,
+      "polarityConventionOutliers": 0,
+      "total": 1
+    },
+    "findings": [
+      {
+        "type": "titleblock-key-absent",
+        "level": "info",
+        "count": 3,
+        "message": "这一页的图签模板没有这些明细项:Name、Drawed、Description —— 写入会被拒(`sch titleblock` 只接受当前页已有的 key)。本页可用 key:(无可写明细项)"
+      }
+    ]
+  },
+  "type": "response",
+  "version": "v1"
+}

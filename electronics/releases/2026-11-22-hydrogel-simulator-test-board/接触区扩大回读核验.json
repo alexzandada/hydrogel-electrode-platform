@@ -1,0 +1,290 @@
+{
+  "passed": true,
+  "count_copper_extensions": 19,
+  "count_solder_mask_openings": 19,
+  "copper_and_mask_geometry_exactly_match_quantized_source": true,
+  "all_19_contact_centers_and_original_pad_nets_unchanged": true,
+  "all_19_cover_2x2_electrode_faces_at_nominal_alignment": true,
+  "all_58_component_records_unchanged": true,
+  "all_322_tracks_and_10_vias_unchanged": true,
+  "visible_text_intersections_with_new_mask_openings": [],
+  "not_covered": "Footprint-owned silkscreen line artwork is not exposed in this text-only audit. Fabricator must clip all silk to solder-mask openings; no production Gerber reviewed.",
+  "matches": [
+    {
+      "contact": "E01",
+      "net": "T01",
+      "copper_primitive": "d1ab787a099b500c",
+      "mask_primitive": "8d4f8e137c5d5487",
+      "nominal_size_mm": [
+        8.0,
+        2.5
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "contact": "E02",
+      "net": "T02",
+      "copper_primitive": "af9236c41ddc5cda",
+      "mask_primitive": "dc0d2cecaa414ed3",
+      "nominal_size_mm": [
+        8.0,
+        2.5
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "contact": "E03",
+      "net": "T03",
+      "copper_primitive": "ce6c6acc1897f818",
+      "mask_primitive": "a1e6c0577fa2037b",
+      "nominal_size_mm": [
+        8.0,
+        2.5
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "contact": "E04",
+      "net": "T04",
+      "copper_primitive": "58cd7eda00721689",
+      "mask_primitive": "73a6c51456b98b1d",
+      "nominal_size_mm": [
+        8.0,
+        2.5
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "contact": "E05",
+      "net": "T05",
+      "copper_primitive": "13ba464d95143f26",
+      "mask_primitive": "a34dec9d7290c401",
+      "nominal_size_mm": [
+        8.0,
+        2.5
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "contact": "E06",
+      "net": "T06",
+      "copper_primitive": "9c5f63f5e879536d",
+      "mask_primitive": "06fd883c578a62cc",
+      "nominal_size_mm": [
+        8.0,
+        2.5
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "contact": "E07",
+      "net": "T07",
+      "copper_primitive": "2f8d6778c8ab9871",
+      "mask_primitive": "7fec0851c352ac60",
+      "nominal_size_mm": [
+        8.0,
+        2.5
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "contact": "E08",
+      "net": "T08",
+      "copper_primitive": "f6e0b367e365c89e",
+      "mask_primitive": "cfc43f311398397f",
+      "nominal_size_mm": [
+        8.0,
+        2.5
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "contact": "E09",
+      "net": "T09",
+      "copper_primitive": "cdead2e7682e3066",
+      "mask_primitive": "d26a81a2f82aecb1",
+      "nominal_size_mm": [
+        8.0,
+        2.5
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "contact": "E10",
+      "net": "T10",
+      "copper_primitive": "6548333e834ca270",
+      "mask_primitive": "248a02abe8de0f3f",
+      "nominal_size_mm": [
+        8.0,
+        2.5
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "contact": "E11",
+      "net": "T11",
+      "copper_primitive": "253edc5808ffc005",
+      "mask_primitive": "c311f1ea058bd7da",
+      "nominal_size_mm": [
+        8.0,
+        2.5
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "contact": "E12",
+      "net": "T12",
+      "copper_primitive": "d39e1cdca849557f",
+      "mask_primitive": "1918a5f87b79145e",
+      "nominal_size_mm": [
+        8.0,
+        2.5
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "contact": "E13",
+      "net": "T13",
+      "copper_primitive": "d0e004f870261c16",
+      "mask_primitive": "515219c80b53f09b",
+      "nominal_size_mm": [
+        8.0,
+        2.5
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "contact": "E14",
+      "net": "T14",
+      "copper_primitive": "39a2bb3b4dc6c54c",
+      "mask_primitive": "451de0ff3c9bfdf2",
+      "nominal_size_mm": [
+        8.0,
+        2.5
+      ],
+      "mask_size_mm": [
+        8.1,
+        2.6
+      ]
+    },
+    {
+      "contact": "E15",
+      "net": "T15",
+      "copper_primitive": "a64419bb8c26aa7f",
+      "mask_primitive": "0b3e2c6f564b5da4",
+      "nominal_size_mm": [
+        4.2,
+        4.1
+      ],
+      "mask_size_mm": [
+        4.3,
+        4.199999999999999
+      ]
+    },
+    {
+      "contact": "E16",
+      "net": "T16",
+      "copper_primitive": "5d494a69af4d2dae",
+      "mask_primitive": "7776dfc38968b504",
+      "nominal_size_mm": [
+        4.2,
+        4.1
+      ],
+      "mask_size_mm": [
+        4.3,
+        4.199999999999999
+      ]
+    },
+    {
+      "contact": "E17",
+      "net": "T17",
+      "copper_primitive": "3cc02fcf1395642b",
+      "mask_primitive": "2e05ed6a0d1f7f44",
+      "nominal_size_mm": [
+        4.2,
+        4.1
+      ],
+      "mask_size_mm": [
+        4.3,
+        4.199999999999999
+      ]
+    },
+    {
+      "contact": "E18",
+      "net": "T18",
+      "copper_primitive": "8c17ec7f0749dfbb",
+      "mask_primitive": "69ad5e41d60134c1",
+      "nominal_size_mm": [
+        4.2,
+        4.1
+      ],
+      "mask_size_mm": [
+        4.3,
+        4.199999999999999
+      ]
+    },
+    {
+      "contact": "E19",
+      "net": "T19",
+      "copper_primitive": "6fe8243a284f600d",
+      "mask_primitive": "1558747da94d89e3",
+      "nominal_size_mm": [
+        4.2,
+        4.1
+      ],
+      "mask_size_mm": [
+        4.3,
+        4.199999999999999
+      ]
+    }
+  ],
+  "two_saved_reload_readbacks": [
+    {
+      "capturedAt": "2026-11-22T15:04:04.965862Z",
+      "semanticSha256": "bdcdcfb9a6d546cefe3df06cfa236d9f18ef62028c8f08583ac61ad435186257"
+    },
+    {
+      "capturedAt": "2026-11-22T15:06:28.576598Z",
+      "semanticSha256": "344aa43039c9295a9fd0364c80a3190863c3ba00cab530fcb054f430c764aa29"
+    }
+  ]
+}

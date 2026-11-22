@@ -1,0 +1,248 @@
+{
+  "source_revision": "3ab3ab361990a29feef60aa1a68da6b563e16e8b",
+  "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+  "documentUuid": "df8ac58f5304a195",
+  "lower_row_dy_raw": 0,
+  "moved_primitive_ids": [],
+  "network_changes": false,
+  "pcb_copper_changes": true,
+  "native_text_language": "zh-CN",
+  "netport_names_shown": 28,
+  "channels": [
+    {
+      "channel": 1,
+      "input": "E01",
+      "input_net": "T01",
+      "output": "E15",
+      "output_net": "T15",
+      "original_1k_count": 2,
+      "count_200": 0,
+      "count_1000": 2,
+      "equivalent_ohms": 500.0,
+      "resistors": [
+        "R001",
+        "R002"
+      ]
+    },
+    {
+      "channel": 2,
+      "input": "E02",
+      "input_net": "T02",
+      "output": "E16",
+      "output_net": "T16",
+      "original_1k_count": 1,
+      "count_200": 0,
+      "count_1000": 1,
+      "equivalent_ohms": 1000.0,
+      "resistors": [
+        "R003"
+      ]
+    },
+    {
+      "channel": 3,
+      "input": "E03",
+      "input_net": "T03",
+      "output": "E17",
+      "output_net": "T17",
+      "original_1k_count": 3,
+      "count_200": 0,
+      "count_1000": 3,
+      "equivalent_ohms": 333.3333333333333,
+      "resistors": [
+        "R004",
+        "R005",
+        "R006"
+      ]
+    },
+    {
+      "channel": 4,
+      "input": "E04",
+      "input_net": "T04",
+      "output": "E18",
+      "output_net": "T18",
+      "original_1k_count": 4,
+      "count_200": 0,
+      "count_1000": 4,
+      "equivalent_ohms": 250.0,
+      "resistors": [
+        "R007",
+        "R008",
+        "R009",
+        "R010"
+      ]
+    },
+    {
+      "channel": 5,
+      "input": "E05",
+      "input_net": "T05",
+      "output": "E19",
+      "output_net": "T19",
+      "original_1k_count": 3,
+      "count_200": 0,
+      "count_1000": 3,
+      "equivalent_ohms": 333.3333333333333,
+      "resistors": [
+        "R011",
+        "R012",
+        "R013"
+      ]
+    },
+    {
+      "channel": 6,
+      "input": "E06",
+      "input_net": "T06",
+      "output": "E15",
+      "output_net": "T15",
+      "original_1k_count": 7,
+      "count_200": 1,
+      "count_1000": 2,
+      "equivalent_ohms": 142.85714285714286,
+      "resistors": [
+        "R014",
+        "R015",
+        "R016"
+      ]
+    },
+    {
+      "channel": 7,
+      "input": "E07",
+      "input_net": "T07",
+      "output": "E16",
+      "output_net": "T16",
+      "original_1k_count": 6,
+      "count_200": 1,
+      "count_1000": 1,
+      "equivalent_ohms": 166.66666666666666,
+      "resistors": [
+        "R017",
+        "R018"
+      ]
+    },
+    {
+      "channel": 8,
+      "input": "E08",
+      "input_net": "T08",
+      "output": "E17",
+      "output_net": "T17",
+      "original_1k_count": 7,
+      "count_200": 1,
+      "count_1000": 2,
+      "equivalent_ohms": 142.85714285714286,
+      "resistors": [
+        "R019",
+        "R020",
+        "R021"
+      ]
+    },
+    {
+      "channel": 9,
+      "input": "E09",
+      "input_net": "T09",
+      "output": "E18",
+      "output_net": "T18",
+      "original_1k_count": 6,
+      "count_200": 1,
+      "count_1000": 1,
+      "equivalent_ohms": 166.66666666666666,
+      "resistors": [
+        "R022",
+        "R023"
+      ]
+    },
+    {
+      "channel": 10,
+      "input": "E10",
+      "input_net": "T10",
+      "output": "E19",
+      "output_net": "T19",
+      "original_1k_count": 6,
+      "count_200": 1,
+      "count_1000": 1,
+      "equivalent_ohms": 166.66666666666666,
+      "resistors": [
+        "R024",
+        "R025"
+      ]
+    },
+    {
+      "channel": 11,
+      "input": "E11",
+      "input_net": "T11",
+      "output": "E15",
+      "output_net": "T15",
+      "original_1k_count": 10,
+      "count_200": 2,
+      "count_1000": 0,
+      "equivalent_ohms": 100.0,
+      "resistors": [
+        "R026",
+        "R027"
+      ]
+    },
+    {
+      "channel": 12,
+      "input": "E12",
+      "input_net": "T12",
+      "output": "E16",
+      "output_net": "T16",
+      "original_1k_count": 10,
+      "count_200": 2,
+      "count_1000": 0,
+      "equivalent_ohms": 100.0,
+      "resistors": [
+        "R028",
+        "R029"
+      ]
+    },
+    {
+      "channel": 13,
+      "input": "E13",
+      "input_net": "T13",
+      "output": "E17",
+      "output_net": "T17",
+      "original_1k_count": 9,
+      "count_200": 1,
+      "count_1000": 4,
+      "equivalent_ohms": 111.11111111111111,
+      "resistors": [
+        "R030",
+        "R031",
+        "R032",
+        "R033",
+        "R034"
+      ]
+    },
+    {
+      "channel": 14,
+      "input": "E14",
+      "input_net": "T14",
+      "output": "E18",
+      "output_net": "T18",
+      "original_1k_count": 9,
+      "count_200": 1,
+      "count_1000": 4,
+      "equivalent_ohms": 111.11111111111111,
+      "resistors": [
+        "R035",
+        "R036",
+        "R037",
+        "R038",
+        "R039"
+      ]
+    }
+  ],
+  "pcb_track_and_via_changes": false,
+  "contact_expansion_source": "接触区扩大源.json",
+  "native_contact_copper_sizes_mm": {
+    "upper": [
+      8,
+      2.5
+    ],
+    "lower": [
+      4.2,
+      4.1
+    ]
+  },
+  "bottom_designator_y_mil": 350,
+  "new_native_schematic_annotation_count": 18
+}
