@@ -96,8 +96,10 @@
 
 ## T028 / V2.7 双尺寸兼容旧电极板
 
-- 状态：进行中（本地交付完成；已获本轮上传授权，待远端读回）。设备：Codex / Mac。
+- 状态：完成（已上传任务分支并逐文件读回，PR #18开放，未合并main）。设备：Codex / Mac。
 - 输入：main aef66dd及云端75×50建议；用户随后限定“只要75×25和75×50，尽量复用，适配以前电极板子”。
 - 分支：task/T028-mac-v27-modular-trays；文件范围：outputs/T028/four-post-v2-7-modular、PROJECT_STATE/TASKS/DECISIONS与本任务交接。
 - 完成条件：完整可编辑模型、两种P04、8种逐件STL、尺寸图/DXF、参数源代码、BOM、PDF、48工况及4组连续扫掠、重建与ZIP校验。本地证据随交付保存。
 - 既有V2.6、现有EDA和固件不改。75×50沿用旧中部阵列，放弃方案B及改上板孔的路线；实物接触/刚度/材料验收另行完成。
+
+- 上传证据：交付提交63b4794；[PR #18](https://github.com/alexzandada/hydrogel-electrode-platform/pull/18)开放；547个Git blob/权限逐项一致，见[T028交接](docs/handoffs/20261125-T028-v27-legacy-compatible.md)。

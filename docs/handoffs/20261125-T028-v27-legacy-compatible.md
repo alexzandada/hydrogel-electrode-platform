@@ -8,4 +8,6 @@
 - 证据：checks/blend_readback.json、independent_checks.json、rebuild_check.json、验证摘要.md、SHA256SUMS.txt；48静态工况和4组完整连续扫掠通过，源代码重建STL一致，ZIP检查通过。
 - 旧版、EDA和固件未修改。未执行新DRC/ERC、材料/强度/压力/湿态接触或制造验收。
 - 螺孔保留：上76×46、下84×58未调整，后续仍可改孔。上84×58仅为待实施候选；改孔需匹配PCB/P02并重新核对电路及连续换样，详见交付内“螺孔未改与后续优化.md”。
-- 下一步：按用户授权上传后读回远端文件并补充发布证据；实物先干装，再湿态和空白验证。main合并另行授权。
+- 实际上传：交付提交 `63b47948fa66d756888edeb88b598901286d10c4`，远端树 `62d150afa21d96cc41b4b77643afbf34dc031d0e`；[PR #18](https://github.com/alexzandada/hydrogel-electrode-platform/pull/18)开放，未合并main。
+- 远端读回：547个仓库Git blob的SHA/权限全部等于本地提交，70个变更路径已核实；螺孔记录原始字节相等。三个ZIP的Git blob包含在逐文件比对中，ZIP CRC/SHA256见打包记录。证据见[上传核验JSON](20261125-T028-upload-verification.json)。
+- 下一步：保留本最小改动版供审阅；实物先干装，再湿态和空白验证，后续按需另开孔位优化任务。main合并另行授权。
