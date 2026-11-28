@@ -3,15 +3,16 @@ from __future__ import annotations
 
 import math
 import re
+import random
 import struct
 from datetime import datetime
 from uuid import uuid4
 
 SIGNATURE = 0x31585045
-MIN_MV, MAX_MV, STEP_MV = 2000, 12000, 1
+MIN_MV, MAX_MV, STEP_MV = 2000, 9000, 1
 MIN_EDGE, MAX_ON, MAX_WAVE, MAX_REST, MAX_PULSES, MAX_STEPS = 100, 5000, 60000, 60000, 100, 1024
 MODES = {"01": "single_pair", "02": "voltage_sequence", "03": "electrode_matrix", "04": "encoded_training"}
-PHASE = {"before": 2, "training": 1, "after": 2, "excitation": 3, "scan": 3, "combination": 3}
+PHASE = {"before": 2, "training": 1, "checkpoint": 2, "after": 2, "excitation": 3, "scan": 3, "combination": 3}
 SEGMENT = struct.Struct("<IHHHBBHHIIIB")
 
 
@@ -60,7 +61,7 @@ def routes(d, single=False):
 def stimulus(d):
     mv = d["mv"]
     if type(mv) is not int or not MIN_MV <= mv <= MAX_MV:
-        raise ValueError("目标 VEXC 须在 2～12 V 之间，最多三位小数")
+        raise ValueError("目标 VEXC 须在 2～9 V 之间，最多三位小数")
     rest = bounded(d.get("rest_ms", 0), 0, MAX_REST, "段后休息（ms）")
     if d["wave"] == "continuous":
         on, off, count = bounded(d["duration_ms"], MIN_EDGE, MAX_ON, "持续时间（ms）"), 0, 1
@@ -123,10 +124,18 @@ def _compile(d):
         rep = bounded(d.get("repeat", 1), 1, 20, "每组重复次数")
         metadata["matrix_state"] = label(d.get("matrix_state", ""), "样品测量状态", 120)
         if d.get("scan") is True:
-            for upper in range(14):
-                for lower in range(5):
-                    add(1 << upper, 1 << lower, wave, "scan",
-                        f"T{upper + 1:02d}–B{lower + 1:02d}", rep, top=upper + 1, bottom=lower + 1)
+            order = d.get("scan_order", "sequential")
+            if order not in ("sequential", "random"):
+                raise ValueError("未知扫描顺序")
+            pairs = [(t, b) for t in range(14) for b in range(5)]
+            metadata["scan_order"] = order
+            if order == "random":
+                seed = bounded(d.get("random_seed", 0), 0, 2147483647, "扫描随机种子")
+                random.Random(seed).shuffle(pairs)
+                metadata["random_seed"] = seed
+            for upper, lower in pairs:
+                add(1 << upper, 1 << lower, wave, "scan",
+                    f"T{upper + 1:02d}–B{lower + 1:02d}", rep, top=upper + 1, bottom=lower + 1)
         elif d.get("scan") is False:
             for i, row in enumerate(entries(d["routes"], 70, "电极组合"), 1):
                 add(*routes(row), wave, "combination", f"组合 {i}", rep)
@@ -137,18 +146,49 @@ def _compile(d):
         if group not in ("trained", "sham", "untrained"):
             raise ValueError("请选择训练组或对照组")
         metadata["group"] = group
-        read_wave = stimulus(d["read_wave"])
-        read_repeat = bounded(d.get("read_repeat", 1), 1, 20, "每个读出图案的重复次数")
+        legacy = not any(k in d for k in ("before_rounds", "after_rounds", "read_after_cycles", "checkpoint_rounds"))
+        default_reads = bounded(d.get("read_repeat", 1), 1, 20, "每个读出图案的重复次数") if legacy else 1
+        before = bounded(d.get("before_rounds", default_reads), 0, 20, "前测轮数")
+        after = bounded(d.get("after_rounds", default_reads), 0, 20, "最终后测轮数")
+        order = d.get("read_order", "pattern" if legacy else "round")
+        if order not in ("pattern", "round"):
+            raise ValueError("未知读出顺序")
+        cycles = 0 if group == "untrained" else bounded(d.get("cycles", 1), 1, 200, "训练轮数")
+        checkpoints = set()
+        for cycle in entries(d.get("read_after_cycles", []), 200, "训练中读出位置", 0):
+            if not cycles:
+                raise ValueError("未训练对照没有训练轮后读出，请使用前测与最终后测")
+            cycle = bounded(cycle, 1, cycles, "插入读出的训练轮号")
+            if cycle in checkpoints:
+                raise ValueError("插入读出的训练轮号不能重复")
+            checkpoints.add(cycle)
+        checkpoint_rounds = bounded(d.get("checkpoint_rounds", 1), 1, 20, "每个节点的读出轮数") if checkpoints else 0
+        has_readout = before or after or checkpoints
+        if not (has_readout or cycles):
+            raise ValueError("请至少安排一轮读出或训练")
+        metadata.update(before_rounds=before, after_rounds=after, read_order=order,
+                        read_after_cycles=sorted(checkpoints), checkpoint_rounds=checkpoint_rounds)
+        read_wave = stimulus(d["read_wave"]) if has_readout else None
         readouts, seen = [], set()
-        for row in entries(d["readouts"], 40, "读出图案"):
+        for row in entries(d["readouts"], 40, "读出图案") if has_readout else []:
             name = label(row["name"], "读出图案名", 48, True)
             if name in seen:
                 raise ValueError("读出图案名称不能重复")
             seen.add(name)
             readouts.append((routes(row), name))
-        for masks, name in readouts:
-            add(*masks, read_wave, "before", name, read_repeat)
-        if group != "untrained":
+        def add_readout(stage, rounds, **extra):
+            if not rounds:
+                return
+            if order == "pattern":
+                for masks, name in readouts:
+                    add(*masks, read_wave, stage, name, rounds, **extra)
+            else:
+                for read_round in range(1, rounds + 1):
+                    for masks, name in readouts:
+                        add(*masks, read_wave, stage, name, read_round=read_round, **extra)
+
+        add_readout("before", before)
+        if cycles:
             training = []
             names_seen = set()
             for row in entries(d["training"], 100, "训练序列"):
@@ -157,15 +197,16 @@ def _compile(d):
                     raise ValueError("同一训练序列内的图案名称不能重复")
                 names_seen.add(name)
                 training.append((routes(row), stimulus(row), name, bounded(row.get("repeat", 1), 1, 200, "图案重复次数")))
-            for cycle in range(1, bounded(d.get("cycles", 1), 1, 200, "训练轮数") + 1):
+            for cycle in range(1, cycles + 1):
                 for masks, wave, name, rep in training:
                     add(*masks, wave, "training", name, rep, cycle=cycle)
-        wait_ms = bounded(d.get("wait_s", 0), 0, 600, "后测前静置秒数") * 1000
+                if cycle in checkpoints:
+                    add_readout("checkpoint", checkpoint_rounds, cycle=cycle)
+        wait_ms = bounded(d.get("wait_s", 0), 0, 600, "最终后测前静置秒数") * 1000 if after else 0
         if wait_ms:
             stage_ms += wait_ms
             actions.append(dict(kind="wait", duration_ms=wait_ms, message="后测前静置（激励已关断）"))
-        for masks, name in readouts:
-            add(*masks, read_wave, "after", name, read_repeat)
+        add_readout("after", after)
     if stage_ms > 6 * 3600 * 1000:
         raise ValueError("计划中的波形与休息合计不能超过 6 小时")
     return dict(schema_version=1, mode=mode, experiment=MODES[mode], sample_id=sample,

@@ -69,6 +69,8 @@
 
 ## T021：四实验网页、电脑端软件与 EPX1 固件
 
+- 2026-11-28 更新交付包含新版网页与 Python 后端、EPX1 源码和预编译镜像、[四实验计划](software/epx1/拿到样品后_四实验完整计划.md)。详见 [本轮交接](docs/handoffs/20261128-T021-workbench-and-sample-plan.md)。
+
 - 状态：完成。交付提交 c577ddea 已推送并读回核验。执行设备：Windows；目标分支 `task/T021-win-experiment-workbench`。
 - 内容：[网页、Python 服务、本地启动器及主控程序](software/epx1/README.md)。
 - 完成条件：验证跨页选择、批量 CSV 导出、整目录删除及固件校验，核对 GitHub 分支和提交。见 [T021 交接](docs/handoffs/20261117-T021-win-experiment-workbench.md)。

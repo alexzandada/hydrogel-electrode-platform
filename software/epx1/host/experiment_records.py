@@ -4,6 +4,7 @@ from __future__ import annotations
 import csv
 import json
 import math
+import statistics
 from collections import defaultdict
 from datetime import datetime
 
@@ -11,7 +12,25 @@ from experiment_plan import bounded, label, number
 
 CHANNELS = [f"B{i + 1:02d}" for i in range(5)]
 FILES = {"experiment.json", "commands.pnn", "raw.pnn", "samples.csv", "events.jsonl",
-         "summary.json", "steps.csv", "scan.csv", "training.csv", "readout.csv", "manual.csv"}
+         "summary.json", "steps.csv", "scan.csv", "training.csv", "readout.csv", "manual.csv", "pulses.csv"}
+
+
+class Moments:
+    """Stable online moments; no need to retain a whole long experiment in RAM."""
+    def __init__(self):
+        self.n = 0
+        self.mean = [0.0] * 5
+        self.m2 = [0.0] * 5
+
+    def add(self, values):
+        self.n += 1
+        for i, x in enumerate(values):
+            delta = x - self.mean[i]
+            self.mean[i] += delta / self.n
+            self.m2[i] += delta * (x - self.mean[i])
+
+    def sd(self):
+        return [math.sqrt(max(0, x) / (self.n - 1)) for x in self.m2] if self.n > 1 else [None] * 5
 
 
 def time_iso():
@@ -43,6 +62,15 @@ class Capture:
         self.units = "A" if self.cal else "code"
         self.sample_n = 0
         self.stats = {}
+        self.moments = defaultdict(Moments)
+        self.raw_moments = defaultdict(Moments)
+        self.baselines = defaultdict(Moments)
+        self.pulse_moments = defaultdict(Moments)
+        self.valid_pulses = defaultdict(set)
+        self.voltage_ranges = {}
+        self.integrals = defaultdict(lambda: [0.0] * 5)
+        self.integral_us = defaultdict(int)
+        self.previous_valid = None
         self.completed = set()
         self.integrity = dict(packet_gaps=0, sample_gaps=0, drdy_gaps=0, time_errors=0)
         self.files = []
@@ -77,6 +105,63 @@ class Capture:
                                      ensure_ascii=False, separators=(",", ":")) + "\n")
         self.events.flush()
 
+    def readout_results(self, steps, populated):
+        planned = defaultdict(int)
+        windows = defaultdict(list)
+        voltages = defaultdict(list)
+        stages = ("before", "after", "checkpoint")
+
+        def key(step):
+            return step["name"], step["stage"], step.get("cycle", 0)
+
+        for step in steps:
+            if step["stage"] in stages:
+                planned[key(step)] += 1
+        for step, values in populated:
+            if step["stage"] in stages:
+                group = key(step)
+                windows[group].append(values)
+                n, volts, _ = self.stats[step["index"]]
+                voltages[group].append(volts / n)
+
+        def readout(group):
+            rows = windows[group]
+            return dict(expected=planned.get(group, 0), n=len(rows),
+                        mean=[statistics.mean(v) for v in zip(*rows)] if rows else None,
+                        sd=[statistics.stdev(v) for v in zip(*rows)] if len(rows) > 1 else None,
+                        vexc_mv=statistics.mean(voltages[group]) if rows else None)
+
+        names = dict.fromkeys(name for name, stage, _ in planned if stage != "checkpoint")
+        training, checkpoints, table = [], [], []
+        for name in names:
+            pre, post = (readout((name, stage, 0)) for stage in ("before", "after"))
+            both = bool(pre["expected"] and post["expected"])
+            complete = both and all(r["n"] == r["expected"] for r in (pre, post))
+            delta = [y - x for x,y in zip(pre["mean"], post["mean"])] if complete else None
+            same_count = pre["expected"] if pre["expected"] == post["expected"] else None
+            training.append(dict(pattern=name, before=pre["mean"], after=post["mean"], delta=delta,
+                                 n_before=pre["n"], n_after=post["n"], expected_readouts=same_count,
+                                 expected_before=pre["expected"], expected_after=post["expected"],
+                                 comparison_complete=complete, before_sd=pre["sd"], after_sd=post["sd"],
+                                 before_vexc_mv=pre["vexc_mv"], after_vexc_mv=post["vexc_mv"]))
+            table.append([csv_text(name), pre["n"], post["n"],
+                          *(pre["mean"] or [None] * 5), *(post["mean"] or [None] * 5), *(delta or [None] * 5),
+                          same_count, complete, *(pre["sd"] or [None] * 5), *(post["sd"] or [None] * 5),
+                          pre["vexc_mv"], post["vexc_mv"], pre["expected"], post["expected"]])
+        for group in planned:
+            name, stage, cycle = group
+            if stage == "checkpoint":
+                checkpoints.append(dict(pattern=name, cycle=cycle, **readout(group)))
+        if training:
+            csv_file(self.path / "training.csv", ["pattern", "n_before", "n_after"] + [
+                f"{ch}_{stage}_{self.units}" for stage in ("before", "after", "delta") for ch in CHANNELS] +
+                ["expected_readouts", "comparison_complete"] + [f"{ch}_{stage}_sd_{self.units}" for stage in ("before", "after") for ch in CHANNELS] +
+                ["before_vexc_mv", "after_vexc_mv", "expected_before", "expected_after"], table)
+        analysis = {"training": training} if training else {}
+        if checkpoints:
+            analysis["training_checkpoints"] = checkpoints
+        return analysis
+
     def record(self, s, step):
         good = bool(s["flags"] & 1 and not s["flags"] & (2 | 4 | 8 | 64 | 128) and
                     s["routes_confirmed"] and s["stage"] == "pulse")
@@ -88,12 +173,35 @@ class Capture:
                               s["upper_mask"], s["lower_mask"], s["routes_confirmed"], s["flags"],
                               s["voltage_mv"], s["adc_status"], *raw, *(cur or [""] * 5)])
         self.sample_n += 1
+        idx = step["index"]
+        if (not s["upper_mask"] and s["routes_confirmed"] and
+                s["stage"] in ("idle", "off_guard", "lower_settle") and
+                not s["flags"] & (2 | 4 | 8 | 64 | 128)):
+            self.baselines[idx].add(raw)
         if good:
-            stats = self.stats.setdefault(step["index"], [0, 0, [0] * 5])
+            values = cur or raw
+            self.moments[idx].add(values)
+            self.raw_moments[idx].add(raw)
+            self.pulse_moments[idx, s["sample"]].add(values)
+            self.valid_pulses[idx].add(s["sample"])
+            bounds = self.voltage_ranges.setdefault(idx, [s["voltage_mv"], s["voltage_mv"]])
+            bounds[0], bounds[1] = min(bounds[0], s["voltage_mv"]), max(bounds[1], s["voltage_mv"])
+            key = (idx, s["sample"])
+            if self.previous_valid is not None and self.previous_valid[0] == key:
+                _, when, prev = self.previous_valid
+                dt = s["time_us"] - when
+                if dt > 0:
+                    self.integral_us[idx] += dt
+                    for i, x in enumerate(values):
+                        self.integrals[idx][i] += (prev[i] + x) / 2 * dt / 1e6
+            self.previous_valid = (key, s["time_us"], list(values))
+            stats = self.stats.setdefault(idx, [0, 0, [0] * 5])
             stats[0] += 1
             stats[1] += s["voltage_mv"]
             for i, x in enumerate(cur or raw):
                 stats[2][i] += x
+        else:
+            self.previous_valid = None
         return cur or raw
 
     def flush(self):
@@ -114,11 +222,29 @@ class Capture:
             rows.append([idx, a["stage"], csv_text(a["name"]), a.get("cycle", ""), a["repeat"],
                          a["upper"], a["lower"], a["mv"], complete, n, volts / n if n else "",
                          *(vals or [""] * 5)])
+            base = self.baselines[idx]
+            centered = ([(v - zero) * (self.cal["amps_per_code"][i] if self.cal else 1)
+                         for i, (v, zero) in enumerate(zip(self.raw_moments[idx].mean, base.mean))]
+                        if n and base.n else [None] * 5)
+            rows[-1].extend([a["count"], len(self.valid_pulses[idx]), base.n,
+                             *self.voltage_ranges.get(idx, [None, None]),
+                             *self.moments[idx].sd(), *(base.mean if base.n else [None] * 5),
+                             *centered, self.integral_us[idx] / 1e6, *self.integrals[idx],
+                             a.get("read_round", a["repeat"]) if a["stage"] in ("before", "checkpoint", "after") else ""])
             if complete and n:
                 populated.append((a, vals))
         csv_file(self.path / "steps.csv", ["step", "stage", "name", "cycle", "repeat", "upper_mask",
                  "lower_mask", "target_mv", "completed", "valid_samples", "mean_vexc_mv"] +
-                 [f"{ch}_mean_{self.units}" for ch in CHANNELS], rows)
+                 [f"{ch}_mean_{self.units}" for ch in CHANNELS] +
+                 ["expected_pulses", "observed_valid_pulses", "baseline_samples", "min_vexc_mv", "max_vexc_mv"] +
+                 [f"{ch}_sample_sd_{self.units}" for ch in CHANNELS] +
+                 [f"{ch}_baseline_raw_code" for ch in CHANNELS] +
+                 [f"{ch}_baseline_subtracted_mean_{self.units}" for ch in CHANNELS] +
+                 ["integrated_valid_duration_s"] + [f"{ch}_valid_window_integral_{self.units}_s" for ch in CHANNELS] +
+                 ["read_round"], rows)
+        csv_file(self.path / "pulses.csv", ["step", "pulse", "valid_samples"] +
+                 [f"{ch}_mean_{self.units}" for ch in CHANNELS] + [f"{ch}_sample_sd_{self.units}" for ch in CHANNELS],
+                 [[idx, pulse, m.n, *m.mean, *m.sd()] for (idx, pulse), m in sorted(self.pulse_moments.items())])
         analysis = {}
         if any(a["stage"] == "scan" for a in steps):
             cells = defaultdict(list)
@@ -131,24 +257,10 @@ class Capture:
             csv_file(self.path / "scan.csv", ["upper", *CHANNELS], [
                      [f"T{t:02d}", *row] for t, row in enumerate(grid, 1)])
             analysis["scan"] = grid
+            analysis["scan_count"] = [[len(cells[t, b]) for b in range(1, 6)] for t in range(1, 15)]
+            analysis["scan_expected_repeats"] = max(a["repeat"] for a in steps if a["stage"] == "scan")
         if self.plan["mode"] == "04":
-            windows = defaultdict(list)
-            for a, vals in populated:
-                if a["stage"] in ("before", "after"):
-                    windows[a["name"], a["stage"]].append(vals)
-            names = [a["name"] for a in steps if a["stage"] == "before" and a["repeat"] == 1]
-            analysis["training"] = []
-            table = []
-            for name in names:
-                before, after = (windows[name, s] for s in ("before", "after"))
-                pre, post = ([sum(v) / len(arr) for v in zip(*arr)] if arr else None for arr in (before, after))
-                diff = [y - x for x, y in zip(pre, post)] if pre is not None and post is not None else None
-                analysis["training"].append(dict(pattern=name, before=pre, after=post, delta=diff,
-                                                 n_before=len(before), n_after=len(after)))
-                table.append([csv_text(name), len(before), len(after),
-                              *(pre or [""] * 5), *(post or [""] * 5), *(diff or [""] * 5)])
-            csv_file(self.path / "training.csv", ["pattern", "n_before", "n_after"] + [
-                f"{ch}_{stage}_{self.units}" for stage in ("before", "after", "delta") for ch in CHANNELS], table)
+            analysis.update(self.readout_results(steps, populated))
         summary = dict(status=status, detail=detail, ended_at=time_iso(), units=self.units,
                        segments_done=len(self.completed), segments_total=self.plan["segments"],
                        samples=self.sample_n, integrity=self.integrity, analysis=analysis)

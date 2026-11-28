@@ -3,6 +3,7 @@
 #include "rainbow_heartbeat.h"
 #include "segment.h"
 #include "voltage_control.h"
+#include "voltage_trim.h"
 
 // USB/ADC routines are based on pnn_usb_bench; this sketch owns the configurable sequencer.
 namespace {
@@ -16,8 +17,23 @@ constexpr uint64_t kArmTimeoutUs = 30000000, kLeaseTimeoutUs = 900000000;
 constexpr uint64_t kBlankUs = 10000;
 constexpr size_t kTxCapacity = 96;
 constexpr uint8_t kUsbPacketsPerBurst = 8;
-// 台架的码差保护，与绝对电流限值不同。总码差也限制在原单路上限。
+// The experiment rail uses the same bounded trim and verified sampling window
+// as the fixture. Keep the independent current thresholds below unchanged.
+constexpr uint16_t kFixtureTargetToleranceMv = 75;
+experiment::VoltageTrim voltageTrim;
+// PGA=1、50 mΩ 分流器的名义换算。保护不依赖上位机继续运行。
+#ifdef PNN_FIXTURE_TEST
+constexpr int32_t kRawDeltaLimit = 192000; // 总码差约 549 mA。
+constexpr int32_t kChannelRawDeltaLimit = 43700; // 单路约 125 mA。
+constexpr uint16_t kMinimumExcitationDacCode = 1023;
+constexpr uint64_t kRampDownUs = 500000;
+// Check actual voltage rather than shortening this guard to match one measured
+// discharge curve. Added bleeders and connected loads can change its duration.
+constexpr uint64_t kOffDischargeTimeoutUs = 20000000;
+#else
 constexpr int32_t kRawDeltaLimit = 1750;
+constexpr uint64_t kOffDischargeTimeoutUs = 5000000;
+#endif
 
 BoundedI2c bus;
 Mcp23017<BoundedI2c> mcp(bus);
@@ -52,7 +68,7 @@ bool keyDown = false, keyReleased = false, clearOk = true, wasConnected = false;
 uint32_t keyChange = 0;
 enum class RouteAction : uint8_t { Idle, SetA, SetB, ReadA, ReadB, CloseA, CloseB, VerifyA, VerifyB };
 RouteAction routeAction = RouteAction::Idle;
-enum class AfterRoute : uint8_t { Lower, On, Off };
+enum class AfterRoute : uint8_t { Lower, On, Off, RampDown };
 AfterRoute afterRoute = AfterRoute::Lower;
 uint16_t pendingUpper = 0;
 uint8_t pendingLower = 0, routeA = 0, routeB = 0, direct = 0;
@@ -67,13 +83,15 @@ bool hostOpen() { return USBDevice.configured() && Serial.dtr(); }
 
 void onDrdy() { ++drdyCount; drdyTime = micros(); }
 
-void publish(Stage stage, uint16_t upper, uint8_t lower, bool confirmed) {
+uint64_t publish(Stage stage, uint16_t upper, uint8_t lower, bool confirmed) {
   context.stage = stage;
   context.upper = upper;
   context.lower = lower;
   context.routesConfirmed = confirmed;
   ++context.version;
-  timeline.push(nowUs(), context);
+  const uint64_t at = nowUs();
+  timeline.push(at, context);
+  return at;
 }
 
 bool queuePacket(uint8_t type, const uint8_t *payload, size_t size) {
@@ -206,13 +224,17 @@ void fail(Reason reason) {
   if (fault == Reason::None) stopCapture(EventKind::Fault, reason);
 }
 
-bool setDacAtIdle(uint16_t code) {
-  if (!enaLow() || !DAC->CTRLA.bit.ENABLE || DAC->STATUS.bit.SYNCBUSY) return false;
+bool writeDacCode(uint16_t code) {
+  if (code > 1023 || !DAC->CTRLA.bit.ENABLE || DAC->STATUS.bit.SYNCBUSY) return false;
   DAC->DATA.reg = code;
   const uint32_t start = micros();
   while (DAC->STATUS.bit.SYNCBUSY)
     if (uint32_t(micros() - start) >= 2000) return false;
   return DAC->DATA.reg == code;
+}
+
+bool setDacAtIdle(uint16_t code) {
+  return enaLow() && writeDacCode(code);
 }
 
 void finishInitializationFault(Reason why) {
@@ -311,6 +333,11 @@ void serviceAdc() {
     int32_t total = 0;
     for (uint8_t ch = 0; ch < 5; ++ch) {
       const int32_t delta = frame.raw[ch] - zeroCode[ch];
+#ifdef PNN_FIXTURE_TEST
+      if (delta > kChannelRawDeltaLimit || delta < -kChannelRawDeltaLimit) {
+        fail(Reason::Overcurrent); return;
+      }
+#endif
       total += delta < 0 ? -delta : delta;
     }
     if (total > kRawDeltaLimit) { fail(Reason::Overcurrent); return; }
@@ -359,7 +386,8 @@ void requestRoutes(uint16_t upper, uint8_t lower, AfterRoute next, bool powerOff
   routeBytes(upper, lower, direct, routeA, routeB);
   routeAction = RouteAction::SetA;
   transition(next == AfterRoute::Lower ? Stage::LowerSettle :
-             next == AfterRoute::On ? Stage::Settling : Stage::Rest, 0, 0, false);
+             next == AfterRoute::On ? Stage::Settling :
+             next == AfterRoute::RampDown ? Stage::OpenRoutes : Stage::Rest, 0, 0, false);
   if (powerOff) setEnaLow();
   if (!upper && !closing()) setDirect(0);
 }
@@ -374,8 +402,12 @@ void routeApplied() {
     transition(Stage::LowerSettle, 0, pendingLower);
   } else if (afterRoute == AfterRoute::On) {
     deadline = now + kBlankUs;
+    goodSince = 0;
     if (deadline >= pulseEnd) { fail(Reason::Timestamp); return; }
     transition(Stage::Settling, pendingUpper, pendingLower);
+  } else if (afterRoute == AfterRoute::RampDown) {
+    deadline = now + kBlankUs;
+    transition(Stage::OpenRoutes, 0, 0);
   } else {
     deadline = now + uint64_t(segment.offMs + (finalRest ? segment.restMs : 0)) * 1000;
     transition(Stage::Rest, 0, pendingLower);
@@ -439,6 +471,28 @@ void beginRest() {
   requestRoutes(0, 0, AfterRoute::Off, true);
 }
 
+#ifdef PNN_FIXTURE_TEST
+void requestRampDown() {
+  if (!enaReleased || !context.routesConfirmed ||
+      context.upper != segment.upper || context.lower != segment.lower) {
+    fail(Reason::Route); return;
+  }
+  requestRoutes(0, 0, AfterRoute::RampDown);
+}
+
+void beginRampDown() {
+  if (!enaReleased || !context.routesConfirmed || context.upper || context.lower) {
+    fail(Reason::Route); return;
+  }
+  // This feedback network is inverted: DAC 1023 gives the LOWEST VEXC.
+  // All routes have been read back OFF and given 10 ms to settle before DAC.
+  captureDacCode = kMinimumExcitationDacCode;
+  if (!writeDacCode(captureDacCode)) { fail(Reason::Voltage); return; }
+  deadline = nowUs() + kRampDownUs;
+  transition(Stage::RampDown, 0, 0);
+}
+#endif
+
 void servicePulse(uint64_t now) {
   if (!streaming || armed || routeAction != RouteAction::Idle) return;
   const auto &pa = PORT->Group[0];
@@ -447,19 +501,26 @@ void servicePulse(uint64_t now) {
                       DAC->DATA.reg != captureDacCode)) { fail(Reason::Voltage); return; }
   switch (context.stage) {
     case Stage::OffGuard:
-      if (now - offSince > 5000000 || !enaLow()) { fail(Reason::Voltage); return; }
+      if (now - offSince > kOffDischargeTimeoutUs || !enaLow()) { fail(Reason::Voltage); return; }
       if (now < deadline || !lastVexc || now - lastVexc > 20000 || vexcMv > kOffMaxMv) return;
-      // Near 12 V the bench fit extrapolates beyond code 0. Use the nearest DAC
-      // setting and keep the original target for the VEXC check before routing.
-      captureDacCode = uint16_t(constrain(estimatedDacCode(segment.mv), 0, 1023));
+      // Start conservatively, then verify feedback before any upper closes.
+      captureDacCode = experiment::fixtureInitialDacCode(segment.mv, estimatedDacCode(segment.mv));
       if (!setDacAtIdle(captureDacCode)) {
         fail(Reason::Voltage); return;
       }
+      voltageTrim.reset(captureDacCode);
       requestRoutes(0, segment.lower, AfterRoute::Lower);
       break;
     case Stage::LowerSettle:
       if (now < deadline) return;
-      if (!enaLow() || vexcMv > kOffMaxMv) { fail(Reason::Voltage); return; }
+      if (!enaLow()) { fail(Reason::Voltage); return; }
+      // Closing the return can perturb the residual voltage around the off
+      // boundary. Keep ENA low and wait for a fresh in-range reading instead
+      // of turning a single ADC excursion into a latched fault.
+      if (!lastVexc || now-lastVexc > 20000 || vexcMv > kOffMaxMv) {
+        if (now-deadline > 5000000) fail(Reason::Voltage);
+        return;
+      }
       PORT->Group[0].DIRCLR.reg = kEna;
       enaReleased = true;
       powerSince = now; goodSince = 0;
@@ -467,26 +528,55 @@ void servicePulse(uint64_t now) {
       break;
     case Stage::PowerSettle:
       if (now - powerSince > 600000) { fail(Reason::Voltage); return; }
-      if (vexcMv < segment.mv - kBenchLowMarginMv) goodSince = 0;
+      if (vexcMv < segment.mv - kFixtureTargetToleranceMv ||
+          vexcMv > segment.mv + kFixtureTargetToleranceMv ||
+          !voltageTrim.within(segment.mv, 25)) goodSince = 0;
       else if (!goodSince) goodSince = now;
       else if (now - goodSince >= 50000) pulseOn(now);
       break;
     case Stage::Settling:
       if (now >= pulseEnd) { fail(Reason::Timestamp); return; }
-      if (now >= deadline) transition(Stage::Pulse, segment.upper, segment.lower);
+      if (now < deadline) return;
+      // A load step can briefly pull the rail below the normal 4.4 V window.
+      // Keep current/overvoltage protection active and withhold valid samples
+      // until fresh readings stay in range for 10 ms, within a 100 ms bound.
+      if (!lastVexc || now-lastVexc > 20000 ||
+          vexcMv < segment.mv-kFixtureTargetToleranceMv ||
+          vexcMv > segment.mv+kFixtureTargetToleranceMv)
+        goodSince = 0;
+      else if (!goodSince) goodSince = now;
+      else if (now-goodSince >= 10000) {
+        transition(Stage::Pulse, segment.upper, segment.lower);
+        return;
+      }
+      if (now-deadline > 90000) fail(Reason::Voltage);
       break;
     case Stage::Pulse:
       if (now < pulseEnd) return;
-      if (pulse == segment.count) beginRest();
+      if (pulse == segment.count) {
+#ifdef PNN_FIXTURE_TEST
+        requestRampDown();
+#else
+        beginRest();
+#endif
+      }
       else requestRoutes(0, segment.lower, AfterRoute::Off);
       break;
+#ifdef PNN_FIXTURE_TEST
+    case Stage::OpenRoutes:
+      if (now >= deadline) beginRampDown();
+      break;
+    case Stage::RampDown:
+      if (now >= deadline) beginRest();
+      break;
+#endif
     case Stage::Rest:
       if (now < deadline) return;
       if (finalRest) {
         if (!enaLow()) fail(Reason::Voltage);
         else if (lastVexc && now - lastVexc <= 20000 && vexcMv <= kOffMaxMv)
           stopCapture(EventKind::Completed);
-        else if (now - deadline > 5000000) fail(Reason::Voltage);
+        else if (now - deadline > kOffDischargeTimeoutUs) fail(Reason::Voltage);
       }
       else pulseOn(now);
       break;
@@ -516,9 +606,23 @@ void monitorVexc(uint64_t now) {
   uint16_t raw;
   if (!readVexc(raw)) { fail(Reason::Voltage); return; }
   vexcMv = uint32_t(raw) * 19767u / 4096u;
-  if (enaReleased && (vexcMv > segment.mv + kBenchHighMarginMv ||
-      (context.stage != Stage::PowerSettle && vexcMv < segment.mv - kBenchLowMarginMv)))
+  bool settlingVoltage = context.stage == Stage::PowerSettle;
+  settlingVoltage = settlingVoltage || context.stage == Stage::Settling || context.stage == Stage::RampDown;
+  const uint16_t highLimit = experiment::fixtureHighLimitMv(segment.mv);
+  if (enaReleased && (vexcMv > highLimit ||
+      (!settlingVoltage && vexcMv < segment.mv - kBenchLowMarginMv)))
     fail(Reason::Voltage);
+  // Adjust only while the rail or selected load is settling. Once the valid
+  // window starts, hold the DAC constant throughout the measurement.
+  if (fault == Reason::None && enaReleased &&
+      ((context.stage == Stage::PowerSettle && now - powerSince >= 50000) ||
+       context.stage == Stage::Settling)) {
+    uint16_t code = captureDacCode;
+    if (voltageTrim.update(now, vexcMv, segment.mv, code)) {
+      captureDacCode = code;
+      if (!writeDacCode(code)) fail(Reason::Voltage);
+    }
+  }
 }
 
 void sendInfo(uint32_t id) {
@@ -565,11 +669,17 @@ void startSegment() {
   }
   configured = false; finalRest = false;
   timeline.clear();
-  captureSince = lastHost = nowUs();
-  publish(Stage::Idle, 0, 0, true);
+  // Use the first timeline entry itself as the acquisition boundary. A DRDY
+  // between two separate clock reads must not fall into an unlabelled gap.
+  captureSince = lastHost = publish(Stage::Idle, 0, 0, true);
   streaming = true;
   keyDown = !digitalRead(PIN_BUTTON); keyChange = millis(); keyReleased = false;
+#ifdef PNN_FIXTURE_TEST
+  armed = false;
+  lease = segment.run; // 网页开始即运行，后续段仍须同一 run 且严格连续。
+#else
   armed = segment.index == 1;
+#endif
   armUntil = captureSince + kArmTimeoutUs;
   if (!armed) beginSegment();
 }
@@ -577,6 +687,9 @@ void startSegment() {
 void serviceCommands() {
   wire::View msg;
   for (uint8_t n = 0; n < 64 && Serial.available(); ++n) {
+    // USB command handling shares the main loop with the 976.56 SPS ADC.
+    // Drain a pending frame before parsing another byte or encoding its reply.
+    if (drdyCount != consumed) serviceAdc();
     if (!decoder.feed(uint8_t(Serial.read()), msg) || msg.sequence || !msg.session) continue;
     if (msg.type == wire::ConfigPacket) { configure(msg); continue; }
     if (msg.length) continue;
@@ -585,7 +698,13 @@ void serviceCommands() {
       revoke();
       if (streaming) stopCapture(EventKind::Stopped);
     } else if (msg.session == session) {
-      if (msg.type == wire::StartPacket) startSegment();
+      if (msg.type == wire::StartPacket) {
+        // A fault between CONFIG and START must reach the waiting host even
+        // though capture has not started and there is no streaming mailbox.
+        if (fault != Reason::None && quiet())
+          event(EventKind::Fault, fault, lostEdges, ads.crcErrors);
+        else startSegment();
+      }
       else if (msg.type == wire::HeartbeatPacket && streaming) lastHost = nowUs();
     }
   }

@@ -25,7 +25,7 @@ from experiment_runner import Workbench
 PROJECT = Path(__file__).resolve().parents[1]
 WEB = Path(__file__).with_name("experiment_web")
 DEFAULT_ROOT = PROJECT / "outputs" / "experiment_runs"
-STATIC = {"/": "index.html", "/app.js": "app.js", "/style.css": "style.css"}
+STATIC = {"/": "index.html", "/app.js": "app.js", "/style.css": "style.css", "/presets.js": "presets.js"}
 REF = re.compile(r"\d{2}_[a-z_]+/\d{8}_\d{6}_(?:SIM|USB)_[\w.-]+_[0-9a-f]{8}")
 PAGE_TITLE = "<title>物理神经网络 · 四实验工作台</title>".encode("utf-8")
 

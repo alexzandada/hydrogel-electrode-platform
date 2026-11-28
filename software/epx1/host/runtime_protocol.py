@@ -11,7 +11,7 @@ CONTEXT = struct.Struct('<IIIHBBHBB')
 MAX_PAYLOAD = 2048
 PHASES = {0: 'none', 1: 'train', 2: 'test', 3: 'calibration'}
 STAGES = dict(enumerate(['idle', 'off_guard', 'lower_settle', 'power_settle',
-                         'settling', 'pulse', 'rest', 'complete', 'fault']))
+                         'settling', 'pulse', 'rest', 'complete', 'fault', 'ramp_down', 'open_routes']))
 REASONS = dict(enumerate(['none', 'not_integrated', 'not_ready', 'config', 'busy',
     'route', 'voltage', 'transport', 'crc', 'sequence', 'timestamp', 'saturation',
     'overcurrent', 'sample_overflow', 'event_overflow', 'drdy_timeout', 'host_timeout',

@@ -113,7 +113,52 @@ class ExperimentsTest(unittest.TestCase):
         entry, = self.until("completed")["summary"]["analysis"]["training"]
         self.assertEqual((entry["n_before"], entry["n_after"]), (1, 1))
         self.assertEqual(len(entry["delta"]), 5)
+        self.assertEqual(entry["before_vexc_mv"],4500)
+        self.assertEqual(entry["after_vexc_mv"],4500)
         self.assertTrue((target / "training.csv").exists())
+
+    def test_training_then_read_without_baseline(self):
+        req = phase_config("04") | dict(group="trained", cycles=2, before_rounds=0, after_rounds=2,
+            read_wave=wave(), readouts=[dict(name="A", upper=[1], lower=[1]), dict(name="B", upper=[2], lower=[1])],
+            training=[dict(name="刺激", upper=[1], lower=[2], **wave(5000))])
+        target = self.begin(req)
+        summary = self.until("completed")["summary"]
+        self.assertEqual(summary["segments_done"], 6)
+        with (target / "steps.csv").open(encoding="utf-8-sig", newline="") as f:
+            steps = list(csv.DictReader(f))
+        self.assertEqual([(s["stage"], s["name"], s["read_round"]) for s in steps],
+                         [("training", "刺激", ""), ("training", "刺激", ""),
+                          ("after", "A", "1"), ("after", "B", "1"), ("after", "A", "2"), ("after", "B", "2")])
+        for result in summary["analysis"]["training"]:
+            self.assertEqual((result["expected_before"], result["n_before"], result["n_after"]), (0, 0, 2))
+            self.assertEqual(len(result["after"]), 5)
+            self.assertIsNone(result["delta"])
+
+    def test_interleaved_readouts_stay_separate_from_asymmetric_final_comparison(self):
+        req = phase_config("04") | dict(group="trained", cycles=3, before_rounds=1, after_rounds=2,
+            read_after_cycles=[2,1], checkpoint_rounds=2, wait_s=1, read_wave=wave(),
+            readouts=[dict(name="A", upper=[1], lower=[1])],
+            training=[dict(name="刺激", upper=[1], lower=[2], **wave(5000))])
+        plan = compile_plan(req)
+        self.assertEqual([(s.get("stage", s["kind"]), s.get("cycle")) for s in plan["actions"]],
+                         [("before", None), ("training", 1), ("checkpoint", 1), ("checkpoint", 1),
+                          ("training", 2), ("checkpoint", 2), ("checkpoint", 2), ("training", 3),
+                          ("wait", None), ("after", None), ("after", None)])
+        self.begin(req)
+        result = self.until("completed")["summary"]["analysis"]
+        self.assertEqual([(x["cycle"], x["n"]) for x in result["training_checkpoints"]], [(1, 2), (2, 2)])
+        comparison, = result["training"]
+        self.assertEqual((comparison["n_before"], comparison["n_after"]), (1, 2))
+        self.assertTrue(comparison["comparison_complete"])
+        self.assertEqual(len(comparison["delta"]), 5)
+        with self.assertRaisesRegex(ValueError, "训练轮号"):
+            compile_plan(req | {"read_after_cycles": [4]})
+
+    def test_legacy_training_recipe_keeps_pattern_repeat_order(self):
+        req = phase_config("04") | dict(group="untrained", read_repeat=2, read_wave=wave(),
+            readouts=[dict(name="A", upper=[1], lower=[1]), dict(name="B", upper=[2], lower=[1])])
+        plan = compile_plan(req)
+        self.assertEqual([s["name"] for s in plan["actions"]], ["A", "A", "B", "B"] * 2)
 
     def test_stopping_during_pause_preserves_only_completed_step(self):
         req = phase_config("02") | dict(steps=[
@@ -186,7 +231,8 @@ class ExperimentsTest(unittest.TestCase):
                 with patch("experiment_server.choose_folder", return_value=destination):
                     exported = post("export-csv", refs=[first_ref, second_ref])
                     self.assertFalse(exported["failed"])
-                    self.assertEqual(len(exported["files"]), 5)
+                    self.assertEqual(len(exported["files"]), 7)
+                    self.assertEqual(sum(name.endswith("__pulses.csv") for name in exported["files"]),2)
                     prefix = first_ref.replace("/", "__")
                     self.assertEqual((destination / (prefix + "__attachments__manual.csv")).read_bytes(),
                                      (extra / "manual.csv").read_bytes())

@@ -1,5 +1,10 @@
 # 项目当前状态
 
+## T021 工作台更新（2026-11-28）
+
+- 新版桌面界面、个人配置、实验四独立前测与最终后测轮数和指定轮后读出，见 [工作台说明](software/epx1/README.md)。新版 EPX1 的 2–9 V 镜像和校验值随软件交付。
+- [拿到样品后的四实验计划](software/epx1/拿到样品后_四实验完整计划.md) 记录台架验收、收样、对照、四实验执行和数据归档。交付范围和验证见 [2026-11-28 交接](docs/handoffs/20261128-T021-workbench-and-sample-plan.md)。
+
 ## T021 EPX1 四实验工作台（2026-11-17）
 
 - [工作台源码与烧录说明](software/epx1/README.md) 已整理到 `task/T021-win-experiment-workbench`，包括网页、Python 服务、Windows 启动器、测试和 EPX1 主控固件。

@@ -122,6 +122,8 @@ class Workbench:
         with self.lock:
             if self.worker is not None:
                 raise ValueError("已有实验在运行")
+            if self.wire is not None:
+                self.refresh_device()
             if not self.wire or not self.device["ready"] or not self.device["routes_off"]:
                 raise ValueError("先在设备连接页连接并检查主控状态")
             sim = self.device["source"] == "simulation"
@@ -159,6 +161,8 @@ class Workbench:
             if (self.worker is None or self.state["status"] != "manual" or self.cancelled.is_set()
                     or self.continue_data is not None or self.state["owner"] != owner):
                 raise ValueError("当前没有可继续的换阻步骤")
+            if self.device["source"] == "usb" and data.get("confirmed") is not True:
+                raise ValueError("请重新确认本次换阻后的接线与供电检查")
             self.continue_data = manual_input(data)
 
     def _check(self):
@@ -191,6 +195,7 @@ class Workbench:
                 session = ident()
                 last = idx == cap.plan["segments"]
                 self._state(status="configuring", step=idx, name=step["name"], stage=step["stage"],
+                            cycle=step.get("cycle"), read_round=step.get("read_round"),
                             board_stage="idle", target_mv=step["mv"], upper=step["upper"],
                             lower=step["lower"], pulse=0, pulses=step["count"], detail="")
                 payload = encode(run_id, step, last)
@@ -235,6 +240,9 @@ class Workbench:
                         if p.kind == 2:
                             e = pnn.event(p)
                             cap.log("board_" + e["event"], step=idx, board=e)
+                            self._state(board_stage=e["stage"], pulse=e["sample"],
+                                        observed_upper=e["upper_mask"], observed_lower=e["lower_mask"],
+                                        routes_confirmed=bool(e["routes_confirmed"]))
                             if e["event"] == "configured":
                                 if (acked or e["arg0"] != SIGNATURE or e["arg1"] != binascii.crc32(payload)):
                                     raise OSError("配置确认与已发送参数不一致")
@@ -249,9 +257,11 @@ class Workbench:
                                 timeout = time.monotonic() + (35 if idx == 1 and not simulated else 7)
                                 self._state(status="awaiting_button" if idx == 1 and not simulated else "running")
                             elif e["event"] == "started":
+                                if not acked or started:
+                                    raise OSError("重复或未确认配置的启动事件")
                                 started = True
                                 timeout = time.monotonic() + ((step["on_ms"] + step["off_ms"]) *
-                                           step["count"] + step["rest_ms"]) / 1000 + 14
+                                           step["count"] + step["rest_ms"]) / 1000 + 20
                                 if not pending_stop:
                                     self._state(status="running")
                             elif e["event"] in ("completed", "stopped", "fault"):
@@ -261,18 +271,23 @@ class Workbench:
                                     raise BoardFault(e["reason"])
                                 if not e["routes_confirmed"] or e["upper_mask"] or e["lower_mask"]:
                                     raise BoardFault("主控未确认所有路由关断")
+                                if e["event"] == "completed" and (
+                                        e["reason"] != "none" or e["arg0"] or e["arg1"]):
+                                    raise BoardFault("步骤结束报告异常、ADC 校验错误或丢失采样")
                                 result = e["event"]
                                 if result == "stopped":
                                     detail = ("主控确认已关断" if e["reason"] == "none" else
                                               f"主控停止：{e['reason']}")
                             elif e["event"] == "gap":
                                 raise OSError("主控报告采集断点")
-                            self._state(board_stage=e["stage"], pulse=e["sample"],
-                                        observed_upper=e["upper_mask"], observed_lower=e["lower_mask"])
                         elif p.kind == 1:
                             if not acked or result:
                                 raise OSError("采样出现在配置前或结束后")
                             s = pnn.sample(p)
+                            if s["flags"] & (2 | 4 | 8 | 128) or s["adc_status"] & 0x4000:
+                                raise OSError("采样质量异常：CRC、断点、饱和或 ADC 状态错误")
+                            if bool(s["flags"] & 32) != simulated:
+                                raise OSError("采样来源与模拟/实板连接不一致")
                             if s["sequence"] != sample_seq:
                                 cap.integrity["sample_gaps"] += 1
                                 raise OSError("样本序号不连续")
@@ -288,6 +303,11 @@ class Workbench:
                             if (s["flags"] & 1 and (s["upper_mask"], s["lower_mask"], s["stage"],
                                     s["routes_confirmed"]) != (step["upper"], step["lower"], "pulse", 1)):
                                 raise OSError("有效窗口的实际路由与计划不一致")
+                            if s["flags"] & 1:
+                                if s["flags"] & 64 or not 1 <= s["sample"] <= step["count"]:
+                                    raise OSError("有效采样的脉冲编号或路由质量标记异常")
+                                if abs(s["voltage_mv"] - step["mv"]) > 75:
+                                    raise OSError("有效采样 VEXC 超出目标 ±75 mV")
                             sample_seq = (sample_seq + 1) & 0xFFFFFFFF
                             prev_drdy, prev_sample = s["drdy"], s["time_us"]
                             values = cap.record(s, step)
@@ -303,6 +323,10 @@ class Workbench:
                     raise Stopped(detail if result == "stopped" else "实验已停止")
                 if not started or idx not in cap.stats:
                     raise OSError("步骤已结束但缺少启动事件或有效采样")
+                if cap.valid_pulses[idx] != set(range(1, step["count"] + 1)):
+                    raise OSError("步骤结束但部分脉冲缺少有效采样")
+                if any(cap.pulse_moments[idx, pulse].n < 4 for pulse in cap.valid_pulses[idx]):
+                    raise OSError("部分脉冲有效采样不足 4 帧")
                 cap.completed.add(idx)
                 cap.flush()
                 self._state(done=len(cap.completed), samples=cap.sample_n)

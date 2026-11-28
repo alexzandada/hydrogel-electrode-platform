@@ -1,30 +1,37 @@
 "use strict";
 const $ = (id) => document.getElementById(id);
 const modes = {
-  "01": ["单对电极激励", "选一对上下电极，设置持续通电或脉冲。独立电表与形变记录可在本轮记录补录。"],
-  "02": ["单对电极变压序列", "保持同一对电极，按顺序变更公共 VEXC。每段先断开，再设定和核对下一档电压。"],
-  "03": ["多电极与电流响应矩阵", "固定同一电压，逐对扫描 14 × 5，或按计划执行多个电极组合。矩阵显示响应，组合读数是各回流的合成响应。"],
-  "04": ["编码刺激与训练验证", "执行训练前读出 → 编码刺激或对照 → 静置 → 同条件训练后读出。前后差值需与独立对照组比较。"],
+  "01": ["单对电极激励", "选一对电极，施加持续电压或脉冲。"],
+  "02": ["单对电极变压序列", "固定电极对，依次关断、设定并核对下一档电压。"],
+  "03": ["多电极响应矩阵", "逐对扫描 14 × 5，或按顺序激励多个电极组合。"],
+  "04": ["编码刺激与训练验证", "设置训练轮数，以及前测、训练中和最终后测的读出轮次。"],
 };
 const statuses = {idle:"待运行", starting:"准备中", configuring:"下发计划", awaiting_button:"等待主控按钮",
   running:"运行中", stopping:"正在停止", manual:"等待换阻", waiting:"关断静置", completed:"已完成",
   stopped:"已停止", fault:"主控故障", error:"记录或连接异常", incomplete:"未完成"};
 const stages = {idle:"空闲", off_guard:"检查关断", lower_settle:"回流稳定", power_settle:"VEXC 建立",
   settling:"开关稳定", pulse:"有效采样", rest:"休息", complete:"已关断", fault:"故障"};
-const stageNames = {before:"前测", training:"训练", after:"后测", excitation:"激励", scan:"逐对扫描", combination:"组合"};
+const stageNames = {before:"前测", training:"训练", checkpoint:"轮后读出", after:"最终后测", excitation:"激励", scan:"逐对扫描", combination:"组合"};
 const activeStates = new Set(["starting","configuring","awaiting_button","running","stopping","manual","waiting"]);
 const colors = ["#007887","#2762b2","#ad6110","#8050aa","#a83755"];
+const patternLibrary = [
+  [[1,2,8,9],[1,5]], [[3,4,10,11],[2,5]], [[6,7,13,14],[3,5]],
+  [[1,7,8,14],[4,5]], [[1,2,3,4],[1,4]], [[11,12,13,14],[2,4]],
+  [[2,3,9,10],[3,4]], [[4,5,11,12],[1,3]], [[5,6,8,9],[2,3]], [[7,10,12,13],[1,2]]
+];
 const enabledChannels = colors.map(() => true);
 const owner = crypto.randomUUID();
 let page, device, run = {}, generation = 0, pointId = 0, points = [], busy = false, reference = null, portsLoaded = false;
 let recordLoad = 0;
+let manualKey = null;
+let monitorRef = null;
 let recordEntries = [], recordPage = 0, recordMode = "", recordSource = "", activeRecordRequest = 0;
 const selectedRecords = new Set();
 let pendingDelete = [], bulkBusy = false;
 const RECORDS_PER_PAGE = 15;
 const fileLabels = {
   "experiment.json":"实验配置", "summary.json":"结果摘要", "steps.csv":"步骤统计 CSV",
-  "samples.csv":"采样明细 CSV", "scan.csv":"扫描矩阵 CSV", "training.csv":"训练对比 CSV",
+  "samples.csv":"采样明细 CSV", "scan.csv":"扫描矩阵 CSV", "training.csv":"训练读出 CSV", "pulses.csv":"逐脉冲统计 CSV",
   "manual.csv":"换阻记录 CSV", "readout.csv":"独立测量 CSV", "events.jsonl":"事件日志",
   "commands.pnn":"发送指令", "raw.pnn":"原始采样包"
 };
@@ -57,7 +64,7 @@ function pairEditor(multiple = false, defaultUpper = [1], defaultLower = [1]) {
     if (!multiple) {
       const field = select(Array.from({length:count}, (_, i) => [i+1,electrode(upper,i+1)]));
       field.value = values[0];
-      return [labeled(title, field), () => [+field.value]];
+      return [labeled(title, field), () => [+field.value], v => {field.value = v[0];}];
     }
     const chips = elem("div",{className:"chips"});
     const controls = Array.from({length:count}, (_, i) => {
@@ -66,19 +73,21 @@ function pairEditor(multiple = false, defaultUpper = [1], defaultLower = [1]) {
       return check;
     });
     return [elem("fieldset",{},[elem("legend",{textContent:title}),chips]),
-      () => controls.filter(e => e.checked).map(e => +e.value)];
+      () => controls.filter(e => e.checked).map(e => +e.value),
+      v => controls.forEach(e => {e.checked = v.includes(+e.value);})];
   };
-  const [t, readT] = make(true,defaultUpper);
-  const [b, readB] = make(false,defaultLower);
+  const [t, readT, setT] = make(true,defaultUpper);
+  const [b, readB, setB] = make(false,defaultLower);
   return {node:elem("div",{className:multiple?"electrodes":"row"},[t,b]),
-          read:() => ({upper:readT(),lower:readB()})};
+          read:() => ({upper:readT(),lower:readB()}),
+          write:d => {setT(d.upper); setB(d.lower);}};
 }
 function waveform(time = 300) {
-  const v = input(5, {type:"number", min:2, max:12, step:.5, inputMode:"decimal", required:true});
+  const v = input(5, {type:"number", min:2, max:9, step:.5, inputMode:"decimal", required:true});
   const millivolts = () => {
     const volts = v.valueAsNumber;
     // The spinner uses half-volt steps. A typed value may have millivolt precision.
-    return volts >= 2 && volts <= 12 && Number(volts.toFixed(3)) === volts
+    return volts >= 2 && volts <= 9 && Number(volts.toFixed(3)) === volts
       ? Math.round(volts * 1000) : null;
   };
   const wave = select([["continuous","持续通电"],["pulse","脉冲通电"]]);
@@ -92,7 +101,13 @@ function waveform(time = 300) {
     d,...p,labeled("段后休息 ms",rest)]),
     read:() => ({mv:millivolts(),
       wave:wave.value,duration_ms:duration.valueAsNumber,period_ms:period.valueAsNumber,
-      duty:duty.valueAsNumber,count:count.valueAsNumber,rest_ms:rest.valueAsNumber})};
+      duty:duty.valueAsNumber,count:count.valueAsNumber,rest_ms:rest.valueAsNumber}),
+    write:d => {
+      v.value = d.mv == null ? "" : d.mv/1000; wave.value = d.wave;
+      for (const [field,key,fallback] of [[duration,"duration_ms",time],[period,"period_ms",400],
+          [duty,"duty",50],[count,"count",5],[rest,"rest_ms",0]]) field.value = d[key] ?? fallback;
+      update();
+    }};
 }
 function stack(initial = []) {
   const container = elem("div",{className:"stack"});
@@ -117,47 +132,53 @@ function stack(initial = []) {
     rows.push(entry); refresh(); invalidate();
   }
   initial.forEach(add);
-  return {node:container,add,read:() => rows.map(x => x.row.read())};
+  return {node:container,add,read:() => rows.map(x => x.row.read()),
+    replace:items => {rows.splice(0); container.replaceChildren(); items.forEach(add);}};
 }
 function sequenceRow(manual = false) {
   if (manual) {
     const message = input("",{maxLength:240,placeholder:"断电更换外接电阻"});
-    return {title:"人工换阻",node:labeled("操作提示",message),read:() => ({kind:"manual",message:message.value})};
+    return {title:"人工换阻",node:labeled("操作提示",message),read:() => ({kind:"manual",message:message.value}),
+      write:d => {message.value = d.message || "";}};
   }
   const s = waveform(), repeat = integer(1,1,200);
   return {title:"电压档位",node:elem("div",{},[s.node,labeled("步骤重复次数",repeat)]),
-    read:() => ({kind:"segment",repeat:repeat.valueAsNumber,...s.read()})};
+    read:() => ({kind:"segment",repeat:repeat.valueAsNumber,...s.read()}),
+    write:d => {repeat.value = d.repeat ?? 1; s.write(d);}};
 }
 function patternRow(name, training, t = [1,3], b = [1,2]) {
   const id = input(name,{maxLength:48});
   const route = pairEditor(true,t,b);
   const w = training ? waveform() : null;
   const repeat = training ? integer(1,1,200) : null;
-  return {title:training?"训练图案":"读出图案",node:elem("div",{},[labeled("图案名称",id),route.node,
+  const preset = select(patternLibrary.map((p,i) => [i,`P${i} · ${p[0].map(t=>electrode(true,t)).join(" ")}`]));
+  const apply = buttons("套用图案",() => {
+    const i = +preset.value, [upper,lower] = patternLibrary[i];
+    id.value = "P"+i; route.write({upper,lower:training ? lower : [1,2,3,4,5]});
+    invalidate();
+  });
+  return {title:training?"训练图案":"读出图案",node:elem("div",{},[
+    elem("div",{className:"row"},[labeled("方案图案 P0–P9",preset),apply]),labeled("图案名称",id),route.node,
     ...(training?[w.node,labeled("图案重复次数",repeat)]:[])]), read:() => ({
       name:id.value,...route.read(),...(training?{...w.read(),repeat:repeat.valueAsNumber}:{})
-    })};
+    }), write:d => {id.value=d.name; route.write(d); if (training) {w.write(d); repeat.value=d.repeat ?? 1;}}};
 }
 function comboRow(t = [1], b = [1,2,3,4,5]) {
   const route = pairEditor(true,t,b);
-  return {title:"通断组合",node:route.node,read:route.read};
+  return {title:"通断组合",node:route.node,read:route.read,write:route.write};
 }
 const editors = {};
 function editor(mode, make) {
-  const [title,info] = modes[mode];
   const form = make();
-  const section = elem("section",{id:"page-"+mode,hidden:true},[
-    elem("div",{className:"heading"},[elem("div",{className:"eyebrow",textContent:"EXPERIMENT / "+mode}),
-      elem("h2",{textContent:title}),elem("p",{textContent:info})]),
-    elem("div",{className:"card"},form.components)]);
+  const section = elem("div",{id:"page-"+mode,hidden:true},form.components);
   $("editors").append(section);
-  editors[mode] = {section,read:form.read};
+  editors[mode] = {section,read:form.read,write:form.write};
 }
 
 editor("01",() => {
   const p = pairEditor(), w = waveform();
-  return {components:[elem("h3",{textContent:"电极与激励参数"}),p.node,w.node],
-    read:() => ({...p.read(),stimulus:w.read()})};
+  return {components:[p.node,w.node],
+    read:() => ({...p.read(),stimulus:w.read()}),write:d => {p.write(d); w.write(d.stimulus);}};
 });
 editor("02",() => {
   const p = pairEditor();
@@ -165,37 +186,333 @@ editor("02",() => {
   return {components:[elem("h3",{textContent:"固定电极对"}),p.node,steps.node,
     elem("div",{className:"row"},[buttons("＋ 电压步骤",() => steps.add(sequenceRow())),
         buttons("＋ 人工换阻",() => steps.add(sequenceRow(true)))])],
-    read:() => ({...p.read(),steps:steps.read()})};
+    read:() => ({...p.read(),steps:steps.read()}),write:d => {
+      p.write(d); steps.replace(d.steps.map(s => {const r=sequenceRow(s.kind === "manual"); r.write(s); return r;}));
+    }};
 });
 editor("03",() => {
   const type = select([["scan","自动扫描全部 70 对"],["combo","按组合顺序激励"]]);
+  const order = select([["sequential","顺序扫描"],["random","随机扫描（保存顺序）"]]);
+  const seed = integer(20261125,0,2147483647);
+  const seedField = labeled("随机种子",seed);
+  const orderField = elem("div",{className:"row"},[labeled("扫描顺序",order),seedField]);
+  const updateOrder = () => {orderField.hidden=type.value!=="scan";seedField.hidden=order.value!=="random";};
+  order.addEventListener("change",updateOrder);type.addEventListener("change",updateOrder);updateOrder();
   const w = waveform(200), repeat = integer(1,1,20);
   const state = input("",{maxLength:120,placeholder:"例如 生长后 / 去除电解质后"});
   const combos = stack([comboRow()]);
   const controls = elem("div",{hidden:true},[combos.node,buttons("＋ 电极组合",() => combos.add(comboRow()))]);
   type.addEventListener("change",() => { controls.hidden = type.value !== "combo"; });
-  return {components:[elem("h3",{textContent:"扫描 / 组合设置"}),
-    elem("div",{className:"row"},[labeled("运行方式",type),labeled("每组重复次数",repeat),labeled("样品测量状态",state)]),
-    w.node,controls],read:() => ({scan:type.value==="scan",stimulus:w.read(),repeat:repeat.valueAsNumber,
-      matrix_state:state.value,routes:combos.read()})};
+  return {components:[elem("div",{className:"row"},[labeled("运行方式",type),labeled("每组重复次数",repeat),labeled("样品测量状态",state)]),
+    orderField,w.node,controls],read:() => ({scan:type.value==="scan",stimulus:w.read(),repeat:repeat.valueAsNumber,
+      scan_order:order.value,random_seed:seed.valueAsNumber,
+      matrix_state:state.value,routes:combos.read()}),write:d => {
+        type.value=d.scan ? "scan" : "combo"; type.dispatchEvent(new Event("change"));
+        order.value=d.scan_order || "sequential"; seed.value=d.random_seed ?? 20261125;updateOrder();
+        w.write(d.stimulus); repeat.value=d.repeat ?? 1; state.value=d.matrix_state || "";
+        if (!d.scan) combos.replace(d.routes.map(s => {const r=comboRow(); r.write(s); return r;}));
+      }};
 });
+function trainingReadoutSettings(config) {
+  const modern = ["before_rounds", "after_rounds", "read_after_cycles", "checkpoint_rounds"].some(key => Object.hasOwn(config,key));
+  const legacyCount = modern ? 1 : config.read_repeat ?? 1;
+  return {
+    before_rounds: config.before_rounds ?? legacyCount,
+    after_rounds: config.after_rounds ?? legacyCount,
+    read_after_cycles: config.read_after_cycles ?? [],
+    checkpoint_rounds: config.checkpoint_rounds ?? 1,
+    read_order: config.read_order ?? (modern ? "round" : "pattern")
+  };
+}
 editor("04",() => {
   const group = select([["trained","训练组"],["untrained","未训练对照"],["sham","刺激对照（自行设定匹配图案）"]]);
-  const cycles = integer(1,1,200), wait = integer(0,0,600), reads = integer(1,1,20);
+  const cycles = integer(1,1,200), wait = integer(0,0,600);
+  const before = integer(1,0,20), after = integer(1,0,20), checkpointRounds = integer(1,1,20);
+  const checkpoints = input("",{maxLength:900,placeholder:"例如 1, 3, 5"});
+  const order = select([["round","按整套图案逐轮读取"],["pattern","同一图案连续重复（旧配方）"]]);
+  order.setAttribute("aria-label","重复读出顺序");
+  const readAfterCycles = () => checkpoints.value.split(/[\s,，]+/).filter(Boolean)
+    .map(value => /^\d+$/.test(value) ? Number(value) : value);
   const w = waveform(200), rp = stack([patternRow("A",false),patternRow("B",false,[2,4],[1,2])]);
   const train = stack([patternRow("训练 A",true),patternRow("训练 B",true,[2,4],[1,2])]);
-  const training = elem("div",{},[elem("h3",{textContent:"训练 / 对照刺激"}),labeled("训练序列轮数",cycles),train.node,
+  const cycleField = labeled("训练轮数",cycles);
+  const waitField = labeled("最终后测前静置 s",wait);
+  const checkpointsRow = elem("div",{className:"row"},[labeled("在哪些训练轮后读取",checkpoints),labeled("每个节点的读出轮数",checkpointRounds)]);
+  const readout = elem("div",{},[elem("h3",{textContent:"各阶段共用的读出图案与波形"}),w.node,rp.node,
+    buttons("＋ 读出图案",() => rp.add(patternRow("图案 "+(rp.read().length+1),false)))]);
+  const scheduling = elem("details",{className:"disclosure training-schedule"},[elem("summary",{textContent:"训练中插入读出 / 读出顺序"}),
+    checkpointsRow,elem("p",{className:"muted",textContent:"例如填 1, 3, 5，会在完成第 1、3、5 个训练轮后读出。其余训练轮照常执行。"}),
+    labeled("重复读出顺序",order)]);
+  const training = elem("div",{},[elem("h3",{textContent:"训练 / 对照刺激图案"}),train.node,
     buttons("＋ 训练图案",() => train.add(patternRow("图案 "+(train.read().length+1),true)))]);
-  group.addEventListener("change",() => { training.hidden = group.value === "untrained"; });
-  return {components:[elem("div",{className:"row"},[labeled("实验组别",group),labeled("后测前静置 s",wait)]),
-    elem("h3",{textContent:"前 / 后测共用读出配置"}),labeled("各图案读出重复次数",reads),
-    w.node,rp.node,buttons("＋ 读出图案",() => rp.add(patternRow("图案 "+(rp.read().length+1),false))),training],
-    read:() => ({group:group.value,cycles:cycles.valueAsNumber,wait_s:wait.valueAsNumber,read_repeat:reads.valueAsNumber,
-      read_wave:w.read(),readouts:rp.read(),training:train.read()})};
+  const sync = () => {
+    const trained = group.value !== "untrained";
+    const between = trained && readAfterCycles().length > 0;
+    training.hidden = cycleField.hidden = checkpointsRow.hidden = !trained;
+    checkpointRounds.disabled = !between;
+    waitField.hidden = after.valueAsNumber === 0;
+    readout.hidden = before.valueAsNumber === 0 && after.valueAsNumber === 0 && !between;
+  };
+  for (const field of [group,before,after,checkpoints]) field.addEventListener("input",sync);
+  sync();
+  return {
+    components:[elem("div",{className:"row"},[labeled("实验组别",group)]),
+      elem("div",{className:"row training-rounds"},[labeled("前测轮数",before),cycleField,labeled("最终后测轮数",after),waitField]),
+      elem("p",{className:"muted",textContent:"前测或最终后测填 0 即跳过该阶段。读出轮数按下面的图案顺序执行。"}),
+      scheduling,readout,training],
+    read:() => ({group:group.value,cycles:cycles.valueAsNumber,wait_s:wait.valueAsNumber,
+      before_rounds:before.valueAsNumber,after_rounds:after.valueAsNumber,
+      read_after_cycles:group.value === "untrained" ? [] : readAfterCycles(),
+      checkpoint_rounds:checkpointRounds.valueAsNumber,read_order:order.value,
+      read_wave:w.read(),readouts:rp.read(),training:train.read()}),
+    write:d => {
+      const settings = trainingReadoutSettings(d);
+      group.value=d.group; cycles.value=d.cycles ?? 1; wait.value=d.wait_s ?? 0;
+      before.value=settings.before_rounds; after.value=settings.after_rounds;
+      checkpoints.value=settings.read_after_cycles.join(", "); checkpointRounds.value=settings.checkpoint_rounds;
+      order.value=settings.read_order;
+      scheduling.open = settings.read_after_cycles.length > 0;
+      if (d.read_wave) w.write(d.read_wave);
+      if (d.readouts) rp.replace(d.readouts.map(s => {const r=patternRow(s.name,false); r.write(s); return r;}));
+      if (d.group !== "untrained" && d.training) train.replace(d.training.map(s => {const r=patternRow(s.name,true); r.write(s); return r;}));
+      sync();
+    }
+  };
 });
 
 function active() { return activeStates.has(run.status); }
-function invalidate() { $("preview").hidden = true; }
+function recipeConfig(mode, parameters) {
+  return {...parameters,mode,sample_id:"配方校验",batch:"1",material:"",notes:""};
+}
+const presetUndo = {};
+const selectedPreset = {}, presetNames = {};
+let renamingPreset = null;
+function personalPresets(mode) {
+  try {
+    const rows = JSON.parse(localStorage.getItem("pnn-workbench:presets:"+mode) || "[]");
+    return Array.isArray(rows) ? rows.filter(x => typeof x?.name === "string" && x.name.length <= 48 &&
+      x.parameters && typeof x.parameters === "object" && !Array.isArray(x.parameters)).slice(0,20)
+      .map(x => {
+        let parameters = x.parameters;
+        if (mode === "04" && !Object.hasOwn(parameters,"before_rounds")) {
+          const {group,cycles,wait_s,read_wave,readouts,training} = parameters;
+          parameters = {group,cycles,wait_s,...trainingReadoutSettings(parameters),read_wave,readouts,training};
+        }
+        return {...x,parameters,id:typeof x.id === "string" && x.id ? x.id : "legacy:"+x.name};
+      }) : [];
+  } catch { return []; }
+}
+function storePresets(mode, rows) {
+  // A failed write must not be presented as a successful persistent save.
+  localStorage.setItem("pnn-workbench:presets:"+mode,JSON.stringify(rows));
+}
+function writeRecipe(mode, parameters, plan, remember = true, selectedId = null, name = "") {
+  const previous = structuredClone(editors[mode].read());
+  try { editors[mode].write(structuredClone(parameters)); }
+  catch (e) { editors[mode].write(previous); throw e; }
+  if (remember) presetUndo[mode] = {parameters:previous,selectedId:selectedPreset[mode],name:presetNames[mode] || ""};
+  else delete presetUndo[mode];
+  selectedPreset[mode]=selectedId;
+  presetNames[mode]=name;
+  $("confirmed").checked=false;
+  history.replaceState(null,"","#"+mode);
+  go();
+  $("editor-panel").open = !plan;
+  if (plan) preview(plan);
+}
+async function loadPreset(mode, parameters, name, selectedId = null) {
+  if (active() || busy) return;
+  busy=true; drawState();
+  try {
+    notice("正在校验配置…");
+    const plan = await validatePlan(recipeConfig(mode,parameters));
+    if (active()) throw Error("实验已开始，请等待结束后载入");
+    writeRecipe(mode,parameters,plan,true,selectedId,selectedId?.startsWith("builtin:") ? "" : name);
+    notice(`已载入「${name}」并通过校验。`);
+  } catch (e) { notice(e.message,true); }
+  finally {busy=false;drawState();}
+}
+function presetSummary(mode,p) {
+  try {
+    const voltage = mv => mv == null ? "电压待填写" : `${mv/1000} V`;
+    const wave = w => `${voltage(w.mv)} · ${w.wave === "pulse" ? `${w.period_ms} ms / ${w.duty}% / ${w.count} 次` : `持续 ${w.duration_ms || "—"} ms`}`;
+    const pair = `${p.upper?.map(i=>electrode(true,i)).join(" ") || "—"} / ${p.lower?.map(i=>electrode(false,i)).join(" ") || "—"}`;
+    if (mode === "01") return `${pair} · ${wave(p.stimulus)}`;
+    if (mode === "02") {
+      const rows = p.steps.filter(r=>r.kind === "segment");
+      const levels = rows.slice(0,5).map(r=>voltage(r.mv)).join(" → ");
+      const pauses = p.steps.length - rows.length;
+      return `${pair} · ${levels || "待添加电压"}${rows.length>5 ? " …" : ""}${pauses ? ` · ${pauses} 次换阻` : ""}`;
+    }
+    if (mode === "03") {
+      const route = p.scan ? `70 对${p.scan_order === "random" ? "随机" : "顺序"}扫描` : `${p.routes.length} 个电极组合`;
+      return `${route} · 每组 ${p.repeat || "—"} 次 · ${wave(p.stimulus)}`;
+    }
+    const group = {trained:"训练组",sham:"刺激对照",untrained:"未训练对照"}[p.group] || "读出";
+    const read = trainingReadoutSettings(p);
+    const stages = [`前测 ${read.before_rounds} 轮`];
+    if (p.group !== "untrained") stages.push(`训练 ${p.cycles ?? "—"} 轮`);
+    if (read.read_after_cycles.length) stages.push(`${read.read_after_cycles.length} 个轮后读出节点`);
+    stages.push(`最终后测 ${read.after_rounds} 轮`);
+    return `${group} · ${stages.join(" · ")}`;
+  } catch { return "展开查看参数"; }
+}
+function drawPresetStatus() {
+  if (!(page in editors)) return;
+  const parameters = editors[page].read();
+  const selected=personalPresets(page).find(p=>p.id === selectedPreset[page]);
+  const dirty=!!selected && (JSON.stringify(parameters) !== JSON.stringify(selected.parameters) ||
+    $("preset-name").value.trim() !== selected.name);
+  $("parameter-summary").textContent = presetSummary(page,parameters);
+  $("preset-current").textContent=selected ? `${selected.name}${dirty ? " · 有未保存修改" : " · 已保存"}` : "";
+  $("preset-current").dataset.dirty=String(dirty);
+  $("preset-update").hidden=!selected;
+  $("preset-save").textContent=selected ? "另存为新配置" : "添加配置";
+}
+function openPresetRename(mode,id) {
+  if (active() || busy) return;
+  const p=personalPresets(mode).find(p=>p.id === id);
+  if (!p) return;
+  renamingPreset={mode,id};
+  $("preset-rename-name").value=p.name;
+  $("preset-rename-error").hidden=true;
+  $("preset-rename-dialog").showModal();
+  $("preset-rename-name").focus();$("preset-rename-name").select();
+}
+function renderPresets() {
+  if (!(page in editors)) return;
+  const mode=page;
+  $("preset-builtins").replaceChildren(...window.PNN_PRESETS[mode].map(p => {
+    const id = "builtin:"+p.id;
+    const b=buttons("",() => loadPreset(mode,p.parameters,p.name,id),"preset-card");
+    b.dataset.preset=p.id;
+    b.setAttribute("aria-pressed",String(id === selectedPreset[mode]));
+    b.append(elem("strong",{textContent:p.name}),elem("span",{textContent:p.detail}));
+    return b;
+  }));
+  const hints={
+    "01":"预设电极为 T01 / B01，请按实际接线修改。短时试测是起始参数，不代表样品已验证可承受。",
+    "02":"预设不插入人工换阻，自动完成各档。升降压结果同时受到刺激历史影响；各档默认段后休息 1 s。",
+    "03":"训练前、后扫描采用相同种子和读出参数。2 V 读出也可能改变样品，应另做只读对照。",
+    "04":"A / B 为入门示例，可更换电极。对照请使用独立样品或区域；未训练组 39 s 仅补齐名义时长，不含调压与关断等待，应按实际训练耗时调整。"
+  };
+  $("preset-hint").textContent=hints[mode];
+  const personal=personalPresets(mode);
+  $("personal-group").hidden=!personal.length;
+  $("preset-personal").replaceChildren(...personal.map(p => {
+    const selected=p.id === selectedPreset[mode];
+    const load=buttons("",() => loadPreset(mode,p.parameters,p.name,p.id),"preset-card");
+    load.setAttribute("aria-pressed",String(selected));
+    load.append(elem("strong",{textContent:p.name}),elem("span",{textContent:presetSummary(mode,p.parameters)}));
+    const card=elem("article",{className:"personal-preset"+(selected ? " selected" : "")},[
+      load,elem("div",{className:"row personal-actions"},[
+      buttons("重命名",() => openPresetRename(mode,p.id)),
+      buttons("删除",() => {
+        if (active() || busy) return;
+        try {
+          storePresets(mode,personalPresets(mode).filter(x => x.id !== p.id));
+          if (selectedPreset[mode] === p.id) selectedPreset[mode]=null;
+          renderPresets();drawState();notice(`已删除配置「${p.name}」，当前表单参数保留。`);
+        } catch {notice("无法保存修改，请检查浏览器存储空间或权限。",true);}
+      })
+    ])]);
+    card.dataset.presetId=p.id;
+    return card;
+  }));
+  drawPresetStatus();
+}
+async function savePersonalPreset(update) {
+  if (active() || busy || !(page in editors)) return;
+  const mode=page, name=$("preset-name").value.trim();
+  if (!name) {notice("请先给这份配置起个名称。",true);$("preset-name").focus();return;}
+  if (name.length > 48) {notice("配置名称最多 48 字。",true);return;}
+  const parameters=structuredClone(editors[mode].read());
+  busy=true;drawState();
+  try {
+    await validatePlan(recipeConfig(mode,parameters));
+    const rows=personalPresets(mode), existing=update ? rows.find(p=>p.id === selectedPreset[mode]) : null;
+    if (update && !existing) throw Error("请先点击要修改的个人配置。");
+    if (rows.some(p=>p.name === name && p.id !== existing?.id)) throw Error("这个名称已被使用，请填写不同名称；修改原配置请先载入，再点「保存修改」。");
+    if (!update && rows.length >= 20) throw Error("每个实验最多保存 20 份个人配置，请先删除不用的配置。");
+    const saved={id:existing?.id || crypto.randomUUID(),name,parameters};
+    storePresets(mode,existing ? rows.map(p=>p.id === saved.id ? saved : p) : [...rows,saved]);
+    selectedPreset[mode]=saved.id;presetNames[mode]=name;
+    renderPresets();
+    notice(`已${update ? "更新" : "添加"}配置「${name}」，重新打开网页仍可使用。`);
+  } catch(e) {notice("配置未保存："+e.message,true);}
+  finally {busy=false;drawState();}
+}
+$("preset-save").addEventListener("click",() => savePersonalPreset(false));
+$("preset-update").addEventListener("click",() => savePersonalPreset(true));
+$("preset-name").addEventListener("input",() => {presetNames[page]=$("preset-name").value;drawPresetStatus();});
+$("preset-rename-cancel").addEventListener("click",() => $("preset-rename-dialog").close());
+$("preset-rename-submit").addEventListener("click",() => {
+  if (active() || busy || !renamingPreset) return;
+  try {
+    const {mode,id}=renamingPreset,name=$("preset-rename-name").value.trim(),rows=personalPresets(mode);
+    if (!name || name.length > 48) throw Error("名称须为 1～48 字。");
+    if (!rows.some(p=>p.id === id)) throw Error("配置已删除，请关闭后重新选择。");
+    if (rows.some(p=>p.id !== id && p.name === name)) throw Error("这个名称已被使用，请换一个名称。");
+    storePresets(mode,rows.map(p=>p.id === id ? {...p,name} : p));
+    if (selectedPreset[mode] === id) {
+      presetNames[mode]=name;
+      if (page === mode) $("preset-name").value=name;
+    }
+    $("preset-rename-dialog").close();renderPresets();drawState();notice(`已重命名为「${name}」。`);
+  } catch(e) {
+    $("preset-rename-error").textContent=e.message;$("preset-rename-error").hidden=false;
+  }
+});
+$("preset-rename-name").addEventListener("keydown",event => {
+  if (event.key === "Enter") {event.preventDefault();$("preset-rename-submit").click();}
+});
+window.addEventListener("storage",event => {
+  if (page in editors && (event.key === "pnn-workbench:presets:"+page || event.key === null)) {
+    renderPresets();drawState();
+  }
+});
+$("preset-undo").addEventListener("click",() => {
+  if (active() || busy || !presetUndo[page]) return;
+  try {
+    const previous=presetUndo[page];
+    const id=previous.selectedId?.startsWith("builtin:") || personalPresets(page).some(p=>p.id === previous.selectedId)
+      ? previous.selectedId : null;
+    writeRecipe(page,previous.parameters,null,false,id,previous.name);
+    notice("已恢复载入前的参数，可继续编辑或校验。");
+  } catch(e) {notice(e.message,true);}
+});
+$("recipe-save").addEventListener("click",async () => {
+  try {
+    const mode=page, parameters=editors[mode].read();
+    await validatePlan(recipeConfig(mode,parameters));
+    const url=URL.createObjectURL(new Blob([JSON.stringify({schema:"pnn-experiment-recipe-v1",mode,parameters},null,2)],{type:"application/json"}));
+    const a=elem("a",{href:url,download:`PNN_E${mode}_recipe_${new Date().toISOString().replace(/[-:]/g,"").replace(/T/,"_").slice(0,15)}.json`});
+    a.click(); setTimeout(()=>URL.revokeObjectURL(url),1000);
+    notice("实验配方已导出。包含电极、波形和序列参数，样品编号与批次由当前页面填写。");
+  } catch(e) {notice(e.message,true);}
+});
+$("recipe-load").addEventListener("click",() => {if (!active()) $("recipe-file").click();});
+$("recipe-file").addEventListener("change",async event => {
+  let importing=false;
+  try {
+    if (active() || busy) throw Error("请等待当前实验或操作结束后导入配方");
+    const file=event.target.files[0]; if (!file) return;
+    if (file.size > 262144) throw Error("配方文件不能超过 256 KB");
+    importing=true;busy=true;drawState();notice("正在校验配方…");
+    const data=JSON.parse(await file.text());
+    if (data.schema !== "pnn-experiment-recipe-v1" || !Object.hasOwn(editors,data.mode) ||
+        !data.parameters || Array.isArray(data.parameters) || typeof data.parameters !== "object") throw Error("请选择四实验工作台导出的配方 JSON");
+    const plan=await validatePlan(recipeConfig(data.mode,data.parameters));
+    if (active()) throw Error("实验已开始，请等待结束后导入");
+    writeRecipe(data.mode,data.parameters,plan);
+    notice("已载入并校验配方。请填写当前样品信息，再开始实验。");
+  } catch(e) {notice(e.message,true);}
+  finally {event.target.value="";if(importing){busy=false;drawState();}}
+});
+function invalidate() {
+  $("preview").hidden = true;
+  drawPresetStatus();
+}
 function notice(message="", error=false) {
   const n = $("notice");
   n.textContent = message; n.hidden = !message; n.classList.toggle("error", error);
@@ -207,9 +524,17 @@ async function api(path, data) {
   if (!result.ok) throw Error(body.error || "本地请求失败");
   return body;
 }
+async function validatePlan(configuration) {
+  const plan = await api("/api/validate",configuration);
+  if (configuration.mode === "04" && !Object.hasOwn(plan.metadata || {},"read_order")) {
+    throw Error("请关闭原工作台启动窗口，再双击「打开四实验工作台.cmd」载入新的读出计划功能。");
+  }
+  return plan;
+}
 function go() {
   const next = location.hash.slice(1);
-  page = next in editors || next === "records" ? next : "device";
+  const previous = page;
+  page = Object.hasOwn(editors,next) || next === "records" ? next : "device";
   for (const elem of document.querySelectorAll("[data-page]")) elem.hidden = elem.id !== page;
   for (const [key,value] of Object.entries(editors)) value.section.hidden = key !== page;
   for (const link of document.querySelectorAll("nav a")) {
@@ -218,6 +543,17 @@ function go() {
     if (on) link.setAttribute("aria-current","page"); else link.removeAttribute("aria-current");
   }
   $("edit").hidden = !(page in editors);
+  if (page in editors) {
+    const [title,description] = modes[page];
+    $("experiment-title").textContent = title;
+    $("experiment-intro").textContent = description;
+    if (previous !== page) {
+      $("preset-tools").open = false;
+      $("editor-panel").open = false;
+    }
+  }
+  $("preset-name").value=presetNames[page] || "";
+  renderPresets();
   invalidate(); notice(); drawState();
   if (page === "device" && !portsLoaded) loadPorts().catch(e => notice(e.message,true));
   if (page === "records") {
@@ -293,16 +629,36 @@ function table(header, data) {
   t.append(elem("tbody",{},data.map(row => elem("tr",{},row.map(text => elem("td",{textContent:text}))))));
   return elem("div",{className:"table-scroll"},[t]);
 }
-function preview(plan) {
-  const p = $("preview"), lines = plan.actions;
-  const rows = lines.slice(0,20).map(x => x.kind === "segment"
-    ? [x.index,x.name,stageNames[x.stage],masks(x.upper,true)+" / "+masks(x.lower,false),
+function stepStage(step) {
+  if (step.stage === "checkpoint") return `第 ${step.cycle} 训练轮后读出`;
+  if (step.stage === "training" && step.cycle) return `训练第 ${step.cycle} 轮`;
+  return stageNames[step.stage] || "";
+}
+function preview(plan, expanded = false) {
+  const p = $("preview-content"), lines = plan.actions;
+  const showEnd = plan.mode === "04" && lines.length > 20;
+  const visible = showEnd ? [...lines.slice(0,14),null,...lines.slice(-6)] : lines.slice(0,20);
+  const rows = visible.map(x => x === null ? ["…","中间步骤已折叠","—","—","—","—","—"] : x.kind === "segment"
+    ? [x.index,x.name,stepStage(x),masks(x.upper,true)+" / "+masks(x.lower,false),
       x.mv/1000,x.off_ms ? `${x.on_ms} / ${x.off_ms} × ${x.count}` : x.on_ms,x.rest_ms]
     : ["—",x.message,x.kind==="manual"?"人工暂停":"静置","—","—","—",x.duration_ms || "—"]);
-  p.replaceChildren(elem("p",{textContent:`${plan.segments} 个电气步骤 · 波形与计划休息合计 ${plan.nominal_ms/1000} s（另有设压与人工等待）`}),
-    table(["步骤","名称","阶段","电极","VEXC / V","ON / OFF ms × 次","休息 ms"],rows));
-  if (lines.length > rows.length) p.append(elem("p",{className:"muted",textContent:"预览前 20 项；完整计划将写入 experiment.json。"}));
-  p.hidden = false;
+  $("preview-summary").textContent = `${plan.segments} 个电气步骤 · 计划 ${plan.nominal_ms/1000} s`;
+  p.replaceChildren(elem("p",{className:"muted",textContent:"计划时长包含波形与休息，另计设压与人工等待。"}));
+  if (plan.mode === "04") {
+    const m = plan.metadata;
+    const trainingRounds = new Set(lines.filter(x=>x.stage === "training").map(x=>x.cycle)).size;
+    const parts = [];
+    if (m.before_rounds) parts.push(`前测 ${m.before_rounds} 轮`);
+    if (trainingRounds) parts.push(`训练 ${trainingRounds} 轮`);
+    if (m.read_after_cycles?.length) parts.push(`第 ${m.read_after_cycles.join("、")} 训练轮后各读 ${m.checkpoint_rounds} 轮`);
+    if (m.after_rounds) parts.push(`最终后测 ${m.after_rounds} 轮`);
+    p.append(elem("p",{className:"plan-sequence",textContent:parts.join(" · ")}));
+  }
+  p.append(table(["步骤","名称","阶段","电极","VEXC / V","ON / OFF ms × 次","休息 ms"],rows));
+  if (lines.length > 20) p.append(elem("p",{className:"muted",textContent:showEnd ?
+    "显示开头 14 项和最后 6 项，完整计划将写入 experiment.json。" : "预览前 20 项，完整计划将写入 experiment.json。"}));
+  $("preview").open = expanded;
+  $("preview").hidden = false;
 }
 async function loadPorts() {
   const previous = $("port").value, ports = await api("/api/ports");
@@ -312,6 +668,10 @@ async function loadPorts() {
   portsLoaded = true;
 }
 function drawState() {
+  const locked=active() || busy;
+  for (const control of document.querySelectorAll("#preset-builtins button, #preset-personal button, #preset-save, #preset-update, #preset-name, #recipe-load")) control.disabled=locked;
+  $("preset-undo").disabled=locked || !presetUndo[page];
+  $("preset-undo").hidden=!presetUndo[page];
   $("connection").textContent = !device ? "未连接" : device.source === "simulation" ? "SIM · 模拟" :
     device.port + (device.ready ? " · USB 已连接" : " · 主控未就绪");
   $("connection").className = "status "+(device?.source === "simulation" ? "sim" : device ? "usb" : "");
@@ -319,6 +679,10 @@ function drawState() {
     · ${device.routes_off ? "连接检查时路由已关断" : "请检查路由"} · 可设 ${device.min_mv/1000}–${device.max_mv/1000} V` : "";
   $("stop").disabled = !active();
   $("start").disabled = !device?.ready || !device.routes_off || active() || busy;
+  const readiness = active() ? "实验进行中" : !device ? "" : !device.ready ? "主控未就绪" :
+    !device.routes_off ? "请在设备页检查路由" : device.source === "simulation" ? "已连接模拟设备" : "主控就绪";
+  if ($("run-readiness-text").textContent !== readiness) $("run-readiness-text").textContent = readiness;
+  $("run-readiness").firstElementChild.hidden = !!device && device.ready && device.routes_off;
   $("confirmed-wrap").hidden = device?.source !== "usb";
   $("connect").disabled = !!device || busy;
   $("simulate").disabled = !!device || busy;
@@ -326,6 +690,7 @@ function drawState() {
   $("disconnect").disabled = !device || busy;
   $("live").hidden = !run.run || (page === "records" || (!active() && page !== run.mode));
   $("view-run").disabled = !run.run;
+  $("view-run").hidden = !run.run || page !== run.mode;
   $("progress").textContent = `${run.source==="simulation" ? "SIM · ":""}${statuses[run.status] || "等待开始"} ·
     ${run.step || 0} / ${run.total || 0}${run.name ? " · "+run.name : ""}`;
   $("stage").textContent = stages[run.board_stage] || "—";
@@ -334,9 +699,14 @@ function drawState() {
   $("routes").textContent = masks(run.upper,true)+" / "+masks(run.lower,false);
   $("observed").textContent = masks(run.observed_upper,true)+" / "+masks(run.observed_lower,false)+" · "+(run.samples||0)+" 帧";
   $("run-detail").textContent = run.status === "awaiting_button" ? "请先松开，再按住 XIAO USER/BOOT 按钮 0.25 秒，30 秒内有效。" :
-    (run.detail || (active() && run.pulses ? `波形 ${run.pulse || 0} / ${run.pulses} · ${stageNames[run.stage] || ""}` : "")) +
+    (run.detail || (active() && run.pulses ? `${stepStage(run)} · 波形 ${run.pulse || 0} / ${run.pulses}` : "")) +
     (["manual","waiting"].includes(run.status) ? ` · 剩余 ${run.remaining_s ?? 0} s` : "");
   $("manual").hidden = run.status !== "manual";
+  if (run.status === "manual" && manualKey !== run.run+":"+run.step) {
+    manualKey = run.run+":"+run.step;
+    $("manual").reset();
+    $("manual").querySelector("button").disabled=false;
+  }
 }
 async function poll() {
   try {
@@ -350,6 +720,10 @@ async function poll() {
       pointId = points.at(-1)[0];
     }
     drawState(); drawPlot();
+    if (monitorRef && run.run === monitorRef) {
+      monitorRef = null;
+      if (page === run.mode) $("live").scrollIntoView({block:"start"});
+    }
     if (was !== run.status && page === "records" && !active()) await loadRuns();
   } catch (e) {
     if (active()) notice("工作台连接丢失，板端将按心跳超时停机。",true);
@@ -644,10 +1018,10 @@ async function showRecord(ref) {
   $("readout").hidden = !rec.summary || ref.split("/")[1].includes("_SIM_");
   const analysis = $("analysis"); analysis.replaceChildren();
   if (!rec.summary) return;
-  const {scan,training} = rec.summary.analysis || {};
+  const {scan,training,training_checkpoints,scan_count,scan_expected_repeats} = rec.summary.analysis || {};
   const unit = rec.summary.units === "A" ? "A" : "ADC 码";
   if (rec.steps?.length) {
-    const number = (value, divisor = 1) => value ? compact(Number(value) / divisor) : "—";
+    const number = (value, divisor = 1) => value !== "" && value != null ? compact(Number(value) / divisor) : "—";
     analysis.append(elem("h4",{textContent:`各步骤稳定窗口 · ${unit}`}), table(
       ["步骤","电极","目标 V","平均实测 V",...colors.map((_,i)=>electrode(false,i+1))],
       rec.steps.map(s => [
@@ -668,13 +1042,37 @@ async function showRecord(ref) {
     grid.classList.add("heatmap");
     grid.querySelectorAll("tbody tr").forEach((tr,i) => Array.from(tr.cells).slice(1).forEach((td,j) => {
       if (scan[i][j] != null) {td.classList.add("heat-"+Math.round(Math.abs(scan[i][j])/max*5));}
+      if (scan_count) td.title=`已完成 ${scan_count[i][j]} / ${scan_expected_repeats} 次重复`;
     }));
     analysis.append(grid);
   }
-  if (training) {
-    analysis.append(elem("h3",{textContent:"同条件读出 · 后测 − 前测 · "+unit}),
-      table(["图案","前测 n","后测 n",...colors.map((_,i)=>electrode(false,i+1))],
-        training.map(r=>[r.pattern,r.n_before,r.n_after,...(r.delta||Array(5).fill(null)).map(compact)])));
+  const channels = colors.map((_,i)=>electrode(false,i+1));
+  const displayVoltage = mv => compact(mv == null ? null : mv/1000);
+  const values = arr => (arr || Array(5).fill(null)).map(compact);
+  if (training?.length) {
+    const both = training.some(r=>r.expected_before > 0 && r.expected_after > 0 ||
+      r.expected_before === undefined && r.expected_after === undefined);
+    if (both) {
+      analysis.append(elem("h3",{textContent:"后测 − 前测 · "+unit}),
+        table(["图案","前测 n","后测 n","前测 V","后测 V","完整性",...channels],
+          training.map(r=>[r.pattern,r.n_before,r.n_after,displayVoltage(r.before_vexc_mv),displayVoltage(r.after_vexc_mv),
+            r.comparison_complete===false ? "读出不完整" : r.comparison_complete===true ? "完整" : "旧记录未核对",
+            ...values(r.delta)])));
+    } else {
+      const stage = training.some(r=>r.expected_after > 0) ? "after" : "before";
+      analysis.append(elem("h3",{textContent:stageNames[stage]+" · "+unit}),
+        table(["图案","读出次数","平均 VEXC / V",...channels],training.map(r=>[
+          r.pattern,`${r["n_"+stage]} / ${r["expected_"+stage]}`,displayVoltage(r[stage+"_vexc_mv"]),...values(r[stage])])));
+    }
+    analysis.append(elem("p",{className:"muted",textContent:"各阶段读出均值与标准差见训练读出 CSV。"}));
+  }
+  if (training_checkpoints?.length) {
+    const details = elem("details",{className:"disclosure training-schedule",open:!training?.length},[
+      elem("summary",{textContent:"指定训练轮后的读出 · "+unit}),
+      table(["训练轮","图案","读出次数","平均 VEXC / V",...channels],training_checkpoints.slice(0,80).map(r=>[
+        r.cycle,r.pattern,`${r.n} / ${r.expected}`,displayVoltage(r.vexc_mv),...values(r.mean)]))]);
+    if (training_checkpoints.length > 80) details.append(elem("p",{className:"muted",textContent:"显示前 80 项，完整明细见步骤统计 CSV。"}));
+    analysis.append(details);
   }
 }
 async function currentRun() {
@@ -709,13 +1107,20 @@ action("connect",deviceAction("/api/connect",()=>({source:"usb",port:$("port").v
 action("simulate",deviceAction("/api/connect",()=>({source:"simulation"})));
 action("refresh",deviceAction("/api/refresh",()=>({})));
 action("disconnect",deviceAction("/api/disconnect",()=>({})));
-action("validate",async () => { const p = await api("/api/validate",config()); preview(p); notice("计划通过校验。"); });
+action("validate",async () => {
+  const p = await validatePlan(config());
+  preview(p,true);notice("计划通过校验。");
+  $("preview").scrollIntoView({block:"nearest"});
+});
 action("start",async () => {
   if (busy) return;
   busy = true; drawState();
   try {
     const configuration = config();
-    await api("/api/start",{configuration,owner,confirmed:$("confirmed").checked});
+    // A still-running older service would silently apply its original fixed order.
+    if (configuration.mode === "04") await validatePlan(configuration);
+    const result = await api("/api/start",{configuration,owner,confirmed:$("confirmed").checked});
+    monitorRef = result.ref;
     if ($("sample").value === configuration.sample_id) preference("sample", configuration.sample_id);
     if ($("sample").value.trim() === configuration.sample_id.trim()
         && $("batch").valueAsNumber === Number(configuration.batch)) {
@@ -771,7 +1176,7 @@ $("manual").addEventListener("submit",async e => {
   e.preventDefault();
   const b = $("manual").querySelector("button"); b.disabled=true;
   try {
-    await api("/api/continue",{owner,ohm:$("manual-ohm").valueAsNumber,wiring:$("manual-wiring").value,note:$("manual-note").value});
+    await api("/api/continue",{owner,confirmed:$("manual-confirm").checked,ohm:$("manual-ohm").valueAsNumber,wiring:$("manual-wiring").value,note:$("manual-note").value});
     notice("已记录换阻信息，继续序列。");
   } catch(err) {b.disabled=false; notice(err.message,true);}
 });

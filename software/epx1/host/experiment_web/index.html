@@ -5,12 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>物理神经网络 · 四实验工作台</title>
   <link rel="stylesheet" href="/style.css">
+  <script src="/presets.js" defer></script>
   <script src="/app.js" defer></script>
 </head>
 <body>
   <header class="top">
     <div class="shell brand">
-      <div><div class="eyebrow">PNN / 实验控制</div><h1>水凝膜实验工作台</h1></div>
+      <h1>水凝膜实验工作台</h1>
       <div class="top-actions"><span id="connection" class="status">未连接</span>
       <button id="stop" class="danger" disabled>停止激励</button></div>
     </div>
@@ -23,8 +24,8 @@
   <main class="shell">
     <p id="notice" role="status" hidden></p>
     <section id="device" data-page>
-      <div class="heading"><div class="eyebrow">SETUP / 设备连接</div><h2>连接实验主控</h2>
-        <p>只需烧录一次 <code>pnn_experiments</code>（EPX1），四个实验共用同一端口。</p></div>
+      <div class="heading"><h2>设备连接</h2>
+        <p>四个实验共用一个 EPX1 主控串口。</p></div>
       <div class="card">
         <h3>USB 串口</h3>
         <div class="row">
@@ -39,26 +40,66 @@
     </section>
 
     <div id="edit" hidden>
-      <div id="editors"></div>
-      <section class="card">
-        <h3>样品与运行</h3>
+      <div class="heading"><h2 id="experiment-title"></h2><p id="experiment-intro"></p></div>
+      <div class="experiment-layout">
+      <div class="experiment-setup">
+      <section class="card preset-panel" aria-labelledby="preset-title">
+        <div class="panel-heading"><h3 id="preset-title">一键配置</h3><button id="preset-undo" class="quiet" hidden disabled>撤销载入</button></div>
+        <div id="personal-group" hidden>
+          <div class="row spread preset-subheading"><h4>我的配置</h4><span id="preset-current" class="muted" role="status"></span></div>
+          <div id="preset-personal" class="preset-grid preset-personal"></div>
+        </div>
+        <h4 class="preset-subheading">内置配置</h4>
+        <div id="preset-builtins" class="preset-grid"></div>
+        <details id="preset-tools" class="disclosure tools-disclosure">
+          <summary>管理配置与文件</summary>
+          <div class="tools-body">
+            <label class="wide">配置名称<input id="preset-name" maxlength="48" placeholder="例如 日常脉冲"></label>
+            <div class="row tool-actions"><button id="preset-save">添加配置</button><button id="preset-update" hidden disabled>保存修改</button></div>
+            <div class="row recipe-tools"><button id="recipe-save" class="quiet">导出配方 JSON</button><button id="recipe-load" class="quiet">导入配方 JSON</button>
+              <input id="recipe-file" type="file" accept=".json,application/json" hidden></div>
+          </div>
+        </details>
+        <dialog id="preset-rename-dialog" aria-labelledby="preset-rename-title">
+          <h3 id="preset-rename-title">重命名配置</h3>
+          <label class="wide">新名称<input id="preset-rename-name" maxlength="48" required></label>
+          <p id="preset-rename-error" class="muted" role="alert" hidden></p>
+          <div class="row"><button id="preset-rename-cancel">取消</button><button id="preset-rename-submit" class="primary">保存名称</button></div>
+        </dialog>
+      </section>
+      <details id="editor-panel" class="card disclosure">
+        <summary><span>实验参数</span><span id="parameter-summary" class="muted"></span></summary>
+        <div class="editor-body"><p id="preset-hint" class="muted"></p><div id="editors"></div></div>
+      </details>
+      <details id="preview" class="card disclosure" hidden>
+        <summary><span>计划预览</span><span id="preview-summary" class="muted"></span></summary>
+        <div id="preview-content" class="editor-body"></div>
+      </details>
+      </div>
+      <section class="card run-panel" aria-labelledby="run-title">
+        <h3 id="run-title">样品与运行</h3>
         <div class="row" id="sample-fields">
           <label>样品编号 <input id="sample" maxlength="48" placeholder="例如 HG-001" required></label>
-          <label>材料 / 配方 <input id="material" maxlength="160" placeholder="可选"></label>
           <label>实验批次 <input id="batch" type="number" min="1" step="1" inputmode="numeric" value="1" required></label>
         </div>
-        <label class="wide">实验备注 <textarea id="notes" rows="2" maxlength="1500" placeholder="极性、间距、厚度、接线、初始外接电阻等"></textarea></label>
+        <details class="disclosure sample-details">
+          <summary>材料与备注 <span class="muted">选填</span></summary>
+          <label class="wide">材料 / 配方<input id="material" maxlength="160"></label>
+          <label class="wide">实验备注 <textarea id="notes" rows="2" maxlength="1500" placeholder="极性、间距、厚度、接线、初始外接电阻等"></textarea></label>
+        </details>
         <label id="confirmed-wrap" class="check" hidden><input id="confirmed" type="checkbox">
           已用已知负载验证本次通道、接线与独立硬件限流</label>
-        <div class="row">
-          <button id="validate">校验计划</button><button id="start" class="primary" disabled>开始实验</button>
-          <button id="view-run" disabled>本轮记录</button>
+        <p id="run-readiness" class="run-readiness"><a href="#device">前往设备连接</a><span id="run-readiness-text"></span></p>
+        <button id="start" class="primary" disabled>开始实验</button>
+        <div class="run-actions">
+          <button id="validate" class="quiet">校验计划</button>
+          <button id="view-run" class="quiet" hidden disabled>本轮记录</button>
         </div>
-        <div id="preview" hidden></div>
       </section>
+      </div>
     </div>
     <section id="live" class="card" hidden>
-      <div class="row spread"><div><div class="eyebrow">LIVE / 运行监视</div><h3 id="progress">等待开始</h3></div><button id="live-record">查看本轮记录</button></div>
+      <div class="row spread"><h3 id="progress">等待开始</h3><button id="live-record" class="quiet">查看本轮记录</button></div>
       <div class="metrics">
         <div><span>设备状态</span><strong id="stage">—</strong></div>
         <div><span>目标 / 实测 VEXC</span><strong id="vexc">—</strong></div>

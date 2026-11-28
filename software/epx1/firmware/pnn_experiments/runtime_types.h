@@ -8,7 +8,8 @@ namespace runtime {
 constexpr uint16_t MaxPatterns = 16, MaxSteps = 128;
 enum class Phase : uint8_t { None=0, Train=1, Test=2, Calibration=3 };
 enum class Stage : uint8_t { Idle=0, OffGuard=1, LowerSettle=2, PowerSettle=3,
-                            Settling=4, Pulse=5, Rest=6, Complete=7, Fault=8 };
+                            Settling=4, Pulse=5, Rest=6, Complete=7, Fault=8,
+                            RampDown=9, OpenRoutes=10 };
 enum class Reason : uint16_t { None=0, NotIntegrated=1, NotReady=2, Config=3, Busy=4,
   Route=5, Voltage=6, Transport=7, Crc=8, Sequence=9, Timestamp=10, Saturation=11,
   Overcurrent=12, SampleOverflow=13, EventOverflow=14, DrdyTimeout=15, HostTimeout=16,
