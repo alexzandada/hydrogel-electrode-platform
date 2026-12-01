@@ -1,0 +1,30 @@
+{
+  "id": "req_2034",
+  "type": "response",
+  "version": "v1",
+  "windowId": "e5b3122e-9275-4b80-8b69-c448ceca6e33",
+  "createdAt": "2026-11-22T15:06:08.678196Z",
+  "ok": true,
+  "result": {
+    "saved": true
+  },
+  "context": {
+    "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+    "projectName": "模拟膜_200R_1K_文件复查_20261122",
+    "documentUuid": "8c35406eb253a96a",
+    "documentType": "pcb",
+    "tabId": "8c35406eb253a96a@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+    "projectName": "模拟膜_200R_1K_文件复查_20261122",
+    "documentUuid": "8c35406eb253a96a",
+    "documentType": "pcb",
+    "tabId": "8c35406eb253a96a@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 2083,
+  "seqAbandoned": 0
+}

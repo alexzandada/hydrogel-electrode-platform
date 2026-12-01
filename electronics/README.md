@@ -7,6 +7,7 @@
 | 打开或继续编辑电路 | [当前硬件状态与验证边界](CURRENT.md) · [下载嘉立创 .epro2 工程](releases/2026-11-10-samd21-three-board-final/eda/hardware-final-20261110.epro2) |
 | 查原理图、PCB、网表、BOM | [硬件归档索引](releases/README.md) · [完整归档说明](releases/2026-11-10-samd21-three-board-final/README.md) |
 | 查上位机、固件用的引脚 | [SAMD21 软件交接与映射](releases/2026-11-10-samd21-three-board-final/firmware-handoff/) |
+| 仿水凝胶通断和测量测试 | **[仿水凝胶测试板子](releases/2026-11-22-hydrogel-simulator-test-board/README.md)** · 75×25 mm，0603 并联电阻，可编辑工程和完整下载包 |
 | 查板形、安装孔、接头净空 | [机械入口与装配尺寸](../mechanical/README.md)。机械模型仅提供接口尺寸，电气定义以 EDA 为准。 |
 
 11 月 18 日的原生工程是当前接续源。归档里的 11 月 10 日 PDF、网表、文本快照有自己的日期，不能当作新一次 EDA 导出。当前归档未附 Gerber，实板及生产验证以各自记录为准。

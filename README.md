@@ -16,6 +16,8 @@
 
 [当前 SAMD21 三板方案](electronics/CURRENT.md)中的嘉立创工程包更新为 11 月 18 日版本，包含测试板。三板引脚网络、器件型号与数值已比对一致，原有映射和软件交接继续沿用。工程下载与校验见 [硬件归档](electronics/releases/2026-11-10-samd21-three-board-final/README.md)。
 
+配套测试板：**[仿水凝胶测试板子](electronics/releases/2026-11-22-hydrogel-simulator-test-board/README.md)**，0603、200Ω/1kΩ 并联网络，含可编辑工程、配图、清单和核验。
+
 ## 项目资料
 
 **[目录与文件归属](docs/PROJECT_LAYOUT.md)** · 查看软件、硬件、机械、数据和交接分别放在哪里。

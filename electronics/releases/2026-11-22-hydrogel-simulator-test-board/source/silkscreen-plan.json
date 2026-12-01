@@ -1,0 +1,584 @@
+{
+  "labels": [
+    {
+      "ref": "E01",
+      "primitiveIds": [
+        "b8b6ef99371e8d26e16"
+      ],
+      "x": 267.7165354330709,
+      "y": 108.26771653543308,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E02",
+      "primitiveIds": [
+        "0972e3dfcbc3bb82e16"
+      ],
+      "x": 661.4173228346457,
+      "y": 108.26771653543308,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E03",
+      "primitiveIds": [
+        "90d8df45c552cf15e16"
+      ],
+      "x": 1055.1181102362204,
+      "y": 108.26771653543308,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E04",
+      "primitiveIds": [
+        "343715baed1c6624e16"
+      ],
+      "x": 1448.8188976377953,
+      "y": 108.26771653543308,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E05",
+      "primitiveIds": [
+        "78276436149c545de16"
+      ],
+      "x": 1842.51968503937,
+      "y": 108.26771653543308,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E06",
+      "primitiveIds": [
+        "13a7c7d6036b5027e16"
+      ],
+      "x": 2236.220472440945,
+      "y": 108.26771653543308,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E07",
+      "primitiveIds": [
+        "1b899fa32c124c10e16"
+      ],
+      "x": 2629.9212598425197,
+      "y": 108.26771653543308,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E08",
+      "primitiveIds": [
+        "c3921e86a420b75ce16"
+      ],
+      "x": 267.7165354330709,
+      "y": 852.3622047244095,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E09",
+      "primitiveIds": [
+        "6aa0e13c3f28cd25e16"
+      ],
+      "x": 661.4173228346457,
+      "y": 852.3622047244095,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E10",
+      "primitiveIds": [
+        "1b95c26fd94baa07e16"
+      ],
+      "x": 1055.1181102362204,
+      "y": 852.3622047244095,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E11",
+      "primitiveIds": [
+        "36b931aa32be7d9be16"
+      ],
+      "x": 1448.8188976377953,
+      "y": 852.3622047244095,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E12",
+      "primitiveIds": [
+        "8589544efaa31ae9e16"
+      ],
+      "x": 1842.51968503937,
+      "y": 852.3622047244095,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E13",
+      "primitiveIds": [
+        "5c0e4d92f90f04b2e16"
+      ],
+      "x": 2236.220472440945,
+      "y": 852.3622047244095,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E14",
+      "primitiveIds": [
+        "85c63b26ef2078d2e16"
+      ],
+      "x": 2629.9212598425197,
+      "y": 852.3622047244095,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E15",
+      "primitiveIds": [
+        "947b790fe1f6e5d5e16"
+      ],
+      "x": 267.7165354330709,
+      "y": 403.54330708661416,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E16",
+      "primitiveIds": [
+        "4d26a18546a00c2ce16"
+      ],
+      "x": 858.2677165354331,
+      "y": 403.54330708661416,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E17",
+      "primitiveIds": [
+        "3cc31c4a7c48447ae16"
+      ],
+      "x": 1448.8188976377953,
+      "y": 403.54330708661416,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E18",
+      "primitiveIds": [
+        "48aa4fccbbcb8b01e16"
+      ],
+      "x": 2039.3700787401574,
+      "y": 403.54330708661416,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "E19",
+      "primitiveIds": [
+        "e5f0a2b6c619ffdde16"
+      ],
+      "x": 2629.9212598425197,
+      "y": 403.54330708661416,
+      "fontSize": 26,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R001",
+      "primitiveIds": [
+        "7b5b3cb0bc51dbfde16"
+      ],
+      "x": 106.29921259842519,
+      "y": 293.3070866141733,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R002",
+      "primitiveIds": [
+        "e4f7b99b7e020bfde16"
+      ],
+      "x": 437.00787401574803,
+      "y": 293.3070866141733,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R003",
+      "primitiveIds": [
+        "f8b6a979d5ed23c9e16"
+      ],
+      "x": 755.9055118110236,
+      "y": 293.3070866141733,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R004",
+      "primitiveIds": [
+        "25019a8a856bf621e16"
+      ],
+      "x": 893.700787401575,
+      "y": 293.3070866141733,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R005",
+      "primitiveIds": [
+        "d29c61616d3965b8e16"
+      ],
+      "x": 1224.4094488188975,
+      "y": 293.3070866141733,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R006",
+      "primitiveIds": [
+        "422490e2cc10562de16"
+      ],
+      "x": 893.700787401575,
+      "y": 356.29921259842524,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R007",
+      "primitiveIds": [
+        "a59876fed1e26e26e16"
+      ],
+      "x": 1287.4015748031497,
+      "y": 293.3070866141733,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R008",
+      "primitiveIds": [
+        "978cfb8e3a1b9fc5e16"
+      ],
+      "x": 1618.1102362204726,
+      "y": 293.3070866141733,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R009",
+      "primitiveIds": [
+        "b8de1cff1146fbc2e16"
+      ],
+      "x": 1287.4015748031497,
+      "y": 356.29921259842524,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R010",
+      "primitiveIds": [
+        "0a402a94056a8985e16"
+      ],
+      "x": 1618.1102362204726,
+      "y": 356.29921259842524,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R011",
+      "primitiveIds": [
+        "f404730a0731796fe16"
+      ],
+      "x": 1681.1023622047246,
+      "y": 293.3070866141733,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R012",
+      "primitiveIds": [
+        "160fba5fa2df3545e16"
+      ],
+      "x": 2011.8110236220473,
+      "y": 293.3070866141733,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R013",
+      "primitiveIds": [
+        "6d1e8540f9ec03e2e16"
+      ],
+      "x": 1681.1023622047246,
+      "y": 356.29921259842524,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R014",
+      "primitiveIds": [
+        "0e92a199db15504ae16"
+      ],
+      "x": 2074.8031496062995,
+      "y": 293.3070866141733,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R015",
+      "primitiveIds": [
+        "7aa0bb443a833460e16"
+      ],
+      "x": 2405.511811023622,
+      "y": 293.3070866141733,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R016",
+      "primitiveIds": [
+        "7c250c832eccf489e16"
+      ],
+      "x": 2074.8031496062995,
+      "y": 356.29921259842524,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R017",
+      "primitiveIds": [
+        "3e03eb8c9dd839b5e16"
+      ],
+      "x": 2468.503937007874,
+      "y": 293.3070866141733,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R018",
+      "primitiveIds": [
+        "49464a363e13ecf0e16"
+      ],
+      "x": 2799.2125984251975,
+      "y": 293.3070866141733,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R019",
+      "primitiveIds": [
+        "e51443b034147639e16"
+      ],
+      "x": 106.29921259842519,
+      "y": 671.2598425196851,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R020",
+      "primitiveIds": [
+        "d6cb6de13b15ce3be16"
+      ],
+      "x": 437.00787401574803,
+      "y": 671.2598425196851,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R021",
+      "primitiveIds": [
+        "0521a19251e58816e16"
+      ],
+      "x": 106.29921259842519,
+      "y": 608.2677165354331,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R022",
+      "primitiveIds": [
+        "4d6abcd913a6c4cfe16"
+      ],
+      "x": 500.0,
+      "y": 671.2598425196851,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R023",
+      "primitiveIds": [
+        "4998f4521bcb24a3e16"
+      ],
+      "x": 830.7086614173228,
+      "y": 671.2598425196851,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R024",
+      "primitiveIds": [
+        "19a66932ef9147bae16"
+      ],
+      "x": 893.700787401575,
+      "y": 671.2598425196851,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R025",
+      "primitiveIds": [
+        "7444c867776dc428e16"
+      ],
+      "x": 1224.4094488188975,
+      "y": 671.2598425196851,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R026",
+      "primitiveIds": [
+        "e8a648b1a89f122ae16"
+      ],
+      "x": 1287.4015748031497,
+      "y": 671.2598425196851,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R027",
+      "primitiveIds": [
+        "8ea38ec84d71ac86e16"
+      ],
+      "x": 1618.1102362204726,
+      "y": 671.2598425196851,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R028",
+      "primitiveIds": [
+        "17a4432c49bca903e16"
+      ],
+      "x": 1681.1023622047246,
+      "y": 671.2598425196851,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R029",
+      "primitiveIds": [
+        "95cb537d030008c0e16"
+      ],
+      "x": 2011.8110236220473,
+      "y": 671.2598425196851,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R030",
+      "primitiveIds": [
+        "cc49a29355f9b7a2e16"
+      ],
+      "x": 2074.8031496062995,
+      "y": 671.2598425196851,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R031",
+      "primitiveIds": [
+        "a4de837168a439eee16"
+      ],
+      "x": 2405.511811023622,
+      "y": 671.2598425196851,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R032",
+      "primitiveIds": [
+        "1e18f06dc81bb1bbe16"
+      ],
+      "x": 2074.8031496062995,
+      "y": 608.2677165354331,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R033",
+      "primitiveIds": [
+        "4b568b7cea96efe9e16"
+      ],
+      "x": 2405.511811023622,
+      "y": 608.2677165354331,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R034",
+      "primitiveIds": [
+        "7fc5588d0bb733d4e16"
+      ],
+      "x": 2074.8031496062995,
+      "y": 545.2755905511812,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R035",
+      "primitiveIds": [
+        "f0a83ea94ce44307e16"
+      ],
+      "x": 2468.503937007874,
+      "y": 671.2598425196851,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R036",
+      "primitiveIds": [
+        "40bf37d7bcd112a9e16"
+      ],
+      "x": 2799.2125984251975,
+      "y": 671.2598425196851,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R037",
+      "primitiveIds": [
+        "f57f80331ade4de2e16"
+      ],
+      "x": 2468.503937007874,
+      "y": 608.2677165354331,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R038",
+      "primitiveIds": [
+        "5a93df7caa715ee5e16"
+      ],
+      "x": 2799.2125984251975,
+      "y": 608.2677165354331,
+      "fontSize": 20,
+      "lineWidth": 4
+    },
+    {
+      "ref": "R039",
+      "primitiveIds": [
+        "2baea50b1c8c131fe16"
+      ],
+      "x": 2468.503937007874,
+      "y": 545.2755905511812,
+      "fontSize": 20,
+      "lineWidth": 4
+    }
+  ]
+}

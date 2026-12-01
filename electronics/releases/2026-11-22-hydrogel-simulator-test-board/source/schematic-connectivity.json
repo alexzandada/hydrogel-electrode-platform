@@ -1,0 +1,2935 @@
+{
+  "schemaVersion": "1.4",
+  "projectId": "05b9d5f3a2664094dc43b5590d7c93e78871f9ebde07c0c8503dbd0b054ccf87",
+  "documentId": "df8ac58f5304a195",
+  "components": [
+    {
+      "id": "hg-e01",
+      "ref": "E01",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 110,
+          "y": 480
+        }
+      ],
+      "placement": {
+        "x": 130,
+        "y": 480,
+        "bbox": {
+          "minX": 119.5,
+          "minY": 469.5,
+          "maxX": 140.5,
+          "maxY": 490.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e15",
+      "ref": "E15",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 200,
+          "y": 480
+        }
+      ],
+      "placement": {
+        "x": 220,
+        "y": 480,
+        "bbox": {
+          "minX": 209.5,
+          "minY": 469.5,
+          "maxX": 230.5,
+          "maxY": 490.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r001",
+      "ref": "R001",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 180,
+          "y": 440
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 140,
+          "y": 440
+        }
+      ],
+      "placement": {
+        "x": 160,
+        "y": 440,
+        "bbox": {
+          "minX": 149.5,
+          "minY": 435.5,
+          "maxX": 170.5,
+          "maxY": 444.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r002",
+      "ref": "R002",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 180,
+          "y": 400
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 140,
+          "y": 400
+        }
+      ],
+      "placement": {
+        "x": 160,
+        "y": 400,
+        "bbox": {
+          "minX": 149.5,
+          "minY": 395.5,
+          "maxX": 170.5,
+          "maxY": 404.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e02",
+      "ref": "E02",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 420,
+          "y": 480
+        }
+      ],
+      "placement": {
+        "x": 440,
+        "y": 480,
+        "bbox": {
+          "minX": 429.5,
+          "minY": 469.5,
+          "maxX": 450.5,
+          "maxY": 490.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e16",
+      "ref": "E16",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 510,
+          "y": 480
+        }
+      ],
+      "placement": {
+        "x": 530,
+        "y": 480,
+        "bbox": {
+          "minX": 519.5,
+          "minY": 469.5,
+          "maxX": 540.5,
+          "maxY": 490.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r003",
+      "ref": "R003",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 490,
+          "y": 440
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 450,
+          "y": 440
+        }
+      ],
+      "placement": {
+        "x": 470,
+        "y": 440,
+        "bbox": {
+          "minX": 459.5,
+          "minY": 435.5,
+          "maxX": 480.5,
+          "maxY": 444.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e03",
+      "ref": "E03",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 730,
+          "y": 480
+        }
+      ],
+      "placement": {
+        "x": 750,
+        "y": 480,
+        "bbox": {
+          "minX": 739.5,
+          "minY": 469.5,
+          "maxX": 760.5,
+          "maxY": 490.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e17",
+      "ref": "E17",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 820,
+          "y": 480
+        }
+      ],
+      "placement": {
+        "x": 840,
+        "y": 480,
+        "bbox": {
+          "minX": 829.5,
+          "minY": 469.5,
+          "maxX": 850.5,
+          "maxY": 490.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r004",
+      "ref": "R004",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 800,
+          "y": 440
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 760,
+          "y": 440
+        }
+      ],
+      "placement": {
+        "x": 780,
+        "y": 440,
+        "bbox": {
+          "minX": 769.5,
+          "minY": 435.5,
+          "maxX": 790.5,
+          "maxY": 444.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r005",
+      "ref": "R005",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 800,
+          "y": 400
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 760,
+          "y": 400
+        }
+      ],
+      "placement": {
+        "x": 780,
+        "y": 400,
+        "bbox": {
+          "minX": 769.5,
+          "minY": 395.5,
+          "maxX": 790.5,
+          "maxY": 404.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r006",
+      "ref": "R006",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 800,
+          "y": 360
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 760,
+          "y": 360
+        }
+      ],
+      "placement": {
+        "x": 780,
+        "y": 360,
+        "bbox": {
+          "minX": 769.5,
+          "minY": 355.5,
+          "maxX": 790.5,
+          "maxY": 364.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e04",
+      "ref": "E04",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1040,
+          "y": 480
+        }
+      ],
+      "placement": {
+        "x": 1060,
+        "y": 480,
+        "bbox": {
+          "minX": 1049.5,
+          "minY": 469.5,
+          "maxX": 1070.5,
+          "maxY": 490.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e18",
+      "ref": "E18",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1130,
+          "y": 480
+        }
+      ],
+      "placement": {
+        "x": 1150,
+        "y": 480,
+        "bbox": {
+          "minX": 1139.5,
+          "minY": 469.5,
+          "maxX": 1160.5,
+          "maxY": 490.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r007",
+      "ref": "R007",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1110,
+          "y": 440
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1070,
+          "y": 440
+        }
+      ],
+      "placement": {
+        "x": 1090,
+        "y": 440,
+        "bbox": {
+          "minX": 1079.5,
+          "minY": 435.5,
+          "maxX": 1100.5,
+          "maxY": 444.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r008",
+      "ref": "R008",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1110,
+          "y": 400
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1070,
+          "y": 400
+        }
+      ],
+      "placement": {
+        "x": 1090,
+        "y": 400,
+        "bbox": {
+          "minX": 1079.5,
+          "minY": 395.5,
+          "maxX": 1100.5,
+          "maxY": 404.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r009",
+      "ref": "R009",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1110,
+          "y": 360
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1070,
+          "y": 360
+        }
+      ],
+      "placement": {
+        "x": 1090,
+        "y": 360,
+        "bbox": {
+          "minX": 1079.5,
+          "minY": 355.5,
+          "maxX": 1100.5,
+          "maxY": 364.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r010",
+      "ref": "R010",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1110,
+          "y": 320
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1070,
+          "y": 320
+        }
+      ],
+      "placement": {
+        "x": 1090,
+        "y": 320,
+        "bbox": {
+          "minX": 1079.5,
+          "minY": 315.5,
+          "maxX": 1100.5,
+          "maxY": 324.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e05",
+      "ref": "E05",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1350,
+          "y": 480
+        }
+      ],
+      "placement": {
+        "x": 1370,
+        "y": 480,
+        "bbox": {
+          "minX": 1359.5,
+          "minY": 469.5,
+          "maxX": 1380.5,
+          "maxY": 490.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e19",
+      "ref": "E19",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1440,
+          "y": 480
+        }
+      ],
+      "placement": {
+        "x": 1460,
+        "y": 480,
+        "bbox": {
+          "minX": 1449.5,
+          "minY": 469.5,
+          "maxX": 1470.5,
+          "maxY": 490.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r011",
+      "ref": "R011",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1420,
+          "y": 440
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1380,
+          "y": 440
+        }
+      ],
+      "placement": {
+        "x": 1400,
+        "y": 440,
+        "bbox": {
+          "minX": 1389.5,
+          "minY": 435.5,
+          "maxX": 1410.5,
+          "maxY": 444.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r012",
+      "ref": "R012",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1420,
+          "y": 400
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1380,
+          "y": 400
+        }
+      ],
+      "placement": {
+        "x": 1400,
+        "y": 400,
+        "bbox": {
+          "minX": 1389.5,
+          "minY": 395.5,
+          "maxX": 1410.5,
+          "maxY": 404.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r013",
+      "ref": "R013",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1420,
+          "y": 360
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1380,
+          "y": 360
+        }
+      ],
+      "placement": {
+        "x": 1400,
+        "y": 360,
+        "bbox": {
+          "minX": 1389.5,
+          "minY": 355.5,
+          "maxX": 1410.5,
+          "maxY": 364.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e06",
+      "ref": "E06",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1660,
+          "y": 505
+        }
+      ],
+      "placement": {
+        "x": 1680,
+        "y": 505,
+        "bbox": {
+          "minX": 1669.5,
+          "minY": 494.5,
+          "maxX": 1690.5,
+          "maxY": 515.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r014",
+      "ref": "R014",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "0a1361bbfd14482fbf52e7c8730eecbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1730,
+          "y": 465
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1690,
+          "y": 465
+        }
+      ],
+      "placement": {
+        "x": 1710,
+        "y": 465,
+        "bbox": {
+          "minX": 1699.5,
+          "minY": 460.5,
+          "maxX": 1720.5,
+          "maxY": 469.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r015",
+      "ref": "R015",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1730,
+          "y": 425
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1690,
+          "y": 425
+        }
+      ],
+      "placement": {
+        "x": 1710,
+        "y": 425,
+        "bbox": {
+          "minX": 1699.5,
+          "minY": 420.5,
+          "maxX": 1720.5,
+          "maxY": 429.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r016",
+      "ref": "R016",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1730,
+          "y": 385
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1690,
+          "y": 385
+        }
+      ],
+      "placement": {
+        "x": 1710,
+        "y": 385,
+        "bbox": {
+          "minX": 1699.5,
+          "minY": 380.5,
+          "maxX": 1720.5,
+          "maxY": 389.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e07",
+      "ref": "E07",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1970,
+          "y": 505
+        }
+      ],
+      "placement": {
+        "x": 1990,
+        "y": 505,
+        "bbox": {
+          "minX": 1979.5,
+          "minY": 494.5,
+          "maxX": 2000.5,
+          "maxY": 515.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r017",
+      "ref": "R017",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "0a1361bbfd14482fbf52e7c8730eecbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 2040,
+          "y": 465
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 2000,
+          "y": 465
+        }
+      ],
+      "placement": {
+        "x": 2020,
+        "y": 465,
+        "bbox": {
+          "minX": 2009.5,
+          "minY": 460.5,
+          "maxX": 2030.5,
+          "maxY": 469.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r018",
+      "ref": "R018",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 2040,
+          "y": 425
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 2000,
+          "y": 425
+        }
+      ],
+      "placement": {
+        "x": 2020,
+        "y": 425,
+        "bbox": {
+          "minX": 2009.5,
+          "minY": 420.5,
+          "maxX": 2030.5,
+          "maxY": 429.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e08",
+      "ref": "E08",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 110,
+          "y": 235
+        }
+      ],
+      "placement": {
+        "x": 130,
+        "y": 235,
+        "bbox": {
+          "minX": 119.5,
+          "minY": 224.5,
+          "maxX": 140.5,
+          "maxY": 245.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r019",
+      "ref": "R019",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "0a1361bbfd14482fbf52e7c8730eecbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 180,
+          "y": 195
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 140,
+          "y": 195
+        }
+      ],
+      "placement": {
+        "x": 160,
+        "y": 195,
+        "bbox": {
+          "minX": 149.5,
+          "minY": 190.5,
+          "maxX": 170.5,
+          "maxY": 199.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r020",
+      "ref": "R020",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 180,
+          "y": 155
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 140,
+          "y": 155
+        }
+      ],
+      "placement": {
+        "x": 160,
+        "y": 155,
+        "bbox": {
+          "minX": 149.5,
+          "minY": 150.5,
+          "maxX": 170.5,
+          "maxY": 159.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r021",
+      "ref": "R021",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 180,
+          "y": 115
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 140,
+          "y": 115
+        }
+      ],
+      "placement": {
+        "x": 160,
+        "y": 115,
+        "bbox": {
+          "minX": 149.5,
+          "minY": 110.5,
+          "maxX": 170.5,
+          "maxY": 119.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e09",
+      "ref": "E09",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 420,
+          "y": 235
+        }
+      ],
+      "placement": {
+        "x": 440,
+        "y": 235,
+        "bbox": {
+          "minX": 429.5,
+          "minY": 224.5,
+          "maxX": 450.5,
+          "maxY": 245.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r022",
+      "ref": "R022",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "0a1361bbfd14482fbf52e7c8730eecbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 490,
+          "y": 195
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 450,
+          "y": 195
+        }
+      ],
+      "placement": {
+        "x": 470,
+        "y": 195,
+        "bbox": {
+          "minX": 459.5,
+          "minY": 190.5,
+          "maxX": 480.5,
+          "maxY": 199.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r023",
+      "ref": "R023",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 490,
+          "y": 155
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 450,
+          "y": 155
+        }
+      ],
+      "placement": {
+        "x": 470,
+        "y": 155,
+        "bbox": {
+          "minX": 459.5,
+          "minY": 150.5,
+          "maxX": 480.5,
+          "maxY": 159.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e10",
+      "ref": "E10",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 730,
+          "y": 235
+        }
+      ],
+      "placement": {
+        "x": 750,
+        "y": 235,
+        "bbox": {
+          "minX": 739.5,
+          "minY": 224.5,
+          "maxX": 760.5,
+          "maxY": 245.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r024",
+      "ref": "R024",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "0a1361bbfd14482fbf52e7c8730eecbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 800,
+          "y": 195
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 760,
+          "y": 195
+        }
+      ],
+      "placement": {
+        "x": 780,
+        "y": 195,
+        "bbox": {
+          "minX": 769.5,
+          "minY": 190.5,
+          "maxX": 790.5,
+          "maxY": 199.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r025",
+      "ref": "R025",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 800,
+          "y": 155
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 760,
+          "y": 155
+        }
+      ],
+      "placement": {
+        "x": 780,
+        "y": 155,
+        "bbox": {
+          "minX": 769.5,
+          "minY": 150.5,
+          "maxX": 790.5,
+          "maxY": 159.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e11",
+      "ref": "E11",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1040,
+          "y": 235
+        }
+      ],
+      "placement": {
+        "x": 1060,
+        "y": 235,
+        "bbox": {
+          "minX": 1049.5,
+          "minY": 224.5,
+          "maxX": 1070.5,
+          "maxY": 245.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r026",
+      "ref": "R026",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "0a1361bbfd14482fbf52e7c8730eecbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1110,
+          "y": 195
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1070,
+          "y": 195
+        }
+      ],
+      "placement": {
+        "x": 1090,
+        "y": 195,
+        "bbox": {
+          "minX": 1079.5,
+          "minY": 190.5,
+          "maxX": 1100.5,
+          "maxY": 199.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r027",
+      "ref": "R027",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "0a1361bbfd14482fbf52e7c8730eecbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1110,
+          "y": 155
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1070,
+          "y": 155
+        }
+      ],
+      "placement": {
+        "x": 1090,
+        "y": 155,
+        "bbox": {
+          "minX": 1079.5,
+          "minY": 150.5,
+          "maxX": 1100.5,
+          "maxY": 159.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e12",
+      "ref": "E12",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1350,
+          "y": 235
+        }
+      ],
+      "placement": {
+        "x": 1370,
+        "y": 235,
+        "bbox": {
+          "minX": 1359.5,
+          "minY": 224.5,
+          "maxX": 1380.5,
+          "maxY": 245.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r028",
+      "ref": "R028",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "0a1361bbfd14482fbf52e7c8730eecbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1420,
+          "y": 195
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1380,
+          "y": 195
+        }
+      ],
+      "placement": {
+        "x": 1400,
+        "y": 195,
+        "bbox": {
+          "minX": 1389.5,
+          "minY": 190.5,
+          "maxX": 1410.5,
+          "maxY": 199.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r029",
+      "ref": "R029",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "0a1361bbfd14482fbf52e7c8730eecbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1420,
+          "y": 155
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1380,
+          "y": 155
+        }
+      ],
+      "placement": {
+        "x": 1400,
+        "y": 155,
+        "bbox": {
+          "minX": 1389.5,
+          "minY": 150.5,
+          "maxX": 1410.5,
+          "maxY": 159.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e13",
+      "ref": "E13",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1660,
+          "y": 235
+        }
+      ],
+      "placement": {
+        "x": 1680,
+        "y": 235,
+        "bbox": {
+          "minX": 1669.5,
+          "minY": 224.5,
+          "maxX": 1690.5,
+          "maxY": 245.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r030",
+      "ref": "R030",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "0a1361bbfd14482fbf52e7c8730eecbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1730,
+          "y": 195
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1690,
+          "y": 195
+        }
+      ],
+      "placement": {
+        "x": 1710,
+        "y": 195,
+        "bbox": {
+          "minX": 1699.5,
+          "minY": 190.5,
+          "maxX": 1720.5,
+          "maxY": 199.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r031",
+      "ref": "R031",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1730,
+          "y": 155
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1690,
+          "y": 155
+        }
+      ],
+      "placement": {
+        "x": 1710,
+        "y": 155,
+        "bbox": {
+          "minX": 1699.5,
+          "minY": 150.5,
+          "maxX": 1720.5,
+          "maxY": 159.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r032",
+      "ref": "R032",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1730,
+          "y": 115
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1690,
+          "y": 115
+        }
+      ],
+      "placement": {
+        "x": 1710,
+        "y": 115,
+        "bbox": {
+          "minX": 1699.5,
+          "minY": 110.5,
+          "maxX": 1720.5,
+          "maxY": 119.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r033",
+      "ref": "R033",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1730,
+          "y": 75
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1690,
+          "y": 75
+        }
+      ],
+      "placement": {
+        "x": 1710,
+        "y": 75,
+        "bbox": {
+          "minX": 1699.5,
+          "minY": 70.5,
+          "maxX": 1720.5,
+          "maxY": 79.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r034",
+      "ref": "R034",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 1730,
+          "y": 35
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1690,
+          "y": 35
+        }
+      ],
+      "placement": {
+        "x": 1710,
+        "y": 35,
+        "bbox": {
+          "minX": 1699.5,
+          "minY": 30.5,
+          "maxX": 1720.5,
+          "maxY": 39.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-e14",
+      "ref": "E14",
+      "role": "bare_contact_do_not_fit",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "9d03246a2a884d7da3b94dad852bacfc",
+        "name": "={Manufacturer Part}"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 1970,
+          "y": 235
+        }
+      ],
+      "placement": {
+        "x": 1990,
+        "y": 235,
+        "bbox": {
+          "minX": 1979.5,
+          "minY": 224.5,
+          "maxX": 2000.5,
+          "maxY": 245.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r035",
+      "ref": "R035",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "0a1361bbfd14482fbf52e7c8730eecbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 2040,
+          "y": 195
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 2000,
+          "y": 195
+        }
+      ],
+      "placement": {
+        "x": 2020,
+        "y": 195,
+        "bbox": {
+          "minX": 2009.5,
+          "minY": 190.5,
+          "maxX": 2030.5,
+          "maxY": 199.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r036",
+      "ref": "R036",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 2040,
+          "y": 155
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 2000,
+          "y": 155
+        }
+      ],
+      "placement": {
+        "x": 2020,
+        "y": 155,
+        "bbox": {
+          "minX": 2009.5,
+          "minY": 150.5,
+          "maxX": 2030.5,
+          "maxY": 159.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r037",
+      "ref": "R037",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 2040,
+          "y": 115
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 2000,
+          "y": 115
+        }
+      ],
+      "placement": {
+        "x": 2020,
+        "y": 115,
+        "bbox": {
+          "minX": 2009.5,
+          "minY": 110.5,
+          "maxX": 2030.5,
+          "maxY": 119.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r038",
+      "ref": "R038",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 2040,
+          "y": 75
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 2000,
+          "y": 75
+        }
+      ],
+      "placement": {
+        "x": 2020,
+        "y": 75,
+        "bbox": {
+          "minX": 2009.5,
+          "minY": 70.5,
+          "maxX": 2030.5,
+          "maxY": 79.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    },
+    {
+      "id": "hg-r039",
+      "ref": "R039",
+      "role": "parallel_load",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "name": "={Value}"
+      },
+      "pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "x": 2040,
+          "y": 35
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "x": 2000,
+          "y": 35
+        }
+      ],
+      "placement": {
+        "x": 2020,
+        "y": 35,
+        "bbox": {
+          "minX": 2009.5,
+          "minY": 30.5,
+          "maxX": 2030.5,
+          "maxY": 39.5
+        }
+      },
+      "pageId": "df8ac58f5304a195"
+    }
+  ],
+  "nets": [
+    {
+      "id": "T01",
+      "name": "T01",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T02",
+      "name": "T02",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T03",
+      "name": "T03",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T04",
+      "name": "T04",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T05",
+      "name": "T05",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T06",
+      "name": "T06",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T07",
+      "name": "T07",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T08",
+      "name": "T08",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T09",
+      "name": "T09",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T10",
+      "name": "T10",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T11",
+      "name": "T11",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T12",
+      "name": "T12",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T13",
+      "name": "T13",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T14",
+      "name": "T14",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T15",
+      "name": "T15",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T16",
+      "name": "T16",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T17",
+      "name": "T17",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T18",
+      "name": "T18",
+      "scope": "global",
+      "role": "signal"
+    },
+    {
+      "id": "T19",
+      "name": "T19",
+      "scope": "global",
+      "role": "signal"
+    }
+  ],
+  "connections": [
+    {
+      "componentId": "hg-e01",
+      "pinNumber": "1",
+      "netId": "T01",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e15",
+      "pinNumber": "1",
+      "netId": "T15",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r001",
+      "pinNumber": "2",
+      "netId": "T15",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r001",
+      "pinNumber": "1",
+      "netId": "T01",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r002",
+      "pinNumber": "2",
+      "netId": "T15",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r002",
+      "pinNumber": "1",
+      "netId": "T01",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e02",
+      "pinNumber": "1",
+      "netId": "T02",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e16",
+      "pinNumber": "1",
+      "netId": "T16",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r003",
+      "pinNumber": "2",
+      "netId": "T16",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r003",
+      "pinNumber": "1",
+      "netId": "T02",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e03",
+      "pinNumber": "1",
+      "netId": "T03",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e17",
+      "pinNumber": "1",
+      "netId": "T17",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r004",
+      "pinNumber": "2",
+      "netId": "T17",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r004",
+      "pinNumber": "1",
+      "netId": "T03",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r005",
+      "pinNumber": "2",
+      "netId": "T17",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r005",
+      "pinNumber": "1",
+      "netId": "T03",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r006",
+      "pinNumber": "2",
+      "netId": "T17",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r006",
+      "pinNumber": "1",
+      "netId": "T03",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e04",
+      "pinNumber": "1",
+      "netId": "T04",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e18",
+      "pinNumber": "1",
+      "netId": "T18",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r007",
+      "pinNumber": "2",
+      "netId": "T18",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r007",
+      "pinNumber": "1",
+      "netId": "T04",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r008",
+      "pinNumber": "2",
+      "netId": "T18",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r008",
+      "pinNumber": "1",
+      "netId": "T04",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r009",
+      "pinNumber": "2",
+      "netId": "T18",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r009",
+      "pinNumber": "1",
+      "netId": "T04",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r010",
+      "pinNumber": "2",
+      "netId": "T18",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r010",
+      "pinNumber": "1",
+      "netId": "T04",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e05",
+      "pinNumber": "1",
+      "netId": "T05",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e19",
+      "pinNumber": "1",
+      "netId": "T19",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r011",
+      "pinNumber": "2",
+      "netId": "T19",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r011",
+      "pinNumber": "1",
+      "netId": "T05",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r012",
+      "pinNumber": "2",
+      "netId": "T19",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r012",
+      "pinNumber": "1",
+      "netId": "T05",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r013",
+      "pinNumber": "2",
+      "netId": "T19",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r013",
+      "pinNumber": "1",
+      "netId": "T05",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e06",
+      "pinNumber": "1",
+      "netId": "T06",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r014",
+      "pinNumber": "2",
+      "netId": "T15",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r014",
+      "pinNumber": "1",
+      "netId": "T06",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r015",
+      "pinNumber": "2",
+      "netId": "T15",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r015",
+      "pinNumber": "1",
+      "netId": "T06",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r016",
+      "pinNumber": "2",
+      "netId": "T15",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r016",
+      "pinNumber": "1",
+      "netId": "T06",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e07",
+      "pinNumber": "1",
+      "netId": "T07",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r017",
+      "pinNumber": "2",
+      "netId": "T16",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r017",
+      "pinNumber": "1",
+      "netId": "T07",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r018",
+      "pinNumber": "2",
+      "netId": "T16",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r018",
+      "pinNumber": "1",
+      "netId": "T07",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e08",
+      "pinNumber": "1",
+      "netId": "T08",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r019",
+      "pinNumber": "2",
+      "netId": "T17",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r019",
+      "pinNumber": "1",
+      "netId": "T08",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r020",
+      "pinNumber": "2",
+      "netId": "T17",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r020",
+      "pinNumber": "1",
+      "netId": "T08",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r021",
+      "pinNumber": "2",
+      "netId": "T17",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r021",
+      "pinNumber": "1",
+      "netId": "T08",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e09",
+      "pinNumber": "1",
+      "netId": "T09",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r022",
+      "pinNumber": "2",
+      "netId": "T18",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r022",
+      "pinNumber": "1",
+      "netId": "T09",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r023",
+      "pinNumber": "2",
+      "netId": "T18",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r023",
+      "pinNumber": "1",
+      "netId": "T09",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e10",
+      "pinNumber": "1",
+      "netId": "T10",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r024",
+      "pinNumber": "2",
+      "netId": "T19",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r024",
+      "pinNumber": "1",
+      "netId": "T10",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r025",
+      "pinNumber": "2",
+      "netId": "T19",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r025",
+      "pinNumber": "1",
+      "netId": "T10",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e11",
+      "pinNumber": "1",
+      "netId": "T11",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r026",
+      "pinNumber": "2",
+      "netId": "T15",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r026",
+      "pinNumber": "1",
+      "netId": "T11",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r027",
+      "pinNumber": "2",
+      "netId": "T15",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r027",
+      "pinNumber": "1",
+      "netId": "T11",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e12",
+      "pinNumber": "1",
+      "netId": "T12",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r028",
+      "pinNumber": "2",
+      "netId": "T16",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r028",
+      "pinNumber": "1",
+      "netId": "T12",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r029",
+      "pinNumber": "2",
+      "netId": "T16",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r029",
+      "pinNumber": "1",
+      "netId": "T12",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e13",
+      "pinNumber": "1",
+      "netId": "T13",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r030",
+      "pinNumber": "2",
+      "netId": "T17",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r030",
+      "pinNumber": "1",
+      "netId": "T13",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r031",
+      "pinNumber": "2",
+      "netId": "T17",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r031",
+      "pinNumber": "1",
+      "netId": "T13",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r032",
+      "pinNumber": "2",
+      "netId": "T17",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r032",
+      "pinNumber": "1",
+      "netId": "T13",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r033",
+      "pinNumber": "2",
+      "netId": "T17",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r033",
+      "pinNumber": "1",
+      "netId": "T13",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r034",
+      "pinNumber": "2",
+      "netId": "T17",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r034",
+      "pinNumber": "1",
+      "netId": "T13",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-e14",
+      "pinNumber": "1",
+      "netId": "T14",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r035",
+      "pinNumber": "2",
+      "netId": "T18",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r035",
+      "pinNumber": "1",
+      "netId": "T14",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r036",
+      "pinNumber": "2",
+      "netId": "T18",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r036",
+      "pinNumber": "1",
+      "netId": "T14",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r037",
+      "pinNumber": "2",
+      "netId": "T18",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r037",
+      "pinNumber": "1",
+      "netId": "T14",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r038",
+      "pinNumber": "2",
+      "netId": "T18",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r038",
+      "pinNumber": "1",
+      "netId": "T14",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r039",
+      "pinNumber": "2",
+      "netId": "T18",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "hg-r039",
+      "pinNumber": "1",
+      "netId": "T14",
+      "kind": "netlist"
+    }
+  ],
+  "modules": [
+    {
+      "id": "bank-01",
+      "name": "CH01 500.0R",
+      "coreComponents": [
+        "hg-e01",
+        "hg-e15"
+      ],
+      "peripheralComponents": [
+        "hg-r001",
+        "hg-r002"
+      ],
+      "internalNets": [
+        "T01"
+      ],
+      "ports": [
+        {
+          "id": "T15",
+          "name": "T15",
+          "netId": "T15"
+        }
+      ]
+    },
+    {
+      "id": "bank-02",
+      "name": "CH02 1000.0R",
+      "coreComponents": [
+        "hg-e02",
+        "hg-e16"
+      ],
+      "peripheralComponents": [
+        "hg-r003"
+      ],
+      "internalNets": [
+        "T02"
+      ],
+      "ports": [
+        {
+          "id": "T16",
+          "name": "T16",
+          "netId": "T16"
+        }
+      ]
+    },
+    {
+      "id": "bank-03",
+      "name": "CH03 333.3R",
+      "coreComponents": [
+        "hg-e03",
+        "hg-e17"
+      ],
+      "peripheralComponents": [
+        "hg-r004",
+        "hg-r005",
+        "hg-r006"
+      ],
+      "internalNets": [
+        "T03"
+      ],
+      "ports": [
+        {
+          "id": "T17",
+          "name": "T17",
+          "netId": "T17"
+        }
+      ]
+    },
+    {
+      "id": "bank-04",
+      "name": "CH04 250.0R",
+      "coreComponents": [
+        "hg-e04",
+        "hg-e18"
+      ],
+      "peripheralComponents": [
+        "hg-r007",
+        "hg-r008",
+        "hg-r009",
+        "hg-r010"
+      ],
+      "internalNets": [
+        "T04"
+      ],
+      "ports": [
+        {
+          "id": "T18",
+          "name": "T18",
+          "netId": "T18"
+        }
+      ]
+    },
+    {
+      "id": "bank-05",
+      "name": "CH05 333.3R",
+      "coreComponents": [
+        "hg-e05",
+        "hg-e19"
+      ],
+      "peripheralComponents": [
+        "hg-r011",
+        "hg-r012",
+        "hg-r013"
+      ],
+      "internalNets": [
+        "T05"
+      ],
+      "ports": [
+        {
+          "id": "T19",
+          "name": "T19",
+          "netId": "T19"
+        }
+      ]
+    },
+    {
+      "id": "bank-06",
+      "name": "CH06 142.9R",
+      "coreComponents": [
+        "hg-e06"
+      ],
+      "peripheralComponents": [
+        "hg-r014",
+        "hg-r015",
+        "hg-r016"
+      ],
+      "internalNets": [
+        "T06"
+      ],
+      "ports": [
+        {
+          "id": "T15",
+          "name": "T15",
+          "netId": "T15"
+        }
+      ]
+    },
+    {
+      "id": "bank-07",
+      "name": "CH07 166.7R",
+      "coreComponents": [
+        "hg-e07"
+      ],
+      "peripheralComponents": [
+        "hg-r017",
+        "hg-r018"
+      ],
+      "internalNets": [
+        "T07"
+      ],
+      "ports": [
+        {
+          "id": "T16",
+          "name": "T16",
+          "netId": "T16"
+        }
+      ]
+    },
+    {
+      "id": "bank-08",
+      "name": "CH08 142.9R",
+      "coreComponents": [
+        "hg-e08"
+      ],
+      "peripheralComponents": [
+        "hg-r019",
+        "hg-r020",
+        "hg-r021"
+      ],
+      "internalNets": [
+        "T08"
+      ],
+      "ports": [
+        {
+          "id": "T17",
+          "name": "T17",
+          "netId": "T17"
+        }
+      ]
+    },
+    {
+      "id": "bank-09",
+      "name": "CH09 166.7R",
+      "coreComponents": [
+        "hg-e09"
+      ],
+      "peripheralComponents": [
+        "hg-r022",
+        "hg-r023"
+      ],
+      "internalNets": [
+        "T09"
+      ],
+      "ports": [
+        {
+          "id": "T18",
+          "name": "T18",
+          "netId": "T18"
+        }
+      ]
+    },
+    {
+      "id": "bank-10",
+      "name": "CH10 166.7R",
+      "coreComponents": [
+        "hg-e10"
+      ],
+      "peripheralComponents": [
+        "hg-r024",
+        "hg-r025"
+      ],
+      "internalNets": [
+        "T10"
+      ],
+      "ports": [
+        {
+          "id": "T19",
+          "name": "T19",
+          "netId": "T19"
+        }
+      ]
+    },
+    {
+      "id": "bank-11",
+      "name": "CH11 100.0R",
+      "coreComponents": [
+        "hg-e11"
+      ],
+      "peripheralComponents": [
+        "hg-r026",
+        "hg-r027"
+      ],
+      "internalNets": [
+        "T11"
+      ],
+      "ports": [
+        {
+          "id": "T15",
+          "name": "T15",
+          "netId": "T15"
+        }
+      ]
+    },
+    {
+      "id": "bank-12",
+      "name": "CH12 100.0R",
+      "coreComponents": [
+        "hg-e12"
+      ],
+      "peripheralComponents": [
+        "hg-r028",
+        "hg-r029"
+      ],
+      "internalNets": [
+        "T12"
+      ],
+      "ports": [
+        {
+          "id": "T16",
+          "name": "T16",
+          "netId": "T16"
+        }
+      ]
+    },
+    {
+      "id": "bank-13",
+      "name": "CH13 111.1R",
+      "coreComponents": [
+        "hg-e13"
+      ],
+      "peripheralComponents": [
+        "hg-r030",
+        "hg-r031",
+        "hg-r032",
+        "hg-r033",
+        "hg-r034"
+      ],
+      "internalNets": [
+        "T13"
+      ],
+      "ports": [
+        {
+          "id": "T17",
+          "name": "T17",
+          "netId": "T17"
+        }
+      ]
+    },
+    {
+      "id": "bank-14",
+      "name": "CH14 111.1R",
+      "coreComponents": [
+        "hg-e14"
+      ],
+      "peripheralComponents": [
+        "hg-r035",
+        "hg-r036",
+        "hg-r037",
+        "hg-r038",
+        "hg-r039"
+      ],
+      "internalNets": [
+        "T14"
+      ],
+      "ports": [
+        {
+          "id": "T18",
+          "name": "T18",
+          "netId": "T18"
+        }
+      ]
+    }
+  ]
+}

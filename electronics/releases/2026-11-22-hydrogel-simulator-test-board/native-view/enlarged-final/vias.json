@@ -1,0 +1,95 @@
+{
+  "count": 10,
+  "vias": [
+    {
+      "diameter": 24,
+      "holeDiameter": 12,
+      "locked": false,
+      "net": "T15",
+      "primitiveId": "98557c7110376949",
+      "x": 2255.6,
+      "y": 366.1
+    },
+    {
+      "diameter": 24,
+      "holeDiameter": 12,
+      "locked": false,
+      "net": "T15",
+      "primitiveId": "ed72a02b6df0ea87",
+      "x": 1523.4,
+      "y": 643
+    },
+    {
+      "diameter": 24,
+      "holeDiameter": 12,
+      "locked": false,
+      "net": "T15",
+      "primitiveId": "ac6e2e1d95288bbe",
+      "x": 287.2,
+      "y": 295
+    },
+    {
+      "diameter": 24,
+      "holeDiameter": 12,
+      "locked": false,
+      "net": "T16",
+      "primitiveId": "d67026a552f64c02",
+      "x": 1326.7000000000003,
+      "y": 525.1
+    },
+    {
+      "diameter": 24,
+      "holeDiameter": 12,
+      "locked": false,
+      "net": "T16",
+      "primitiveId": "de362fb6ebd56368",
+      "x": 755,
+      "y": 303.2
+    },
+    {
+      "diameter": 24,
+      "holeDiameter": 12,
+      "locked": false,
+      "net": "T17",
+      "primitiveId": "f84da3ae17c802b3",
+      "x": 1116.9,
+      "y": 366.1
+    },
+    {
+      "diameter": 24,
+      "holeDiameter": 12,
+      "locked": false,
+      "net": "T17",
+      "primitiveId": "9a4e090a6ab32454",
+      "x": 2337.5,
+      "y": 714
+    },
+    {
+      "diameter": 24,
+      "holeDiameter": 12,
+      "locked": false,
+      "net": "T18",
+      "primitiveId": "ddb9d37474c2234a",
+      "x": 1717.6,
+      "y": 400.5
+    },
+    {
+      "diameter": 24,
+      "holeDiameter": 12,
+      "locked": false,
+      "net": "T18",
+      "primitiveId": "584d10d5de39365e",
+      "x": 2798.4000000000005,
+      "y": 688.6
+    },
+    {
+      "diameter": 24,
+      "holeDiameter": 12,
+      "locked": false,
+      "net": "T19",
+      "primitiveId": "d9637babacca6048",
+      "x": 2126.5,
+      "y": 336.3
+    }
+  ]
+}

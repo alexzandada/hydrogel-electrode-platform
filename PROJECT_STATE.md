@@ -163,3 +163,7 @@ Windows拉取本轮汇总提交；约6.56 GiB数据传输及独立备份；ChatG
 机械、硬件和软件从独立目录进入，明确当前源码、历史记录和验证状态；另附[目录规范](docs/PROJECT_LAYOUT.md)。保留已发布模型和原 V3 基线路径，EPX1 仍在独立分支，当前 SAMD21 EDA 及映射保持原样。
 
 - 2026-12-02 后续授权：用户要求“合并进去，并且我的本地文件夹版本有点混乱和多，整理一下不要的删掉”。PR #19 纳入合并；本机以当前 Mac 软件、独立实验数据和分类历史归档整理，重复副本与可重建缓存移入废纸篓，保留独有内容和未提交工程。具体本机路径与逐项迁移/清理证据记录在本机整理报告，不上传个人路径或原始实验数据。
+
+## T027：仿水凝胶测试板子（2026-11-22）
+
+[配套测试板归档](electronics/releases/2026-11-22-hydrogel-simulator-test-board/README.md)包含 75×25 mm 双层 PCB、39 只 0603 并联电阻、清晰原理图和扩大接触区工程。已上传 `task/T027-mac-hydrogel-test-board` 并逐项读回，见 [PR #17](https://github.com/alexzandada/hydrogel-electrode-platform/pull/17)；尚未合入 main。原生 DRC 0 违规，独立几何审计保留 17 项 WARN，实物与生产数据验证待完成。

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="800" viewBox="0 0 1500 800">
+<rect width="1500" height="800" fill="#f6f8fc"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#182336">
+<text x="40" y="48" font-size="30">模拟膜与上下电极板对应图</text>
+<text x="40" y="80" font-size="18">统一装配坐标：板中心为原点，+X向右，+Y朝后侧接插件。黑框表示原板2×2 mm电极工作面。</text>
+<text x="40" y="111" font-size="17">坐标与网名逐点核对：19/19相符；最大名义中心差0.0014 mm。此图是投影对照，不是实物接触验收。</text>
+<text x="50" y="155" font-size="22">元件面 / 顶面：对上电极板 E01–E14</text>
+<rect x="42.5" y="187.5" width="675" height="225" rx="2" fill="#fff" stroke="#9aaac1" stroke-width="2"/>
+<text x="270" y="180" font-size="17">后侧 +Y（接插件侧）</text>
+<text x="315" y="447" font-size="17">前侧 −Y</text>
+<rect x="74.00558000000001" y="356.23866" width="72.0" height="22.5" rx="2" fill="#d84d45" stroke="none" stroke-width="1"/>
+<rect x="101.00558000000001" y="358.48866" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="93.00558000000001" y="346.23866" font-size="14">E01</text>
+<text x="93.00558000000001" y="400.73866" font-size="13">T01</text>
+<rect x="164.00539999999998" y="356.23866" width="72.0" height="22.5" rx="2" fill="#d84d45" stroke="none" stroke-width="1"/>
+<rect x="191.00539999999998" y="358.48866" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="183.00539999999998" y="346.23866" font-size="14">E02</text>
+<text x="183.00539999999998" y="400.73866" font-size="13">T02</text>
+<rect x="254.00522" y="356.23866" width="72.0" height="22.5" rx="2" fill="#d84d45" stroke="none" stroke-width="1"/>
+<rect x="281.00522" y="358.48866" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="273.00522" y="346.23866" font-size="14">E03</text>
+<text x="273.00522" y="400.73866" font-size="13">T03</text>
+<rect x="344.00504" y="356.23866" width="72.0" height="22.5" rx="2" fill="#d84d45" stroke="none" stroke-width="1"/>
+<rect x="371.00504" y="358.48866" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="363.00504" y="346.23866" font-size="14">E04</text>
+<text x="363.00504" y="400.73866" font-size="13">T04</text>
+<rect x="434.00485999999995" y="356.23866" width="72.0" height="22.5" rx="2" fill="#d84d45" stroke="none" stroke-width="1"/>
+<rect x="461.00485999999995" y="358.48866" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="453.00485999999995" y="346.23866" font-size="14">E05</text>
+<text x="453.00485999999995" y="400.73866" font-size="13">T05</text>
+<rect x="524.00468" y="356.23866" width="72.0" height="22.5" rx="2" fill="#d84d45" stroke="none" stroke-width="1"/>
+<rect x="551.00468" y="358.48866" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="543.00468" y="346.23866" font-size="14">E06</text>
+<text x="543.00468" y="400.73866" font-size="13">T06</text>
+<rect x="614.0045" y="356.23866" width="72.0" height="22.5" rx="2" fill="#d84d45" stroke="none" stroke-width="1"/>
+<rect x="641.0045" y="358.48866" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="633.0045" y="346.23866" font-size="14">E07</text>
+<text x="633.0045" y="400.73866" font-size="13">T07</text>
+<rect x="74.00558000000001" y="221.25036" width="72.0" height="22.5" rx="2" fill="#d84d45" stroke="none" stroke-width="1"/>
+<rect x="101.00558000000001" y="223.50036" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="93.00558000000001" y="211.25036" font-size="14">E08</text>
+<text x="93.00558000000001" y="265.75036" font-size="13">T08</text>
+<rect x="164.00539999999998" y="221.25036" width="72.0" height="22.5" rx="2" fill="#d84d45" stroke="none" stroke-width="1"/>
+<rect x="191.00539999999998" y="223.50036" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="183.00539999999998" y="211.25036" font-size="14">E09</text>
+<text x="183.00539999999998" y="265.75036" font-size="13">T09</text>
+<rect x="254.00522" y="221.25036" width="72.0" height="22.5" rx="2" fill="#d84d45" stroke="none" stroke-width="1"/>
+<rect x="281.00522" y="223.50036" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="273.00522" y="211.25036" font-size="14">E10</text>
+<text x="273.00522" y="265.75036" font-size="13">T10</text>
+<rect x="344.00504" y="221.25036" width="72.0" height="22.5" rx="2" fill="#d84d45" stroke="none" stroke-width="1"/>
+<rect x="371.00504" y="223.50036" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="363.00504" y="211.25036" font-size="14">E11</text>
+<text x="363.00504" y="265.75036" font-size="13">T11</text>
+<rect x="434.00485999999995" y="221.25036" width="72.0" height="22.5" rx="2" fill="#d84d45" stroke="none" stroke-width="1"/>
+<rect x="461.00485999999995" y="223.50036" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="453.00485999999995" y="211.25036" font-size="14">E12</text>
+<text x="453.00485999999995" y="265.75036" font-size="13">T12</text>
+<rect x="524.00468" y="221.25036" width="72.0" height="22.5" rx="2" fill="#d84d45" stroke="none" stroke-width="1"/>
+<rect x="551.00468" y="223.50036" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="543.00468" y="211.25036" font-size="14">E13</text>
+<text x="543.00468" y="265.75036" font-size="13">T13</text>
+<rect x="614.0045" y="221.25036" width="72.0" height="22.5" rx="2" fill="#d84d45" stroke="none" stroke-width="1"/>
+<rect x="641.0045" y="223.50036" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="633.0045" y="211.25036" font-size="14">E14</text>
+<text x="633.0045" y="265.75036" font-size="13">T14</text>
+<text x="55" y="490" font-size="17">接触铜面：8.0 × 2.5 mm；电阻也在这一面。</text>
+<text x="790" y="155" font-size="22">底面投影：对下电极板 E15–E19</text>
+<rect x="782.5" y="187.5" width="675" height="225" rx="2" fill="#fff" stroke="#9aaac1" stroke-width="2"/>
+<text x="1010" y="180" font-size="17">后侧 +Y（接插件侧）</text>
+<text x="1055" y="447" font-size="17">前侧 −Y</text>
+<rect x="831.10558" y="281.55594" width="37.800000000000004" height="36.9" rx="2" fill="#436cd5" stroke="none" stroke-width="1"/>
+<rect x="841.00558" y="291.00594" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="833.00558" y="271.55594" font-size="14">E15</text>
+<text x="833.00558" y="340.45594" font-size="13">T15</text>
+<rect x="966.09388" y="281.55594" width="37.800000000000004" height="36.9" rx="2" fill="#436cd5" stroke="none" stroke-width="1"/>
+<rect x="975.99388" y="291.00594" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="967.99388" y="271.55594" font-size="14">E16</text>
+<text x="967.99388" y="340.45594" font-size="13">T16</text>
+<rect x="1101.10504" y="281.55594" width="37.800000000000004" height="36.9" rx="2" fill="#436cd5" stroke="none" stroke-width="1"/>
+<rect x="1111.00504" y="291.00594" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="1103.00504" y="271.55594" font-size="14">E17</text>
+<text x="1103.00504" y="340.45594" font-size="13">T17</text>
+<rect x="1236.09334" y="281.55594" width="37.800000000000004" height="36.9" rx="2" fill="#436cd5" stroke="none" stroke-width="1"/>
+<rect x="1245.99334" y="291.00594" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="1237.99334" y="271.55594" font-size="14">E18</text>
+<text x="1237.99334" y="340.45594" font-size="13">T18</text>
+<rect x="1371.1045" y="281.55594" width="37.800000000000004" height="36.9" rx="2" fill="#436cd5" stroke="none" stroke-width="1"/>
+<rect x="1381.0045" y="291.00594" width="18" height="18" rx="2" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="1373.0045" y="271.55594" font-size="14">E19</text>
+<text x="1373.0045" y="340.45594" font-size="13">T19</text>
+<text x="795" y="490" font-size="17">接触铜面：4.2 × 4.1 mm；本图沿用上方视角，未左右镜像。</text>
+<text x="40" y="555" font-size="23">安装方向</text>
+<text x="40" y="590" font-size="19">上电极板的底面电极 ↓  →  模拟片顶面红色接触区；模拟片底面蓝色接触区  →  ↑ 下电极板的顶面电极。</text>
+<text x="40" y="627" font-size="19">模拟片元件面朝上；E08–E14排朝后。若把模拟片翻过来从底面看，左→右顺序为 E19、E18、E17、E16、E15。</text>
+<text x="40" y="664" font-size="19">夹具间隙按两面铜接触距离约0.6 mm调整；0.6 mm板厚加0603器件的总包络约1.0–1.2 mm。</text>
+<text x="40" y="701" font-size="19">顶面完整覆盖2×2 mm电极需前后方向定位在约±0.25 mm内；托片有游隙，压紧前应居中固定。</text>
+<text x="40" y="748" font-size="18" fill="#8a3a28">制板：ENIG平整接触面；接触区不上锡、不印锡膏，所有丝印须避开或按阻焊开窗裁剪。初测每路差分≤2 V。</text>
+</g></svg>
