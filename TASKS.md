@@ -118,3 +118,5 @@
 - 实现与验证完成：52项Python、12项浏览器、CRC、1～1000阈值取整、实板设置回读、5次采样、低阈值过流关断、非法组合和复位默认值。上传保留任务分支，不自动合并main；见 [T032交接](docs/handoffs/20261202-T032-mac-device-settings.md)。
 - 已完成上传及读回：[PR #21](https://github.com/alexzandada/hydrogel-electrode-platform/pull/21)，源码 `a8af51ddf0ad15a2d766d90a527264a6ae90feb1`，53个Mac文件与GitHub一致。本机当前软件52项SHA256校验通过，桌面入口可复用服务；main合并未执行。
 - 后续明确授权：用户要求“合并到主分支”，本轮执行PR #21合并并读回验证，随后报告仓库main内容及独立分支；完成条件是GitHub显示MERGED、主分支包含已验证Mac目录，保留其余分支和本机未提交工程。
+
+- T032合并完成：PR #21经GitHub读回为MERGED，合并提交`5b8682a9f39c9d56efc7a1234a1fc970711c43af`；当前任务工作区已快进到合并基线。软件/固件内容不变，另补必要记录；其余功能分支未合并。
