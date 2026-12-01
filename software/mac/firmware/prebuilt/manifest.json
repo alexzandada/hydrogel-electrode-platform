@@ -1,0 +1,22 @@
+{
+  "firmware": "EPX1",
+  "runtime_sample_intervals_us": [
+    512,
+    1024,
+    2048
+  ],
+  "default_sample_interval_us": 512,
+  "physical_start_button_required": false,
+  "total_raw_delta_limit": 69906,
+  "flash_verified": true,
+  "bytes": 62540,
+  "sha256": "87551e59a60aedc88f0e74ff09a6b2e488cad98ed1bab84c6963afecdb24683a",
+  "compile_flags": "-DPNN_ADC_OSR=2048 -O2",
+  "arduino_cli": "1.6.0",
+  "board_package": "Seeeduino:samd@1.8.6",
+  "library": "Adafruit NeoPixel@1.15.5",
+  "fqbn": "Seeeduino:samd:seeed_XIAO_m0_plus:usbstack=arduino,debug=off,sercom4=include,txrxled=off",
+  "source_origin": "T021 39a2cb50424e25fe174d1258e9306cd4c5fb5389 plus Mac changes",
+  "source_rebuild_byte_identical": true,
+  "rebuild_verified_on": "2026-12-02"
+}

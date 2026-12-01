@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>物理神经网络 · 四实验工作台</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/presets.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell brand">
+      <h1>水凝膜实验工作台</h1>
+      <div class="top-actions"><span id="connection" class="status">未连接</span>
+      <button id="stop" class="danger" disabled>停止激励</button></div>
+    </div>
+    <nav class="shell" aria-label="工作台导航">
+      <a href="#device">设备连接</a><a href="#01">01 单对激励</a>
+      <a href="#02">02 变压序列</a><a href="#03">03 多电极矩阵</a>
+      <a href="#04">04 编码训练</a><a href="#records">实验记录</a>
+    </nav>
+  </header>
+  <main class="shell">
+    <p id="notice" role="status" hidden></p>
+    <section id="device" data-page>
+      <div class="heading"><h2>设备连接</h2>
+        <p>四个实验共用一个 EPX1 主控串口。</p></div>
+      <div class="card">
+        <h3>USB 串口</h3>
+        <div class="row">
+          <label>主控串口<select id="port"><option value="">正在读取端口</option></select></label>
+          <button id="ports">刷新端口</button><button id="connect" class="primary">连接 USB</button>
+          <button id="refresh">检查设备</button><button id="disconnect">断开</button>
+        </div>
+        <p id="device-detail" class="muted"></p>
+        <p class="muted">实板确认接线及负载后，点击网页开始即可运行。运行中可点击停止或按下板上 USER/BOOT 按钮停止。</p>
+      </div>
+      <div class="card"><h3>离线模拟</h3><p class="muted">模拟用于验证操作和文件结构。不会打开 USB，数据标为 SIM。</p><button id="simulate">连接模拟设备</button></div>
+    </section>
+
+    <div id="edit" hidden>
+      <div class="heading"><h2 id="experiment-title"></h2><p id="experiment-intro"></p></div>
+      <div class="experiment-layout">
+      <div class="experiment-setup">
+      <section class="card preset-panel" aria-labelledby="preset-title">
+        <div class="panel-heading"><h3 id="preset-title">一键配置</h3><button id="preset-undo" class="quiet" hidden disabled>撤销载入</button></div>
+        <div id="personal-group" hidden>
+          <div class="row spread preset-subheading"><h4>我的配置</h4><span id="preset-current" class="muted" role="status"></span></div>
+          <div id="preset-personal" class="preset-grid preset-personal"></div>
+        </div>
+        <h4 class="preset-subheading">内置配置</h4>
+        <div id="preset-builtins" class="preset-grid"></div>
+        <details id="preset-tools" class="disclosure tools-disclosure">
+          <summary>管理配置与文件</summary>
+          <div class="tools-body">
+            <label class="wide">配置名称<input id="preset-name" maxlength="48" placeholder="例如 日常脉冲"></label>
+            <div class="row tool-actions"><button id="preset-save">添加配置</button><button id="preset-update" hidden disabled>保存修改</button></div>
+            <div class="row recipe-tools"><button id="recipe-save" class="quiet">导出配方 JSON</button><button id="recipe-load" class="quiet">导入配方 JSON</button>
+              <input id="recipe-file" type="file" accept=".json,application/json" hidden></div>
+          </div>
+        </details>
+        <dialog id="preset-rename-dialog" aria-labelledby="preset-rename-title">
+          <h3 id="preset-rename-title">重命名配置</h3>
+          <label class="wide">新名称<input id="preset-rename-name" maxlength="48" required></label>
+          <p id="preset-rename-error" class="muted" role="alert" hidden></p>
+          <div class="row"><button id="preset-rename-cancel">取消</button><button id="preset-rename-submit" class="primary">保存名称</button></div>
+        </dialog>
+      </section>
+      <details id="editor-panel" class="card disclosure">
+        <summary><span>实验参数</span><span id="parameter-summary" class="muted"></span></summary>
+        <div class="editor-body"><p id="preset-hint" class="muted"></p><div id="editors"></div></div>
+      </details>
+      <details id="preview" class="card disclosure" hidden>
+        <summary><span>计划预览</span><span id="preview-summary" class="muted"></span></summary>
+        <div id="preview-content" class="editor-body"></div>
+      </details>
+      </div>
+      <section class="card run-panel" aria-labelledby="run-title">
+        <h3 id="run-title">样品与运行</h3>
+        <label class="wide">每路采样速率<select id="sample-rate">
+          <option value="2048">488.3 次/秒/路</option>
+          <option value="1024">976.6 次/秒/路</option>
+          <option value="512" selected>1953.1 次/秒/路</option>
+        </select></label>
+        <p class="muted">五路同步采样。所选速率在开始实验时应用，运行中不可更改。</p>
+        <div class="row" id="sample-fields">
+          <label>样品编号 <input id="sample" maxlength="48" placeholder="例如 HG-001" required></label>
+          <label>实验批次 <input id="batch" type="number" min="1" step="1" inputmode="numeric" value="1" required></label>
+        </div>
+        <details class="disclosure sample-details">
+          <summary>材料与备注 <span class="muted">选填</span></summary>
+          <label class="wide">材料 / 配方<input id="material" maxlength="160"></label>
+          <label class="wide">实验备注 <textarea id="notes" rows="2" maxlength="1500" placeholder="极性、间距、厚度、接线、初始外接电阻等"></textarea></label>
+        </details>
+        <label id="confirmed-wrap" class="check" hidden><input id="confirmed" type="checkbox">
+          已用已知负载验证本次通道、接线与独立硬件限流</label>
+        <p id="run-readiness" class="run-readiness"><a href="#device">前往设备连接</a><span id="run-readiness-text"></span></p>
+        <button id="start" class="primary" disabled>开始实验</button>
+        <div class="run-actions">
+          <button id="validate" class="quiet">校验计划</button>
+          <button id="view-run" class="quiet" hidden disabled>本轮记录</button>
+        </div>
+      </section>
+      </div>
+    </div>
+    <section id="live" class="card" hidden>
+      <div class="row spread"><h3 id="progress">等待开始</h3><button id="live-record" class="quiet">查看本轮记录</button></div>
+      <div class="metrics">
+        <div><span>设备状态</span><strong id="stage">—</strong></div>
+        <div><span>目标 / 实测 VEXC</span><strong id="vexc">—</strong></div>
+        <div><span>计划激励端 / 回流端</span><strong id="routes">—</strong></div>
+        <div><span>实际路由 / 采样</span><strong id="observed">—</strong></div>
+      </div>
+      <p id="run-detail" class="muted"></p>
+      <form id="manual" hidden>
+        <h3>人工换阻 · 激励已关断</h3>
+        <p>先隔离外部电源并用仪表确认无电，再更换。重新接线和限流检查后才继续。</p>
+        <div class="row"><label>实测外接电阻 Ω <input id="manual-ohm" type="number" min="0" step="any" placeholder="可选"></label>
+          <label>接法 <input id="manual-wiring" maxlength="180" placeholder="公共端 / 支路"></label>
+          <label>备注 <input id="manual-note" maxlength="800"></label></div>
+        <label class="check"><input id="manual-confirm" type="checkbox" required> 已换阻并确认接线</label>
+        <button class="primary" type="submit">保存并继续</button>
+      </form>
+      <div class="plot"><canvas id="scope" aria-label="五路采样时序图"></canvas></div>
+      <div id="channels" class="legend"></div>
+      <p class="muted">电流单位 mA；未标定时按电路名义参数换算并扣除本步关断零点。电流1～5对应回流端 T15～T19。曲线为显示抽点，完整高速数据保存在采样文件中。</p>
+    </section>
+
+    <section id="records" data-page hidden>
+      <div class="heading"><h2>实验记录</h2></div>
+      <div class="card">
+        <div class="row">
+          <label class="grow">搜索记录<input id="record-search" type="search" placeholder="样品编号、批次或日期"></label>
+          <button id="reload-runs">刷新记录</button><button id="root-folder">打开总目录</button>
+        </div>
+        <div id="root-folder-feedback" class="folder-feedback" aria-live="polite" hidden></div>
+        <div id="record-modes" class="record-filters" role="group" aria-label="按实验筛选"></div>
+        <div id="record-sources" class="record-filters" role="group" aria-label="按数据来源筛选"></div>
+        <p id="record-count" class="muted" role="status" hidden></p>
+      </div>
+      <div class="card" id="bulk-records">
+        <div class="row">
+          <label><input id="record-all" type="checkbox" disabled> 全选筛选结果（含其他页）</label>
+          <span id="record-selected" class="muted" aria-live="polite">已选 0 条</span>
+          <button id="record-clear" disabled>取消全选</button>
+          <button id="record-export" class="primary" disabled>批量下载 CSV</button>
+          <button id="record-delete" class="danger" disabled>批量删除</button>
+        </div>
+        <div id="bulk-feedback" aria-live="polite" hidden></div>
+      </div>
+      <div id="record-list"></div>
+      <div id="record-pages" class="row record-pages" hidden>
+        <button id="record-prev">上一页</button><span id="record-page"></span><button id="record-next">下一页</button>
+      </div>
+      <div id="run-view" hidden>
+        <div class="card">
+          <p id="record-summary"></p>
+          <div id="analysis"></div><div id="downloads" class="downloads"></div>
+          <p id="record-path" class="path"></p>
+        </div>
+        <form id="readout" class="card" hidden>
+          <h3>补录独立测量</h3><p class="muted">可保存前测、后测、形变、恢复或去除电解质后的读数。软件只使用独立端压与独立电流计算表观电阻。</p>
+          <div class="row">
+            <label>样品状态<select id="read-state">
+              <option>前测</option><option>后测</option><option>形变</option><option>恢复</option><option>去除电解质后</option><option>其他</option>
+            </select></label>
+            <label>上电极<input id="read-top" type="number" min="1" max="14" value="1" required></label>
+            <label>电流通道（1～5）<input id="read-bottom" type="number" min="1" max="5" value="1" required></label>
+            <label>关联步骤<input id="read-step" type="number" min="1" placeholder="可选"></label>
+            <label>电表电阻 Ω<input id="read-ohm" type="number" min="0" step="any" placeholder="可选"></label>
+            <label>独立端压 V<input id="read-v" type="number" step="any" placeholder="可选"></label>
+            <label>独立电流 A<input id="read-a" type="number" step="any" placeholder="可选"></label>
+            <label>形变<input id="read-deformation" maxlength="400" placeholder="位移 / 应变"></label>
+            <label>照片编号或路径<input id="read-photo" maxlength="400"></label>
+          </div>
+          <label class="wide">备注<textarea id="read-notes" rows="2" maxlength="400"></textarea></label>
+          <button type="submit">保存到本轮记录</button>
+        </form>
+      </div>
+      <dialog id="delete-confirm" aria-labelledby="delete-title">
+        <h3 id="delete-title">永久删除所选记录</h3>
+        <p id="delete-summary"></p>
+        <ul id="delete-records"></ul>
+        <div class="row">
+          <button id="delete-cancel" autofocus>取消</button>
+          <button id="delete-submit" class="danger">永久删除</button>
+        </div>
+      </dialog>
+      <dialog id="export-confirm" aria-labelledby="export-title">
+        <h3 id="export-title">选择 CSV 保存目录</h3>
+        <label class="wide">已有目录的完整路径<input id="export-folder" placeholder="也可直接使用下方的选择文件夹"></label>
+        <div class="row">
+          <button id="export-cancel">取消</button>
+          <button id="export-picker" class="primary">选择文件夹…</button>
+          <button id="export-to-path">导出到此路径</button>
+        </div>
+      </dialog>
+    </section>
+    <footer>激励端 T01–T14 · 电流通道1～5对应回流端 T15–T19 · 激励端共用 VEXC</footer>
+  </main>
+</body>
+</html>

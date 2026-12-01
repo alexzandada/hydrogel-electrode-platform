@@ -92,3 +92,10 @@
 - 状态：本地文档核验通过，用户已确认提交、推送、建 PR 和合并。任务分支 task/T026-mac-organize-project-layout。
 - 完成条件：根首页直达三分区；硬件资料按 .epro2 当前源和历史导出分开；软件页区分 EPX1 分支及参考代码；目录规范标明新文件归属；所有交付路径和字节不变。
 - 验证与接续：[T026 交接](docs/handoffs/20261118-T026-organize-project-layout.md)。
+
+## T030 / Mac 完整版 EPX1 四实验软件与固件（2026-12-02）
+
+- 执行设备：Codex / Mac；分支 `task/T030-mac-complete-workbench`，基准 main `96eb6a1`。
+- 用户本轮授权先审查修复，再上传完整软件/固件到独立 Mac 文件夹。文件范围 `software/mac/**` 和必要根索引、状态、任务、决策与交接；不合并 main。
+- 本地实现与验证完成：独立启动环境、补齐批量 mA 导出、原生目录选择；42 项 Python、10 项浏览器、CRC、固件重建一致、5 次实板采样切换及 CSV 导出检查通过。
+- 完成条件：完整目录可独立启动，源码与发布镜像一致，验证证据齐全；GitHub 分支上传后读回提交与全部文件。见 [交接](docs/handoffs/20261202-T030-mac-complete-workbench.md) 和 [Mac 目录](software/mac/README.md)。
