@@ -4,7 +4,7 @@
 |---|---|
 | 模型、配图、STL、打印和装配 | **[当前机械方案：V2.6](mechanical/README.md)** · 2 mm 方电极四脚杯平台，首件试装版 |
 | 电路、嘉立创 EDA、PCB 和引脚映射 | **[硬件：SAMD21 三板](electronics/README.md)** · EDA、PCB、器件和映射 |
-| 上位机和固件 | **[软件：上位机和固件](software/README.md)** · EPX1 分支与历史参考 |
+| 上位机和固件 | **[软件：上位机和固件](software/README.md)** · [Mac 完整版](software/mac/README.md)、Windows EPX1 分支与历史参考 |
 
 ## 当前机械：V2.6
 
