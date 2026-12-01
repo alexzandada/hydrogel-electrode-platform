@@ -62,6 +62,8 @@ class Capture:
         self.cal = calibration if not self.sim else None
         self.units = "A" if self.cal else "code"
         self.sample_interval_us = device.get("sample_interval_us", 1024)
+        self.current_limit_ma = device.get("current_limit_ma")
+        self.raw_limit = device.get("raw_limit")
         self.sample_n = 0
         self.stats = {}
         self.moments = defaultdict(Moments)
@@ -274,6 +276,7 @@ class Capture:
             analysis.update(self.readout_results(steps, populated))
         summary = dict(status=status, detail=detail, ended_at=time_iso(), units=self.units,
                        sample_interval_us=self.sample_interval_us, sample_rate_hz=1e6 / self.sample_interval_us,
+                       current_limit_ma=self.current_limit_ma, raw_limit=self.raw_limit,
                        segments_done=len(self.completed), segments_total=self.plan["segments"],
                        samples=self.sample_n, integrity=self.integrity, analysis=analysis)
         json_file(self.path / "summary.json", summary)

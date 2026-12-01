@@ -16,7 +16,13 @@ async (page) => {
   await section.getByLabel("持续时间 ms").fill("1000");
   await section.getByLabel("段后休息 ms").fill("100");
   for (const interval of [2048,1024,512,2048,512]) {
+    await page.goto(base+"/#device");
     await page.locator("#sample-rate").selectOption(String(interval));
+    await page.locator("#current-limit-ma").fill("200");
+    await page.locator("#apply-device-settings").click();
+    await page.waitForFunction(interval => document.getElementById("device-settings-status").textContent.includes((1e6/interval).toFixed(1)) &&
+      !document.getElementById("device-settings-status").textContent.includes("尚未应用"),interval);
+    await page.goto(base+"/#01");
     await page.locator("#validate").click();
     await page.waitForFunction(() => !document.querySelector("#preview").hidden);
     check((await page.locator("#preview-summary").innerText()).includes((1e6/interval).toFixed(1)),"preview rate mismatch");
@@ -34,6 +40,8 @@ async (page) => {
     check(record.summary.sample_interval_us===interval,"summary rate mismatch");
     check(meta.configuration.sample_interval_us===interval && meta.device.sample_interval_us===interval &&
       meta.compiled_plan.sample_interval_us===interval,"saved configuration rate mismatch");
+    check(meta.configuration.current_limit_ma===200 && meta.device.current_limit_ma===200 && record.summary.current_limit_ma===200,
+      "current protection was not recorded");
     results.push({ref:state.run.run,interval_us:interval,measured_rate_hz:state.run.measured_rate_hz,samples:record.summary.samples});
   }
   await page.setViewportSize({width:1440,height:1100});
@@ -54,10 +62,11 @@ async (page) => {
   await page.waitForFunction(() => !document.getElementById("preview").hidden);
   check((await page.locator("#preview-content").innerText()).includes("T14"),"T14 selection is not retained in the plan");
   await grid.locator("..").screenshot({path:"output/playwright/two-row-electrodes.png"});
-  await page.locator(".run-panel").screenshot({path:"output/playwright/adjustable-rate-control.png"});
   await page.setViewportSize({width:390,height:900});
   const mobile = await layout();
   check(new Set(mobile.map(r=>r.y)).size===2,"narrow screen wrapped the physical order into more than two rows");
   await page.setViewportSize({width:1440,height:1100});
+  await page.goto(base+"/#device");
+  await page.locator("#device-settings").screenshot({path:"output/playwright/adjustable-rate-control.png"});
   return {hardware_runs:results,layout:"T01–T07 / T08–T14",desktop_rows:2,narrow_rows:2};
 }

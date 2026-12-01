@@ -6,7 +6,9 @@ async (page) => {
   let dropState = false;
   let fakeRun = {status:"idle", run:null};
   const fakeDevice = {firmware:"EPX1",source:"usb",port:"BROWSER-REGRESSION-NO-HARDWARE",
-    ready:true,routes_off:true,fault:"none",min_mv:2000,max_mv:9000,step_mv:1,raw_limit:69906};
+    ready:true,routes_off:true,fault:"none",min_mv:2000,max_mv:9000,step_mv:1,raw_limit:69906,
+    sample_interval_us:1024,sample_rate_hz:976.5625,device_settings_supported:true,
+    current_limit_ma:200,min_current_limit_ma:1,max_current_limit_ma:1000};
   let starts = 0, holdNext = false, received, release;
   await page.route("**/api/state?**", route => dropState ? route.abort() : route.fulfill({
     json:{device:fakeDevice,run:fakeRun,generation:0,points:[]}}));
@@ -49,7 +51,16 @@ async (page) => {
       ["electrode", () => page.locator("#page-01").getByLabel("回流端 T15～T19").selectOption("2")],
       ["waveform", () => page.locator("#page-01").getByLabel("导通方式").selectOption("pulse")],
       ["sample", () => page.locator("#sample").fill("BROWSER-EDITED")],
-      ["sampling-rate", () => page.locator("#sample-rate").selectOption("2048")],
+      ["sampling-rate", async () => {
+        await page.goto(base+"/#device");
+        await page.locator("#sample-rate").selectOption("2048");
+        await page.goto(base+"/#01");
+      }],
+      ["current-limit", async () => {
+        await page.goto(base+"/#device");
+        await page.locator("#current-limit-ma").fill("500");
+        await page.goto(base+"/#01");
+      }],
     ];
     for (const [name, edit] of edits) {
       await page.locator("#confirmed").check();
@@ -58,6 +69,11 @@ async (page) => {
       check(await page.locator("#preview").isHidden(), name + " retained stale preview");
       checks.push(name + " edit clears confirmation and preview");
     }
+    check(await page.locator("#start").isDisabled(),"unapplied settings allowed START");
+    checks.push("unapplied device settings block START");
+    await page.goto(base+"/#device");
+    await page.locator("#reset-device-settings").click();
+    await page.goto(base+"/#01");
     await page.locator("#confirmed").evaluate(el => { el.checked = true; });
     await page.locator("#start").click();
     await page.waitForFunction(() => document.getElementById("notice").textContent.includes("重新检查"));
@@ -74,6 +90,7 @@ async (page) => {
       observed_upper:1,observed_lower:1,routes_confirmed:true,board_stage:"pulse",samples:20};
     await page.waitForFunction(() => document.getElementById("observed").textContent.includes("T01"));
     check(await page.locator("#sample-rate").isDisabled(), "sampling rate can change during a run");
+    check(await page.locator("#current-limit-ma").isDisabled(), "current protection can change during a run");
     checks.push("sampling-rate control is locked while a run is active");
     dropState = true;
     await page.waitForFunction(() => document.getElementById("observed").textContent.includes("当前路由未知"));

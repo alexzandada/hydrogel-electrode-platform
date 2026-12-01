@@ -9,14 +9,21 @@
   "physical_start_button_required": false,
   "total_raw_delta_limit": 69906,
   "flash_verified": true,
-  "bytes": 62540,
-  "sha256": "87551e59a60aedc88f0e74ff09a6b2e488cad98ed1bab84c6963afecdb24683a",
+  "bytes": 63348,
+  "sha256": "1362c12ff1a43d627f9d674fd4c82ef03224354c3be59ef5570f83bc514e2405",
   "compile_flags": "-DPNN_ADC_OSR=2048 -O2",
   "arduino_cli": "1.6.0",
   "board_package": "Seeeduino:samd@1.8.6",
   "library": "Adafruit NeoPixel@1.15.5",
   "fqbn": "Seeeduino:samd:seeed_XIAO_m0_plus:usbstack=arduino,debug=off,sercom4=include,txrxled=off",
-  "source_origin": "T021 39a2cb50424e25fe174d1258e9306cd4c5fb5389 plus Mac changes",
+  "source_origin": "T021 39a2cb50424e25fe174d1258e9306cd4c5fb5389 plus Mac T030-T032 changes",
   "source_rebuild_byte_identical": true,
-  "rebuild_verified_on": "2026-12-02"
+  "rebuild_verified_on": "2026-12-02",
+  "default_current_limit_ma": 200,
+  "current_limit_range_ma": [
+    1,
+    1000
+  ],
+  "device_settings_command": 22,
+  "info_payload_bytes": 48
 }

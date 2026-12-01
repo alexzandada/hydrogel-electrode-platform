@@ -14,7 +14,13 @@ from experiment_plan import SEGMENT, SIGNATURE, MIN_MV, MAX_MV, STEP_MV
 INFO = struct.Struct("<IHBBHHHHI")
 CONFIG, START, STOP, KEEP, QUERY = range(16, 21)
 SET_RATE = 21
+SET_DEVICE_SETTINGS = 22
 SAMPLE_INTERVALS = (512, 1024, 2048)
+MIN_CURRENT_MA, MAX_CURRENT_MA = 1, 1000
+
+
+def raw_limit_for_ma(ma):
+    return (ma * 131072 + 374) // 375
 
 
 def ident():
@@ -47,7 +53,7 @@ class Wire:
         until = time.monotonic() + 1.25
         while time.monotonic() < until:
             for packet in self.receive():
-                if packet.kind == 3 and packet.session == sid and len(packet.payload) in (INFO.size, INFO.size + 4, INFO.size + 12, INFO.size + 16):
+                if packet.kind == 3 and packet.session == sid and len(packet.payload) in (INFO.size, INFO.size + 4, INFO.size + 12, INFO.size + 16, INFO.size + 28):
                     sig, fault, ready, off, mv, lo, hi, step, max_raw = INFO.unpack(packet.payload[:INFO.size])
                     interval = struct.unpack_from("<I", packet.payload, INFO.size)[0] if len(packet.payload) > INFO.size else 1024
                     if interval not in (128, 256, 512, 1024, 2048):
@@ -55,12 +61,19 @@ class Wire:
                     if sig != SIGNATURE or not (MIN_MV <= lo <= hi <= MAX_MV and 0 < step <= hi):
                         raise ValueError("固件版本不匹配，请烧录 pnn_experiments")
                     profile = dict(zip(("max_adc_read_us", "max_sample_encode_us"), struct.unpack_from("<II", packet.payload, INFO.size + 4))) if len(packet.payload) >= INFO.size + 12 else {}
-                    capabilities = struct.unpack_from("<I", packet.payload, INFO.size + 12)[0] if len(packet.payload) == INFO.size + 16 else 0
+                    capabilities = struct.unpack_from("<I", packet.payload, INFO.size + 12)[0] if len(packet.payload) >= INFO.size + 16 else 0
+                    settings = bool(capabilities & 256) and len(packet.payload) == INFO.size + 28
+                    current, minimum, maximum = struct.unpack_from("<III", packet.payload, INFO.size + 16) if settings else (None, None, None)
+                    if settings and (not MIN_CURRENT_MA <= minimum <= current <= maximum <= MAX_CURRENT_MA
+                                     or max_raw != raw_limit_for_ma(current)):
+                        raise ValueError("主控报告的电流保护范围或原始码阈值不一致")
                     return dict(firmware="EPX1", ready=bool(ready), routes_off=bool(off),
                                 voltage_mv=mv, min_mv=lo, max_mv=hi, step_mv=step,
                                 fault=pnn.REASONS.get(fault, str(fault)), raw_limit=max_raw,
                                 sample_interval_us=interval, sample_rate_hz=1e6/interval,
-                                sample_intervals_us=[dt for i,dt in enumerate(SAMPLE_INTERVALS) if capabilities & (1 << i)], **profile)
+                                sample_intervals_us=[dt for i,dt in enumerate(SAMPLE_INTERVALS) if capabilities & (1 << i)],
+                                device_settings_supported=settings, current_limit_ma=current,
+                                min_current_limit_ma=minimum, max_current_limit_ma=maximum, **profile)
         raise OSError("未收到 EPX1 固件应答，请检查串口和所烧录固件")
 
     def set_rate(self, interval):
@@ -74,6 +87,21 @@ class Wire:
         if (not info["ready"] or not info["routes_off"] or info["fault"] != "none" or
                 info["sample_interval_us"] != interval):
             raise OSError("板端未确认所选采样速率或未完成采样自检")
+        return info
+
+    def set_settings(self, interval, current_ma):
+        if (type(interval) is not int or interval not in SAMPLE_INTERVALS or
+                type(current_ma) is not int or not MIN_CURRENT_MA <= current_ma <= MAX_CURRENT_MA):
+            raise ValueError("采样速率或电流保护上限不受支持")
+        info = self.info(SET_DEVICE_SETTINGS, struct.pack("<II", interval, current_ma))
+        until = time.monotonic() + 2
+        while not info["ready"] and info["fault"] == "none" and time.monotonic() < until:
+            time.sleep(.02)
+            info = self.info()
+        if (not info["ready"] or not info["routes_off"] or info["fault"] != "none" or
+                not info["device_settings_supported"] or info["sample_interval_us"] != interval or
+                info["current_limit_ma"] != current_ma or info["raw_limit"] != raw_limit_for_ma(current_ma)):
+            raise OSError("主控未确认采样速率和电流保护上限，设置状态未知")
         return info
 
     def close(self):
@@ -90,6 +118,8 @@ class SimSerial:
         self.config = None
         self.last_time = 0
         self.interval_us = 1024
+        self.current_limit_ma = 200
+        self.configured = False
 
     @property
     def in_waiting(self):
@@ -144,25 +174,37 @@ class SimSerial:
         for p in self.host.feed(data):
             if p.kind == QUERY and not self.todo:
                 self.session, self.seq = p.session, 0
-                self._packet(3, INFO.pack(SIGNATURE, 0, 1, 1, 0, MIN_MV, MAX_MV, STEP_MV, 1750) +
-                             struct.pack("<IIII", self.interval_us, 0, 0, 7))
+                self._info()
             elif p.kind == SET_RATE and not self.todo and len(p.payload) == 4:
                 interval = struct.unpack("<I", p.payload)[0]
                 if interval in SAMPLE_INTERVALS:
                     self.interval_us = interval
                 self.session, self.seq = p.session, 0
-                self._packet(3, INFO.pack(SIGNATURE, 0, 1, 1, 0, MIN_MV, MAX_MV, STEP_MV, 1750) +
-                             struct.pack("<IIII", self.interval_us, 0, 0, 7))
+                self._info()
+            elif p.kind == SET_DEVICE_SETTINGS and not self.todo and not self.configured and len(p.payload) == 8:
+                interval, current = struct.unpack("<II", p.payload)
+                if interval in SAMPLE_INTERVALS and MIN_CURRENT_MA <= current <= MAX_CURRENT_MA:
+                    self.interval_us, self.current_limit_ma = interval, current
+                self.session, self.seq = p.session, 0
+                self._info()
             elif p.kind == CONFIG and not self.todo and len(p.payload) == SEGMENT.size:
                 self.session, self.seq, self.sample = p.session, 0, 0
                 self.config = SEGMENT.unpack(p.payload)
+                self.configured = True
                 self._emit(1, 0, self.last_time, 0, 0, SIGNATURE, binascii.crc32(p.payload))
             elif p.kind == START and p.session == self.session and self.config and not self.todo:
+                self.configured = False
                 self._schedule()
             elif p.kind == STOP and p.session == self.session and self.todo:
                 self.todo.clear()
                 self._emit(4, 0, self.last_time, 0, 0)
         return len(data)
+
+    def _info(self):
+        self._packet(3, INFO.pack(SIGNATURE, 0, 1, 1, 0, MIN_MV, MAX_MV, STEP_MV,
+                                 raw_limit_for_ma(self.current_limit_ma)) +
+                     struct.pack("<IIIIIII", self.interval_us, 0, 0, 7 | 256,
+                                 self.current_limit_ma, MIN_CURRENT_MA, MAX_CURRENT_MA))
 
     def _schedule(self):
         _, _, _, _, _, _, _, count, on, off, rest, _ = self.config

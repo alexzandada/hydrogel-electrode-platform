@@ -2,6 +2,7 @@
 #include "protocol.h"
 #include "rainbow_heartbeat.h"
 #include "segment.h"
+#include "device_settings.h"
 #include "voltage_control.h"
 #include "voltage_trim.h"
 
@@ -36,6 +37,9 @@ constexpr uint64_t kOffDischargeTimeoutUs = 20000000;
 constexpr int32_t kRawDeltaLimit = 69906;
 constexpr uint64_t kOffDischargeTimeoutUs = 5000000;
 #endif
+
+uint32_t currentLimitMa = experiment::DefaultCurrentLimitMa;
+int32_t rawDeltaLimit = kRawDeltaLimit;
 
 BoundedI2c bus;
 Mcp23017<BoundedI2c> mcp(bus);
@@ -350,7 +354,7 @@ void serviceAdc() {
 #endif
       total += delta < 0 ? -delta : delta;
     }
-    if (total > kRawDeltaLimit) { fail(Reason::Overcurrent); return; }
+    if (total > rawDeltaLimit) { fail(Reason::Overcurrent); return; }
   }
   if (!streaming || closing()) return;
 
@@ -636,25 +640,33 @@ void monitorVexc(uint64_t now) {
 void sendInfo(uint32_t id) {
   if (!quiet() || configured) return;
   session = id; packetSequence = 0;
-  uint8_t payload[36];
+  uint8_t payload[48];
   wire::Writer w(payload, sizeof(payload));
   w.u32(experiment::Signature); w.u16(uint16_t(fault));
   w.u8(ready && fault == Reason::None); w.u8(enaLow() && context.routesConfirmed);
   w.u16(vexcMv); w.u16(experiment::MinMv); w.u16(experiment::MaxMv);
-  w.u16(experiment::StepMv); w.u32(kRawDeltaLimit);
+  w.u16(experiment::StepMv); w.u32(rawDeltaLimit);
   w.u32(sampleIntervalUs);
   w.u32(maxReadUs); w.u32(maxEncodeUs);
-  w.u32(7); // Runtime rate capability: bit 0=512 us, bit 1=1024 us, bit 2=2048 us.
+#ifdef PNN_FIXTURE_TEST
+  w.u32(7);
+#else
+  w.u32(7 | 256); // Rate bits 0..2; bit 8 = combined device settings.
+  w.u32(currentLimitMa);
+  w.u32(experiment::MinCurrentLimitMa); w.u32(experiment::MaxCurrentLimitMa);
+#endif
   queuePacket(wire::InfoPacket, payload, w.size);
 }
 
 void setSampleRate(const wire::View &msg) {
   // Never change clocks inside a run, between its leased steps, or with routes on.
   if (!quiet() || configured || lease || fault != Reason::None || !enaLow() ||
-      !context.routesConfirmed || context.upper || context.lower || msg.length != 4) return;
+      !context.routesConfirmed || context.upper || context.lower ||
+      (msg.length != 4 && msg.length != 8)) return;
   wire::Reader r(msg.payload, msg.length);
   const uint32_t interval = r.u32();
-  if (!r.end() || (interval != 512 && interval != 1024 && interval != 2048)) {
+  const uint32_t limit = msg.type == 22 && msg.length == 8 ? r.u32() : currentLimitMa;
+  if (!r.end() || !experiment::validDeviceSettings(interval, limit)) {
     sendInfo(msg.session);
     return;
   }
@@ -678,6 +690,11 @@ void setSampleRate(const wire::View &msg) {
     adcRunning = true;
     NVIC_EnableIRQ(EIC_IRQn);
   }
+#ifndef PNN_FIXTURE_TEST
+  // Update only after every field and the ADC reconfiguration have succeeded.
+  currentLimitMa = limit;
+  rawDeltaLimit = experiment::rawLimitForMa(limit);
+#endif
   sendInfo(msg.session);
 }
 
@@ -734,6 +751,9 @@ void serviceCommands() {
     if (!decoder.feed(uint8_t(Serial.read()), msg) || msg.sequence || !msg.session) continue;
     if (msg.type == wire::ConfigPacket) { configure(msg); continue; }
     if (msg.type == 21) { setSampleRate(msg); continue; }
+#ifndef PNN_FIXTURE_TEST
+    if (msg.type == 22 && msg.length == 8) { setSampleRate(msg); continue; }
+#endif
     if (msg.length) continue;
     if (msg.type == wire::InfoRequest) sendInfo(msg.session);
     else if (msg.type == wire::StopPacket && msg.session == session) {

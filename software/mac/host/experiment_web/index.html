@@ -36,6 +36,21 @@
         <p id="device-detail" class="muted"></p>
         <p class="muted">实板确认接线及负载后，点击网页开始即可运行。运行中可点击停止或按下板上 USER/BOOT 按钮停止。</p>
       </div>
+      <div class="card" id="device-settings">
+        <h3>采样速率与电流保护</h3>
+        <div class="row">
+          <label>每路采样速率<select id="sample-rate">
+            <option value="2048">488.3 次/秒/路</option>
+            <option value="1024">976.6 次/秒/路</option>
+            <option value="512" selected>1953.1 次/秒/路</option>
+          </select></label>
+          <label>总电流保护上限（mA）<input id="current-limit-ma" type="number" min="1" max="1000" step="1" value="200" required></label>
+          <button id="apply-device-settings" class="primary">应用到主控</button>
+          <button id="reset-device-settings">还原为已生效值</button>
+        </div>
+        <p id="device-settings-status" class="muted"></p>
+        <p class="muted">保护可设 1～1000 mA，按五路绝对电流之和判断。五路同步采样。空闲且路由关闭时可改，运行或暂停期间锁定。主控重启恢复 200 mA 默认值。mA 是名义换算，设置范围不代表硬件额定电流。</p>
+      </div>
       <div class="card"><h3>离线模拟</h3><p class="muted">模拟用于验证操作和文件结构。不会打开 USB，数据标为 SIM。</p><button id="simulate">连接模拟设备</button></div>
     </section>
 
@@ -78,12 +93,8 @@
       </div>
       <section class="card run-panel" aria-labelledby="run-title">
         <h3 id="run-title">样品与运行</h3>
-        <label class="wide">每路采样速率<select id="sample-rate">
-          <option value="2048">488.3 次/秒/路</option>
-          <option value="1024">976.6 次/秒/路</option>
-          <option value="512" selected>1953.1 次/秒/路</option>
-        </select></label>
-        <p class="muted">五路同步采样。所选速率在开始实验时应用，运行中不可更改。</p>
+        <p class="muted" id="run-device-settings"></p>
+        <p><a href="#device">在设备连接页修改采样速率和电流保护</a></p>
         <div class="row" id="sample-fields">
           <label>样品编号 <input id="sample" maxlength="48" placeholder="例如 HG-001" required></label>
           <label>实验批次 <input id="batch" type="number" min="1" step="1" inputmode="numeric" value="1" required></label>

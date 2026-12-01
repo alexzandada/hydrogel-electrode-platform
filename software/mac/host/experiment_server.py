@@ -248,6 +248,8 @@ class Handler(BaseHTTPRequestHandler):
                 result = wb.connect(d.get("source"), d.get("port"))
             elif route == "/api/refresh":
                 result = wb.refresh_device()
+            elif route == "/api/device-settings":
+                result = wb.configure_device(d.get("sample_interval_us"), d.get("current_limit_ma"))
             elif route == "/api/disconnect":
                 wb.disconnect()
             elif route == "/api/validate":
