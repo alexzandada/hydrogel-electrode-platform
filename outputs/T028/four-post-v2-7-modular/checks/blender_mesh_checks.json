@@ -1,0 +1,68 @@
+{
+  "P01_lower_carrier_PRINT_150x110x34p2": {
+    "vertices": 4545,
+    "faces": 2918,
+    "nonmanifold_edges": 0,
+    "volume_mm3": 74877.31230746691,
+    "dimensions_mm": [
+      150.0,
+      110.0,
+      34.20000076293945
+    ]
+  },
+  "P02_upper_carrier_PRINT_150x110x6": {
+    "vertices": 2229,
+    "faces": 1368,
+    "nonmanifold_edges": 0,
+    "volume_mm3": 68539.2601328987,
+    "dimensions_mm": [
+      150.0,
+      110.0,
+      6.0
+    ]
+  },
+  "P04_TRAY_75x50_LEGACY": {
+    "vertices": 2311,
+    "faces": 1380,
+    "nonmanifold_edges": 0,
+    "volume_mm3": 8264.005931649706,
+    "dimensions_mm": [
+      118.0,
+      62.0,
+      5.2000017166137695
+    ]
+  },
+  "P05_TRAY_WINDOW_COUPON_OPTIONAL": {
+    "vertices": 56,
+    "faces": 46,
+    "nonmanifold_edges": 0,
+    "volume_mm3": 827.0586366551718,
+    "dimensions_mm": [
+      43.0,
+      13.0,
+      1.600000023841858
+    ]
+  },
+  "P06_M3_SEAT_LOWER_1": {
+    "vertices": 480,
+    "faces": 292,
+    "nonmanifold_edges": 0,
+    "volume_mm3": 36.68503310418798,
+    "dimensions_mm": [
+      6.800000190734863,
+      6.800000190734863,
+      1.7000000476837158
+    ]
+  },
+  "P03_OPTIONAL_fit_coupon": {
+    "vertices": 786,
+    "faces": 398,
+    "nonmanifold_edges": 0,
+    "volume_mm3": 3489.6485179269966,
+    "dimensions_mm": [
+      48.0,
+      20.0,
+      4.0
+    ]
+  }
+}

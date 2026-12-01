@@ -3,6 +3,7 @@
 | 用途 | 位置 |
 |---|---|
 | **当前机械 V2.6** | [完整目录](T022/four-post-v2-6/) · [带图装配入口](../mechanical/README.md) |
+| **保留方案 V2.7 最小改动版** | [双尺寸旧板兼容交付](T028/four-post-v2-7-modular/README_先读.md) · 已纳入主分支；螺孔未改，后续有改孔优化空间 |
 | **旧版本** | [机械历史索引](../mechanical/archive/README.md)，含 V2.4 与原 V3 的原路径 |
 | **当前 PCB / EDA** | [SAMD21 硬件入口](../electronics/CURRENT.md)，在 electronics/ 下单独归档 |
 

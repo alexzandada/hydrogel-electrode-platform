@@ -1,0 +1,314 @@
+{
+  "title": "仿水凝胶测试板子",
+  "date": "2026-11-22",
+  "native_original_name": "水凝胶模拟膜_清晰标注_大接触区.epro2",
+  "native_archived_name": "仿水凝胶测试板子.epro2",
+  "native_sha256": "05f602fd3117d048b215f34e6e0af1e594a10c5ae489817596c1e3f00d9a55d3",
+  "files": [
+    {
+      "path": "14路并联电阻对照.csv",
+      "bytes": 856,
+      "sha256": "a34db19d6b161d067257e17bc973ff2dea115c8f00b3518847d76ea2670c8c52"
+    },
+    {
+      "path": "19触点坐标对照.csv",
+      "bytes": 2246,
+      "sha256": "77a73586c190f40b93e62be9dbc79f8df4b7eb1e3660c2b8e74e926e3c5fc58a"
+    },
+    {
+      "path": "PCB_大接触区.png",
+      "bytes": 158793,
+      "sha256": "8bd8965f5f8123624799e2ceb530e6ec761df8a88a8e40655c9981f746cc1351"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4564,
+      "sha256": "6a72cb85a0c3e7801406ea4a885599fd52ec7945529ba40573545f3fbba15975"
+    },
+    {
+      "path": "evidence/E01-recovery-verification.json",
+      "bytes": 787,
+      "sha256": "31b4177691ee05a08f3fcc77b7014aef9351807df0c78a29789bd1c8c9e9d13c"
+    },
+    {
+      "path": "evidence/archive-verification.json",
+      "bytes": 803,
+      "sha256": "03e36ac4a9d345d36b63cb518e8565db3e0f99304f7fe4081b377a08611f22ce"
+    },
+    {
+      "path": "evidence/electrical-equivalence.json",
+      "bytes": 5073,
+      "sha256": "15ee96cc99fdc93a62252bf1dd6e255af272b518ed17d8798aebed0689d096a3"
+    },
+    {
+      "path": "evidence/expanded-pcb-check.json",
+      "bytes": 8253,
+      "sha256": "fa76532c21938af69c41eaec8c1d0b68765bc13b350d005b9f840d320dd3c16f"
+    },
+    {
+      "path": "evidence/expanded-pcb-drc.json",
+      "bytes": 137,
+      "sha256": "e566260c63d16cfad6dde887de14999954bd69b87876333689812b7afbda6103"
+    },
+    {
+      "path": "evidence/final-frame-check.json",
+      "bytes": 15209,
+      "sha256": "80d804fd1cd879c50f5b8d4c74c87c895e6a43a496aa1380b47c54632faa9ce6"
+    },
+    {
+      "path": "evidence/final-pcb-reload.json",
+      "bytes": 5582,
+      "sha256": "5e05d8c8718dffed19b0fd8f4bd1ce4bd4dfed525dfdabcb73caa121811feffb"
+    },
+    {
+      "path": "evidence/final-pcb-save.json",
+      "bytes": 1027,
+      "sha256": "fc65b8655aaab4cb58214cc71b4f99e6a3e66b44f3653d671e0bdb71bd3b6f3f"
+    },
+    {
+      "path": "evidence/final-sch-check.json",
+      "bytes": 1016,
+      "sha256": "a382f657a80c0ab7a109654e431084327c09671b5a0bdf89a1a2cfc354b42ecf"
+    },
+    {
+      "path": "evidence/final-sch-reload.json",
+      "bytes": 5628,
+      "sha256": "8948d952102e590da2da7bb343364c96cea49e248633777e2635d0b238dda639"
+    },
+    {
+      "path": "evidence/final-sch-save.json",
+      "bytes": 1039,
+      "sha256": "96350d2524ee61c2bcbd5337fcbdca92e72f6043ae16d0c931ffded2c942e682"
+    },
+    {
+      "path": "evidence/pcb-expanded-readback.json",
+      "bytes": 351795,
+      "sha256": "0d111b1810cf00b0a4e53c7417782a1fb241fe5fbfacc8f9430076762dfaee5e"
+    },
+    {
+      "path": "evidence/pcb-final-parts.json",
+      "bytes": 63983,
+      "sha256": "779c38e2bb27dc461afad6ae2b96cb7e41f93922be61c858d1154d08bb06eefe"
+    },
+    {
+      "path": "evidence/pcb-final-readback.json",
+      "bytes": 351722,
+      "sha256": "f120d75934cc9747758d1351358c7a66e6597e1b82690ff2e37a26d92ecf1aaf"
+    },
+    {
+      "path": "evidence/schematic-final-readback.json",
+      "bytes": 1788003,
+      "sha256": "dc2981198d505519037ecab1147cc5dffc224ec6ab555fb9c61270ea955c3d84"
+    },
+    {
+      "path": "evidence/交付原始清单.json",
+      "bytes": 8710,
+      "sha256": "0ef1a5d44fe788f33ed5d13f6d57d5158649f259fa2bef6018db46850168df77"
+    },
+    {
+      "path": "native-view/enlarged-final/components.json",
+      "bytes": 107942,
+      "sha256": "055b7fd9774ba5284f24ddd2f837e4b5ff50d96164da807ae9a285c8f45320f8"
+    },
+    {
+      "path": "native-view/enlarged-final/drc.json",
+      "bytes": 41,
+      "sha256": "0adf2161214843baf9b6ed41e8cfad06e2c8474843e04ca775077787e2174b89"
+    },
+    {
+      "path": "native-view/enlarged-final/nets.json",
+      "bytes": 3079,
+      "sha256": "b2d6c6d9fed393379195247bbac5762fb617324c24f37613b0f11115dc8dadd2"
+    },
+    {
+      "path": "native-view/enlarged-final/pours.json",
+      "bytes": 32,
+      "sha256": "a83d614fa38eae9421abdddb355a6e01d76b7f98a16578d245b8283e476200dc"
+    },
+    {
+      "path": "native-view/enlarged-final/snapshot.png",
+      "bytes": 158793,
+      "sha256": "8bd8965f5f8123624799e2ceb530e6ec761df8a88a8e40655c9981f746cc1351"
+    },
+    {
+      "path": "native-view/enlarged-final/stage.json",
+      "bytes": 9111,
+      "sha256": "a1528164966e01c89c10ef9162dafc4fb39214fd1211117ec3e90ddaa40df875"
+    },
+    {
+      "path": "native-view/enlarged-final/tracks.json",
+      "bytes": 74353,
+      "sha256": "aad72bb8652936602e934802685a0f26ef6c660ff0a2e96dfffb3f838740f900"
+    },
+    {
+      "path": "native-view/enlarged-final/vias.json",
+      "bytes": 1858,
+      "sha256": "0a8419a927432842386f49c38e646738087e863b04fa72a6f664adfa7aad67e1"
+    },
+    {
+      "path": "source/README.md",
+      "bytes": 530,
+      "sha256": "4f12b3acda055a110bf45c884574fbbd2432037f0ee3e3ea4e4fad90fa4ef9ca"
+    },
+    {
+      "path": "source/design.json",
+      "bytes": 4769,
+      "sha256": "fb4fb44fb02ce3b86d52bf6f0d2f026128da265d5e442b5430e28c2e904b5d2f"
+    },
+    {
+      "path": "source/network.cir",
+      "bytes": 960,
+      "sha256": "4ecc02d00e149f322bcc1845d7e2352eb205632fa4006b341a8022fa4d87c5de"
+    },
+    {
+      "path": "source/pcb-layout.json",
+      "bytes": 7608,
+      "sha256": "cab49dc686f2404744428f8d13d193c4bbd2f93aac5a30e422c9ef25cefa13d3"
+    },
+    {
+      "path": "source/schematic-composition.json",
+      "bytes": 129845,
+      "sha256": "cc15792a16aacd4dc0efbbb90ed37ccfe7bd51f9f8b9d9accffbf3954325c10c"
+    },
+    {
+      "path": "source/schematic-connectivity.json",
+      "bytes": 59266,
+      "sha256": "9b7c989969a27172fe42d7fe35118c9f985deb5e56a1f3d937aea8b96e271313"
+    },
+    {
+      "path": "source/silkscreen-plan.json",
+      "bytes": 11636,
+      "sha256": "646504f9e28a89b261544163ce0fddb0b81e3b5860ffd0338bcf34390daddb34"
+    },
+    {
+      "path": "上下板对应核验.json",
+      "bytes": 15803,
+      "sha256": "effd056f62c32d574a6d5d0b3ceaa92f8f73c36ce1407fe5f0aeecbb1a96c2d3"
+    },
+    {
+      "path": "上下电极对应图.png",
+      "bytes": 344716,
+      "sha256": "a78be756f92eb23cb8be0373a9a6262def5eac38a59db213189c1a0391fce85d"
+    },
+    {
+      "path": "上下电极对应图.svg",
+      "bytes": 9326,
+      "sha256": "2d62cd94ea3346f24c3df5391dff0673f2b9539988290aa25875a58da0fc0b97"
+    },
+    {
+      "path": "仿水凝胶测试板子.epro2",
+      "bytes": 275328,
+      "sha256": "05f602fd3117d048b215f34e6e0af1e594a10c5ae489817596c1e3f00d9a55d3"
+    },
+    {
+      "path": "分路原理图/CH01_E01_E15.svg",
+      "bytes": 14382,
+      "sha256": "f5294bba032a35682960dce0b20be2fc7092e07f9956b7b9b2804e2e717f1e29"
+    },
+    {
+      "path": "分路原理图/CH02_E02_E16.svg",
+      "bytes": 23750,
+      "sha256": "962d16d702e20fcbfee0724901cf6fe2776ebb93a6086edb5d09035d56eef594"
+    },
+    {
+      "path": "分路原理图/CH03_E03_E17.svg",
+      "bytes": 36939,
+      "sha256": "7bcf9831b617d71e5148e65c428215295c170f151ff77b5782382e04a7ecfb94"
+    },
+    {
+      "path": "分路原理图/CH04_E04_E18.svg",
+      "bytes": 52388,
+      "sha256": "91c494cb12378a4e4b589a604ab1042d53589393df5b678bedd47e84823d6db6"
+    },
+    {
+      "path": "分路原理图/CH05_E05_E19.svg",
+      "bytes": 65836,
+      "sha256": "0d37f1280468154a33044a828f74023b323e6e75e055322255b1ba0b513ec27a"
+    },
+    {
+      "path": "分路原理图/CH06_E06_E15.svg",
+      "bytes": 76694,
+      "sha256": "6c6d1ffe4ad7ec020e954e8c981da5316209172dff9cb64bd3e586af65ec74ec"
+    },
+    {
+      "path": "分路原理图/CH07_E07_E16.svg",
+      "bytes": 85416,
+      "sha256": "c19a79dd6d73ef33f5141286bd744071befefd061dcee1bd0955e1a0b059122d"
+    },
+    {
+      "path": "分路原理图/CH08_E08_E17.svg",
+      "bytes": 96165,
+      "sha256": "31e42cf8cda6d4ba1ef6c9ba10621e8627ce33eecbbffe0553361e8e6c2f9d7e"
+    },
+    {
+      "path": "分路原理图/CH09_E09_E18.svg",
+      "bytes": 104803,
+      "sha256": "cca70609781ae4c8a7973b4bf09eef28ce7cbfecb05d3d5cf4a1fbde9122daf1"
+    },
+    {
+      "path": "分路原理图/CH10_E10_E19.svg",
+      "bytes": 113576,
+      "sha256": "2da4e147c9efd03930f644e1c1fa98b301bde1a2f5e002447155b0d688a89094"
+    },
+    {
+      "path": "分路原理图/CH11_E11_E15.svg",
+      "bytes": 122296,
+      "sha256": "a2efe49bdccefc50a774ec4a4efe009b4d1633a9dfed4d91c349ca5146e53582"
+    },
+    {
+      "path": "分路原理图/CH12_E12_E16.svg",
+      "bytes": 131017,
+      "sha256": "35a86857385a82a109f6c13ead89f8dde8ff6c14d4c9bf834110f43d58f1515d"
+    },
+    {
+      "path": "分路原理图/CH13_E13_E17.svg",
+      "bytes": 146252,
+      "sha256": "9cde707a0645e9165c04154fb747f14c205e83776caa78c8e1bf01956fb9d21e"
+    },
+    {
+      "path": "分路原理图/CH14_E14_E18.svg",
+      "bytes": 161352,
+      "sha256": "2e4252a0ab5c9dff326e52f2206e846c032fddc7f32d0b571db8bdb9e349cb4f"
+    },
+    {
+      "path": "原理图_标注清晰版.png",
+      "bytes": 1574723,
+      "sha256": "a371cdefe3b4b0d383487fa761da9ac771ffa778b764c1c1d7833f69dd97ff2e"
+    },
+    {
+      "path": "原理图_标注清晰版.svg",
+      "bytes": 163932,
+      "sha256": "3e4db50a370ed76d3b8b4c98d9fb291a43d46ae0fc548f68efbcf15ad81b88c5"
+    },
+    {
+      "path": "原理图标注源.json",
+      "bytes": 63771,
+      "sha256": "e6fcb7e326f20c0627a348fda5ca7f36c58f3b03cc9b38dbf35ff6e766a31871"
+    },
+    {
+      "path": "接触区扩大回读核验.json",
+      "bytes": 6098,
+      "sha256": "3ec0000a593fcf1c945bf7310985dd9ebb1af1f0fe133cc2956b2cede2814e21"
+    },
+    {
+      "path": "接触区扩大源.json",
+      "bytes": 24289,
+      "sha256": "6ef49336c22a40d0e00a81def12c9f16652a20575c7cfe8cfd09c3baf83497d1"
+    },
+    {
+      "path": "标注变更说明.json",
+      "bytes": 5159,
+      "sha256": "cb16c32ad37f9a845e4d35e687ee70a63d2e7df78163ecab0d21691c33dc397c"
+    },
+    {
+      "path": "装配与对应检查说明.txt",
+      "bytes": 6846,
+      "sha256": "f65145f29b66e339404620b71bdc34b665a7d20868f0b5a4cee051c5c1abfac6"
+    },
+    {
+      "path": "购买清单.txt",
+      "bytes": 915,
+      "sha256": "86e6591f89ea2014b48c327f70cc82e3315f37ab0bf09db3169fbedfda36d4a6"
+    }
+  ]
+}

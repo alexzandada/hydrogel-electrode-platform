@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "units": "mm",
+  "coordinateSystem": "absolute; lower-left board origin; y-up; contact pattern centered at (37.5,12.5)",
+  "outline_mm": [
+    0,
+    0,
+    75,
+    25
+  ],
+  "corner_radius_mm": 1,
+  "finished_board_thickness_mm": 0.6,
+  "assembled_envelope_estimate_mm": [
+    1.0,
+    1.2
+  ],
+  "positions": {
+    "E01": {
+      "x_mm": 7.5,
+      "y_mm": 5.0,
+      "rotation": 0,
+      "layer": 1,
+      "locked": true
+    },
+    "E02": {
+      "x_mm": 17.5,
+      "y_mm": 5.0,
+      "rotation": 0,
+      "layer": 1,
+      "locked": true
+    },
+    "E03": {
+      "x_mm": 27.5,
+      "y_mm": 5.0,
+      "rotation": 0,
+      "layer": 1,
+      "locked": true
+    },
+    "E04": {
+      "x_mm": 37.5,
+      "y_mm": 5.0,
+      "rotation": 0,
+      "layer": 1,
+      "locked": true
+    },
+    "E05": {
+      "x_mm": 47.5,
+      "y_mm": 5.0,
+      "rotation": 0,
+      "layer": 1,
+      "locked": true
+    },
+    "E06": {
+      "x_mm": 57.5,
+      "y_mm": 5.0,
+      "rotation": 0,
+      "layer": 1,
+      "locked": true
+    },
+    "E07": {
+      "x_mm": 67.5,
+      "y_mm": 5.0,
+      "rotation": 0,
+      "layer": 1,
+      "locked": true
+    },
+    "E08": {
+      "x_mm": 7.5,
+      "y_mm": 20.0,
+      "rotation": 0,
+      "layer": 1,
+      "locked": true
+    },
+    "E09": {
+      "x_mm": 17.5,
+      "y_mm": 20.0,
+      "rotation": 0,
+      "layer": 1,
+      "locked": true
+    },
+    "E10": {
+      "x_mm": 27.5,
+      "y_mm": 20.0,
+      "rotation": 0,
+      "layer": 1,
+      "locked": true
+    },
+    "E11": {
+      "x_mm": 37.5,
+      "y_mm": 20.0,
+      "rotation": 0,
+      "layer": 1,
+      "locked": true
+    },
+    "E12": {
+      "x_mm": 47.5,
+      "y_mm": 20.0,
+      "rotation": 0,
+      "layer": 1,
+      "locked": true
+    },
+    "E13": {
+      "x_mm": 57.5,
+      "y_mm": 20.0,
+      "rotation": 0,
+      "layer": 1,
+      "locked": true
+    },
+    "E14": {
+      "x_mm": 67.5,
+      "y_mm": 20.0,
+      "rotation": 0,
+      "layer": 1,
+      "locked": true
+    },
+    "E15": {
+      "x_mm": 7.5,
+      "y_mm": 12.5,
+      "rotation": 0,
+      "layer": 2,
+      "locked": true
+    },
+    "E16": {
+      "x_mm": 22.5,
+      "y_mm": 12.5,
+      "rotation": 0,
+      "layer": 2,
+      "locked": true
+    },
+    "E17": {
+      "x_mm": 37.5,
+      "y_mm": 12.5,
+      "rotation": 0,
+      "layer": 2,
+      "locked": true
+    },
+    "E18": {
+      "x_mm": 52.5,
+      "y_mm": 12.5,
+      "rotation": 0,
+      "layer": 2,
+      "locked": true
+    },
+    "E19": {
+      "x_mm": 67.5,
+      "y_mm": 12.5,
+      "rotation": 0,
+      "layer": 2,
+      "locked": true
+    },
+    "R001": {
+      "x_mm": 5.6,
+      "y_mm": 7.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R002": {
+      "x_mm": 9.4,
+      "y_mm": 7.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R003": {
+      "x_mm": 17.5,
+      "y_mm": 7.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R004": {
+      "x_mm": 25.6,
+      "y_mm": 7.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R005": {
+      "x_mm": 29.4,
+      "y_mm": 7.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R006": {
+      "x_mm": 25.6,
+      "y_mm": 9.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R007": {
+      "x_mm": 35.6,
+      "y_mm": 7.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R008": {
+      "x_mm": 39.4,
+      "y_mm": 7.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R009": {
+      "x_mm": 35.6,
+      "y_mm": 9.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R010": {
+      "x_mm": 39.4,
+      "y_mm": 9.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R011": {
+      "x_mm": 45.6,
+      "y_mm": 7.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R012": {
+      "x_mm": 49.4,
+      "y_mm": 7.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R013": {
+      "x_mm": 45.6,
+      "y_mm": 9.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R014": {
+      "x_mm": 55.6,
+      "y_mm": 7.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R015": {
+      "x_mm": 59.4,
+      "y_mm": 7.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R016": {
+      "x_mm": 55.6,
+      "y_mm": 9.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R017": {
+      "x_mm": 65.6,
+      "y_mm": 7.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R018": {
+      "x_mm": 69.4,
+      "y_mm": 7.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R019": {
+      "x_mm": 5.6,
+      "y_mm": 17.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R020": {
+      "x_mm": 9.4,
+      "y_mm": 17.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R021": {
+      "x_mm": 5.6,
+      "y_mm": 15.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R022": {
+      "x_mm": 15.6,
+      "y_mm": 17.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R023": {
+      "x_mm": 19.4,
+      "y_mm": 17.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R024": {
+      "x_mm": 25.6,
+      "y_mm": 17.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R025": {
+      "x_mm": 29.4,
+      "y_mm": 17.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R026": {
+      "x_mm": 35.6,
+      "y_mm": 17.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R027": {
+      "x_mm": 39.4,
+      "y_mm": 17.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R028": {
+      "x_mm": 45.6,
+      "y_mm": 17.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R029": {
+      "x_mm": 49.4,
+      "y_mm": 17.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R030": {
+      "x_mm": 55.6,
+      "y_mm": 17.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R031": {
+      "x_mm": 59.4,
+      "y_mm": 17.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R032": {
+      "x_mm": 55.6,
+      "y_mm": 15.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R033": {
+      "x_mm": 59.4,
+      "y_mm": 15.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R034": {
+      "x_mm": 55.6,
+      "y_mm": 14.1,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R035": {
+      "x_mm": 65.6,
+      "y_mm": 17.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R036": {
+      "x_mm": 69.4,
+      "y_mm": 17.3,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R037": {
+      "x_mm": 65.6,
+      "y_mm": 15.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R038": {
+      "x_mm": 69.4,
+      "y_mm": 15.7,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    },
+    "R039": {
+      "x_mm": 65.6,
+      "y_mm": 14.1,
+      "rotation": 0,
+      "layer": 1,
+      "locked": false
+    }
+  },
+  "source_board_sha256": "18ffe832ac89545fbd16370fff3aa060bf692325024b16db9561a1608ef20ffc",
+  "constraints": {
+    "contact_position_tolerance_mm": 0.01,
+    "only_resistors_fitted": true,
+    "contacts_bare_copper": true,
+    "resistors_top_only": true
+  }
+}

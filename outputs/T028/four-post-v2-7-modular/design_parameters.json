@@ -1,0 +1,579 @@
+{
+  "units": "mm",
+  "coordinates": "assembly; +Y rear",
+  "carrier_outline": [
+    150,
+    110
+  ],
+  "carrier_board_thickness": 6,
+  "carrier_support_heights": {
+    "upper": 20,
+    "lower": 20,
+    "component": "Purchased M3x20 female/female brass hex standoff, nominal AF4.7"
+  },
+  "pcb_size": [
+    96,
+    70,
+    2
+  ],
+  "pcb_holes": {
+    "upper_centers": [
+      [
+        -38,
+        -23
+      ],
+      [
+        -38,
+        23
+      ],
+      [
+        38,
+        -23
+      ],
+      [
+        38,
+        23
+      ]
+    ],
+    "lower_centers": [
+      [
+        -42,
+        -29
+      ],
+      [
+        -42,
+        29
+      ],
+      [
+        42,
+        -29
+      ],
+      [
+        42,
+        29
+      ]
+    ],
+    "through_diameter": 3.2,
+    "hole_type": "NPTH; straight through; no countersink",
+    "same_frame_as_carriers": true,
+    "copper_keepout_diameter": 8
+  },
+  "rear_opening": {
+    "width": 72,
+    "front_y": 25,
+    "rear_y": 55,
+    "inside_corner_r": 3
+  },
+  "slots": {
+    "dimensions": [
+      8,
+      3.2
+    ],
+    "centers": [
+      [
+        -47,
+        39
+      ],
+      [
+        -47,
+        49
+      ],
+      [
+        47,
+        39
+      ],
+      [
+        47,
+        49
+      ]
+    ]
+  },
+  "rod_spec": "OPPU Ø35 M6x100 rubber foot; nominal listing threaded span 88 and total height 111.5; verify pitch M6x1",
+  "rod_hole_diameter": 6.6,
+  "rod_xy": [
+    [
+      -63,
+      -43
+    ],
+    [
+      -63,
+      43
+    ],
+    [
+      63,
+      -43
+    ],
+    [
+      63,
+      43
+    ]
+  ],
+  "working_gap_range": [
+    0.5,
+    3
+  ],
+  "nominal_gap": 1,
+  "service_gap": 9,
+  "electrode_assumed_thickness": 2,
+  "tail_height_max": 1.8,
+  "connectors": [
+    {
+      "id": "UP-5",
+      "pins": 5,
+      "pin_row_center": [
+        -20,
+        29.25
+      ],
+      "mating_face_y_nominal": 35,
+      "socket_exit_direction": "+Y",
+      "width_keepout": 18,
+      "height_keepout": 10
+    },
+    {
+      "id": "UP-9",
+      "pins": 9,
+      "pin_row_center": [
+        13,
+        29.25
+      ],
+      "mating_face_y_nominal": 35,
+      "socket_exit_direction": "+Y",
+      "width_keepout": 28,
+      "height_keepout": 10
+    },
+    {
+      "id": "LOW-5",
+      "pins": 5,
+      "pin_row_center": [
+        0,
+        29.25
+      ],
+      "mating_face_y_nominal": 35,
+      "socket_exit_direction": "+Y",
+      "width_keepout": 18,
+      "height_keepout": 10
+    }
+  ],
+  "actual_geometry_source": "source/build_blender.py",
+  "electrodes": {
+    "model_size": [
+      2,
+      2,
+      2
+    ],
+    "upper_xy": [
+      [
+        -30,
+        -7.5
+      ],
+      [
+        -20,
+        -7.5
+      ],
+      [
+        -10,
+        -7.5
+      ],
+      [
+        0,
+        -7.5
+      ],
+      [
+        10,
+        -7.5
+      ],
+      [
+        20,
+        -7.5
+      ],
+      [
+        30,
+        -7.5
+      ],
+      [
+        -30,
+        7.5
+      ],
+      [
+        -20,
+        7.5
+      ],
+      [
+        -10,
+        7.5
+      ],
+      [
+        0,
+        7.5
+      ],
+      [
+        10,
+        7.5
+      ],
+      [
+        20,
+        7.5
+      ],
+      [
+        30,
+        7.5
+      ]
+    ],
+    "lower_xy": [
+      [
+        -30,
+        0
+      ],
+      [
+        -15,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        30,
+        0
+      ]
+    ]
+  },
+  "tray": {
+    "extents": [
+      118,
+      62,
+      5.2
+    ],
+    "deck": [
+      80,
+      55,
+      1.6
+    ],
+    "pocket": [
+      76,
+      51
+    ],
+    "rim_height_above_deck": 0.35,
+    "top_windows": [
+      3.2,
+      3.2
+    ],
+    "bottom_windows": [
+      4.6,
+      4.6
+    ],
+    "under_relief_height": 0.7,
+    "notch": [
+      16,
+      4.2
+    ],
+    "service_lift": 7.0,
+    "service_gap": 9,
+    "z_deck": 29.6,
+    "z_lower_electrodes": 30,
+    "fastener_reliefs": {
+      "centers": [
+        [
+          -42,
+          -29
+        ],
+        [
+          -42,
+          29
+        ],
+        [
+          42,
+          -29
+        ],
+        [
+          42,
+          29
+        ]
+      ],
+      "diameter": 8
+    },
+    "nominal_electrode_proud_mm": 0.4,
+    "ear_top_z": 33.2,
+    "pin_top_z": 34.2,
+    "ear_height": 5.2,
+    "pin_shaft_diameter": 4.5,
+    "tall_ear_inside_flat_abs_x": 48.75,
+    "primary_support_xy": [
+      [
+        -53,
+        -26
+      ],
+      [
+        53,
+        -26
+      ],
+      [
+        -53,
+        26
+      ]
+    ],
+    "locators": [
+      {
+        "center": [
+          -53,
+          -26
+        ],
+        "type": "round",
+        "diameter": 5.1,
+        "shoulder_z": 28
+      },
+      {
+        "center": [
+          53,
+          -26
+        ],
+        "type": "slot",
+        "diameter": 5.1,
+        "shoulder_z": 28,
+        "total_x_length": 6.9
+      },
+      {
+        "center": [
+          -53,
+          26
+        ],
+        "type": "auxiliary",
+        "diameter": 6.2,
+        "shoulder_z": 28
+      },
+      {
+        "center": [
+          53,
+          26
+        ],
+        "type": "auxiliary",
+        "diameter": 6.2,
+        "shoulder_z": 27.8
+      }
+    ],
+    "service_front_travel": 95,
+    "pin_straight_end_z": 33.45,
+    "webs": {
+      "x_intervals": [
+        [
+          -49,
+          -38
+        ],
+        [
+          38,
+          49
+        ]
+      ],
+      "y_intervals": [
+        [
+          -24,
+          -20
+        ],
+        [
+          20,
+          24
+        ]
+      ],
+      "nominal_width": 4,
+      "description": "New corner webs bypass Ø8 fastener reliefs; not a stretched V2.6 perimeter"
+    },
+    "rear_connector_relief": {
+      "width": 22,
+      "deck_edge_y": 27.5,
+      "cut_start_y": 26.9,
+      "depth": 0.6,
+      "reason": "conservative solder keepout after -0.254 board shift"
+    }
+  },
+  "gel_size_reference": [
+    75,
+    50,
+    1
+  ],
+  "version": "V2.7-legacy-compatible",
+  "carrier_m3_holes": {
+    "throat_diameter": 3.2,
+    "outside_countersink_diameter": 5.86,
+    "included_angle_deg": 90
+  },
+  "pcb_p06_seat": {
+    "outer_diameter": 6.8,
+    "height": 1.7,
+    "throat_diameter": 3.2,
+    "countersink_inlet_diameter": 5.86,
+    "included_angle_deg": 90,
+    "quantity": 8,
+    "head_diameter_reference": 5.2,
+    "head_height_reference": 1.4,
+    "nominal_head_recess_in_seat": 0.03,
+    "material": "PETG",
+    "screw": "M3x10 countersunk; length incl. head; listing reference dimensions"
+  },
+  "foot": {
+    "qty": 4,
+    "cup_diameter": 35,
+    "integral_rubber": true,
+    "nominal_floor_z": -32.5,
+    "nominal_thread_z": [
+      -9,
+      79
+    ],
+    "footprint_xy": [
+      161,
+      121
+    ],
+    "nominal_thread_below_bottom_nut": 3.2,
+    "nominal_thread_above_top_nut_at_service_gap": 4.2
+  },
+  "m6_nuts": {
+    "tall_adjusting": [
+      24,
+      15
+    ],
+    "thin_locking": [
+      20,
+      5
+    ],
+    "base_hex_af": 10,
+    "base_hex_height": 5,
+    "washer_dimensions_nominal": [
+      6,
+      10,
+      0.8
+    ]
+  },
+  "nominal_z": {
+    "lower_carrier": [
+      0,
+      6
+    ],
+    "lower_spacers": [
+      6,
+      26
+    ],
+    "lower_pcb": [
+      26,
+      28
+    ],
+    "lower_electrode": [
+      28,
+      30
+    ],
+    "gel": [
+      30,
+      31
+    ],
+    "upper_electrode": [
+      31,
+      33
+    ],
+    "upper_pcb": [
+      33,
+      35
+    ],
+    "upper_spacers": [
+      35,
+      55
+    ],
+    "upper_carrier": [
+      55,
+      61
+    ]
+  },
+  "task_id": "T028",
+  "base_commit": "aef66dd148b0b22a782912632c43af58c02df400",
+  "layout_id": "LEGACY-14-5",
+  "manufacture_status": "mechanical prototype; EDA adaptation and first article required",
+  "tray_profiles": [
+    {
+      "id": "75x50",
+      "sample_size": [
+        75,
+        50,
+        1
+      ],
+      "pocket": [
+        76,
+        51
+      ],
+      "stl": "P04_WIDE_tray_75x50_LEGACY_x1.stl",
+      "source": "new widened tray; same five legacy windows"
+    },
+    {
+      "id": "75x25",
+      "sample_size": [
+        75,
+        25,
+        1
+      ],
+      "pocket": [
+        76,
+        26
+      ],
+      "stl": "P04_COMPACT_tray_75x25_V26_REUSE_x1.stl",
+      "source": "byte-identical V2.6 P04"
+    }
+  ],
+  "interchangeability": {
+    "method": "same legacy upper/lower electrode PCB set, same frame/hardware; replace complete P04 only",
+    "layout_face_envelope": [
+      62,
+      17
+    ],
+    "wide_sample_electrode_coverage": "Legacy array remains concentrated centrally; no B-layout distribution",
+    "cloud_plan_deviations": [
+      "user requested only 75x25 and75x50",
+      "retain old PCB holes and electrodes; do not move upper holes to84x58",
+      "P01/P02/P03/P05/P06 and compact P04 reused"
+    ],
+    "75x40": "removed at user request"
+  },
+  "reused_v26_print_sha256": {
+    "P01_lower_M6_long_guides_x1.stl": "0803b4c496e637bf494b5d85b6209dbb898d509f88f7c78eb94dd4a3b0af68c6",
+    "P03_OPTIONAL_fit_coupon_x1.stl": "d89cd4ed6c2fdc133e9e1b677a60bac43446d90c1654e52acff4e4cd9ef468f2",
+    "P05_OPTIONAL_square_window_coupon_1p60.stl": "76029dab6b94224dad18551c2d15fd15f17cd812685ec0b0b05d796b9620608a",
+    "P06_M3_countersunk_PCB_seat_x8.stl": "621077249669b2c8275d60f99b2e09924bc9c69d65f680a5bee7be85da151dc0",
+    "P02_upper_M6_XH_x1.stl": "0e92e1d37d315f2cd03006008dbde88e25c5609837196c4b56ea0726e7471fb8",
+    "P04_gel_tray_deep_4guide_1p60_x1.stl": "8574dc5439541342f16b47fa6f47b0ab5e87e4ef85a7b2293a1fa4586c26241d"
+  },
+  "pcb_variants": [
+    {
+      "id": "nominal2",
+      "board_thickness": 2.0,
+      "board_center_y": 0,
+      "mount_pad_y_offset": 0,
+      "shim_thickness": 0,
+      "note": "Historical V2.6 mechanical interface; confirm actual board"
+    },
+    {
+      "id": "eda1p6",
+      "board_thickness": 1.6,
+      "board_center_y": -0.254,
+      "mount_pad_y_offset": 0.254,
+      "shim_thickness": 0.4,
+      "note": "Current EDA stackup/drill offset adaptation; 0.4 shims at all 8 standoffs restore work planes"
+    }
+  ],
+  "archive_label": "V2.7-minimal-change",
+  "mounting_hole_status": {
+    "changed_in_this_version": false,
+    "upper_pattern_mm": [
+      76,
+      46
+    ],
+    "lower_pattern_mm": [
+      84,
+      58
+    ],
+    "future_relocation_possible": true,
+    "future_candidate_upper_pattern_mm": [
+      84,
+      58
+    ],
+    "candidate_status": "not implemented; not final; matching PCB and P02 plus new clearance/routing checks required"
+  }
+}

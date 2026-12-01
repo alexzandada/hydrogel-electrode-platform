@@ -4,7 +4,7 @@
 |---|---|
 | 模型、配图、STL、打印和装配 | **[当前机械方案：V2.6](mechanical/README.md)** · 2 mm 方电极四脚杯平台，首件试装版 |
 | 电路、嘉立创 EDA、PCB 和引脚映射 | **[硬件：SAMD21 三板](electronics/README.md)** · EDA、PCB、器件和映射 |
-| 上位机和固件 | **[软件：上位机和固件](software/README.md)** · [Mac 完整版](software/mac/README.md)、Windows EPX1 分支与历史参考 |
+| 上位机和固件 | **[软件：上位机和固件](software/README.md)** · [Mac 完整版](software/mac/README.md)、[Windows EPX1](software/epx1/README.md)、[FXT1 电阻测试](software/fxt1/README.md) |
 
 ## 当前机械：V2.6
 
@@ -12,9 +12,13 @@
 
 [完整文件夹](outputs/T022/four-post-v2-6/) · [下载](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t022-four-post-v2.6) · [旧机械版本](mechanical/archive/README.md)
 
+新增可选：[V2.7 双尺寸最小改动版](outputs/T028/four-post-v2-7-modular/README_先读.md)，支持 75×25 / 75×50 托片，保留旧螺孔与电极板接口；完整模型、STL、PDF、图纸与下载包已纳入主分支。V2.6 仍保留现有入口，实物验收按各版记录判断。
+
 ## 当前电路：SAMD21 三板
 
 [当前 SAMD21 三板方案](electronics/CURRENT.md)中的嘉立创工程包更新为 11 月 18 日版本，包含测试板。三板引脚网络、器件型号与数值已比对一致，原有映射和软件交接继续沿用。工程下载与校验见 [硬件归档](electronics/releases/2026-11-10-samd21-three-board-final/README.md)。
+
+配套测试板：**[仿水凝胶测试板子](electronics/releases/2026-11-22-hydrogel-simulator-test-board/README.md)**，0603、200Ω/1kΩ 并联网络，含可编辑工程、配图、清单和核验。
 
 ## 项目资料
 
