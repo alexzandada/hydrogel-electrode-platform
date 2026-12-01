@@ -9,3 +9,7 @@
 - 本轮未新增固件修改或重复烧录。名义 200 mA 保护、电流独立校准、材料效果与实物接触验证的边界见审查报告；不能据软件测试宣称完全无 bug。
 - 本机原工作台的启动器和批量导出修复已同步，原记录目录保留。后续在 Mac 目录修改代码并先跑测试；若改板端源码，需重建、实测并更新镜像/清单。Windows 后续适配须单独串行核对，不直接用旧协议覆盖本版。
 - 发布验收：以 GitHub 分支和提交 SHA 读回、上传后 Git blob 校验为准；若未合并，main 的软件入口仍不包含本分支变更。
+
+## 发布读回
+
+- 已上传 [PR #19](https://github.com/alexzandada/hydrogel-electrode-platform/pull/19)，源码提交 `8fce9aa7b45076cf5e5968e0a1b983a7c23eb57e`；GitHub API 读回核对 `software/mac/` 全部 49 个文件的 Git blob SHA 一致。PR 保持开放，未合并 main。

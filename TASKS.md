@@ -95,6 +95,9 @@
 
 ## T030 / Mac 完整版 EPX1 四实验软件与固件（2026-12-02）
 
+- 状态：完成上传与远端校验；PR #19 开放，待单独决定是否合并。
+- 已上传 [PR #19](https://github.com/alexzandada/hydrogel-electrode-platform/pull/19)，源码提交 `8fce9aa7b45076cf5e5968e0a1b983a7c23eb57e`；GitHub API 读回核对 `software/mac/` 全部 49 个文件的 Git blob SHA 一致。PR 保持开放，未合并 main。
+
 - 执行设备：Codex / Mac；分支 `task/T030-mac-complete-workbench`，基准 main `96eb6a1`。
 - 用户本轮授权先审查修复，再上传完整软件/固件到独立 Mac 文件夹。文件范围 `software/mac/**` 和必要根索引、状态、任务、决策与交接；不合并 main。
 - 本地实现与验证完成：独立启动环境、补齐批量 mA 导出、原生目录选择；42 项 Python、10 项浏览器、CRC、固件重建一致、5 次实板采样切换及 CSV 导出检查通过。

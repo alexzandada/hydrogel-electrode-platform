@@ -2,6 +2,8 @@
 
 ## Mac 完整版软件与固件（2026-12-02 / T030）
 
+- 已上传 [PR #19](https://github.com/alexzandada/hydrogel-electrode-platform/pull/19)，源码提交 `8fce9aa7b45076cf5e5968e0a1b983a7c23eb57e`；GitHub API 读回核对 `software/mac/` 全部 49 个文件的 Git blob SHA 一致。PR 保持开放，未合并 main。
+
 - 用户明确要求先查 bug，再将完整固件/软件上传 GitHub，独立建立 Mac 软件目录。本任务在 `task/T030-mac-complete-workbench`，不覆盖 Windows 分支，不合并 main。
 - 入口：[Mac 四实验工作台](software/mac/README.md)，包含网页、Python 端、板端源码、可烧录镜像、独立启动和编译/烧录脚本。
 - 修复独立启动依赖旧目录和批量导出漏电流 CSV、启动误开旧版本；Mac 选择目录改用原生窗口。保留 mA、电阻板名义 200 mA 保护、网页直接开始、三档采样率、上七下七端子排列。
