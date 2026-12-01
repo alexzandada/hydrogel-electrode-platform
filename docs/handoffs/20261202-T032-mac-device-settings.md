@@ -10,3 +10,4 @@
 - 本机：更新唯一日常运行目录和配套板端镜像；保留全部数据及历史归档。桌面「四实验工作台.command」是原生Finder替身，指向项目统一启动入口，目标回读验证通过。
 - 交付入口：[Mac README](../../software/mac/README.md)、[审查报告](../../software/mac/AUDIT.md)、[精简验证](../../software/mac/device-settings-verification.json)、固件清单。上传以分支及GitHub文件SHA读回为准；main合并另行决定。
 - 上传结果：[PR #21](https://github.com/alexzandada/hydrogel-electrode-platform/pull/21)开放待审阅；源码提交 `a8af51ddf0ad15a2d766d90a527264a6ae90feb1`。GitHub API递归树读回的53个Mac文件Git blob SHA与本地提交全部一致；未合并main。最终本机连接回读200mA、512µs、ready、无故障且路由关断，统一入口重复启动成功。
+- 后续授权：2026-12-02用户明确要求“合并到主分支”，授权PR #21及必要记录更新提交/推送并合并main。其他Windows、FXT1、机械和测试板分支只作只读盘点，不自动合并；本轮不改已验证的软件或固件字节。
