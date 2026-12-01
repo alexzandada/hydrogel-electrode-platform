@@ -20,6 +20,7 @@ class AdjustableRateTests(unittest.TestCase):
             wb.connect("simulation")
             owner = str(uuid4())
             for interval in (2048, 1024, 512, 2048, 512):
+                wb.configure_device(interval, 200)
                 request = dict(mode="01", sample_id="rate-test", sample_interval_us=interval,
                                upper=[1], lower=[1], stimulus=dict(mv=2000,wave="continuous",duration_ms=200))
                 ref = wb.start(request,owner,False)
@@ -55,9 +56,9 @@ class AdjustableRateTests(unittest.TestCase):
             wb.connect("simulation")
             request = dict(mode="01",sample_id="rate-test",sample_interval_us=512,upper=[1],lower=[1],
                            stimulus=dict(mv=2000,wave="continuous",duration_ms=200))
-            with patch.object(wb.wire,"set_rate",side_effect=OSError("not acknowledged")):
+            with patch.object(wb.wire,"set_settings",side_effect=OSError("not acknowledged")):
                 with self.assertRaises(OSError):
-                    wb.start(request,str(uuid4()),False)
+                    wb.configure_device(512, 200)
             self.assertIsNone(wb.worker)
             self.assertIsNone(wb.device)
             self.assertEqual(list(Path(folder).iterdir()),[])

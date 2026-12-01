@@ -9,7 +9,7 @@ from collections import deque
 from pathlib import Path
 
 import runtime_protocol as pnn
-from experiment_link import Wire, SimSerial, ident, CONFIG, START, STOP, KEEP
+from experiment_link import Wire, SimSerial, ident, CONFIG, START, STOP, KEEP, SAMPLE_INTERVALS
 from experiment_plan import SIGNATURE, PHASE, compile_plan, encode, run_name
 from experiment_records import Capture, manual_input, record_manual, time_iso
 
@@ -72,6 +72,28 @@ class Workbench:
                 raise ValueError("仅可在设备空闲时检查状态")
             try:
                 self.device.update(self.wire.info())
+            except (OSError, ValueError):
+                self._close_locked()
+                raise
+            return self.device.copy()
+
+    def configure_device(self, interval, current_ma):
+        with self.lock:
+            if self.worker is not None:
+                raise ValueError("实验运行或暂停期间不能修改设备设置")
+            if self.wire is None:
+                raise ValueError("请先连接主控")
+            if type(interval) is not int or interval not in SAMPLE_INTERVALS or type(current_ma) is not int:
+                raise ValueError("请选择采样速率并输入整数 mA 保护上限")
+            self.refresh_device()
+            if not self.device.get("device_settings_supported"):
+                raise ValueError("当前固件不支持可调电流保护，请烧录新版 Mac 固件")
+            if not self.device["ready"] or not self.device["routes_off"]:
+                raise ValueError("主控必须就绪且所有路由关断")
+            if not self.device["min_current_limit_ma"] <= current_ma <= self.device["max_current_limit_ma"]:
+                raise ValueError("电流保护上限超出主控允许范围")
+            try:
+                self.device.update(self.wire.set_settings(interval, current_ma))
             except (OSError, ValueError):
                 self._close_locked()
                 raise
@@ -143,13 +165,11 @@ class Workbench:
                                      f"({lo / 1000:g}–{hi / 1000:g} V，步进 {step / 1000:g} V)")
             interval = plan["sample_interval_us"] or self.device.get("sample_interval_us", SAMPLE_INTERVAL_US)
             if interval != self.device.get("sample_interval_us", SAMPLE_INTERVAL_US):
-                if interval not in self.device.get("sample_intervals_us", []):
-                    raise ValueError("当前固件不支持切换所选采样速率，请连接新版可调速固件")
-                try:
-                    self.device.update(self.wire.set_rate(interval))
-                except (OSError, ValueError):
-                    self._close_locked()
-                    raise
+                raise ValueError("采样速率与设备当前设置不一致，请先在设备连接页应用设置")
+            if "current_limit_ma" in request and (
+                    type(request["current_limit_ma"]) is not int or
+                    request["current_limit_ma"] != self.device.get("current_limit_ma")):
+                raise ValueError("电流保护已改变，请重新检查设备连接页并确认实验")
             plan.update(sample_interval_us=interval, sample_rate_hz=1e6 / interval)
             run_id = ident()
             name = run_name(plan, sim)

@@ -25,6 +25,7 @@ let page, device, run = {}, generation = 0, pointId = 0, points = [], busy = fal
 let recordLoad = 0;
 let manualKey = null;
 let configRevision = 0, validationRequest = 0, confirmedConfiguration = null;
+let settingsEdited = false, lastSettingsKey = null;
 let monitorRef = null;
 let recordEntries = [], recordPage = 0, recordMode = "", recordSource = "", activeRecordRequest = 0;
 const selectedRecords = new Set();
@@ -287,7 +288,11 @@ function active() { return activeStates.has(run.status); }
 function recipeConfig(mode, parameters) {
   return {...withRate(parameters),mode,sample_id:"配方校验",batch:"1",material:"",notes:""};
 }
-function withRate(parameters) { return {...parameters,sample_interval_us:parameters.sample_interval_us ?? +$("sample-rate").value}; }
+function withRate(parameters) {
+  const {sample_interval_us, current_limit_ma, ...recipe} = parameters;
+  return {...recipe,sample_interval_us:device?.sample_interval_us ?? +$("sample-rate").value,
+    ...(device?.current_limit_ma != null ? {current_limit_ma:device.current_limit_ma} : {})};
+}
 function readParameters(mode) { return withRate(editors[mode].read()); }
 const presetUndo = {};
 const selectedPreset = {}, presetNames = {};
@@ -315,10 +320,8 @@ function writeRecipe(mode, parameters, plan, remember = true, selectedId = null,
   const previous = structuredClone(readParameters(mode));
   try {
     editors[mode].write(structuredClone(parameters));
-    if (parameters.sample_interval_us != null) $("sample-rate").value = parameters.sample_interval_us;
-    preference("sample-rate", $("sample-rate").value);
   }
-  catch (e) { editors[mode].write(previous); $("sample-rate").value=previous.sample_interval_us; throw e; }
+  catch (e) { editors[mode].write(previous); throw e; }
   if (remember) presetUndo[mode] = {parameters:previous,selectedId:selectedPreset[mode],name:presetNames[mode] || ""};
   else delete presetUndo[mode];
   selectedPreset[mode]=selectedId;
@@ -599,9 +602,6 @@ function preference(id, value) {
   return null;
 }
 function restoreFields() {
-  const rate = $("sample-rate"), savedRate = preference("sample-rate");
-  if (["512","1024","2048"].includes(savedRate)) rate.value=savedRate;
-  rate.addEventListener("change", () => preference("sample-rate", rate.value));
   const sample = $("sample"), batch = $("batch");
   const savedSample = preference("sample"), savedBatch = preference("batch");
   if (savedSample !== null) sample.value = savedSample;
@@ -688,9 +688,41 @@ async function loadPorts() {
   if (ports.some(p => p.port === previous)) $("port").value = previous;
   portsLoaded = true;
 }
+function settingsPending() {
+  return !!device?.device_settings_supported &&
+    (+$("sample-rate").value !== device.sample_interval_us ||
+     !$("current-limit-ma").validity.valid || +$("current-limit-ma").value !== device.current_limit_ma);
+}
+function settingsDescription() {
+  if (!device) return "尚未连接主控";
+  return `每路 ${(device.sample_rate_hz || 976.5625).toFixed(1)} 次/秒 · 总电流保护 ${device.current_limit_ma != null ? device.current_limit_ma+" mA" : "固定阈值（旧固件）"}`;
+}
+function syncDeviceSettings(force = false) {
+  const key = device ? JSON.stringify([device.source,device.port,device.sample_interval_us,
+    device.current_limit_ma,device.min_current_limit_ma,device.max_current_limit_ma]) : null;
+  if (!force && key === lastSettingsKey) return;
+  const previous = lastSettingsKey;
+  lastSettingsKey = key;
+  if (force) settingsEdited = false;
+  if (device && !settingsEdited) {
+    $("sample-rate").value = device.sample_interval_us || 1024;
+    $("current-limit-ma").value = device.current_limit_ma ?? 200;
+    $("current-limit-ma").min = device.min_current_limit_ma ?? 1;
+    $("current-limit-ma").max = device.max_current_limit_ma ?? 1000;
+  }
+  if (previous !== null && previous !== key) invalidate();
+}
 function drawState() {
+  syncDeviceSettings();
   const locked=active() || busy;
-  $("sample-rate").disabled=locked;
+  const settingsReady = !!device?.device_settings_supported && device.ready && device.routes_off && !locked;
+  for (const id of ["sample-rate","current-limit-ma"]) $(id).disabled=!settingsReady;
+  $("apply-device-settings").disabled = !settingsReady || !settingsPending() || !$("current-limit-ma").validity.valid;
+  $("reset-device-settings").disabled = locked || !device || !settingsEdited;
+  $("device-settings-status").textContent = !device ? "请先连接主控。" :
+    !device.device_settings_supported ? "当前固件不支持连接页设置，请烧录新版 Mac 固件。" :
+    `已生效：${settingsDescription()}。${settingsPending() ? " 有修改尚未应用，请应用或还原后再开始实验。" : ""}`;
+  $("run-device-settings").textContent = settingsDescription();
   for (const control of document.querySelectorAll("#preset-builtins button, #preset-personal button, #preset-save, #preset-update, #preset-name, #recipe-load")) control.disabled=locked;
   $("preset-undo").disabled=locked || !presetUndo[page];
   $("preset-undo").hidden=!presetUndo[page];
@@ -700,11 +732,11 @@ function drawState() {
   $("device-detail").textContent = device ? `${device.firmware} · ${device.ready ? "已就绪" : "未就绪："+device.fault}
     · ${device.routes_off ? "连接检查时路由已关断" : "请检查路由"} · 可设 ${device.min_mv/1000}–${device.max_mv/1000} V · 每路采样 ${(device.sample_rate_hz || 976.5625).toFixed(1)} 次/秒` : "";
   $("stop").disabled = !active();
-  $("start").disabled = !device?.ready || !device.routes_off || active() || busy;
+  $("start").disabled = !device?.ready || !device.routes_off || active() || busy || settingsPending();
   const readiness = active() ? "实验进行中" : !device ? "" : !device.ready ? "主控未就绪" :
-    !device.routes_off ? "请在设备页检查路由" : device.source === "simulation" ? "已连接模拟设备" : "主控就绪";
+    !device.routes_off ? "请在设备页检查路由" : settingsPending() ? "设备设置尚未应用，请前往连接页" : device.source === "simulation" ? "已连接模拟设备" : "主控就绪";
   if ($("run-readiness-text").textContent !== readiness) $("run-readiness-text").textContent = readiness;
-  $("run-readiness").firstElementChild.hidden = !!device && device.ready && device.routes_off;
+  $("run-readiness").firstElementChild.hidden = !!device && device.ready && device.routes_off && !settingsPending();
   $("confirmed-wrap").hidden = device?.source !== "usb";
   $("connect").disabled = !!device || busy;
   $("simulate").disabled = !!device || busy;
@@ -1141,10 +1173,10 @@ function deviceAction(url, body) {
     busy = true; drawState();
     try {
       const result = await api(url,body());
-      if (url === "/api/connect" || url === "/api/refresh") device=result;
+      if (["/api/connect","/api/refresh","/api/device-settings"].includes(url)) device=result;
       if (url === "/api/disconnect") device=null;
-      $("confirmed").checked=false;
-      notice(url==="/api/disconnect"?"已请求断开。":"设备状态已更新。");
+      syncDeviceSettings(true); invalidate();
+      notice(url==="/api/disconnect"?"已请求断开。":url==="/api/device-settings" ? "主控已确认："+settingsDescription() : "设备状态已更新。");
     } finally { busy=false; drawState(); }
   };
 }
@@ -1153,6 +1185,14 @@ action("connect",deviceAction("/api/connect",()=>({source:"usb",port:$("port").v
 action("simulate",deviceAction("/api/connect",()=>({source:"simulation"})));
 action("refresh",deviceAction("/api/refresh",()=>({})));
 action("disconnect",deviceAction("/api/disconnect",()=>({})));
+action("apply-device-settings",deviceAction("/api/device-settings",()=>({
+  sample_interval_us:+$("sample-rate").value,current_limit_ma:$("current-limit-ma").valueAsNumber})));
+action("reset-device-settings",() => {syncDeviceSettings(true);invalidate();drawState();});
+for (const id of ["sample-rate","current-limit-ma"]) {
+  for (const event of ["input","change"]) $(id).addEventListener(event,() => {
+    settingsEdited=true;invalidate();drawState();
+  });
+}
 action("validate",async () => {
   const configuration = config(), revision = configRevision, request = ++validationRequest;
   const p = await validatePlan(configuration);
@@ -1166,6 +1206,7 @@ action("start",async () => {
   busy = true; drawState();
   try {
     const configuration = config();
+    if (settingsPending()) throw Error("请先在设备连接页应用或还原设备设置。");
     const key = configurationKey(configuration), revision = configRevision;
     const confirmed = $("confirmed").checked && confirmedConfiguration === key;
     if (device?.source === "usb" && !confirmed) throw Error("请重新检查并确认当前参数、负载及接线。");
