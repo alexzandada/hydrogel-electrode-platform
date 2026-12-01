@@ -12,4 +12,6 @@
 
 ## 发布读回
 
-- 已上传 [PR #19](https://github.com/alexzandada/hydrogel-electrode-platform/pull/19)，源码提交 `8fce9aa7b45076cf5e5968e0a1b983a7c23eb57e`；GitHub API 读回核对 `software/mac/` 全部 49 个文件的 Git blob SHA 一致。PR 保持开放，未合并 main。
+- 已上传 [PR #19](https://github.com/alexzandada/hydrogel-electrode-platform/pull/19)，源码提交 `8fce9aa7b45076cf5e5968e0a1b983a7c23eb57e`；GitHub API 读回核对 `software/mac/` 全部 49 个文件的 Git blob SHA 一致。用户于 2026-12-02 进一步明确授权“合并进去”；本 PR 按此授权合入 main，最终以 GitHub 合并状态及提交读回为准。
+
+- 2026-12-02 后续授权：用户要求“合并进去，并且我的本地文件夹版本有点混乱和多，整理一下不要的删掉”。PR #19 纳入合并；本机以当前 Mac 软件、独立实验数据和分类历史归档整理，重复副本与可重建缓存移入废纸篓，保留独有内容和未提交工程。具体本机路径与逐项迁移/清理证据记录在本机整理报告，不上传个人路径或原始实验数据。

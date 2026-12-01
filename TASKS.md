@@ -95,10 +95,12 @@
 
 ## T030 / Mac 完整版 EPX1 四实验软件与固件（2026-12-02）
 
-- 状态：完成上传与远端校验；PR #19 开放，待单独决定是否合并。
-- 已上传 [PR #19](https://github.com/alexzandada/hydrogel-electrode-platform/pull/19)，源码提交 `8fce9aa7b45076cf5e5968e0a1b983a7c23eb57e`；GitHub API 读回核对 `software/mac/` 全部 49 个文件的 Git blob SHA 一致。PR 保持开放，未合并 main。
+- 状态：完成上传与远端校验；用户已授权将 PR #19 合入 main。
+- 已上传 [PR #19](https://github.com/alexzandada/hydrogel-electrode-platform/pull/19)，源码提交 `8fce9aa7b45076cf5e5968e0a1b983a7c23eb57e`；GitHub API 读回核对 `software/mac/` 全部 49 个文件的 Git blob SHA 一致。用户于 2026-12-02 进一步明确授权“合并进去”；本 PR 按此授权合入 main，最终以 GitHub 合并状态及提交读回为准。
 
 - 执行设备：Codex / Mac；分支 `task/T030-mac-complete-workbench`，基准 main `96eb6a1`。
-- 用户本轮授权先审查修复，再上传完整软件/固件到独立 Mac 文件夹。文件范围 `software/mac/**` 和必要根索引、状态、任务、决策与交接；不合并 main。
+- 用户此前授权先审查修复，再上传完整软件/固件到独立 Mac 文件夹；本轮进一步授权合并。文件范围 `software/mac/**` 和必要根索引、状态、任务、决策与交接；按本轮新增授权合并 main。
 - 本地实现与验证完成：独立启动环境、补齐批量 mA 导出、原生目录选择；42 项 Python、10 项浏览器、CRC、固件重建一致、5 次实板采样切换及 CSV 导出检查通过。
 - 完成条件：完整目录可独立启动，源码与发布镜像一致，验证证据齐全；GitHub 分支上传后读回提交与全部文件。见 [交接](docs/handoffs/20261202-T030-mac-complete-workbench.md) 和 [Mac 目录](software/mac/README.md)。
+
+- 2026-12-02 后续授权：用户要求“合并进去，并且我的本地文件夹版本有点混乱和多，整理一下不要的删掉”。PR #19 纳入合并；本机以当前 Mac 软件、独立实验数据和分类历史归档整理，重复副本与可重建缓存移入废纸篓，保留独有内容和未提交工程。具体本机路径与逐项迁移/清理证据记录在本机整理报告，不上传个人路径或原始实验数据。
