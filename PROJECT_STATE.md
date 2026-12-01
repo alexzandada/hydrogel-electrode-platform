@@ -1,5 +1,11 @@
 # 项目当前状态
 
+## FXT1 电阻测试工作台（2026-12-01 / T029）
+
+- [FXT1 完整软件包](software/fxt1/README.md)包含网页、Python、两套接线配置、Windows 工具、测试、当前固件和历史台架镜像。
+- [T029 交接](docs/handoffs/20261201-T029-fxt1-fixture.md)说明验证范围和实板接续步骤。
+
+
 ## T033 / 合并四项独立交付（2026-12-02）
 
 用户在列明Windows EPX1、FXT1、仿水凝胶测试板和V2.7后明确要求“全部合并吧，然后告诉我github的结构”。任务分支`task/T033-mac-unify-project`，基准main `a1be7a6ace75eabc17e2ff11e4f72d985a251ac9`。按此授权整合四项历史、解决共享文档冲突并更新导航，测试与GitHub合并读回待完成；不改变Mac运行软件和已烧录固件。

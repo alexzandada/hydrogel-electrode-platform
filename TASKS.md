@@ -134,3 +134,8 @@
 - 授权：用户明确要求“全部合并”，范围为刚列明的T021 Windows EPX1、T027测试板、T028 V2.7、T029 FXT1及必要导航/状态/交接；允许提交、推送、PR和合并main。
 - 分支：`task/T033-mac-unify-project`；完成条件：四项提交均为main祖先、各交付字节保持、现有Mac53文件不变、适用测试和校验通过、GitHub读回并报告结构。
 - 不包含其他旧候选分支自动合并，不删除分支、不烧录、不覆盖本机环境或原始数据。
+
+## T029：交付 FXT1 电阻测试板工作台
+
+- 任务分支 `task/T029-win-fxt1-fixture`，目录为 [software/fxt1/](software/fxt1/README.md)。
+- 完成条件为独立软件包包含网页、Python、接线、烧录镜像和对应源码，通过模拟与固件构建校验，核对远端树。见 [T029 交接](docs/handoffs/20261201-T029-fxt1-fixture.md)。
