@@ -63,5 +63,17 @@
     "current limit rounding 1..1000 mA",
     "FXT1 inverse DAC trim, range, startup, deadband"
   ],
-  "baseline_original_v3_files": 49
+  "baseline_original_v3_files": 49,
+  "github": {
+    "pr": 22,
+    "state": "MERGED",
+    "merge_commit": "49fe45b98034f3a4d2e9cb929e61ccf91944f3f6",
+    "uploaded_commit": "5664ed85babbb0526ef5e42da4fc21757117f2ce",
+    "whole_repository_files_verified": 764,
+    "all_blob_and_modes_match": true,
+    "original_prs_merged": [
+      17,
+      18
+    ]
+  }
 }

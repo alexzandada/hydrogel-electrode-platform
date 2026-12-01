@@ -2,9 +2,9 @@
 
 ## T033 / 合并四项独立交付（2026-12-02）
 
-用户在列明Windows EPX1、FXT1、仿水凝胶测试板和V2.7后明确要求“全部合并吧，然后告诉我github的结构”。任务分支`task/T033-mac-unify-project`，基准main `a1be7a6ace75eabc17e2ff11e4f72d985a251ac9`。按此授权整合四项历史、解决共享文档冲突并更新导航，测试与GitHub合并读回待完成；不改变Mac运行软件和已烧录固件。
+用户在列明Windows EPX1、FXT1、仿水凝胶测试板和V2.7后明确要求“全部合并吧，然后告诉我github的结构”。任务分支`task/T033-mac-unify-project`，基准main `a1be7a6ace75eabc17e2ff11e4f72d985a251ac9`。按此授权整合四项历史、解决共享文档冲突并更新导航，测试及GitHub合并读回已完成；不改变Mac运行软件和已烧录固件。
 
-- 本地整合与验证完成：Windows EPX1 35、FXT1 47、测试板64、V2.7交付65个文件均与来源分支Git blob/权限一致；Mac53文件和原V3的49文件保持不变。52+21+19项Python及原生测试、固件/交付SHA256与5份ZIP/工程CRC通过。GitHub整合PR与主分支读回待完成。
+- 本地整合与验证完成：Windows EPX1 35、FXT1 47、测试板64、V2.7交付65个文件均与来源分支Git blob/权限一致；Mac53文件和原V3的49文件保持不变。52+21+19项Python及原生测试、固件/交付SHA256与5份ZIP/工程CRC通过。已通过[PR #22](https://github.com/alexzandada/hydrogel-electrode-platform/pull/22)合入main，合并提交`49fe45b98034f3a4d2e9cb929e61ccf91944f3f6`；原PR #17/#18已自动标记MERGED。
 - 共享文档采用当前main记录并补齐各任务；完整结构见[目录说明](docs/PROJECT_LAYOUT.md)，验证证据见[T033交接](docs/handoffs/20261202-T033-unify-project.md)。
 
 ## FXT1 电阻测试工作台（2026-12-01 / T029）
@@ -170,7 +170,7 @@ Windows拉取本轮汇总提交；约6.56 GiB数据传输及独立备份；ChatG
 
 ## T027：仿水凝胶测试板子（2026-11-22）
 
-[配套测试板归档](electronics/releases/2026-11-22-hydrogel-simulator-test-board/README.md)包含 75×25 mm 双层 PCB、39 只 0603 并联电阻、清晰原理图和扩大接触区工程。已上传 `task/T027-mac-hydrogel-test-board` 并逐项读回，见 [PR #17](https://github.com/alexzandada/hydrogel-electrode-platform/pull/17)；尚未合入 main。原生 DRC 0 违规，独立几何审计保留 17 项 WARN，实物与生产数据验证待完成。
+[配套测试板归档](electronics/releases/2026-11-22-hydrogel-simulator-test-board/README.md)包含 75×25 mm 双层 PCB、39 只 0603 并联电阻、清晰原理图和扩大接触区工程。已上传 `task/T027-mac-hydrogel-test-board` 并逐项读回，见 [PR #17](https://github.com/alexzandada/hydrogel-electrode-platform/pull/17)；本次T033整合后已合入main（PR #17/#22均MERGED）。原生 DRC 0 违规，独立几何审计保留 17 项 WARN，实物与生产数据验证待完成。
 
 ## T028：V2.7 两种托片共用旧电极板（2026-11-25，最小改动版归档）
 
@@ -178,4 +178,4 @@ Windows拉取本轮汇总提交；约6.56 GiB数据传输及独立备份；ChatG
 
 P01/P02/P03/P05/P06及75×25 P04共6种STL与V2.6字节一致；新增宽P04，另有条件使用的0.4垫片。8种STL、48个静态工况、四组连续Minkowski换样扫掠通过；2.0板与1.6+0.4垫片场景分开核验。PDF和图片完成视觉检查。源代码重建记录见checks/rebuild_check.json，打包清单见SHA256SUMS.txt。
 
-用户已确认本方案先保留，作为最小改动版提交上传并建立审阅PR；交付提交63b4794已上传，547个仓库Git blob及权限逐项匹配，70个变更路径已核实；[PR #18](https://github.com/alexzandada/hydrogel-electrode-platform/pull/18)开放，未合并main。螺孔保持上76×46、下84×58，后续仍有改孔优化空间，并未最终冻结；当前机械入口仍为V2.6。旧上P06对宽样品仅0.30名义高度余量、托面低0.40、刚度/湿态接触需首件验证。不得据CAD通过宣称制造或电气放行。交接见[上传记录](docs/handoffs/20261125-T028-v27-legacy-compatible.md)。
+用户已确认本方案先保留，作为最小改动版提交上传并建立审阅PR；交付提交63b4794已上传，547个仓库Git blob及权限逐项匹配，70个变更路径已核实；[PR #18](https://github.com/alexzandada/hydrogel-electrode-platform/pull/18)已随T033整合合入main。螺孔保持上76×46、下84×58，后续仍有改孔优化空间，并未最终冻结；当前机械入口仍为V2.6。旧上P06对宽样品仅0.30名义高度余量、托面低0.40、刚度/湿态接触需首件验证。不得据CAD通过宣称制造或电气放行。交接见[上传记录](docs/handoffs/20261125-T028-v27-legacy-compatible.md)。

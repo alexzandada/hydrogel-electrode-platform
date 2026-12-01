@@ -157,4 +157,4 @@
 
 - 上传证据：交付提交63b4794；[PR #18](https://github.com/alexzandada/hydrogel-electrode-platform/pull/18)开放；547个Git blob/权限逐项一致，见[T028交接](docs/handoffs/20261125-T028-v27-legacy-compatible.md)。
 
-- T033本地验证：92项Python（Mac52/Windows EPX1 21/FXT1 19）、CRC与FXT1原生测试通过；211项新增交付、53项Mac现有文件均与来源树一致，49项V3基线不变。校验清单和压缩包完整性通过；GitHub合并与读回待完成。
+- T033本地验证：92项Python（Mac52/Windows EPX1 21/FXT1 19）、CRC与FXT1原生测试通过；211项新增交付、53项Mac现有文件均与来源树一致，49项V3基线不变。校验清单和压缩包完整性通过；已合并[PR #22](https://github.com/alexzandada/hydrogel-electrode-platform/pull/22)，合并提交`49fe45b98034f3a4d2e9cb929e61ccf91944f3f6`。原PR #17/#18均MERGED，四个来源头提交已进入main祖先链。
