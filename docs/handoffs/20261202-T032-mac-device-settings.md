@@ -9,3 +9,4 @@
 - 验证：52项Python、12项浏览器、CRC及1000档阈值取整通过；固件编译和两次Flash读回成功。网页回读1/200/500/1000mA，5次实际采样完成7677帧、完整性零异常；1mA低阈值触发overcurrent并确认关断。板端直接非法组合不改变任何设置，复位默认值验证通过。
 - 本机：更新唯一日常运行目录和配套板端镜像；保留全部数据及历史归档。桌面「四实验工作台.command」是原生Finder替身，指向项目统一启动入口，目标回读验证通过。
 - 交付入口：[Mac README](../../software/mac/README.md)、[审查报告](../../software/mac/AUDIT.md)、[精简验证](../../software/mac/device-settings-verification.json)、固件清单。上传以分支及GitHub文件SHA读回为准；main合并另行决定。
+- 上传结果：[PR #21](https://github.com/alexzandada/hydrogel-electrode-platform/pull/21)开放待审阅；源码提交 `a8af51ddf0ad15a2d766d90a527264a6ae90feb1`。GitHub API递归树读回的53个Mac文件Git blob SHA与本地提交全部一致；未合并main。最终本机连接回读200mA、512µs、ready、无故障且路由关断，统一入口重复启动成功。

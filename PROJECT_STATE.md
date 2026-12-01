@@ -5,6 +5,7 @@
 - 用户要求把可调电流保护和速率放在连接页，完成后上传GitHub，并创建桌面启动替身；明确选择1～1000mA，默认保留200mA。
 - 分支 `task/T032-mac-device-settings`：网页、主机和固件配套更新，设置由MCU确认并执行；运行/暂停锁定，配方不能覆盖，记录保存生效值。
 - 52项Python、12项浏览器及CRC/阈值取整检查通过；5次实板采样7677帧零完整性异常，低阈值过流关断、越界组合拒绝、复位默认值均验证。固件Flash读回通过，本机桌面替身已创建。见 [T032交接](docs/handoffs/20261202-T032-mac-device-settings.md)。
+- 已上传 [PR #21](https://github.com/alexzandada/hydrogel-electrode-platform/pull/21)，源码提交 `a8af51ddf0ad15a2d766d90a527264a6ae90feb1`；GitHub API读回确认Mac目录全部53个文件的Git blob SHA一致。PR保持开放，尚未合并main。
 
 ## T031 / Mac 合并后本地整理（2026-12-02）
 

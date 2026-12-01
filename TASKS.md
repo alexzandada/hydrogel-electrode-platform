@@ -116,3 +116,4 @@
 - 用户明确授权修改后上传GitHub，并创建桌面替身；另明确电流范围1～1000mA。分支 `task/T032-mac-device-settings`，基准main `d27dfa0`。
 - 完成条件：设置由板端确认和执行、空闲应用、运行/暂停锁定、参数记录、配方不覆盖；配套固件/软件上传并回读；本机入口和桌面替身可用。
 - 实现与验证完成：52项Python、12项浏览器、CRC、1～1000阈值取整、实板设置回读、5次采样、低阈值过流关断、非法组合和复位默认值。上传保留任务分支，不自动合并main；见 [T032交接](docs/handoffs/20261202-T032-mac-device-settings.md)。
+- 已完成上传及读回：[PR #21](https://github.com/alexzandada/hydrogel-electrode-platform/pull/21)，源码 `a8af51ddf0ad15a2d766d90a527264a6ae90feb1`，53个Mac文件与GitHub一致。本机当前软件52项SHA256校验通过，桌面入口可复用服务；main合并未执行。
