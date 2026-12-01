@@ -1,0 +1,27 @@
+{
+  "package_date": "2026-12-01",
+  "firmware": "FXT1",
+  "board": "XIAO SAMD21 Plus",
+  "arduino_cli": "1.5.1",
+  "core": "Seeeduino:samd@1.8.6",
+  "library": "Adafruit NeoPixel@1.15.5",
+  "fqbn": "Seeeduino:samd:seeed_XIAO_m0_plus:usbstack=arduino,debug=off,sercom4=include,txrxled=off",
+  "compiler_define": "PNN_FIXTURE_TEST=1",
+  "flashed_in_this_task": false,
+  "images": [
+    {
+      "file": "pnn_fixture.ino.bin",
+      "source": "firmware/pnn_fixture",
+      "verification": "compiled-from-this-package",
+      "sha256": "33aaac7a4e9e71784717613da2e1463a061ad15d045253f1f53d35b12bcd9576",
+      "bytes": 50000
+    },
+    {
+      "file": "pnn_fixture-bench-20261120.ino.bin",
+      "source": "firmware/archive/bench-20261120/pnn_fixture",
+      "verification": "2026-11-20-flash-readback-and-resistor-bench",
+      "sha256": "4d90e55483bb470994374b251bb3bf03702a22fa6f124b341f8b3be7529643c5",
+      "bytes": 50000
+    }
+  ]
+}

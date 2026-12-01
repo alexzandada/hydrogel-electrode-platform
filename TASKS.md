@@ -92,3 +92,8 @@
 - 状态：本地文档核验通过，用户已确认提交、推送、建 PR 和合并。任务分支 task/T026-mac-organize-project-layout。
 - 完成条件：根首页直达三分区；硬件资料按 .epro2 当前源和历史导出分开；软件页区分 EPX1 分支及参考代码；目录规范标明新文件归属；所有交付路径和字节不变。
 - 验证与接续：[T026 交接](docs/handoffs/20261118-T026-organize-project-layout.md)。
+
+## T029：交付 FXT1 电阻测试板工作台
+
+- 任务分支 `task/T029-win-fxt1-fixture`，目录为 [software/fxt1/](software/fxt1/README.md)。
+- 完成条件为独立软件包包含网页、Python、接线、烧录镜像和对应源码，通过模拟与固件构建校验，核对远端树。见 [T029 交接](docs/handoffs/20261201-T029-fxt1-fixture.md)。
