@@ -156,3 +156,5 @@
 - 既有V2.6、现有EDA和固件不改。75×50沿用旧中部阵列，放弃方案B及改上板孔的路线；实物接触/刚度/材料验收另行完成。
 
 - 上传证据：交付提交63b4794；[PR #18](https://github.com/alexzandada/hydrogel-electrode-platform/pull/18)开放；547个Git blob/权限逐项一致，见[T028交接](docs/handoffs/20261125-T028-v27-legacy-compatible.md)。
+
+- T033本地验证：92项Python（Mac52/Windows EPX1 21/FXT1 19）、CRC与FXT1原生测试通过；211项新增交付、53项Mac现有文件均与来源树一致，49项V3基线不变。校验清单和压缩包完整性通过；GitHub合并与读回待完成。

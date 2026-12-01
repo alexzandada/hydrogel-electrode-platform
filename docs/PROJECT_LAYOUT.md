@@ -11,6 +11,34 @@
 | 通用工具 | [scripts/](../scripts/) | 检查、校验和跨设备交接工具；被根目录启动脚本调用。 |
 | 实验数据 | [data/](../data/README.md) | 数据索引及忽略目录说明。Git 不同步的原始数据继续放 data/local/。 |
 
+## 主分支交付结构（T033 / 2026-12-02）
+
+```text
+hydrogel-electrode-platform/
+├── software/
+│   ├── mac/                  Mac EPX1完整软件、固件、镜像及测试
+│   ├── epx1/                 Windows EPX1四实验工作台及实验计划
+│   ├── fxt1/                 FXT1电阻板工作台、接线及两版固件
+│   └── legacy/               前人参考程序
+├── electronics/
+│   └── releases/
+│       ├── 2026-11-10-samd21-three-board-final/  当前三板，原生工程已更新至11月18日
+│       └── 2026-11-22-hydrogel-simulator-test-board/  仿水凝胶测试板完整工程
+├── mechanical/               V2.6入口和其他机械方案导航
+├── outputs/
+│   ├── T020/four-post-v2-4/   V2.4交付
+│   ├── T022/four-post-v2-6/   V2.6交付
+│   └── T028/four-post-v2-7-modular/  V2.7双尺寸交付
+├── docs/                     项目规范、来源、校验和交接
+├── scripts/                  项目检查及跨设备工具
+├── data/                     数据说明，原始数据不入Git
+├── source/                   原V3源资料
+├── STL_mm/                   原V3毫米STL
+└── PCB_mechanical_only/      原V3机械接口，非电子PCB
+```
+
+三个软件包独立使用。`software/mac/`包含Mac端实测和后续修复；Windows EPX1和FXT1保持各自原版本，不因合并自动获得Mac新增能力。EPX1与FXT1协议、接线和固件用途不同，启动入口见各自README。主分支不包含本机环境、工具链和完整原始实验数据。
+
 ## 各类文件放在什么位置
 
 - **机械新版**：放 outputs/Txxx/版本/，保留 Blender、毫米 STL、参数、生成脚本、配图和校验，发布后由机械入口指向。PCB 板形、安装孔和净空归机械；PCB 电路和引脚权威数据归硬件。

@@ -1,14 +1,18 @@
 # 项目当前状态
 
+## T033 / 合并四项独立交付（2026-12-02）
+
+用户在列明Windows EPX1、FXT1、仿水凝胶测试板和V2.7后明确要求“全部合并吧，然后告诉我github的结构”。任务分支`task/T033-mac-unify-project`，基准main `a1be7a6ace75eabc17e2ff11e4f72d985a251ac9`。按此授权整合四项历史、解决共享文档冲突并更新导航，测试与GitHub合并读回待完成；不改变Mac运行软件和已烧录固件。
+
+- 本地整合与验证完成：Windows EPX1 35、FXT1 47、测试板64、V2.7交付65个文件均与来源分支Git blob/权限一致；Mac53文件和原V3的49文件保持不变。52+21+19项Python及原生测试、固件/交付SHA256与5份ZIP/工程CRC通过。GitHub整合PR与主分支读回待完成。
+- 共享文档采用当前main记录并补齐各任务；完整结构见[目录说明](docs/PROJECT_LAYOUT.md)，验证证据见[T033交接](docs/handoffs/20261202-T033-unify-project.md)。
+
 ## FXT1 电阻测试工作台（2026-12-01 / T029）
 
 - [FXT1 完整软件包](software/fxt1/README.md)包含网页、Python、两套接线配置、Windows 工具、测试、当前固件和历史台架镜像。
 - [T029 交接](docs/handoffs/20261201-T029-fxt1-fixture.md)说明验证范围和实板接续步骤。
 
 
-## T033 / 合并四项独立交付（2026-12-02）
-
-用户在列明Windows EPX1、FXT1、仿水凝胶测试板和V2.7后明确要求“全部合并吧，然后告诉我github的结构”。任务分支`task/T033-mac-unify-project`，基准main `a1be7a6ace75eabc17e2ff11e4f72d985a251ac9`。按此授权整合四项历史、解决共享文档冲突并更新导航，测试与GitHub合并读回待完成；不改变Mac运行软件和已烧录固件。
 
 ## T021 工作台更新（2026-11-28）
 

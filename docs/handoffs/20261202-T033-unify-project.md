@@ -5,4 +5,8 @@
 - 输入：T021 `39a2cb50424e25fe174d1258e9306cd4c5fb5389`；T027 `e0a56c5a4367d73efab9a192ced8132d24d0685c`；T028 `8f6f8299e8194ad9a1e0e1d1ea4138eb3c1718b3`；T029 `ab7b7d3ce9c59ad63e1a2fe1ad3a4a061202c24e`。
 - 方案：保留来源父提交，通过整合PR合入main。共享状态文件保留main较新Mac记录，再补对应任务；软件和机械/硬件交付在各自目录完整保留。
 - 边界：不修改模型、EDA、软件实现或固件镜像；不烧录、不删除分支、不改本机数据及旧脏工作区。合并不增加硬件/机械/Windows实机验证结论。
-- 验证与发布：待完成，下方追加实际结果。
+- 冲突处理：仅PROJECT_STATE.md、TASKS.md、DECISIONS.md及software/README.md共享文档发生冲突；保留较新的main记录，追加来源分支特有任务和状态，重建软件导航。没有软件、固件、模型或EDA二进制冲突。来源CSV的CRLF与历史源码尾空格保留原字节。
+- 验证：Mac52、Windows EPX1 21、FXT1 19项Python通过（共92项）；CRC/1000档阈值及FXT1原生DAC/范围/启动/死区测试通过。Windows.cmd/.ps1未在Windows实机执行，本轮未新做硬件或机械实物测试。
+- 完整性：211个新增交付文件的Git blob/权限与来源树完全一致；Mac53文件与合并前main一致；原V3的49项基线通过。Mac52项、EPX1固件1项、FXT1固件2项、V2.7的59项、测试板清单61项SHA256通过；5份原生工程/ZIP CRC通过。见[机器可读结果](20261202-T033-verification.json)。
+- 导航：根README、software/README、mechanical/README、electronics/README、outputs/README及docs/PROJECT_LAYOUT已包含所有新增入口；V2.6保留现有机械入口，V2.7为新增可选交付。
+- 发布：待上传整合PR并合入main，完成后追加实际提交与读回证据。
