@@ -167,3 +167,11 @@ Windows拉取本轮汇总提交；约6.56 GiB数据传输及独立备份；ChatG
 ## T027：仿水凝胶测试板子（2026-11-22）
 
 [配套测试板归档](electronics/releases/2026-11-22-hydrogel-simulator-test-board/README.md)包含 75×25 mm 双层 PCB、39 只 0603 并联电阻、清晰原理图和扩大接触区工程。已上传 `task/T027-mac-hydrogel-test-board` 并逐项读回，见 [PR #17](https://github.com/alexzandada/hydrogel-electrode-platform/pull/17)；尚未合入 main。原生 DRC 0 违规，独立几何审计保留 17 项 WARN，实物与生产数据验证待完成。
+
+## T028：V2.7 两种托片共用旧电极板（2026-11-25，最小改动版归档）
+
+用户最新要求仅75×25与75×50两种，尽量复用旧件和旧电极板。独立本地分支`task/T028-mac-v27-modular-trays`基于main `aef66dd148b0b22a782912632c43af58c02df400`，交付见[V2.7最小改动版](outputs/T028/four-post-v2-7-modular/README_先读.md)。本版保留旧阵列和上板76×46孔距，区别于云端方案B；75×50电极集中中间。
+
+P01/P02/P03/P05/P06及75×25 P04共6种STL与V2.6字节一致；新增宽P04，另有条件使用的0.4垫片。8种STL、48个静态工况、四组连续Minkowski换样扫掠通过；2.0板与1.6+0.4垫片场景分开核验。PDF和图片完成视觉检查。源代码重建记录见checks/rebuild_check.json，打包清单见SHA256SUMS.txt。
+
+用户已确认本方案先保留，作为最小改动版提交上传并建立审阅PR；交付提交63b4794已上传，547个仓库Git blob及权限逐项匹配，70个变更路径已核实；[PR #18](https://github.com/alexzandada/hydrogel-electrode-platform/pull/18)开放，未合并main。螺孔保持上76×46、下84×58，后续仍有改孔优化空间，并未最终冻结；当前机械入口仍为V2.6。旧上P06对宽样品仅0.30名义高度余量、托面低0.40、刚度/湿态接触需首件验证。不得据CAD通过宣称制造或电气放行。交接见[上传记录](docs/handoffs/20261125-T028-v27-legacy-compatible.md)。

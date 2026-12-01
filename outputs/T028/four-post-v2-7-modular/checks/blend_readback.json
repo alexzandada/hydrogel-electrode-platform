@@ -1,0 +1,6565 @@
+{
+  "scenes": [
+    "01_ASSEMBLY_75x50_gap1",
+    "02_EXPLODED_75x50",
+    "03_TRAY_75x50_detail",
+    "04_SERVICE_gap9_lift7",
+    "05_ASSEMBLY_75x25_gap1",
+    "06_EDA_1p6_SHIM_0p4",
+    "07_INTERCHANGE_TRAYS"
+  ],
+  "profiles": {
+    "wide": {
+      "scene": "01_ASSEMBLY_75x50_gap1",
+      "scale_length": 0.0010000000474974513,
+      "objects": [
+        {
+          "name": "P01_lower_carrier_PRINT_150x110x34p2",
+          "bounds": [
+            [
+              -75.0,
+              -55.0,
+              0.0
+            ],
+            [
+              75.0,
+              55.0,
+              34.20000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/P01_lower_carrier_PRINT_150x110x34p2.stl"
+        },
+        {
+          "name": "P02_upper_carrier_PRINT_150x110x6",
+          "bounds": [
+            [
+              -75.0,
+              -55.0,
+              55.0
+            ],
+            [
+              75.0,
+              55.0,
+              61.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/P02_upper_carrier_PRINT_150x110x6.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_LOWER_1",
+          "bounds": [
+            [
+              -45.400001525878906,
+              -32.400001525878906,
+              28.0
+            ],
+            [
+              -38.599998474121094,
+              -25.600000381469727,
+              29.700000762939453
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/P06_M3_SEAT_LOWER_1.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_LOWER_2",
+          "bounds": [
+            [
+              -45.400001525878906,
+              25.600000381469727,
+              28.0
+            ],
+            [
+              -38.599998474121094,
+              32.400001525878906,
+              29.700000762939453
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/P06_M3_SEAT_LOWER_2.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_LOWER_3",
+          "bounds": [
+            [
+              38.599998474121094,
+              -32.400001525878906,
+              28.0
+            ],
+            [
+              45.400001525878906,
+              -25.600000381469727,
+              29.700000762939453
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/P06_M3_SEAT_LOWER_3.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_LOWER_4",
+          "bounds": [
+            [
+              38.599998474121094,
+              25.600000381469727,
+              28.0
+            ],
+            [
+              45.400001525878906,
+              32.400001525878906,
+              29.700000762939453
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/P06_M3_SEAT_LOWER_4.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_UPPER_1",
+          "bounds": [
+            [
+              -41.400001525878906,
+              -26.399999618530273,
+              31.30000114440918
+            ],
+            [
+              -34.599998474121094,
+              -19.600000381469727,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/P06_M3_SEAT_UPPER_1.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_UPPER_2",
+          "bounds": [
+            [
+              -41.400001525878906,
+              19.600000381469727,
+              31.30000114440918
+            ],
+            [
+              -34.599998474121094,
+              26.399999618530273,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/P06_M3_SEAT_UPPER_2.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_UPPER_3",
+          "bounds": [
+            [
+              34.599998474121094,
+              -26.399999618530273,
+              31.30000114440918
+            ],
+            [
+              41.400001525878906,
+              -19.600000381469727,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/P06_M3_SEAT_UPPER_3.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_UPPER_4",
+          "bounds": [
+            [
+              34.599998474121094,
+              19.600000381469727,
+              31.30000114440918
+            ],
+            [
+              41.400001525878906,
+              26.399999618530273,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/P06_M3_SEAT_UPPER_4.stl"
+        },
+        {
+          "name": "PCB_LOWER_96x70x2",
+          "bounds": [
+            [
+              -48.0,
+              -35.0,
+              26.0
+            ],
+            [
+              48.0,
+              35.0,
+              28.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/PCB_LOWER_96x70x2.stl"
+        },
+        {
+          "name": "PCB_UPPER_96x70x2",
+          "bounds": [
+            [
+              -48.0,
+              -35.0,
+              33.0
+            ],
+            [
+              48.0,
+              35.0,
+              35.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/PCB_UPPER_96x70x2.stl"
+        },
+        {
+          "name": "E_UP_01",
+          "bounds": [
+            [
+              -31.0,
+              -8.5,
+              31.0
+            ],
+            [
+              -29.0,
+              -6.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_UP_01.stl"
+        },
+        {
+          "name": "E_UP_02",
+          "bounds": [
+            [
+              -21.0,
+              -8.5,
+              31.0
+            ],
+            [
+              -19.0,
+              -6.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_UP_02.stl"
+        },
+        {
+          "name": "E_UP_03",
+          "bounds": [
+            [
+              -11.0,
+              -8.5,
+              31.0
+            ],
+            [
+              -9.0,
+              -6.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_UP_03.stl"
+        },
+        {
+          "name": "E_UP_04",
+          "bounds": [
+            [
+              -1.0,
+              -8.5,
+              31.0
+            ],
+            [
+              1.0,
+              -6.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_UP_04.stl"
+        },
+        {
+          "name": "E_UP_05",
+          "bounds": [
+            [
+              9.0,
+              -8.5,
+              31.0
+            ],
+            [
+              11.0,
+              -6.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_UP_05.stl"
+        },
+        {
+          "name": "E_UP_06",
+          "bounds": [
+            [
+              19.0,
+              -8.5,
+              31.0
+            ],
+            [
+              21.0,
+              -6.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_UP_06.stl"
+        },
+        {
+          "name": "E_UP_07",
+          "bounds": [
+            [
+              29.0,
+              -8.5,
+              31.0
+            ],
+            [
+              31.0,
+              -6.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_UP_07.stl"
+        },
+        {
+          "name": "E_UP_08",
+          "bounds": [
+            [
+              -31.0,
+              6.5,
+              31.0
+            ],
+            [
+              -29.0,
+              8.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_UP_08.stl"
+        },
+        {
+          "name": "E_UP_09",
+          "bounds": [
+            [
+              -21.0,
+              6.5,
+              31.0
+            ],
+            [
+              -19.0,
+              8.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_UP_09.stl"
+        },
+        {
+          "name": "E_UP_10",
+          "bounds": [
+            [
+              -11.0,
+              6.5,
+              31.0
+            ],
+            [
+              -9.0,
+              8.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_UP_10.stl"
+        },
+        {
+          "name": "E_UP_11",
+          "bounds": [
+            [
+              -1.0,
+              6.5,
+              31.0
+            ],
+            [
+              1.0,
+              8.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_UP_11.stl"
+        },
+        {
+          "name": "E_UP_12",
+          "bounds": [
+            [
+              9.0,
+              6.5,
+              31.0
+            ],
+            [
+              11.0,
+              8.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_UP_12.stl"
+        },
+        {
+          "name": "E_UP_13",
+          "bounds": [
+            [
+              19.0,
+              6.5,
+              31.0
+            ],
+            [
+              21.0,
+              8.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_UP_13.stl"
+        },
+        {
+          "name": "E_UP_14",
+          "bounds": [
+            [
+              29.0,
+              6.5,
+              31.0
+            ],
+            [
+              31.0,
+              8.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_UP_14.stl"
+        },
+        {
+          "name": "E_LOW_01",
+          "bounds": [
+            [
+              -31.0,
+              -1.0,
+              28.0
+            ],
+            [
+              -29.0,
+              1.0,
+              30.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_LOW_01.stl"
+        },
+        {
+          "name": "E_LOW_02",
+          "bounds": [
+            [
+              -16.0,
+              -1.0,
+              28.0
+            ],
+            [
+              -14.0,
+              1.0,
+              30.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_LOW_02.stl"
+        },
+        {
+          "name": "E_LOW_03",
+          "bounds": [
+            [
+              -1.0,
+              -1.0,
+              28.0
+            ],
+            [
+              1.0,
+              1.0,
+              30.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_LOW_03.stl"
+        },
+        {
+          "name": "E_LOW_04",
+          "bounds": [
+            [
+              14.0,
+              -1.0,
+              28.0
+            ],
+            [
+              16.0,
+              1.0,
+              30.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_LOW_04.stl"
+        },
+        {
+          "name": "E_LOW_05",
+          "bounds": [
+            [
+              29.0,
+              -1.0,
+              28.0
+            ],
+            [
+              31.0,
+              1.0,
+              30.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/E_LOW_05.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_SHAFT_1",
+          "bounds": [
+            [
+              -66.0,
+              -46.0,
+              -9.0
+            ],
+            [
+              -60.0,
+              -40.0,
+              79.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H01_M6_FOOT_SHAFT_1.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_STEEL_CUP_1",
+          "bounds": [
+            [
+              -80.5,
+              -60.5,
+              -29.5
+            ],
+            [
+              -45.5,
+              -25.5,
+              -15.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H01_M6_FOOT_STEEL_CUP_1.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_HEX_1",
+          "bounds": [
+            [
+              -68.62916564941406,
+              -49.5,
+              -15.5
+            ],
+            [
+              -57.37083435058594,
+              -36.5,
+              -9.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H01_M6_FOOT_HEX_1.stl"
+        },
+        {
+          "name": "H09_INTEGRAL_RUBBER_PAD_1",
+          "bounds": [
+            [
+              -80.5,
+              -60.5,
+              -32.5
+            ],
+            [
+              -45.5,
+              -25.5,
+              -29.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H09_INTEGRAL_RUBBER_PAD_1.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_1_base_bottom",
+          "bounds": [
+            [
+              -68.0,
+              -48.0,
+              -0.800000011920929
+            ],
+            [
+              -58.0,
+              -38.0,
+              0.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_1_base_bottom.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_1_base_top",
+          "bounds": [
+            [
+              -68.0,
+              -48.0,
+              6.0
+            ],
+            [
+              -58.0,
+              -38.0,
+              6.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_1_base_top.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_1_adjust_lower",
+          "bounds": [
+            [
+              -68.0,
+              -48.0,
+              54.19999694824219
+            ],
+            [
+              -58.0,
+              -38.0,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_1_adjust_lower.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_1_lock_top",
+          "bounds": [
+            [
+              -68.0,
+              -48.0,
+              61.0
+            ],
+            [
+              -58.0,
+              -38.0,
+              61.80000305175781
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_1_lock_top.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_bottom_1",
+          "bounds": [
+            [
+              -68.0,
+              -48.773502349853516,
+              -5.800000190734863
+            ],
+            [
+              -58.0,
+              -37.226497650146484,
+              -0.7999999523162842
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H05_M6_BASE_NUT_bottom_1.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_top_1",
+          "bounds": [
+            [
+              -68.0,
+              -48.773502349853516,
+              6.800000190734863
+            ],
+            [
+              -58.0,
+              -37.226497650146484,
+              11.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H05_M6_BASE_NUT_top_1.stl"
+        },
+        {
+          "name": "H02_M6_TALL_D24_H15_1",
+          "bounds": [
+            [
+              -75.0,
+              -55.0,
+              39.20000076293945
+            ],
+            [
+              -51.0,
+              -31.0,
+              54.19999694824219
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H02_M6_TALL_D24_H15_1.stl"
+        },
+        {
+          "name": "H03_M6_THIN_D20_H5_1",
+          "bounds": [
+            [
+              -73.0,
+              -53.0,
+              61.79999923706055
+            ],
+            [
+              -53.0,
+              -33.0,
+              66.79999542236328
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H03_M6_THIN_D20_H5_1.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_SHAFT_2",
+          "bounds": [
+            [
+              -66.0,
+              40.0,
+              -9.0
+            ],
+            [
+              -60.0,
+              46.0,
+              79.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H01_M6_FOOT_SHAFT_2.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_STEEL_CUP_2",
+          "bounds": [
+            [
+              -80.5,
+              25.5,
+              -29.5
+            ],
+            [
+              -45.5,
+              60.5,
+              -15.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H01_M6_FOOT_STEEL_CUP_2.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_HEX_2",
+          "bounds": [
+            [
+              -68.62916564941406,
+              36.5,
+              -15.5
+            ],
+            [
+              -57.37083435058594,
+              49.5,
+              -9.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H01_M6_FOOT_HEX_2.stl"
+        },
+        {
+          "name": "H09_INTEGRAL_RUBBER_PAD_2",
+          "bounds": [
+            [
+              -80.5,
+              25.5,
+              -32.5
+            ],
+            [
+              -45.5,
+              60.5,
+              -29.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H09_INTEGRAL_RUBBER_PAD_2.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_2_base_bottom",
+          "bounds": [
+            [
+              -68.0,
+              38.0,
+              -0.800000011920929
+            ],
+            [
+              -58.0,
+              48.0,
+              0.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_2_base_bottom.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_2_base_top",
+          "bounds": [
+            [
+              -68.0,
+              38.0,
+              6.0
+            ],
+            [
+              -58.0,
+              48.0,
+              6.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_2_base_top.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_2_adjust_lower",
+          "bounds": [
+            [
+              -68.0,
+              38.0,
+              54.19999694824219
+            ],
+            [
+              -58.0,
+              48.0,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_2_adjust_lower.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_2_lock_top",
+          "bounds": [
+            [
+              -68.0,
+              38.0,
+              61.0
+            ],
+            [
+              -58.0,
+              48.0,
+              61.80000305175781
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_2_lock_top.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_bottom_2",
+          "bounds": [
+            [
+              -68.0,
+              37.226497650146484,
+              -5.800000190734863
+            ],
+            [
+              -58.0,
+              48.773502349853516,
+              -0.7999999523162842
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H05_M6_BASE_NUT_bottom_2.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_top_2",
+          "bounds": [
+            [
+              -68.0,
+              37.226497650146484,
+              6.800000190734863
+            ],
+            [
+              -58.0,
+              48.773502349853516,
+              11.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H05_M6_BASE_NUT_top_2.stl"
+        },
+        {
+          "name": "H02_M6_TALL_D24_H15_2",
+          "bounds": [
+            [
+              -75.0,
+              31.0,
+              39.20000076293945
+            ],
+            [
+              -51.0,
+              55.0,
+              54.19999694824219
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H02_M6_TALL_D24_H15_2.stl"
+        },
+        {
+          "name": "H03_M6_THIN_D20_H5_2",
+          "bounds": [
+            [
+              -73.0,
+              33.0,
+              61.79999923706055
+            ],
+            [
+              -53.0,
+              53.0,
+              66.79999542236328
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H03_M6_THIN_D20_H5_2.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_SHAFT_3",
+          "bounds": [
+            [
+              60.0,
+              -46.0,
+              -9.0
+            ],
+            [
+              66.0,
+              -40.0,
+              79.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H01_M6_FOOT_SHAFT_3.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_STEEL_CUP_3",
+          "bounds": [
+            [
+              45.5,
+              -60.5,
+              -29.5
+            ],
+            [
+              80.5,
+              -25.5,
+              -15.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H01_M6_FOOT_STEEL_CUP_3.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_HEX_3",
+          "bounds": [
+            [
+              57.37083435058594,
+              -49.5,
+              -15.5
+            ],
+            [
+              68.62916564941406,
+              -36.5,
+              -9.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H01_M6_FOOT_HEX_3.stl"
+        },
+        {
+          "name": "H09_INTEGRAL_RUBBER_PAD_3",
+          "bounds": [
+            [
+              45.5,
+              -60.5,
+              -32.5
+            ],
+            [
+              80.5,
+              -25.5,
+              -29.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H09_INTEGRAL_RUBBER_PAD_3.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_3_base_bottom",
+          "bounds": [
+            [
+              58.0,
+              -48.0,
+              -0.800000011920929
+            ],
+            [
+              68.0,
+              -38.0,
+              0.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_3_base_bottom.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_3_base_top",
+          "bounds": [
+            [
+              58.0,
+              -48.0,
+              6.0
+            ],
+            [
+              68.0,
+              -38.0,
+              6.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_3_base_top.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_3_adjust_lower",
+          "bounds": [
+            [
+              58.0,
+              -48.0,
+              54.19999694824219
+            ],
+            [
+              68.0,
+              -38.0,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_3_adjust_lower.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_3_lock_top",
+          "bounds": [
+            [
+              58.0,
+              -48.0,
+              61.0
+            ],
+            [
+              68.0,
+              -38.0,
+              61.80000305175781
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_3_lock_top.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_bottom_3",
+          "bounds": [
+            [
+              58.0,
+              -48.773502349853516,
+              -5.800000190734863
+            ],
+            [
+              68.0,
+              -37.226497650146484,
+              -0.7999999523162842
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H05_M6_BASE_NUT_bottom_3.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_top_3",
+          "bounds": [
+            [
+              58.0,
+              -48.773502349853516,
+              6.800000190734863
+            ],
+            [
+              68.0,
+              -37.226497650146484,
+              11.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H05_M6_BASE_NUT_top_3.stl"
+        },
+        {
+          "name": "H02_M6_TALL_D24_H15_3",
+          "bounds": [
+            [
+              51.0,
+              -55.0,
+              39.20000076293945
+            ],
+            [
+              75.0,
+              -31.0,
+              54.19999694824219
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H02_M6_TALL_D24_H15_3.stl"
+        },
+        {
+          "name": "H03_M6_THIN_D20_H5_3",
+          "bounds": [
+            [
+              53.0,
+              -53.0,
+              61.79999923706055
+            ],
+            [
+              73.0,
+              -33.0,
+              66.79999542236328
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H03_M6_THIN_D20_H5_3.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_SHAFT_4",
+          "bounds": [
+            [
+              60.0,
+              40.0,
+              -9.0
+            ],
+            [
+              66.0,
+              46.0,
+              79.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H01_M6_FOOT_SHAFT_4.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_STEEL_CUP_4",
+          "bounds": [
+            [
+              45.5,
+              25.5,
+              -29.5
+            ],
+            [
+              80.5,
+              60.5,
+              -15.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H01_M6_FOOT_STEEL_CUP_4.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_HEX_4",
+          "bounds": [
+            [
+              57.37083435058594,
+              36.5,
+              -15.5
+            ],
+            [
+              68.62916564941406,
+              49.5,
+              -9.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H01_M6_FOOT_HEX_4.stl"
+        },
+        {
+          "name": "H09_INTEGRAL_RUBBER_PAD_4",
+          "bounds": [
+            [
+              45.5,
+              25.5,
+              -32.5
+            ],
+            [
+              80.5,
+              60.5,
+              -29.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H09_INTEGRAL_RUBBER_PAD_4.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_4_base_bottom",
+          "bounds": [
+            [
+              58.0,
+              38.0,
+              -0.800000011920929
+            ],
+            [
+              68.0,
+              48.0,
+              0.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_4_base_bottom.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_4_base_top",
+          "bounds": [
+            [
+              58.0,
+              38.0,
+              6.0
+            ],
+            [
+              68.0,
+              48.0,
+              6.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_4_base_top.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_4_adjust_lower",
+          "bounds": [
+            [
+              58.0,
+              38.0,
+              54.19999694824219
+            ],
+            [
+              68.0,
+              48.0,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_4_adjust_lower.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_4_lock_top",
+          "bounds": [
+            [
+              58.0,
+              38.0,
+              61.0
+            ],
+            [
+              68.0,
+              48.0,
+              61.80000305175781
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H04_M6_WASHER_4_lock_top.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_bottom_4",
+          "bounds": [
+            [
+              58.0,
+              37.226497650146484,
+              -5.800000190734863
+            ],
+            [
+              68.0,
+              48.773502349853516,
+              -0.7999999523162842
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H05_M6_BASE_NUT_bottom_4.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_top_4",
+          "bounds": [
+            [
+              58.0,
+              37.226497650146484,
+              6.800000190734863
+            ],
+            [
+              68.0,
+              48.773502349853516,
+              11.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H05_M6_BASE_NUT_top_4.stl"
+        },
+        {
+          "name": "H02_M6_TALL_D24_H15_4",
+          "bounds": [
+            [
+              51.0,
+              31.0,
+              39.20000076293945
+            ],
+            [
+              75.0,
+              55.0,
+              54.19999694824219
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H02_M6_TALL_D24_H15_4.stl"
+        },
+        {
+          "name": "H03_M6_THIN_D20_H5_4",
+          "bounds": [
+            [
+              53.0,
+              33.0,
+              61.79999923706055
+            ],
+            [
+              73.0,
+              53.0,
+              66.79999542236328
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H03_M6_THIN_D20_H5_4.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_LOWER_1",
+          "bounds": [
+            [
+              -44.599998474121094,
+              -31.600000381469727,
+              19.670000076293945
+            ],
+            [
+              -39.400001525878906,
+              -26.399999618530273,
+              29.670000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H06_M3_CSK_PCB_LOWER_1.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_LOWER_1",
+          "bounds": [
+            [
+              -44.599998474121094,
+              -31.600000381469727,
+              0.029999999329447746
+            ],
+            [
+              -39.400001525878906,
+              -26.399999618530273,
+              10.029999732971191
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H07_M3_CSK_CARRIER_LOWER_1.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_LOWER_1",
+          "bounds": [
+            [
+              -44.349998474121094,
+              -31.713546752929688,
+              6.0
+            ],
+            [
+              -39.650001525878906,
+              -26.286453247070312,
+              26.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H08_M3x20_BRASS_LOWER_1.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_LOWER_2",
+          "bounds": [
+            [
+              -44.599998474121094,
+              26.399999618530273,
+              19.670000076293945
+            ],
+            [
+              -39.400001525878906,
+              31.600000381469727,
+              29.670000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H06_M3_CSK_PCB_LOWER_2.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_LOWER_2",
+          "bounds": [
+            [
+              -44.599998474121094,
+              26.399999618530273,
+              0.029999999329447746
+            ],
+            [
+              -39.400001525878906,
+              31.600000381469727,
+              10.029999732971191
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H07_M3_CSK_CARRIER_LOWER_2.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_LOWER_2",
+          "bounds": [
+            [
+              -44.349998474121094,
+              26.286453247070312,
+              6.0
+            ],
+            [
+              -39.650001525878906,
+              31.713546752929688,
+              26.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H08_M3x20_BRASS_LOWER_2.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_LOWER_3",
+          "bounds": [
+            [
+              39.400001525878906,
+              -31.600000381469727,
+              19.670000076293945
+            ],
+            [
+              44.599998474121094,
+              -26.399999618530273,
+              29.670000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H06_M3_CSK_PCB_LOWER_3.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_LOWER_3",
+          "bounds": [
+            [
+              39.400001525878906,
+              -31.600000381469727,
+              0.029999999329447746
+            ],
+            [
+              44.599998474121094,
+              -26.399999618530273,
+              10.029999732971191
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H07_M3_CSK_CARRIER_LOWER_3.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_LOWER_3",
+          "bounds": [
+            [
+              39.650001525878906,
+              -31.713546752929688,
+              6.0
+            ],
+            [
+              44.349998474121094,
+              -26.286453247070312,
+              26.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H08_M3x20_BRASS_LOWER_3.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_LOWER_4",
+          "bounds": [
+            [
+              39.400001525878906,
+              26.399999618530273,
+              19.670000076293945
+            ],
+            [
+              44.599998474121094,
+              31.600000381469727,
+              29.670000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H06_M3_CSK_PCB_LOWER_4.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_LOWER_4",
+          "bounds": [
+            [
+              39.400001525878906,
+              26.399999618530273,
+              0.029999999329447746
+            ],
+            [
+              44.599998474121094,
+              31.600000381469727,
+              10.029999732971191
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H07_M3_CSK_CARRIER_LOWER_4.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_LOWER_4",
+          "bounds": [
+            [
+              39.650001525878906,
+              26.286453247070312,
+              6.0
+            ],
+            [
+              44.349998474121094,
+              31.713546752929688,
+              26.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H08_M3x20_BRASS_LOWER_4.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_UPPER_1",
+          "bounds": [
+            [
+              -40.599998474121094,
+              -25.600000381469727,
+              31.329999923706055
+            ],
+            [
+              -35.400001525878906,
+              -20.399999618530273,
+              41.33000183105469
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H06_M3_CSK_PCB_UPPER_1.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_UPPER_1",
+          "bounds": [
+            [
+              -40.599998474121094,
+              -25.600000381469727,
+              50.970001220703125
+            ],
+            [
+              -35.400001525878906,
+              -20.399999618530273,
+              60.970001220703125
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H07_M3_CSK_CARRIER_UPPER_1.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_UPPER_1",
+          "bounds": [
+            [
+              -40.349998474121094,
+              -25.713546752929688,
+              35.0
+            ],
+            [
+              -35.650001525878906,
+              -20.286453247070312,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H08_M3x20_BRASS_UPPER_1.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_UPPER_2",
+          "bounds": [
+            [
+              -40.599998474121094,
+              20.399999618530273,
+              31.329999923706055
+            ],
+            [
+              -35.400001525878906,
+              25.600000381469727,
+              41.33000183105469
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H06_M3_CSK_PCB_UPPER_2.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_UPPER_2",
+          "bounds": [
+            [
+              -40.599998474121094,
+              20.399999618530273,
+              50.970001220703125
+            ],
+            [
+              -35.400001525878906,
+              25.600000381469727,
+              60.970001220703125
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H07_M3_CSK_CARRIER_UPPER_2.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_UPPER_2",
+          "bounds": [
+            [
+              -40.349998474121094,
+              20.286453247070312,
+              35.0
+            ],
+            [
+              -35.650001525878906,
+              25.713546752929688,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H08_M3x20_BRASS_UPPER_2.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_UPPER_3",
+          "bounds": [
+            [
+              35.400001525878906,
+              -25.600000381469727,
+              31.329999923706055
+            ],
+            [
+              40.599998474121094,
+              -20.399999618530273,
+              41.33000183105469
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H06_M3_CSK_PCB_UPPER_3.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_UPPER_3",
+          "bounds": [
+            [
+              35.400001525878906,
+              -25.600000381469727,
+              50.970001220703125
+            ],
+            [
+              40.599998474121094,
+              -20.399999618530273,
+              60.970001220703125
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H07_M3_CSK_CARRIER_UPPER_3.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_UPPER_3",
+          "bounds": [
+            [
+              35.650001525878906,
+              -25.713546752929688,
+              35.0
+            ],
+            [
+              40.349998474121094,
+              -20.286453247070312,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H08_M3x20_BRASS_UPPER_3.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_UPPER_4",
+          "bounds": [
+            [
+              35.400001525878906,
+              20.399999618530273,
+              31.329999923706055
+            ],
+            [
+              40.599998474121094,
+              25.600000381469727,
+              41.33000183105469
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H06_M3_CSK_PCB_UPPER_4.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_UPPER_4",
+          "bounds": [
+            [
+              35.400001525878906,
+              20.399999618530273,
+              50.970001220703125
+            ],
+            [
+              40.599998474121094,
+              25.600000381469727,
+              60.970001220703125
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H07_M3_CSK_CARRIER_UPPER_4.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_UPPER_4",
+          "bounds": [
+            [
+              35.650001525878906,
+              20.286453247070312,
+              35.0
+            ],
+            [
+              40.349998474121094,
+              25.713546752929688,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/H08_M3x20_BRASS_UPPER_4.stl"
+        },
+        {
+          "name": "GEL_ACTIVE",
+          "bounds": [
+            [
+              -37.5,
+              -25.0,
+              30.0
+            ],
+            [
+              37.5,
+              25.0,
+              31.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/GEL_ACTIVE.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_HEADER",
+          "bounds": [
+            [
+              -27.450000762939453,
+              25.799999237060547,
+              35.0
+            ],
+            [
+              -12.550000190734863,
+              35.0,
+              42.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_A_5P_HEADER.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_PLUG",
+          "bounds": [
+            [
+              -27.125,
+              35.0,
+              35.44999694824219
+            ],
+            [
+              -12.875,
+              43.0,
+              42.474998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_A_5P_PLUG.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_TAIL_1",
+          "bounds": [
+            [
+              -25.325000762939453,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              -24.674999237060547,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_A_5P_TAIL_1.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_TAIL_2",
+          "bounds": [
+            [
+              -22.825000762939453,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              -22.174999237060547,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_A_5P_TAIL_2.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_TAIL_3",
+          "bounds": [
+            [
+              -20.325000762939453,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              -19.674999237060547,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_A_5P_TAIL_3.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_TAIL_4",
+          "bounds": [
+            [
+              -17.825000762939453,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              -17.174999237060547,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_A_5P_TAIL_4.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_TAIL_5",
+          "bounds": [
+            [
+              -15.324999809265137,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              -14.675000190734863,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_A_5P_TAIL_5.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_HEADER",
+          "bounds": [
+            [
+              0.5500001907348633,
+              25.799999237060547,
+              35.0
+            ],
+            [
+              25.450000762939453,
+              35.0,
+              42.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_B_9P_HEADER.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_PLUG",
+          "bounds": [
+            [
+              0.875,
+              35.0,
+              35.44999694824219
+            ],
+            [
+              25.125,
+              43.0,
+              42.474998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_B_9P_PLUG.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_1",
+          "bounds": [
+            [
+              2.674999952316284,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              3.325000047683716,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_B_9P_TAIL_1.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_2",
+          "bounds": [
+            [
+              5.175000190734863,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              5.824999809265137,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_B_9P_TAIL_2.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_3",
+          "bounds": [
+            [
+              7.675000190734863,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              8.324999809265137,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_B_9P_TAIL_3.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_4",
+          "bounds": [
+            [
+              10.175000190734863,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              10.824999809265137,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_B_9P_TAIL_4.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_5",
+          "bounds": [
+            [
+              12.675000190734863,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              13.324999809265137,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_B_9P_TAIL_5.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_6",
+          "bounds": [
+            [
+              15.175000190734863,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              15.824999809265137,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_B_9P_TAIL_6.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_7",
+          "bounds": [
+            [
+              17.674999237060547,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              18.325000762939453,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_B_9P_TAIL_7.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_8",
+          "bounds": [
+            [
+              20.174999237060547,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              20.825000762939453,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_B_9P_TAIL_8.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_9",
+          "bounds": [
+            [
+              22.674999237060547,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              23.325000762939453,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_B_9P_TAIL_9.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_HEADER",
+          "bounds": [
+            [
+              -7.449999809265137,
+              25.799999237060547,
+              19.0
+            ],
+            [
+              7.449999809265137,
+              35.0,
+              26.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_LOW_C_5P_HEADER.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_PLUG",
+          "bounds": [
+            [
+              -7.125,
+              35.0,
+              18.525001525878906
+            ],
+            [
+              7.125,
+              43.0,
+              25.549999237060547
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_LOW_C_5P_PLUG.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_TAIL_1",
+          "bounds": [
+            [
+              -5.324999809265137,
+              28.924999237060547,
+              28.0
+            ],
+            [
+              -4.675000190734863,
+              29.575000762939453,
+              29.400001525878906
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_LOW_C_5P_TAIL_1.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_TAIL_2",
+          "bounds": [
+            [
+              -2.825000047683716,
+              28.924999237060547,
+              28.0
+            ],
+            [
+              -2.174999952316284,
+              29.575000762939453,
+              29.400001525878906
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_LOW_C_5P_TAIL_2.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_TAIL_3",
+          "bounds": [
+            [
+              -0.32499998807907104,
+              28.924999237060547,
+              28.0
+            ],
+            [
+              0.32499998807907104,
+              29.575000762939453,
+              29.400001525878906
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_LOW_C_5P_TAIL_3.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_TAIL_4",
+          "bounds": [
+            [
+              2.174999952316284,
+              28.924999237060547,
+              28.0
+            ],
+            [
+              2.825000047683716,
+              29.575000762939453,
+              29.400001525878906
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_LOW_C_5P_TAIL_4.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_TAIL_5",
+          "bounds": [
+            [
+              4.675000190734863,
+              28.924999237060547,
+              28.0
+            ],
+            [
+              5.324999809265137,
+              29.575000762939453,
+              29.400001525878906
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_LOW_C_5P_TAIL_5.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_WIRE",
+          "bounds": [
+            [
+              -48.34522247314453,
+              43.0,
+              36.696075439453125
+            ],
+            [
+              -17.87523651123047,
+              64.8276138305664,
+              52.58743667602539
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_A_5P_WIRE.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_WIRE",
+          "bounds": [
+            [
+              10.354118347167969,
+              43.0,
+              36.2470703125
+            ],
+            [
+              48.561771392822266,
+              68.006103515625,
+              53.132564544677734
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_UP_B_9P_WIRE.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_WIRE",
+          "bounds": [
+            [
+              -48.2786750793457,
+              43.0,
+              7.712592601776123
+            ],
+            [
+              2.395378351211548,
+              71.20114135742188,
+              24.37821388244629
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/XH_LOW_C_5P_WIRE.stl"
+        },
+        {
+          "name": "P04_ACTIVE",
+          "bounds": [
+            [
+              -59.0,
+              -31.0,
+              28.0
+            ],
+            [
+              59.0,
+              31.0,
+              33.20000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/wide/P04_ACTIVE.stl"
+        }
+      ],
+      "counts": {
+        "electrodes": 19,
+        "seats": 8,
+        "feet": 4,
+        "pcbs": 2,
+        "shims": 0
+      }
+    },
+    "compact": {
+      "scene": "05_ASSEMBLY_75x25_gap1",
+      "scale_length": 0.0010000000474974513,
+      "objects": [
+        {
+          "name": "P01_lower_carrier_PRINT_150x110x34p2",
+          "bounds": [
+            [
+              -75.0,
+              -55.0,
+              0.0
+            ],
+            [
+              75.0,
+              55.0,
+              34.20000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/P01_lower_carrier_PRINT_150x110x34p2.stl"
+        },
+        {
+          "name": "P02_upper_carrier_PRINT_150x110x6",
+          "bounds": [
+            [
+              -75.0,
+              -55.0,
+              55.0
+            ],
+            [
+              75.0,
+              55.0,
+              61.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/P02_upper_carrier_PRINT_150x110x6.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_LOWER_1",
+          "bounds": [
+            [
+              -45.400001525878906,
+              -32.400001525878906,
+              28.0
+            ],
+            [
+              -38.599998474121094,
+              -25.600000381469727,
+              29.700000762939453
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/P06_M3_SEAT_LOWER_1.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_LOWER_2",
+          "bounds": [
+            [
+              -45.400001525878906,
+              25.600000381469727,
+              28.0
+            ],
+            [
+              -38.599998474121094,
+              32.400001525878906,
+              29.700000762939453
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/P06_M3_SEAT_LOWER_2.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_LOWER_3",
+          "bounds": [
+            [
+              38.599998474121094,
+              -32.400001525878906,
+              28.0
+            ],
+            [
+              45.400001525878906,
+              -25.600000381469727,
+              29.700000762939453
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/P06_M3_SEAT_LOWER_3.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_LOWER_4",
+          "bounds": [
+            [
+              38.599998474121094,
+              25.600000381469727,
+              28.0
+            ],
+            [
+              45.400001525878906,
+              32.400001525878906,
+              29.700000762939453
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/P06_M3_SEAT_LOWER_4.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_UPPER_1",
+          "bounds": [
+            [
+              -41.400001525878906,
+              -26.399999618530273,
+              31.30000114440918
+            ],
+            [
+              -34.599998474121094,
+              -19.600000381469727,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/P06_M3_SEAT_UPPER_1.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_UPPER_2",
+          "bounds": [
+            [
+              -41.400001525878906,
+              19.600000381469727,
+              31.30000114440918
+            ],
+            [
+              -34.599998474121094,
+              26.399999618530273,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/P06_M3_SEAT_UPPER_2.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_UPPER_3",
+          "bounds": [
+            [
+              34.599998474121094,
+              -26.399999618530273,
+              31.30000114440918
+            ],
+            [
+              41.400001525878906,
+              -19.600000381469727,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/P06_M3_SEAT_UPPER_3.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_UPPER_4",
+          "bounds": [
+            [
+              34.599998474121094,
+              19.600000381469727,
+              31.30000114440918
+            ],
+            [
+              41.400001525878906,
+              26.399999618530273,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/P06_M3_SEAT_UPPER_4.stl"
+        },
+        {
+          "name": "PCB_LOWER_96x70x2",
+          "bounds": [
+            [
+              -48.0,
+              -35.0,
+              26.0
+            ],
+            [
+              48.0,
+              35.0,
+              28.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/PCB_LOWER_96x70x2.stl"
+        },
+        {
+          "name": "PCB_UPPER_96x70x2",
+          "bounds": [
+            [
+              -48.0,
+              -35.0,
+              33.0
+            ],
+            [
+              48.0,
+              35.0,
+              35.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/PCB_UPPER_96x70x2.stl"
+        },
+        {
+          "name": "E_UP_01",
+          "bounds": [
+            [
+              -31.0,
+              -8.5,
+              31.0
+            ],
+            [
+              -29.0,
+              -6.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_UP_01.stl"
+        },
+        {
+          "name": "E_UP_02",
+          "bounds": [
+            [
+              -21.0,
+              -8.5,
+              31.0
+            ],
+            [
+              -19.0,
+              -6.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_UP_02.stl"
+        },
+        {
+          "name": "E_UP_03",
+          "bounds": [
+            [
+              -11.0,
+              -8.5,
+              31.0
+            ],
+            [
+              -9.0,
+              -6.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_UP_03.stl"
+        },
+        {
+          "name": "E_UP_04",
+          "bounds": [
+            [
+              -1.0,
+              -8.5,
+              31.0
+            ],
+            [
+              1.0,
+              -6.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_UP_04.stl"
+        },
+        {
+          "name": "E_UP_05",
+          "bounds": [
+            [
+              9.0,
+              -8.5,
+              31.0
+            ],
+            [
+              11.0,
+              -6.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_UP_05.stl"
+        },
+        {
+          "name": "E_UP_06",
+          "bounds": [
+            [
+              19.0,
+              -8.5,
+              31.0
+            ],
+            [
+              21.0,
+              -6.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_UP_06.stl"
+        },
+        {
+          "name": "E_UP_07",
+          "bounds": [
+            [
+              29.0,
+              -8.5,
+              31.0
+            ],
+            [
+              31.0,
+              -6.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_UP_07.stl"
+        },
+        {
+          "name": "E_UP_08",
+          "bounds": [
+            [
+              -31.0,
+              6.5,
+              31.0
+            ],
+            [
+              -29.0,
+              8.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_UP_08.stl"
+        },
+        {
+          "name": "E_UP_09",
+          "bounds": [
+            [
+              -21.0,
+              6.5,
+              31.0
+            ],
+            [
+              -19.0,
+              8.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_UP_09.stl"
+        },
+        {
+          "name": "E_UP_10",
+          "bounds": [
+            [
+              -11.0,
+              6.5,
+              31.0
+            ],
+            [
+              -9.0,
+              8.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_UP_10.stl"
+        },
+        {
+          "name": "E_UP_11",
+          "bounds": [
+            [
+              -1.0,
+              6.5,
+              31.0
+            ],
+            [
+              1.0,
+              8.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_UP_11.stl"
+        },
+        {
+          "name": "E_UP_12",
+          "bounds": [
+            [
+              9.0,
+              6.5,
+              31.0
+            ],
+            [
+              11.0,
+              8.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_UP_12.stl"
+        },
+        {
+          "name": "E_UP_13",
+          "bounds": [
+            [
+              19.0,
+              6.5,
+              31.0
+            ],
+            [
+              21.0,
+              8.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_UP_13.stl"
+        },
+        {
+          "name": "E_UP_14",
+          "bounds": [
+            [
+              29.0,
+              6.5,
+              31.0
+            ],
+            [
+              31.0,
+              8.5,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_UP_14.stl"
+        },
+        {
+          "name": "E_LOW_01",
+          "bounds": [
+            [
+              -31.0,
+              -1.0,
+              28.0
+            ],
+            [
+              -29.0,
+              1.0,
+              30.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_LOW_01.stl"
+        },
+        {
+          "name": "E_LOW_02",
+          "bounds": [
+            [
+              -16.0,
+              -1.0,
+              28.0
+            ],
+            [
+              -14.0,
+              1.0,
+              30.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_LOW_02.stl"
+        },
+        {
+          "name": "E_LOW_03",
+          "bounds": [
+            [
+              -1.0,
+              -1.0,
+              28.0
+            ],
+            [
+              1.0,
+              1.0,
+              30.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_LOW_03.stl"
+        },
+        {
+          "name": "E_LOW_04",
+          "bounds": [
+            [
+              14.0,
+              -1.0,
+              28.0
+            ],
+            [
+              16.0,
+              1.0,
+              30.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_LOW_04.stl"
+        },
+        {
+          "name": "E_LOW_05",
+          "bounds": [
+            [
+              29.0,
+              -1.0,
+              28.0
+            ],
+            [
+              31.0,
+              1.0,
+              30.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/E_LOW_05.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_SHAFT_1",
+          "bounds": [
+            [
+              -66.0,
+              -46.0,
+              -9.0
+            ],
+            [
+              -60.0,
+              -40.0,
+              79.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H01_M6_FOOT_SHAFT_1.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_STEEL_CUP_1",
+          "bounds": [
+            [
+              -80.5,
+              -60.5,
+              -29.5
+            ],
+            [
+              -45.5,
+              -25.5,
+              -15.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H01_M6_FOOT_STEEL_CUP_1.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_HEX_1",
+          "bounds": [
+            [
+              -68.62916564941406,
+              -49.5,
+              -15.5
+            ],
+            [
+              -57.37083435058594,
+              -36.5,
+              -9.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H01_M6_FOOT_HEX_1.stl"
+        },
+        {
+          "name": "H09_INTEGRAL_RUBBER_PAD_1",
+          "bounds": [
+            [
+              -80.5,
+              -60.5,
+              -32.5
+            ],
+            [
+              -45.5,
+              -25.5,
+              -29.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H09_INTEGRAL_RUBBER_PAD_1.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_1_base_bottom",
+          "bounds": [
+            [
+              -68.0,
+              -48.0,
+              -0.800000011920929
+            ],
+            [
+              -58.0,
+              -38.0,
+              0.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_1_base_bottom.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_1_base_top",
+          "bounds": [
+            [
+              -68.0,
+              -48.0,
+              6.0
+            ],
+            [
+              -58.0,
+              -38.0,
+              6.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_1_base_top.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_1_adjust_lower",
+          "bounds": [
+            [
+              -68.0,
+              -48.0,
+              54.19999694824219
+            ],
+            [
+              -58.0,
+              -38.0,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_1_adjust_lower.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_1_lock_top",
+          "bounds": [
+            [
+              -68.0,
+              -48.0,
+              61.0
+            ],
+            [
+              -58.0,
+              -38.0,
+              61.80000305175781
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_1_lock_top.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_bottom_1",
+          "bounds": [
+            [
+              -68.0,
+              -48.773502349853516,
+              -5.800000190734863
+            ],
+            [
+              -58.0,
+              -37.226497650146484,
+              -0.7999999523162842
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H05_M6_BASE_NUT_bottom_1.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_top_1",
+          "bounds": [
+            [
+              -68.0,
+              -48.773502349853516,
+              6.800000190734863
+            ],
+            [
+              -58.0,
+              -37.226497650146484,
+              11.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H05_M6_BASE_NUT_top_1.stl"
+        },
+        {
+          "name": "H02_M6_TALL_D24_H15_1",
+          "bounds": [
+            [
+              -75.0,
+              -55.0,
+              39.20000076293945
+            ],
+            [
+              -51.0,
+              -31.0,
+              54.19999694824219
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H02_M6_TALL_D24_H15_1.stl"
+        },
+        {
+          "name": "H03_M6_THIN_D20_H5_1",
+          "bounds": [
+            [
+              -73.0,
+              -53.0,
+              61.79999923706055
+            ],
+            [
+              -53.0,
+              -33.0,
+              66.79999542236328
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H03_M6_THIN_D20_H5_1.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_SHAFT_2",
+          "bounds": [
+            [
+              -66.0,
+              40.0,
+              -9.0
+            ],
+            [
+              -60.0,
+              46.0,
+              79.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H01_M6_FOOT_SHAFT_2.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_STEEL_CUP_2",
+          "bounds": [
+            [
+              -80.5,
+              25.5,
+              -29.5
+            ],
+            [
+              -45.5,
+              60.5,
+              -15.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H01_M6_FOOT_STEEL_CUP_2.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_HEX_2",
+          "bounds": [
+            [
+              -68.62916564941406,
+              36.5,
+              -15.5
+            ],
+            [
+              -57.37083435058594,
+              49.5,
+              -9.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H01_M6_FOOT_HEX_2.stl"
+        },
+        {
+          "name": "H09_INTEGRAL_RUBBER_PAD_2",
+          "bounds": [
+            [
+              -80.5,
+              25.5,
+              -32.5
+            ],
+            [
+              -45.5,
+              60.5,
+              -29.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H09_INTEGRAL_RUBBER_PAD_2.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_2_base_bottom",
+          "bounds": [
+            [
+              -68.0,
+              38.0,
+              -0.800000011920929
+            ],
+            [
+              -58.0,
+              48.0,
+              0.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_2_base_bottom.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_2_base_top",
+          "bounds": [
+            [
+              -68.0,
+              38.0,
+              6.0
+            ],
+            [
+              -58.0,
+              48.0,
+              6.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_2_base_top.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_2_adjust_lower",
+          "bounds": [
+            [
+              -68.0,
+              38.0,
+              54.19999694824219
+            ],
+            [
+              -58.0,
+              48.0,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_2_adjust_lower.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_2_lock_top",
+          "bounds": [
+            [
+              -68.0,
+              38.0,
+              61.0
+            ],
+            [
+              -58.0,
+              48.0,
+              61.80000305175781
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_2_lock_top.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_bottom_2",
+          "bounds": [
+            [
+              -68.0,
+              37.226497650146484,
+              -5.800000190734863
+            ],
+            [
+              -58.0,
+              48.773502349853516,
+              -0.7999999523162842
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H05_M6_BASE_NUT_bottom_2.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_top_2",
+          "bounds": [
+            [
+              -68.0,
+              37.226497650146484,
+              6.800000190734863
+            ],
+            [
+              -58.0,
+              48.773502349853516,
+              11.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H05_M6_BASE_NUT_top_2.stl"
+        },
+        {
+          "name": "H02_M6_TALL_D24_H15_2",
+          "bounds": [
+            [
+              -75.0,
+              31.0,
+              39.20000076293945
+            ],
+            [
+              -51.0,
+              55.0,
+              54.19999694824219
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H02_M6_TALL_D24_H15_2.stl"
+        },
+        {
+          "name": "H03_M6_THIN_D20_H5_2",
+          "bounds": [
+            [
+              -73.0,
+              33.0,
+              61.79999923706055
+            ],
+            [
+              -53.0,
+              53.0,
+              66.79999542236328
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H03_M6_THIN_D20_H5_2.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_SHAFT_3",
+          "bounds": [
+            [
+              60.0,
+              -46.0,
+              -9.0
+            ],
+            [
+              66.0,
+              -40.0,
+              79.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H01_M6_FOOT_SHAFT_3.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_STEEL_CUP_3",
+          "bounds": [
+            [
+              45.5,
+              -60.5,
+              -29.5
+            ],
+            [
+              80.5,
+              -25.5,
+              -15.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H01_M6_FOOT_STEEL_CUP_3.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_HEX_3",
+          "bounds": [
+            [
+              57.37083435058594,
+              -49.5,
+              -15.5
+            ],
+            [
+              68.62916564941406,
+              -36.5,
+              -9.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H01_M6_FOOT_HEX_3.stl"
+        },
+        {
+          "name": "H09_INTEGRAL_RUBBER_PAD_3",
+          "bounds": [
+            [
+              45.5,
+              -60.5,
+              -32.5
+            ],
+            [
+              80.5,
+              -25.5,
+              -29.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H09_INTEGRAL_RUBBER_PAD_3.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_3_base_bottom",
+          "bounds": [
+            [
+              58.0,
+              -48.0,
+              -0.800000011920929
+            ],
+            [
+              68.0,
+              -38.0,
+              0.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_3_base_bottom.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_3_base_top",
+          "bounds": [
+            [
+              58.0,
+              -48.0,
+              6.0
+            ],
+            [
+              68.0,
+              -38.0,
+              6.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_3_base_top.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_3_adjust_lower",
+          "bounds": [
+            [
+              58.0,
+              -48.0,
+              54.19999694824219
+            ],
+            [
+              68.0,
+              -38.0,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_3_adjust_lower.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_3_lock_top",
+          "bounds": [
+            [
+              58.0,
+              -48.0,
+              61.0
+            ],
+            [
+              68.0,
+              -38.0,
+              61.80000305175781
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_3_lock_top.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_bottom_3",
+          "bounds": [
+            [
+              58.0,
+              -48.773502349853516,
+              -5.800000190734863
+            ],
+            [
+              68.0,
+              -37.226497650146484,
+              -0.7999999523162842
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H05_M6_BASE_NUT_bottom_3.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_top_3",
+          "bounds": [
+            [
+              58.0,
+              -48.773502349853516,
+              6.800000190734863
+            ],
+            [
+              68.0,
+              -37.226497650146484,
+              11.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H05_M6_BASE_NUT_top_3.stl"
+        },
+        {
+          "name": "H02_M6_TALL_D24_H15_3",
+          "bounds": [
+            [
+              51.0,
+              -55.0,
+              39.20000076293945
+            ],
+            [
+              75.0,
+              -31.0,
+              54.19999694824219
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H02_M6_TALL_D24_H15_3.stl"
+        },
+        {
+          "name": "H03_M6_THIN_D20_H5_3",
+          "bounds": [
+            [
+              53.0,
+              -53.0,
+              61.79999923706055
+            ],
+            [
+              73.0,
+              -33.0,
+              66.79999542236328
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H03_M6_THIN_D20_H5_3.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_SHAFT_4",
+          "bounds": [
+            [
+              60.0,
+              40.0,
+              -9.0
+            ],
+            [
+              66.0,
+              46.0,
+              79.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H01_M6_FOOT_SHAFT_4.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_STEEL_CUP_4",
+          "bounds": [
+            [
+              45.5,
+              25.5,
+              -29.5
+            ],
+            [
+              80.5,
+              60.5,
+              -15.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H01_M6_FOOT_STEEL_CUP_4.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_HEX_4",
+          "bounds": [
+            [
+              57.37083435058594,
+              36.5,
+              -15.5
+            ],
+            [
+              68.62916564941406,
+              49.5,
+              -9.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H01_M6_FOOT_HEX_4.stl"
+        },
+        {
+          "name": "H09_INTEGRAL_RUBBER_PAD_4",
+          "bounds": [
+            [
+              45.5,
+              25.5,
+              -32.5
+            ],
+            [
+              80.5,
+              60.5,
+              -29.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H09_INTEGRAL_RUBBER_PAD_4.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_4_base_bottom",
+          "bounds": [
+            [
+              58.0,
+              38.0,
+              -0.800000011920929
+            ],
+            [
+              68.0,
+              48.0,
+              0.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_4_base_bottom.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_4_base_top",
+          "bounds": [
+            [
+              58.0,
+              38.0,
+              6.0
+            ],
+            [
+              68.0,
+              48.0,
+              6.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_4_base_top.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_4_adjust_lower",
+          "bounds": [
+            [
+              58.0,
+              38.0,
+              54.19999694824219
+            ],
+            [
+              68.0,
+              48.0,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_4_adjust_lower.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_4_lock_top",
+          "bounds": [
+            [
+              58.0,
+              38.0,
+              61.0
+            ],
+            [
+              68.0,
+              48.0,
+              61.80000305175781
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H04_M6_WASHER_4_lock_top.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_bottom_4",
+          "bounds": [
+            [
+              58.0,
+              37.226497650146484,
+              -5.800000190734863
+            ],
+            [
+              68.0,
+              48.773502349853516,
+              -0.7999999523162842
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H05_M6_BASE_NUT_bottom_4.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_top_4",
+          "bounds": [
+            [
+              58.0,
+              37.226497650146484,
+              6.800000190734863
+            ],
+            [
+              68.0,
+              48.773502349853516,
+              11.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H05_M6_BASE_NUT_top_4.stl"
+        },
+        {
+          "name": "H02_M6_TALL_D24_H15_4",
+          "bounds": [
+            [
+              51.0,
+              31.0,
+              39.20000076293945
+            ],
+            [
+              75.0,
+              55.0,
+              54.19999694824219
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H02_M6_TALL_D24_H15_4.stl"
+        },
+        {
+          "name": "H03_M6_THIN_D20_H5_4",
+          "bounds": [
+            [
+              53.0,
+              33.0,
+              61.79999923706055
+            ],
+            [
+              73.0,
+              53.0,
+              66.79999542236328
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H03_M6_THIN_D20_H5_4.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_LOWER_1",
+          "bounds": [
+            [
+              -44.599998474121094,
+              -31.600000381469727,
+              19.670000076293945
+            ],
+            [
+              -39.400001525878906,
+              -26.399999618530273,
+              29.670000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H06_M3_CSK_PCB_LOWER_1.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_LOWER_1",
+          "bounds": [
+            [
+              -44.599998474121094,
+              -31.600000381469727,
+              0.029999999329447746
+            ],
+            [
+              -39.400001525878906,
+              -26.399999618530273,
+              10.029999732971191
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H07_M3_CSK_CARRIER_LOWER_1.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_LOWER_1",
+          "bounds": [
+            [
+              -44.349998474121094,
+              -31.713546752929688,
+              6.0
+            ],
+            [
+              -39.650001525878906,
+              -26.286453247070312,
+              26.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H08_M3x20_BRASS_LOWER_1.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_LOWER_2",
+          "bounds": [
+            [
+              -44.599998474121094,
+              26.399999618530273,
+              19.670000076293945
+            ],
+            [
+              -39.400001525878906,
+              31.600000381469727,
+              29.670000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H06_M3_CSK_PCB_LOWER_2.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_LOWER_2",
+          "bounds": [
+            [
+              -44.599998474121094,
+              26.399999618530273,
+              0.029999999329447746
+            ],
+            [
+              -39.400001525878906,
+              31.600000381469727,
+              10.029999732971191
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H07_M3_CSK_CARRIER_LOWER_2.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_LOWER_2",
+          "bounds": [
+            [
+              -44.349998474121094,
+              26.286453247070312,
+              6.0
+            ],
+            [
+              -39.650001525878906,
+              31.713546752929688,
+              26.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H08_M3x20_BRASS_LOWER_2.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_LOWER_3",
+          "bounds": [
+            [
+              39.400001525878906,
+              -31.600000381469727,
+              19.670000076293945
+            ],
+            [
+              44.599998474121094,
+              -26.399999618530273,
+              29.670000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H06_M3_CSK_PCB_LOWER_3.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_LOWER_3",
+          "bounds": [
+            [
+              39.400001525878906,
+              -31.600000381469727,
+              0.029999999329447746
+            ],
+            [
+              44.599998474121094,
+              -26.399999618530273,
+              10.029999732971191
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H07_M3_CSK_CARRIER_LOWER_3.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_LOWER_3",
+          "bounds": [
+            [
+              39.650001525878906,
+              -31.713546752929688,
+              6.0
+            ],
+            [
+              44.349998474121094,
+              -26.286453247070312,
+              26.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H08_M3x20_BRASS_LOWER_3.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_LOWER_4",
+          "bounds": [
+            [
+              39.400001525878906,
+              26.399999618530273,
+              19.670000076293945
+            ],
+            [
+              44.599998474121094,
+              31.600000381469727,
+              29.670000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H06_M3_CSK_PCB_LOWER_4.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_LOWER_4",
+          "bounds": [
+            [
+              39.400001525878906,
+              26.399999618530273,
+              0.029999999329447746
+            ],
+            [
+              44.599998474121094,
+              31.600000381469727,
+              10.029999732971191
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H07_M3_CSK_CARRIER_LOWER_4.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_LOWER_4",
+          "bounds": [
+            [
+              39.650001525878906,
+              26.286453247070312,
+              6.0
+            ],
+            [
+              44.349998474121094,
+              31.713546752929688,
+              26.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H08_M3x20_BRASS_LOWER_4.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_UPPER_1",
+          "bounds": [
+            [
+              -40.599998474121094,
+              -25.600000381469727,
+              31.329999923706055
+            ],
+            [
+              -35.400001525878906,
+              -20.399999618530273,
+              41.33000183105469
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H06_M3_CSK_PCB_UPPER_1.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_UPPER_1",
+          "bounds": [
+            [
+              -40.599998474121094,
+              -25.600000381469727,
+              50.970001220703125
+            ],
+            [
+              -35.400001525878906,
+              -20.399999618530273,
+              60.970001220703125
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H07_M3_CSK_CARRIER_UPPER_1.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_UPPER_1",
+          "bounds": [
+            [
+              -40.349998474121094,
+              -25.713546752929688,
+              35.0
+            ],
+            [
+              -35.650001525878906,
+              -20.286453247070312,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H08_M3x20_BRASS_UPPER_1.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_UPPER_2",
+          "bounds": [
+            [
+              -40.599998474121094,
+              20.399999618530273,
+              31.329999923706055
+            ],
+            [
+              -35.400001525878906,
+              25.600000381469727,
+              41.33000183105469
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H06_M3_CSK_PCB_UPPER_2.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_UPPER_2",
+          "bounds": [
+            [
+              -40.599998474121094,
+              20.399999618530273,
+              50.970001220703125
+            ],
+            [
+              -35.400001525878906,
+              25.600000381469727,
+              60.970001220703125
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H07_M3_CSK_CARRIER_UPPER_2.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_UPPER_2",
+          "bounds": [
+            [
+              -40.349998474121094,
+              20.286453247070312,
+              35.0
+            ],
+            [
+              -35.650001525878906,
+              25.713546752929688,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H08_M3x20_BRASS_UPPER_2.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_UPPER_3",
+          "bounds": [
+            [
+              35.400001525878906,
+              -25.600000381469727,
+              31.329999923706055
+            ],
+            [
+              40.599998474121094,
+              -20.399999618530273,
+              41.33000183105469
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H06_M3_CSK_PCB_UPPER_3.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_UPPER_3",
+          "bounds": [
+            [
+              35.400001525878906,
+              -25.600000381469727,
+              50.970001220703125
+            ],
+            [
+              40.599998474121094,
+              -20.399999618530273,
+              60.970001220703125
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H07_M3_CSK_CARRIER_UPPER_3.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_UPPER_3",
+          "bounds": [
+            [
+              35.650001525878906,
+              -25.713546752929688,
+              35.0
+            ],
+            [
+              40.349998474121094,
+              -20.286453247070312,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H08_M3x20_BRASS_UPPER_3.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_UPPER_4",
+          "bounds": [
+            [
+              35.400001525878906,
+              20.399999618530273,
+              31.329999923706055
+            ],
+            [
+              40.599998474121094,
+              25.600000381469727,
+              41.33000183105469
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H06_M3_CSK_PCB_UPPER_4.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_UPPER_4",
+          "bounds": [
+            [
+              35.400001525878906,
+              20.399999618530273,
+              50.970001220703125
+            ],
+            [
+              40.599998474121094,
+              25.600000381469727,
+              60.970001220703125
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H07_M3_CSK_CARRIER_UPPER_4.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_UPPER_4",
+          "bounds": [
+            [
+              35.650001525878906,
+              20.286453247070312,
+              35.0
+            ],
+            [
+              40.349998474121094,
+              25.713546752929688,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/H08_M3x20_BRASS_UPPER_4.stl"
+        },
+        {
+          "name": "GEL_ACTIVE",
+          "bounds": [
+            [
+              -37.5,
+              -12.5,
+              30.0
+            ],
+            [
+              37.5,
+              12.5,
+              31.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/GEL_ACTIVE.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_HEADER",
+          "bounds": [
+            [
+              -27.450000762939453,
+              25.799999237060547,
+              35.0
+            ],
+            [
+              -12.550000190734863,
+              35.0,
+              42.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_A_5P_HEADER.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_PLUG",
+          "bounds": [
+            [
+              -27.125,
+              35.0,
+              35.44999694824219
+            ],
+            [
+              -12.875,
+              43.0,
+              42.474998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_A_5P_PLUG.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_TAIL_1",
+          "bounds": [
+            [
+              -25.325000762939453,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              -24.674999237060547,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_A_5P_TAIL_1.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_TAIL_2",
+          "bounds": [
+            [
+              -22.825000762939453,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              -22.174999237060547,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_A_5P_TAIL_2.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_TAIL_3",
+          "bounds": [
+            [
+              -20.325000762939453,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              -19.674999237060547,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_A_5P_TAIL_3.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_TAIL_4",
+          "bounds": [
+            [
+              -17.825000762939453,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              -17.174999237060547,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_A_5P_TAIL_4.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_TAIL_5",
+          "bounds": [
+            [
+              -15.324999809265137,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              -14.675000190734863,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_A_5P_TAIL_5.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_HEADER",
+          "bounds": [
+            [
+              0.5500001907348633,
+              25.799999237060547,
+              35.0
+            ],
+            [
+              25.450000762939453,
+              35.0,
+              42.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_B_9P_HEADER.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_PLUG",
+          "bounds": [
+            [
+              0.875,
+              35.0,
+              35.44999694824219
+            ],
+            [
+              25.125,
+              43.0,
+              42.474998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_B_9P_PLUG.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_1",
+          "bounds": [
+            [
+              2.674999952316284,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              3.325000047683716,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_B_9P_TAIL_1.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_2",
+          "bounds": [
+            [
+              5.175000190734863,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              5.824999809265137,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_B_9P_TAIL_2.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_3",
+          "bounds": [
+            [
+              7.675000190734863,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              8.324999809265137,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_B_9P_TAIL_3.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_4",
+          "bounds": [
+            [
+              10.175000190734863,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              10.824999809265137,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_B_9P_TAIL_4.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_5",
+          "bounds": [
+            [
+              12.675000190734863,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              13.324999809265137,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_B_9P_TAIL_5.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_6",
+          "bounds": [
+            [
+              15.175000190734863,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              15.824999809265137,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_B_9P_TAIL_6.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_7",
+          "bounds": [
+            [
+              17.674999237060547,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              18.325000762939453,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_B_9P_TAIL_7.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_8",
+          "bounds": [
+            [
+              20.174999237060547,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              20.825000762939453,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_B_9P_TAIL_8.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_9",
+          "bounds": [
+            [
+              22.674999237060547,
+              28.924999237060547,
+              31.599998474121094
+            ],
+            [
+              23.325000762939453,
+              29.575000762939453,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_B_9P_TAIL_9.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_HEADER",
+          "bounds": [
+            [
+              -7.449999809265137,
+              25.799999237060547,
+              19.0
+            ],
+            [
+              7.449999809265137,
+              35.0,
+              26.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_LOW_C_5P_HEADER.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_PLUG",
+          "bounds": [
+            [
+              -7.125,
+              35.0,
+              18.525001525878906
+            ],
+            [
+              7.125,
+              43.0,
+              25.549999237060547
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_LOW_C_5P_PLUG.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_TAIL_1",
+          "bounds": [
+            [
+              -5.324999809265137,
+              28.924999237060547,
+              28.0
+            ],
+            [
+              -4.675000190734863,
+              29.575000762939453,
+              29.400001525878906
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_LOW_C_5P_TAIL_1.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_TAIL_2",
+          "bounds": [
+            [
+              -2.825000047683716,
+              28.924999237060547,
+              28.0
+            ],
+            [
+              -2.174999952316284,
+              29.575000762939453,
+              29.400001525878906
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_LOW_C_5P_TAIL_2.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_TAIL_3",
+          "bounds": [
+            [
+              -0.32499998807907104,
+              28.924999237060547,
+              28.0
+            ],
+            [
+              0.32499998807907104,
+              29.575000762939453,
+              29.400001525878906
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_LOW_C_5P_TAIL_3.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_TAIL_4",
+          "bounds": [
+            [
+              2.174999952316284,
+              28.924999237060547,
+              28.0
+            ],
+            [
+              2.825000047683716,
+              29.575000762939453,
+              29.400001525878906
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_LOW_C_5P_TAIL_4.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_TAIL_5",
+          "bounds": [
+            [
+              4.675000190734863,
+              28.924999237060547,
+              28.0
+            ],
+            [
+              5.324999809265137,
+              29.575000762939453,
+              29.400001525878906
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_LOW_C_5P_TAIL_5.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_WIRE",
+          "bounds": [
+            [
+              -48.34522247314453,
+              43.0,
+              36.696075439453125
+            ],
+            [
+              -17.87523651123047,
+              64.8276138305664,
+              52.58743667602539
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_A_5P_WIRE.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_WIRE",
+          "bounds": [
+            [
+              10.354118347167969,
+              43.0,
+              36.2470703125
+            ],
+            [
+              48.561771392822266,
+              68.006103515625,
+              53.132564544677734
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_UP_B_9P_WIRE.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_WIRE",
+          "bounds": [
+            [
+              -48.2786750793457,
+              43.0,
+              7.712592601776123
+            ],
+            [
+              2.395378351211548,
+              71.20114135742188,
+              24.37821388244629
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/XH_LOW_C_5P_WIRE.stl"
+        },
+        {
+          "name": "P04_ACTIVE",
+          "bounds": [
+            [
+              -59.0,
+              -31.0,
+              28.0
+            ],
+            [
+              59.0,
+              31.0,
+              33.20000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/compact/P04_ACTIVE.stl"
+        }
+      ],
+      "counts": {
+        "electrodes": 19,
+        "seats": 8,
+        "feet": 4,
+        "pcbs": 2,
+        "shims": 0
+      }
+    },
+    "eda": {
+      "scene": "06_EDA_1p6_SHIM_0p4",
+      "scale_length": 0.0010000000474974513,
+      "objects": [
+        {
+          "name": "P01_lower_carrier_PRINT_150x110x34p2",
+          "bounds": [
+            [
+              -75.0,
+              -55.0,
+              0.0
+            ],
+            [
+              75.0,
+              55.0,
+              34.20000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P01_lower_carrier_PRINT_150x110x34p2.stl"
+        },
+        {
+          "name": "P02_upper_carrier_PRINT_150x110x6",
+          "bounds": [
+            [
+              -75.0,
+              -55.0,
+              55.0
+            ],
+            [
+              75.0,
+              55.0,
+              61.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P02_upper_carrier_PRINT_150x110x6.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_LOWER_1",
+          "bounds": [
+            [
+              -45.400001525878906,
+              -32.400001525878906,
+              28.0
+            ],
+            [
+              -38.599998474121094,
+              -25.600000381469727,
+              29.700000762939453
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P06_M3_SEAT_LOWER_1.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_LOWER_2",
+          "bounds": [
+            [
+              -45.400001525878906,
+              25.600000381469727,
+              28.0
+            ],
+            [
+              -38.599998474121094,
+              32.400001525878906,
+              29.700000762939453
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P06_M3_SEAT_LOWER_2.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_LOWER_3",
+          "bounds": [
+            [
+              38.599998474121094,
+              -32.400001525878906,
+              28.0
+            ],
+            [
+              45.400001525878906,
+              -25.600000381469727,
+              29.700000762939453
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P06_M3_SEAT_LOWER_3.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_LOWER_4",
+          "bounds": [
+            [
+              38.599998474121094,
+              25.600000381469727,
+              28.0
+            ],
+            [
+              45.400001525878906,
+              32.400001525878906,
+              29.700000762939453
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P06_M3_SEAT_LOWER_4.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_UPPER_1",
+          "bounds": [
+            [
+              -41.400001525878906,
+              -26.399999618530273,
+              31.30000114440918
+            ],
+            [
+              -34.599998474121094,
+              -19.600000381469727,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P06_M3_SEAT_UPPER_1.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_UPPER_2",
+          "bounds": [
+            [
+              -41.400001525878906,
+              19.600000381469727,
+              31.30000114440918
+            ],
+            [
+              -34.599998474121094,
+              26.399999618530273,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P06_M3_SEAT_UPPER_2.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_UPPER_3",
+          "bounds": [
+            [
+              34.599998474121094,
+              -26.399999618530273,
+              31.30000114440918
+            ],
+            [
+              41.400001525878906,
+              -19.600000381469727,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P06_M3_SEAT_UPPER_3.stl"
+        },
+        {
+          "name": "P06_M3_SEAT_UPPER_4",
+          "bounds": [
+            [
+              34.599998474121094,
+              19.600000381469727,
+              31.30000114440918
+            ],
+            [
+              41.400001525878906,
+              26.399999618530273,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P06_M3_SEAT_UPPER_4.stl"
+        },
+        {
+          "name": "PCB_LOWER_96x70x2",
+          "bounds": [
+            [
+              -48.0,
+              -35.25400161743164,
+              26.400001525878906
+            ],
+            [
+              48.0,
+              34.74599838256836,
+              28.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/PCB_LOWER_96x70x2.stl"
+        },
+        {
+          "name": "PCB_UPPER_96x70x2",
+          "bounds": [
+            [
+              -48.0,
+              -35.25400161743164,
+              33.0
+            ],
+            [
+              48.0,
+              34.74599838256836,
+              34.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/PCB_UPPER_96x70x2.stl"
+        },
+        {
+          "name": "E_UP_01",
+          "bounds": [
+            [
+              -31.0,
+              -8.753999710083008,
+              31.0
+            ],
+            [
+              -29.0,
+              -6.754000186920166,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_UP_01.stl"
+        },
+        {
+          "name": "E_UP_02",
+          "bounds": [
+            [
+              -21.0,
+              -8.753999710083008,
+              31.0
+            ],
+            [
+              -19.0,
+              -6.754000186920166,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_UP_02.stl"
+        },
+        {
+          "name": "E_UP_03",
+          "bounds": [
+            [
+              -11.0,
+              -8.753999710083008,
+              31.0
+            ],
+            [
+              -9.0,
+              -6.754000186920166,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_UP_03.stl"
+        },
+        {
+          "name": "E_UP_04",
+          "bounds": [
+            [
+              -1.0,
+              -8.753999710083008,
+              31.0
+            ],
+            [
+              1.0,
+              -6.754000186920166,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_UP_04.stl"
+        },
+        {
+          "name": "E_UP_05",
+          "bounds": [
+            [
+              9.0,
+              -8.753999710083008,
+              31.0
+            ],
+            [
+              11.0,
+              -6.754000186920166,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_UP_05.stl"
+        },
+        {
+          "name": "E_UP_06",
+          "bounds": [
+            [
+              19.0,
+              -8.753999710083008,
+              31.0
+            ],
+            [
+              21.0,
+              -6.754000186920166,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_UP_06.stl"
+        },
+        {
+          "name": "E_UP_07",
+          "bounds": [
+            [
+              29.0,
+              -8.753999710083008,
+              31.0
+            ],
+            [
+              31.0,
+              -6.754000186920166,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_UP_07.stl"
+        },
+        {
+          "name": "E_UP_08",
+          "bounds": [
+            [
+              -31.0,
+              6.245999813079834,
+              31.0
+            ],
+            [
+              -29.0,
+              8.246000289916992,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_UP_08.stl"
+        },
+        {
+          "name": "E_UP_09",
+          "bounds": [
+            [
+              -21.0,
+              6.245999813079834,
+              31.0
+            ],
+            [
+              -19.0,
+              8.246000289916992,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_UP_09.stl"
+        },
+        {
+          "name": "E_UP_10",
+          "bounds": [
+            [
+              -11.0,
+              6.245999813079834,
+              31.0
+            ],
+            [
+              -9.0,
+              8.246000289916992,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_UP_10.stl"
+        },
+        {
+          "name": "E_UP_11",
+          "bounds": [
+            [
+              -1.0,
+              6.245999813079834,
+              31.0
+            ],
+            [
+              1.0,
+              8.246000289916992,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_UP_11.stl"
+        },
+        {
+          "name": "E_UP_12",
+          "bounds": [
+            [
+              9.0,
+              6.245999813079834,
+              31.0
+            ],
+            [
+              11.0,
+              8.246000289916992,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_UP_12.stl"
+        },
+        {
+          "name": "E_UP_13",
+          "bounds": [
+            [
+              19.0,
+              6.245999813079834,
+              31.0
+            ],
+            [
+              21.0,
+              8.246000289916992,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_UP_13.stl"
+        },
+        {
+          "name": "E_UP_14",
+          "bounds": [
+            [
+              29.0,
+              6.245999813079834,
+              31.0
+            ],
+            [
+              31.0,
+              8.246000289916992,
+              33.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_UP_14.stl"
+        },
+        {
+          "name": "E_LOW_01",
+          "bounds": [
+            [
+              -31.0,
+              -1.253999948501587,
+              28.0
+            ],
+            [
+              -29.0,
+              0.7459999918937683,
+              30.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_LOW_01.stl"
+        },
+        {
+          "name": "E_LOW_02",
+          "bounds": [
+            [
+              -16.0,
+              -1.253999948501587,
+              28.0
+            ],
+            [
+              -14.0,
+              0.7459999918937683,
+              30.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_LOW_02.stl"
+        },
+        {
+          "name": "E_LOW_03",
+          "bounds": [
+            [
+              -1.0,
+              -1.253999948501587,
+              28.0
+            ],
+            [
+              1.0,
+              0.7459999918937683,
+              30.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_LOW_03.stl"
+        },
+        {
+          "name": "E_LOW_04",
+          "bounds": [
+            [
+              14.0,
+              -1.253999948501587,
+              28.0
+            ],
+            [
+              16.0,
+              0.7459999918937683,
+              30.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_LOW_04.stl"
+        },
+        {
+          "name": "E_LOW_05",
+          "bounds": [
+            [
+              29.0,
+              -1.253999948501587,
+              28.0
+            ],
+            [
+              31.0,
+              0.7459999918937683,
+              30.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/E_LOW_05.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_SHAFT_1",
+          "bounds": [
+            [
+              -66.0,
+              -46.0,
+              -9.0
+            ],
+            [
+              -60.0,
+              -40.0,
+              79.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H01_M6_FOOT_SHAFT_1.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_STEEL_CUP_1",
+          "bounds": [
+            [
+              -80.5,
+              -60.5,
+              -29.5
+            ],
+            [
+              -45.5,
+              -25.5,
+              -15.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H01_M6_FOOT_STEEL_CUP_1.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_HEX_1",
+          "bounds": [
+            [
+              -68.62916564941406,
+              -49.5,
+              -15.5
+            ],
+            [
+              -57.37083435058594,
+              -36.5,
+              -9.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H01_M6_FOOT_HEX_1.stl"
+        },
+        {
+          "name": "H09_INTEGRAL_RUBBER_PAD_1",
+          "bounds": [
+            [
+              -80.5,
+              -60.5,
+              -32.5
+            ],
+            [
+              -45.5,
+              -25.5,
+              -29.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H09_INTEGRAL_RUBBER_PAD_1.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_1_base_bottom",
+          "bounds": [
+            [
+              -68.0,
+              -48.0,
+              -0.800000011920929
+            ],
+            [
+              -58.0,
+              -38.0,
+              0.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_1_base_bottom.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_1_base_top",
+          "bounds": [
+            [
+              -68.0,
+              -48.0,
+              6.0
+            ],
+            [
+              -58.0,
+              -38.0,
+              6.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_1_base_top.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_1_adjust_lower",
+          "bounds": [
+            [
+              -68.0,
+              -48.0,
+              54.19999694824219
+            ],
+            [
+              -58.0,
+              -38.0,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_1_adjust_lower.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_1_lock_top",
+          "bounds": [
+            [
+              -68.0,
+              -48.0,
+              61.0
+            ],
+            [
+              -58.0,
+              -38.0,
+              61.80000305175781
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_1_lock_top.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_bottom_1",
+          "bounds": [
+            [
+              -68.0,
+              -48.773502349853516,
+              -5.800000190734863
+            ],
+            [
+              -58.0,
+              -37.226497650146484,
+              -0.7999999523162842
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H05_M6_BASE_NUT_bottom_1.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_top_1",
+          "bounds": [
+            [
+              -68.0,
+              -48.773502349853516,
+              6.800000190734863
+            ],
+            [
+              -58.0,
+              -37.226497650146484,
+              11.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H05_M6_BASE_NUT_top_1.stl"
+        },
+        {
+          "name": "H02_M6_TALL_D24_H15_1",
+          "bounds": [
+            [
+              -75.0,
+              -55.0,
+              39.20000076293945
+            ],
+            [
+              -51.0,
+              -31.0,
+              54.19999694824219
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H02_M6_TALL_D24_H15_1.stl"
+        },
+        {
+          "name": "H03_M6_THIN_D20_H5_1",
+          "bounds": [
+            [
+              -73.0,
+              -53.0,
+              61.79999923706055
+            ],
+            [
+              -53.0,
+              -33.0,
+              66.79999542236328
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H03_M6_THIN_D20_H5_1.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_SHAFT_2",
+          "bounds": [
+            [
+              -66.0,
+              40.0,
+              -9.0
+            ],
+            [
+              -60.0,
+              46.0,
+              79.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H01_M6_FOOT_SHAFT_2.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_STEEL_CUP_2",
+          "bounds": [
+            [
+              -80.5,
+              25.5,
+              -29.5
+            ],
+            [
+              -45.5,
+              60.5,
+              -15.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H01_M6_FOOT_STEEL_CUP_2.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_HEX_2",
+          "bounds": [
+            [
+              -68.62916564941406,
+              36.5,
+              -15.5
+            ],
+            [
+              -57.37083435058594,
+              49.5,
+              -9.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H01_M6_FOOT_HEX_2.stl"
+        },
+        {
+          "name": "H09_INTEGRAL_RUBBER_PAD_2",
+          "bounds": [
+            [
+              -80.5,
+              25.5,
+              -32.5
+            ],
+            [
+              -45.5,
+              60.5,
+              -29.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H09_INTEGRAL_RUBBER_PAD_2.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_2_base_bottom",
+          "bounds": [
+            [
+              -68.0,
+              38.0,
+              -0.800000011920929
+            ],
+            [
+              -58.0,
+              48.0,
+              0.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_2_base_bottom.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_2_base_top",
+          "bounds": [
+            [
+              -68.0,
+              38.0,
+              6.0
+            ],
+            [
+              -58.0,
+              48.0,
+              6.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_2_base_top.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_2_adjust_lower",
+          "bounds": [
+            [
+              -68.0,
+              38.0,
+              54.19999694824219
+            ],
+            [
+              -58.0,
+              48.0,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_2_adjust_lower.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_2_lock_top",
+          "bounds": [
+            [
+              -68.0,
+              38.0,
+              61.0
+            ],
+            [
+              -58.0,
+              48.0,
+              61.80000305175781
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_2_lock_top.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_bottom_2",
+          "bounds": [
+            [
+              -68.0,
+              37.226497650146484,
+              -5.800000190734863
+            ],
+            [
+              -58.0,
+              48.773502349853516,
+              -0.7999999523162842
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H05_M6_BASE_NUT_bottom_2.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_top_2",
+          "bounds": [
+            [
+              -68.0,
+              37.226497650146484,
+              6.800000190734863
+            ],
+            [
+              -58.0,
+              48.773502349853516,
+              11.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H05_M6_BASE_NUT_top_2.stl"
+        },
+        {
+          "name": "H02_M6_TALL_D24_H15_2",
+          "bounds": [
+            [
+              -75.0,
+              31.0,
+              39.20000076293945
+            ],
+            [
+              -51.0,
+              55.0,
+              54.19999694824219
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H02_M6_TALL_D24_H15_2.stl"
+        },
+        {
+          "name": "H03_M6_THIN_D20_H5_2",
+          "bounds": [
+            [
+              -73.0,
+              33.0,
+              61.79999923706055
+            ],
+            [
+              -53.0,
+              53.0,
+              66.79999542236328
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H03_M6_THIN_D20_H5_2.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_SHAFT_3",
+          "bounds": [
+            [
+              60.0,
+              -46.0,
+              -9.0
+            ],
+            [
+              66.0,
+              -40.0,
+              79.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H01_M6_FOOT_SHAFT_3.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_STEEL_CUP_3",
+          "bounds": [
+            [
+              45.5,
+              -60.5,
+              -29.5
+            ],
+            [
+              80.5,
+              -25.5,
+              -15.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H01_M6_FOOT_STEEL_CUP_3.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_HEX_3",
+          "bounds": [
+            [
+              57.37083435058594,
+              -49.5,
+              -15.5
+            ],
+            [
+              68.62916564941406,
+              -36.5,
+              -9.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H01_M6_FOOT_HEX_3.stl"
+        },
+        {
+          "name": "H09_INTEGRAL_RUBBER_PAD_3",
+          "bounds": [
+            [
+              45.5,
+              -60.5,
+              -32.5
+            ],
+            [
+              80.5,
+              -25.5,
+              -29.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H09_INTEGRAL_RUBBER_PAD_3.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_3_base_bottom",
+          "bounds": [
+            [
+              58.0,
+              -48.0,
+              -0.800000011920929
+            ],
+            [
+              68.0,
+              -38.0,
+              0.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_3_base_bottom.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_3_base_top",
+          "bounds": [
+            [
+              58.0,
+              -48.0,
+              6.0
+            ],
+            [
+              68.0,
+              -38.0,
+              6.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_3_base_top.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_3_adjust_lower",
+          "bounds": [
+            [
+              58.0,
+              -48.0,
+              54.19999694824219
+            ],
+            [
+              68.0,
+              -38.0,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_3_adjust_lower.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_3_lock_top",
+          "bounds": [
+            [
+              58.0,
+              -48.0,
+              61.0
+            ],
+            [
+              68.0,
+              -38.0,
+              61.80000305175781
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_3_lock_top.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_bottom_3",
+          "bounds": [
+            [
+              58.0,
+              -48.773502349853516,
+              -5.800000190734863
+            ],
+            [
+              68.0,
+              -37.226497650146484,
+              -0.7999999523162842
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H05_M6_BASE_NUT_bottom_3.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_top_3",
+          "bounds": [
+            [
+              58.0,
+              -48.773502349853516,
+              6.800000190734863
+            ],
+            [
+              68.0,
+              -37.226497650146484,
+              11.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H05_M6_BASE_NUT_top_3.stl"
+        },
+        {
+          "name": "H02_M6_TALL_D24_H15_3",
+          "bounds": [
+            [
+              51.0,
+              -55.0,
+              39.20000076293945
+            ],
+            [
+              75.0,
+              -31.0,
+              54.19999694824219
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H02_M6_TALL_D24_H15_3.stl"
+        },
+        {
+          "name": "H03_M6_THIN_D20_H5_3",
+          "bounds": [
+            [
+              53.0,
+              -53.0,
+              61.79999923706055
+            ],
+            [
+              73.0,
+              -33.0,
+              66.79999542236328
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H03_M6_THIN_D20_H5_3.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_SHAFT_4",
+          "bounds": [
+            [
+              60.0,
+              40.0,
+              -9.0
+            ],
+            [
+              66.0,
+              46.0,
+              79.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H01_M6_FOOT_SHAFT_4.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_STEEL_CUP_4",
+          "bounds": [
+            [
+              45.5,
+              25.5,
+              -29.5
+            ],
+            [
+              80.5,
+              60.5,
+              -15.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H01_M6_FOOT_STEEL_CUP_4.stl"
+        },
+        {
+          "name": "H01_M6_FOOT_HEX_4",
+          "bounds": [
+            [
+              57.37083435058594,
+              36.5,
+              -15.5
+            ],
+            [
+              68.62916564941406,
+              49.5,
+              -9.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H01_M6_FOOT_HEX_4.stl"
+        },
+        {
+          "name": "H09_INTEGRAL_RUBBER_PAD_4",
+          "bounds": [
+            [
+              45.5,
+              25.5,
+              -32.5
+            ],
+            [
+              80.5,
+              60.5,
+              -29.5
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H09_INTEGRAL_RUBBER_PAD_4.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_4_base_bottom",
+          "bounds": [
+            [
+              58.0,
+              38.0,
+              -0.800000011920929
+            ],
+            [
+              68.0,
+              48.0,
+              0.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_4_base_bottom.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_4_base_top",
+          "bounds": [
+            [
+              58.0,
+              38.0,
+              6.0
+            ],
+            [
+              68.0,
+              48.0,
+              6.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_4_base_top.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_4_adjust_lower",
+          "bounds": [
+            [
+              58.0,
+              38.0,
+              54.19999694824219
+            ],
+            [
+              68.0,
+              48.0,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_4_adjust_lower.stl"
+        },
+        {
+          "name": "H04_M6_WASHER_4_lock_top",
+          "bounds": [
+            [
+              58.0,
+              38.0,
+              61.0
+            ],
+            [
+              68.0,
+              48.0,
+              61.80000305175781
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H04_M6_WASHER_4_lock_top.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_bottom_4",
+          "bounds": [
+            [
+              58.0,
+              37.226497650146484,
+              -5.800000190734863
+            ],
+            [
+              68.0,
+              48.773502349853516,
+              -0.7999999523162842
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H05_M6_BASE_NUT_bottom_4.stl"
+        },
+        {
+          "name": "H05_M6_BASE_NUT_top_4",
+          "bounds": [
+            [
+              58.0,
+              37.226497650146484,
+              6.800000190734863
+            ],
+            [
+              68.0,
+              48.773502349853516,
+              11.800000190734863
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H05_M6_BASE_NUT_top_4.stl"
+        },
+        {
+          "name": "H02_M6_TALL_D24_H15_4",
+          "bounds": [
+            [
+              51.0,
+              31.0,
+              39.20000076293945
+            ],
+            [
+              75.0,
+              55.0,
+              54.19999694824219
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H02_M6_TALL_D24_H15_4.stl"
+        },
+        {
+          "name": "H03_M6_THIN_D20_H5_4",
+          "bounds": [
+            [
+              53.0,
+              33.0,
+              61.79999923706055
+            ],
+            [
+              73.0,
+              53.0,
+              66.79999542236328
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H03_M6_THIN_D20_H5_4.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_LOWER_1",
+          "bounds": [
+            [
+              -44.599998474121094,
+              -31.600000381469727,
+              19.670000076293945
+            ],
+            [
+              -39.400001525878906,
+              -26.399999618530273,
+              29.670000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H06_M3_CSK_PCB_LOWER_1.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_LOWER_1",
+          "bounds": [
+            [
+              -44.599998474121094,
+              -31.600000381469727,
+              0.029999999329447746
+            ],
+            [
+              -39.400001525878906,
+              -26.399999618530273,
+              10.029999732971191
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H07_M3_CSK_CARRIER_LOWER_1.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_LOWER_1",
+          "bounds": [
+            [
+              -44.349998474121094,
+              -31.713546752929688,
+              6.0
+            ],
+            [
+              -39.650001525878906,
+              -26.286453247070312,
+              26.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H08_M3x20_BRASS_LOWER_1.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_LOWER_2",
+          "bounds": [
+            [
+              -44.599998474121094,
+              26.399999618530273,
+              19.670000076293945
+            ],
+            [
+              -39.400001525878906,
+              31.600000381469727,
+              29.670000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H06_M3_CSK_PCB_LOWER_2.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_LOWER_2",
+          "bounds": [
+            [
+              -44.599998474121094,
+              26.399999618530273,
+              0.029999999329447746
+            ],
+            [
+              -39.400001525878906,
+              31.600000381469727,
+              10.029999732971191
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H07_M3_CSK_CARRIER_LOWER_2.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_LOWER_2",
+          "bounds": [
+            [
+              -44.349998474121094,
+              26.286453247070312,
+              6.0
+            ],
+            [
+              -39.650001525878906,
+              31.713546752929688,
+              26.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H08_M3x20_BRASS_LOWER_2.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_LOWER_3",
+          "bounds": [
+            [
+              39.400001525878906,
+              -31.600000381469727,
+              19.670000076293945
+            ],
+            [
+              44.599998474121094,
+              -26.399999618530273,
+              29.670000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H06_M3_CSK_PCB_LOWER_3.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_LOWER_3",
+          "bounds": [
+            [
+              39.400001525878906,
+              -31.600000381469727,
+              0.029999999329447746
+            ],
+            [
+              44.599998474121094,
+              -26.399999618530273,
+              10.029999732971191
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H07_M3_CSK_CARRIER_LOWER_3.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_LOWER_3",
+          "bounds": [
+            [
+              39.650001525878906,
+              -31.713546752929688,
+              6.0
+            ],
+            [
+              44.349998474121094,
+              -26.286453247070312,
+              26.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H08_M3x20_BRASS_LOWER_3.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_LOWER_4",
+          "bounds": [
+            [
+              39.400001525878906,
+              26.399999618530273,
+              19.670000076293945
+            ],
+            [
+              44.599998474121094,
+              31.600000381469727,
+              29.670000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H06_M3_CSK_PCB_LOWER_4.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_LOWER_4",
+          "bounds": [
+            [
+              39.400001525878906,
+              26.399999618530273,
+              0.029999999329447746
+            ],
+            [
+              44.599998474121094,
+              31.600000381469727,
+              10.029999732971191
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H07_M3_CSK_CARRIER_LOWER_4.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_LOWER_4",
+          "bounds": [
+            [
+              39.650001525878906,
+              26.286453247070312,
+              6.0
+            ],
+            [
+              44.349998474121094,
+              31.713546752929688,
+              26.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H08_M3x20_BRASS_LOWER_4.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_UPPER_1",
+          "bounds": [
+            [
+              -40.599998474121094,
+              -25.600000381469727,
+              31.329999923706055
+            ],
+            [
+              -35.400001525878906,
+              -20.399999618530273,
+              41.33000183105469
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H06_M3_CSK_PCB_UPPER_1.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_UPPER_1",
+          "bounds": [
+            [
+              -40.599998474121094,
+              -25.600000381469727,
+              50.970001220703125
+            ],
+            [
+              -35.400001525878906,
+              -20.399999618530273,
+              60.970001220703125
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H07_M3_CSK_CARRIER_UPPER_1.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_UPPER_1",
+          "bounds": [
+            [
+              -40.349998474121094,
+              -25.713546752929688,
+              35.0
+            ],
+            [
+              -35.650001525878906,
+              -20.286453247070312,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H08_M3x20_BRASS_UPPER_1.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_UPPER_2",
+          "bounds": [
+            [
+              -40.599998474121094,
+              20.399999618530273,
+              31.329999923706055
+            ],
+            [
+              -35.400001525878906,
+              25.600000381469727,
+              41.33000183105469
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H06_M3_CSK_PCB_UPPER_2.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_UPPER_2",
+          "bounds": [
+            [
+              -40.599998474121094,
+              20.399999618530273,
+              50.970001220703125
+            ],
+            [
+              -35.400001525878906,
+              25.600000381469727,
+              60.970001220703125
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H07_M3_CSK_CARRIER_UPPER_2.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_UPPER_2",
+          "bounds": [
+            [
+              -40.349998474121094,
+              20.286453247070312,
+              35.0
+            ],
+            [
+              -35.650001525878906,
+              25.713546752929688,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H08_M3x20_BRASS_UPPER_2.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_UPPER_3",
+          "bounds": [
+            [
+              35.400001525878906,
+              -25.600000381469727,
+              31.329999923706055
+            ],
+            [
+              40.599998474121094,
+              -20.399999618530273,
+              41.33000183105469
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H06_M3_CSK_PCB_UPPER_3.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_UPPER_3",
+          "bounds": [
+            [
+              35.400001525878906,
+              -25.600000381469727,
+              50.970001220703125
+            ],
+            [
+              40.599998474121094,
+              -20.399999618530273,
+              60.970001220703125
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H07_M3_CSK_CARRIER_UPPER_3.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_UPPER_3",
+          "bounds": [
+            [
+              35.650001525878906,
+              -25.713546752929688,
+              35.0
+            ],
+            [
+              40.349998474121094,
+              -20.286453247070312,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H08_M3x20_BRASS_UPPER_3.stl"
+        },
+        {
+          "name": "H06_M3_CSK_PCB_UPPER_4",
+          "bounds": [
+            [
+              35.400001525878906,
+              20.399999618530273,
+              31.329999923706055
+            ],
+            [
+              40.599998474121094,
+              25.600000381469727,
+              41.33000183105469
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H06_M3_CSK_PCB_UPPER_4.stl"
+        },
+        {
+          "name": "H07_M3_CSK_CARRIER_UPPER_4",
+          "bounds": [
+            [
+              35.400001525878906,
+              20.399999618530273,
+              50.970001220703125
+            ],
+            [
+              40.599998474121094,
+              25.600000381469727,
+              60.970001220703125
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H07_M3_CSK_CARRIER_UPPER_4.stl"
+        },
+        {
+          "name": "H08_M3x20_BRASS_UPPER_4",
+          "bounds": [
+            [
+              35.650001525878906,
+              20.286453247070312,
+              35.0
+            ],
+            [
+              40.349998474121094,
+              25.713546752929688,
+              55.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/H08_M3x20_BRASS_UPPER_4.stl"
+        },
+        {
+          "name": "GEL_ACTIVE",
+          "bounds": [
+            [
+              -37.5,
+              -25.0,
+              30.0
+            ],
+            [
+              37.5,
+              25.0,
+              31.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/GEL_ACTIVE.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_HEADER",
+          "bounds": [
+            [
+              -27.450000762939453,
+              25.54599952697754,
+              34.599998474121094
+            ],
+            [
+              -12.550000190734863,
+              34.74599838256836,
+              41.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_A_5P_HEADER.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_PLUG",
+          "bounds": [
+            [
+              -27.125,
+              34.74599838256836,
+              35.04999542236328
+            ],
+            [
+              -12.875,
+              42.74599838256836,
+              42.07499694824219
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_A_5P_PLUG.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_TAIL_1",
+          "bounds": [
+            [
+              -25.325000762939453,
+              28.67099952697754,
+              31.19999885559082
+            ],
+            [
+              -24.674999237060547,
+              29.321001052856445,
+              32.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_A_5P_TAIL_1.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_TAIL_2",
+          "bounds": [
+            [
+              -22.825000762939453,
+              28.67099952697754,
+              31.19999885559082
+            ],
+            [
+              -22.174999237060547,
+              29.321001052856445,
+              32.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_A_5P_TAIL_2.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_TAIL_3",
+          "bounds": [
+            [
+              -20.325000762939453,
+              28.67099952697754,
+              31.19999885559082
+            ],
+            [
+              -19.674999237060547,
+              29.321001052856445,
+              32.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_A_5P_TAIL_3.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_TAIL_4",
+          "bounds": [
+            [
+              -17.825000762939453,
+              28.67099952697754,
+              31.19999885559082
+            ],
+            [
+              -17.174999237060547,
+              29.321001052856445,
+              32.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_A_5P_TAIL_4.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_TAIL_5",
+          "bounds": [
+            [
+              -15.324999809265137,
+              28.67099952697754,
+              31.19999885559082
+            ],
+            [
+              -14.675000190734863,
+              29.321001052856445,
+              32.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_A_5P_TAIL_5.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_HEADER",
+          "bounds": [
+            [
+              0.5500001907348633,
+              25.54599952697754,
+              34.599998474121094
+            ],
+            [
+              25.450000762939453,
+              34.74599838256836,
+              41.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_B_9P_HEADER.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_PLUG",
+          "bounds": [
+            [
+              0.875,
+              34.74599838256836,
+              35.04999542236328
+            ],
+            [
+              25.125,
+              42.74599838256836,
+              42.07499694824219
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_B_9P_PLUG.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_1",
+          "bounds": [
+            [
+              2.674999952316284,
+              28.67099952697754,
+              31.19999885559082
+            ],
+            [
+              3.325000047683716,
+              29.321001052856445,
+              32.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_B_9P_TAIL_1.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_2",
+          "bounds": [
+            [
+              5.175000190734863,
+              28.67099952697754,
+              31.19999885559082
+            ],
+            [
+              5.824999809265137,
+              29.321001052856445,
+              32.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_B_9P_TAIL_2.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_3",
+          "bounds": [
+            [
+              7.675000190734863,
+              28.67099952697754,
+              31.19999885559082
+            ],
+            [
+              8.324999809265137,
+              29.321001052856445,
+              32.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_B_9P_TAIL_3.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_4",
+          "bounds": [
+            [
+              10.175000190734863,
+              28.67099952697754,
+              31.19999885559082
+            ],
+            [
+              10.824999809265137,
+              29.321001052856445,
+              32.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_B_9P_TAIL_4.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_5",
+          "bounds": [
+            [
+              12.675000190734863,
+              28.67099952697754,
+              31.19999885559082
+            ],
+            [
+              13.324999809265137,
+              29.321001052856445,
+              32.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_B_9P_TAIL_5.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_6",
+          "bounds": [
+            [
+              15.175000190734863,
+              28.67099952697754,
+              31.19999885559082
+            ],
+            [
+              15.824999809265137,
+              29.321001052856445,
+              32.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_B_9P_TAIL_6.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_7",
+          "bounds": [
+            [
+              17.674999237060547,
+              28.67099952697754,
+              31.19999885559082
+            ],
+            [
+              18.325000762939453,
+              29.321001052856445,
+              32.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_B_9P_TAIL_7.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_8",
+          "bounds": [
+            [
+              20.174999237060547,
+              28.67099952697754,
+              31.19999885559082
+            ],
+            [
+              20.825000762939453,
+              29.321001052856445,
+              32.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_B_9P_TAIL_8.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_TAIL_9",
+          "bounds": [
+            [
+              22.674999237060547,
+              28.67099952697754,
+              31.19999885559082
+            ],
+            [
+              23.325000762939453,
+              29.321001052856445,
+              32.599998474121094
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_B_9P_TAIL_9.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_HEADER",
+          "bounds": [
+            [
+              -7.449999809265137,
+              25.54599952697754,
+              19.399999618530273
+            ],
+            [
+              7.449999809265137,
+              34.74599838256836,
+              26.399999618530273
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_LOW_C_5P_HEADER.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_PLUG",
+          "bounds": [
+            [
+              -7.125,
+              34.74599838256836,
+              18.92500114440918
+            ],
+            [
+              7.125,
+              42.74599838256836,
+              25.94999885559082
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_LOW_C_5P_PLUG.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_TAIL_1",
+          "bounds": [
+            [
+              -5.324999809265137,
+              28.67099952697754,
+              28.399999618530273
+            ],
+            [
+              -4.675000190734863,
+              29.321001052856445,
+              29.80000114440918
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_LOW_C_5P_TAIL_1.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_TAIL_2",
+          "bounds": [
+            [
+              -2.825000047683716,
+              28.67099952697754,
+              28.399999618530273
+            ],
+            [
+              -2.174999952316284,
+              29.321001052856445,
+              29.80000114440918
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_LOW_C_5P_TAIL_2.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_TAIL_3",
+          "bounds": [
+            [
+              -0.32499998807907104,
+              28.67099952697754,
+              28.399999618530273
+            ],
+            [
+              0.32499998807907104,
+              29.321001052856445,
+              29.80000114440918
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_LOW_C_5P_TAIL_3.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_TAIL_4",
+          "bounds": [
+            [
+              2.174999952316284,
+              28.67099952697754,
+              28.399999618530273
+            ],
+            [
+              2.825000047683716,
+              29.321001052856445,
+              29.80000114440918
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_LOW_C_5P_TAIL_4.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_TAIL_5",
+          "bounds": [
+            [
+              4.675000190734863,
+              28.67099952697754,
+              28.399999618530273
+            ],
+            [
+              5.324999809265137,
+              29.321001052856445,
+              29.80000114440918
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_LOW_C_5P_TAIL_5.stl"
+        },
+        {
+          "name": "XH_UP_A_5P_WIRE",
+          "bounds": [
+            [
+              -48.34522247314453,
+              42.74599838256836,
+              36.29607391357422
+            ],
+            [
+              -17.87523651123047,
+              64.57361602783203,
+              52.187435150146484
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_A_5P_WIRE.stl"
+        },
+        {
+          "name": "XH_UP_B_9P_WIRE",
+          "bounds": [
+            [
+              10.354118347167969,
+              42.74599838256836,
+              35.847068786621094
+            ],
+            [
+              48.561771392822266,
+              67.75210571289062,
+              52.73256301879883
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_UP_B_9P_WIRE.stl"
+        },
+        {
+          "name": "XH_LOW_C_5P_WIRE",
+          "bounds": [
+            [
+              -48.2786750793457,
+              42.74599838256836,
+              8.112592697143555
+            ],
+            [
+              2.395378351211548,
+              70.9471435546875,
+              24.778213500976562
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/XH_LOW_C_5P_WIRE.stl"
+        },
+        {
+          "name": "P04_ACTIVE",
+          "bounds": [
+            [
+              -59.0,
+              -31.0,
+              28.0
+            ],
+            [
+              59.0,
+              31.0,
+              33.20000076293945
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P04_ACTIVE.stl"
+        },
+        {
+          "name": "P07_SHIM_UPPER1",
+          "bounds": [
+            [
+              -41.400001525878906,
+              -26.399999618530273,
+              34.599998474121094
+            ],
+            [
+              -34.599998474121094,
+              -19.600000381469727,
+              35.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P07_SHIM_UPPER1.stl"
+        },
+        {
+          "name": "P07_SHIM_UPPER2",
+          "bounds": [
+            [
+              -41.400001525878906,
+              19.600000381469727,
+              34.599998474121094
+            ],
+            [
+              -34.599998474121094,
+              26.399999618530273,
+              35.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P07_SHIM_UPPER2.stl"
+        },
+        {
+          "name": "P07_SHIM_UPPER3",
+          "bounds": [
+            [
+              34.599998474121094,
+              -26.399999618530273,
+              34.599998474121094
+            ],
+            [
+              41.400001525878906,
+              -19.600000381469727,
+              35.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P07_SHIM_UPPER3.stl"
+        },
+        {
+          "name": "P07_SHIM_UPPER4",
+          "bounds": [
+            [
+              34.599998474121094,
+              19.600000381469727,
+              34.599998474121094
+            ],
+            [
+              41.400001525878906,
+              26.399999618530273,
+              35.0
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P07_SHIM_UPPER4.stl"
+        },
+        {
+          "name": "P07_SHIM_LOWER1",
+          "bounds": [
+            [
+              -45.400001525878906,
+              -32.400001525878906,
+              26.0
+            ],
+            [
+              -38.599998474121094,
+              -25.600000381469727,
+              26.400001525878906
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P07_SHIM_LOWER1.stl"
+        },
+        {
+          "name": "P07_SHIM_LOWER2",
+          "bounds": [
+            [
+              -45.400001525878906,
+              25.600000381469727,
+              26.0
+            ],
+            [
+              -38.599998474121094,
+              32.400001525878906,
+              26.400001525878906
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P07_SHIM_LOWER2.stl"
+        },
+        {
+          "name": "P07_SHIM_LOWER3",
+          "bounds": [
+            [
+              38.599998474121094,
+              -32.400001525878906,
+              26.0
+            ],
+            [
+              45.400001525878906,
+              -25.600000381469727,
+              26.400001525878906
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P07_SHIM_LOWER3.stl"
+        },
+        {
+          "name": "P07_SHIM_LOWER4",
+          "bounds": [
+            [
+              38.599998474121094,
+              25.600000381469727,
+              26.0
+            ],
+            [
+              45.400001525878906,
+              32.400001525878906,
+              26.400001525878906
+            ]
+          ],
+          "file": "checks/assembly_meshes/eda/P07_SHIM_LOWER4.stl"
+        }
+      ],
+      "counts": {
+        "electrodes": 19,
+        "seats": 8,
+        "feet": 4,
+        "pcbs": 2,
+        "shims": 8
+      }
+    }
+  },
+  "print_geometry_matches_blend": {}
+}
