@@ -120,3 +120,17 @@
 - 后续明确授权：用户要求“合并到主分支”，本轮执行PR #21合并并读回验证，随后报告仓库main内容及独立分支；完成条件是GitHub显示MERGED、主分支包含已验证Mac目录，保留其余分支和本机未提交工程。
 
 - T032合并完成：PR #21经GitHub读回为MERGED，合并提交`5b8682a9f39c9d56efc7a1234a1fc970711c43af`；当前任务工作区已快进到合并基线。软件/固件内容不变，另补必要记录；其余功能分支未合并。
+
+## T021：四实验网页、电脑端软件与 EPX1 固件
+
+- 2026-11-28 更新交付包含新版网页与 Python 后端、EPX1 源码和预编译镜像、[四实验计划](software/epx1/拿到样品后_四实验完整计划.md)。详见 [本轮交接](docs/handoffs/20261128-T021-workbench-and-sample-plan.md)。
+
+- 状态：完成。交付提交 c577ddea 已推送并读回核验。执行设备：Windows；目标分支 `task/T021-win-experiment-workbench`。
+- 内容：[网页、Python 服务、本地启动器及主控程序](software/epx1/README.md)。
+- 完成条件：验证跨页选择、批量 CSV 导出、整目录删除及固件校验，核对 GitHub 分支和提交。见 [T021 交接](docs/handoffs/20261117-T021-win-experiment-workbench.md)。
+
+## T033 / 四项独立交付合入main（2026-12-02）
+
+- 授权：用户明确要求“全部合并”，范围为刚列明的T021 Windows EPX1、T027测试板、T028 V2.7、T029 FXT1及必要导航/状态/交接；允许提交、推送、PR和合并main。
+- 分支：`task/T033-mac-unify-project`；完成条件：四项提交均为main祖先、各交付字节保持、现有Mac53文件不变、适用测试和校验通过、GitHub读回并报告结构。
+- 不包含其他旧候选分支自动合并，不删除分支、不烧录、不覆盖本机环境或原始数据。

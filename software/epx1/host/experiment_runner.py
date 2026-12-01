@@ -1,0 +1,407 @@
+"""Experiment runner. One owner keeps the page alive; the board owns every edge."""
+from __future__ import annotations
+
+import binascii
+import json
+import threading
+import time
+from collections import deque
+from pathlib import Path
+
+import runtime_protocol as pnn
+from experiment_link import Wire, SimSerial, ident, CONFIG, START, STOP, KEEP
+from experiment_plan import SIGNATURE, PHASE, compile_plan, encode, run_name
+from experiment_records import Capture, manual_input, record_manual, time_iso
+
+PAGE_TIMEOUT = 8.0
+MANUAL_TIMEOUT = 600.0
+
+
+class Stopped(Exception):
+    pass
+
+
+class BoardFault(OSError):
+    pass
+
+
+class Workbench:
+    def __init__(self, root: Path, calibration=None):
+        self.root = root.resolve()
+        self.cal = calibration
+        self.lock = threading.RLock()
+        self.wire = self.device = None
+        self.worker = None
+        self.owner_seen = 0
+        self.points = deque(maxlen=720)
+        self.generation = 0
+        self.state = dict(status="idle", run=None)
+        self.cancelled = threading.Event()
+        self.disconnect_requested = False
+        self.continue_data = None
+
+    def connect(self, source, port=None):
+        with self.lock:
+            if self.worker is not None or self.wire is not None:
+                raise ValueError("请先停止实验并断开当前连接")
+            if source == "simulation":
+                serial = SimSerial()
+                port = None
+            elif source == "usb":
+                import serial as pyserial
+                from serial.tools.list_ports import comports
+                if port not in {p.device for p in comports()}:
+                    raise ValueError("请选择列表里的 USB 串口")
+                serial = pyserial.Serial(port, 115200, timeout=.022, write_timeout=.15)
+            else:
+                raise ValueError("未知设备模式")
+            wire = Wire(serial)
+            try:
+                device = wire.info()
+            except BaseException:
+                wire.close()
+                raise
+            self.wire, self.device = wire, dict(device, source=source, port=port)
+            return self.device.copy()
+
+    def refresh_device(self):
+        with self.lock:
+            if self.worker is not None or self.wire is None:
+                raise ValueError("仅可在设备空闲时检查状态")
+            try:
+                self.device.update(self.wire.info())
+            except (OSError, ValueError):
+                self._close_locked()
+                raise
+            return self.device.copy()
+
+    def _close_locked(self):
+        if self.wire is not None:
+            try:
+                self.wire.close()
+            finally:
+                self.wire = self.device = None
+
+    def disconnect(self):
+        with self.lock:
+            if self.worker is not None:
+                self.disconnect_requested = True
+                self.cancelled.set()
+            else:
+                self._close_locked()
+
+    def stop(self):
+        with self.lock:
+            if self.worker is not None:
+                self.cancelled.set()
+
+    def forget_removed_runs(self, refs):
+        with self.lock:
+            if self.worker is None and self.state["run"] in refs:
+                self.state = dict(status="idle", run=None)
+                self.points.clear()
+                self.generation += 1
+
+    def _state(self, **kwargs):
+        with self.lock:
+            self.state.update(kwargs)
+
+    def state_for(self, owner=None, since=0, generation=0):
+        with self.lock:
+            if self.worker and owner and owner == self.state["owner"]:
+                self.owner_seen = time.monotonic()
+            if generation != self.generation:
+                since = 0
+            return dict(device=self.device, run={k: v for k, v in self.state.items() if k != "owner"},
+                        generation=self.generation, points=[p for p in self.points if p[0] > since])
+
+    def start(self, request, owner, confirmed):
+        if not isinstance(owner, str) or len(owner) != 36:
+            raise ValueError("请从工作台网页开始实验")
+        plan = compile_plan(request)
+        with self.lock:
+            if self.worker is not None:
+                raise ValueError("已有实验在运行")
+            if self.wire is not None:
+                self.refresh_device()
+            if not self.wire or not self.device["ready"] or not self.device["routes_off"]:
+                raise ValueError("先在设备连接页连接并检查主控状态")
+            sim = self.device["source"] == "simulation"
+            if not sim and confirmed is not True:
+                raise ValueError("实板运行前需确认已经检查限流、负载及接线")
+            lo, hi, step = (self.device[k] for k in ("min_mv", "max_mv", "step_mv"))
+            for segment in plan["actions"]:
+                if segment["kind"] != "segment":
+                    continue
+                mv = segment["mv"]
+                if not lo <= mv <= hi or mv % step:
+                    raise ValueError(f"步骤 {segment['index']} 超出当前固件的电压设置范围 "
+                                     f"({lo / 1000:g}–{hi / 1000:g} V，步进 {step / 1000:g} V)")
+            run_id = ident()
+            name = run_name(plan, sim)
+            ref = f"{plan['mode']}_{plan['experiment']}/{name}"
+            path = self.root / ref
+            capture = Capture(path, plan, request, self.device.copy(), self.cal, run_id)
+            self.cancelled.clear()
+            self.disconnect_requested = False
+            self.continue_data = None
+            self.owner_seen = time.monotonic()
+            self.points.clear()
+            self.generation += 1
+            self.state = dict(status="starting", run=ref, mode=plan["mode"], owner=owner,
+                              source=self.device["source"], units=capture.units, step=0,
+                              total=plan["segments"], done=0, samples=0, board_stage="idle",
+                              detail="", started_at=time_iso())
+            self.worker = threading.Thread(target=self._run, args=(capture, run_id), daemon=True)
+            self.worker.start()
+            return ref
+
+    def resume(self, owner, data):
+        with self.lock:
+            if (self.worker is None or self.state["status"] != "manual" or self.cancelled.is_set()
+                    or self.continue_data is not None or self.state["owner"] != owner):
+                raise ValueError("当前没有可继续的换阻步骤")
+            if self.device["source"] == "usb" and data.get("confirmed") is not True:
+                raise ValueError("请重新确认本次换阻后的接线与供电检查")
+            self.continue_data = manual_input(data)
+
+    def _check(self):
+        if self.cancelled.is_set():
+            raise Stopped("界面请求停止")
+        with self.lock:
+            if time.monotonic() - self.owner_seen > PAGE_TIMEOUT:
+                raise Stopped("控制页心跳超时")
+
+    def _run(self, cap, run_id):
+        wire = self.wire
+        session = None
+        disconnect = False
+        status, detail = "completed", "所有步骤已完成"
+        point = 0
+        simulated = cap.sim
+
+        def send(kind, sid, payload=b""):
+            cap.commands.write(wire.send(kind, sid, payload))
+
+        try:
+            for action in cap.plan["actions"]:
+                self._check()
+                kind = action["kind"]
+                if kind != "segment":
+                    self._pause(cap, action)
+                    continue
+                step = action
+                idx = step["index"]
+                session = ident()
+                last = idx == cap.plan["segments"]
+                self._state(status="configuring", step=idx, name=step["name"], stage=step["stage"],
+                            cycle=step.get("cycle"), read_round=step.get("read_round"),
+                            board_stage="idle", target_mv=step["mv"], upper=step["upper"],
+                            lower=step["lower"], pulse=0, pulses=step["count"], detail="")
+                payload = encode(run_id, step, last)
+                send(CONFIG, session, payload)
+                cap.log("config_sent", step=idx, session=session, crc32=binascii.crc32(payload))
+                acked = started = pending_stop = False
+                packet_seq = sample_seq = 0
+                prev_sample = prev_drdy = None
+                prev_point_at = 0
+                prev_stage = None
+                result = None
+                now = time.monotonic()
+                timeout = now + 2
+                keep_at = now
+                while result is None:
+                    try:
+                        self._check()
+                    except Stopped as exc:
+                        if not pending_stop:
+                            pending_stop = True
+                            self._state(status="stopping", detail=str(exc))
+                            send(STOP, session)
+                            if not acked:
+                                raise
+                            timeout = time.monotonic() + 1.1
+                    now = time.monotonic()
+                    if now > timeout:
+                        if pending_stop:
+                            disconnect = True
+                            raise Stopped("停止已发送，未收到板端确认；串口已释放，板端心跳保护将关闭激励")
+                        raise OSError("等待主控应答或步骤结束超时")
+                    if acked and not pending_stop and now >= keep_at:
+                        send(KEEP, session)
+                        keep_at = now + .18
+                    for p in wire.receive(cap.raw.write):
+                        if p.session != session:
+                            raise OSError("收到非当前步骤的 USB 会话")
+                        if p.sequence != packet_seq:
+                            cap.integrity["packet_gaps"] += 1
+                            raise OSError("USB 帧序号不连续")
+                        packet_seq = (packet_seq + 1) & 0xFFFFFFFF
+                        if p.kind == 2:
+                            e = pnn.event(p)
+                            cap.log("board_" + e["event"], step=idx, board=e)
+                            self._state(board_stage=e["stage"], pulse=e["sample"],
+                                        observed_upper=e["upper_mask"], observed_lower=e["lower_mask"],
+                                        routes_confirmed=bool(e["routes_confirmed"]))
+                            if e["event"] == "configured":
+                                if (acked or e["arg0"] != SIGNATURE or e["arg1"] != binascii.crc32(payload)):
+                                    raise OSError("配置确认与已发送参数不一致")
+                                if e["reason"] != "none":
+                                    raise BoardFault(e["reason"])
+                                if (e["round"], e["pattern"], e["phase"]) != (
+                                        idx, step["pattern"], pnn.PHASES[PHASE[step["stage"]]]):
+                                    raise BoardFault("配置确认的步骤、图案或阶段不一致")
+                                self._check()
+                                send(START, session)
+                                acked = True
+                                timeout = time.monotonic() + (35 if idx == 1 and not simulated else 7)
+                                self._state(status="awaiting_button" if idx == 1 and not simulated else "running")
+                            elif e["event"] == "started":
+                                if not acked or started:
+                                    raise OSError("重复或未确认配置的启动事件")
+                                started = True
+                                timeout = time.monotonic() + ((step["on_ms"] + step["off_ms"]) *
+                                           step["count"] + step["rest_ms"]) / 1000 + 20
+                                if not pending_stop:
+                                    self._state(status="running")
+                            elif e["event"] in ("completed", "stopped", "fault"):
+                                if e["event"] == "fault":
+                                    if e["reason"] == "voltage":
+                                        raise BoardFault(f"第 {idx} 段 VEXC 检查失败（目标 {step['mv']/1000:g} V），主控已停止激励")
+                                    raise BoardFault(e["reason"])
+                                if not e["routes_confirmed"] or e["upper_mask"] or e["lower_mask"]:
+                                    raise BoardFault("主控未确认所有路由关断")
+                                if e["event"] == "completed" and (
+                                        e["reason"] != "none" or e["arg0"] or e["arg1"]):
+                                    raise BoardFault("步骤结束报告异常、ADC 校验错误或丢失采样")
+                                result = e["event"]
+                                if result == "stopped":
+                                    detail = ("主控确认已关断" if e["reason"] == "none" else
+                                              f"主控停止：{e['reason']}")
+                            elif e["event"] == "gap":
+                                raise OSError("主控报告采集断点")
+                        elif p.kind == 1:
+                            if not acked or result:
+                                raise OSError("采样出现在配置前或结束后")
+                            s = pnn.sample(p)
+                            if s["flags"] & (2 | 4 | 8 | 128) or s["adc_status"] & 0x4000:
+                                raise OSError("采样质量异常：CRC、断点、饱和或 ADC 状态错误")
+                            if bool(s["flags"] & 32) != simulated:
+                                raise OSError("采样来源与模拟/实板连接不一致")
+                            if s["sequence"] != sample_seq:
+                                cap.integrity["sample_gaps"] += 1
+                                raise OSError("样本序号不连续")
+                            if prev_drdy is not None and (s["drdy"] - prev_drdy) & 0xFFFFFFFF != 1:
+                                cap.integrity["drdy_gaps"] += 1
+                                raise OSError("ADC 就绪计数不连续")
+                            if prev_sample is not None and s["time_us"] <= prev_sample:
+                                cap.integrity["time_errors"] += 1
+                                raise OSError("ADC 时间戳倒退")
+                            if (s["round"], s["pattern"], s["phase"]) != (
+                                    idx, step["pattern"], pnn.PHASES[PHASE[step["stage"]]]):
+                                raise OSError("采样标签与计划不一致")
+                            if (s["flags"] & 1 and (s["upper_mask"], s["lower_mask"], s["stage"],
+                                    s["routes_confirmed"]) != (step["upper"], step["lower"], "pulse", 1)):
+                                raise OSError("有效窗口的实际路由与计划不一致")
+                            if s["flags"] & 1:
+                                if s["flags"] & 64 or not 1 <= s["sample"] <= step["count"]:
+                                    raise OSError("有效采样的脉冲编号或路由质量标记异常")
+                                if abs(s["voltage_mv"] - step["mv"]) > 75:
+                                    raise OSError("有效采样 VEXC 超出目标 ±75 mV")
+                            sample_seq = (sample_seq + 1) & 0xFFFFFFFF
+                            prev_drdy, prev_sample = s["drdy"], s["time_us"]
+                            values = cap.record(s, step)
+                            if s["stage"] != prev_stage or prev_sample - prev_point_at >= 16000:
+                                prev_stage, prev_point_at = s["stage"], prev_sample
+                                with self.lock:
+                                    point += 1
+                                    self.points.append([point, idx, prev_sample, s["voltage_mv"], *values])
+                                    self.state.update(voltage_mv=s["voltage_mv"], samples=cap.sample_n)
+                        else:
+                            raise OSError("主控在采集中发回未知消息")
+                if result != "completed" or pending_stop:
+                    raise Stopped(detail if result == "stopped" else "实验已停止")
+                if not started or idx not in cap.stats:
+                    raise OSError("步骤已结束但缺少启动事件或有效采样")
+                if cap.valid_pulses[idx] != set(range(1, step["count"] + 1)):
+                    raise OSError("步骤结束但部分脉冲缺少有效采样")
+                if any(cap.pulse_moments[idx, pulse].n < 4 for pulse in cap.valid_pulses[idx]):
+                    raise OSError("部分脉冲有效采样不足 4 帧")
+                cap.completed.add(idx)
+                cap.flush()
+                self._state(done=len(cap.completed), samples=cap.sample_n)
+            self._check()
+        except Stopped as e:
+            status, detail = "stopped", str(e)
+        except BoardFault as e:
+            status, detail = "fault", str(e)
+            with self.lock:
+                self.device.update(ready=False, fault=detail)
+        except Exception as e:
+            status, detail = "error", str(e)
+            disconnect = True
+        finally:
+            if status != "completed" and session is not None:
+                try:
+                    send(STOP, session)
+                except (OSError, ValueError):
+                    disconnect = True
+            # No further commands may be sent after an I/O failure.
+            with self.lock:
+                if disconnect or self.disconnect_requested:
+                    try:
+                        self._close_locked()
+                    except OSError:
+                        pass
+            try:
+                cap.log("run_" + status, detail=detail)
+                summary = cap.finish(status, detail)
+            except Exception as e:
+                for f in cap.files:
+                    if not f.closed:
+                        f.close()
+                status, detail, summary = "error", f"记录写入失败：{e}", None
+            with self.lock:
+                if self.disconnect_requested:
+                    try:
+                        self._close_locked()
+                    except OSError:
+                        pass
+                self.state.update(status=status, detail=detail, summary=summary, samples=cap.sample_n,
+                                  ended_at=time_iso())
+                self.worker = None
+
+    def _pause(self, cap, action):
+        manual = action["kind"] == "manual"
+        delay = MANUAL_TIMEOUT if manual else action["duration_ms"] / 1000
+        if cap.sim and not manual:
+            delay = min(.3, delay)
+        deadline = time.monotonic() + delay
+        cap.log("manual_wait" if manual else "off_wait", action=action)
+        with self.lock:
+            self.continue_data = None
+            self.state.update(status="manual" if manual else "waiting", detail=action["message"],
+                              remaining_s=round(delay), board_stage="idle")
+        while True:
+            self._check()
+            remain = deadline - time.monotonic()
+            with self.lock:
+                val = self.continue_data
+                self.state["remaining_s"] = max(0, round(remain))
+            if manual and val is not None:
+                record_manual(cap.path, action, val)
+                cap.log("manual_confirmed", row=action["row"], **val)
+                return
+            if remain <= 0:
+                if manual:
+                    raise Stopped("等待换阻确认超时")
+                cap.log("off_wait_finished")
+                return
+            self.cancelled.wait(min(.08, remain))
+
+    def shutdown(self):
+        self.disconnect()
+        with self.lock:
+            thread = self.worker
+        if thread is not None:
+            thread.join(3)
