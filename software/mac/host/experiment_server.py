@@ -340,7 +340,7 @@ def main():
     url = f"http://127.0.0.1:{args.port}/"
     can_reopen = (
         args.port != 0 and not args.no_browser and args.calibration is None
-        and args.out.resolve() == DEFAULT_ROOT
+        and args.out.resolve() == DEFAULT_ROOT.resolve()
     )
     identity = console_identity(args.out)
     if can_reopen and console_is_running(url, identity):

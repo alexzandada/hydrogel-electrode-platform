@@ -1,5 +1,9 @@
 # 项目当前状态
 
+## T031 / Mac 合并后本地整理（2026-12-02）
+
+PR #19 已按用户明确授权合入 main，合并提交 `4ca36296d1adf939b34abf1ea7aa2b6865a8ec87`。本机工作台、独立数据、Arduino 工具链和历史归档已分类；82 个数据/备份文件校验一致，旧未提交工程保留，旧副本及可重建缓存移入废纸篓。迁移发现链接默认数据目录不能重复打开，补齐路径解析及启动回归；43 项 Python 与 CRC 检查通过。见 [T031 交接](docs/handoffs/20261202-T031-mac-local-cleanup.md)。
+
 ## Mac 完整版软件与固件（2026-12-02 / T030）
 
 - 已上传 [PR #19](https://github.com/alexzandada/hydrogel-electrode-platform/pull/19)，源码提交 `8fce9aa7b45076cf5e5968e0a1b983a7c23eb57e`；GitHub API 读回核对 `software/mac/` 全部 49 个文件的 Git blob SHA 一致。用户于 2026-12-02 进一步明确授权“合并进去”；本 PR 按此授权合入 main，最终以 GitHub 合并状态及提交读回为准。
