@@ -26,6 +26,10 @@ h4 {font-size:13px;margin-bottom:0}
 .heading p {margin:0;font-size:14px;max-width:68ch}
 .heading p,.muted,.path {color:var(--muted)}
 .card {background:white;border:1px solid var(--line);border-radius:12px;margin-bottom:14px;padding:18px 20px;box-shadow:0 2px 4px #173c4105}
+.run-alert {position:sticky;top:calc(var(--header-height,110px) + 8px);z-index:4;background:#fff0ec;color:#842a1c;border:2px solid #c7462f;border-radius:8px;padding:12px 16px;margin:14px 0;font-weight:650;overflow-wrap:anywhere;box-shadow:0 3px 12px #842a1c20}
+#notice {scroll-margin-top:calc(var(--header-height,110px) + 12px)}
+#run-detail.failure,#record-summary.failure,.record-reason {color:#842a1c;font-weight:600}
+.record-reason {margin:8px 0 0;overflow-wrap:anywhere}
 .experiment-layout {display:grid;grid-template-columns:minmax(0,1fr) minmax(275px,320px);gap:16px;align-items:start}
 .experiment-setup {min-width:0}
 .panel-heading {display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}

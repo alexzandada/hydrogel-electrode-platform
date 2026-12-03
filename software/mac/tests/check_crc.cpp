@@ -6,7 +6,36 @@
 #include "../firmware/pnn_experiments/device_settings.h"
 
 int main() {
-  static_assert(experiment::rawLimitForMa(200) == 69906, "200 mA default changed");
+  static_assert(experiment::DefaultCurrentLimitMa == 500, "per-channel default must be 500 mA");
+  static_assert(pnn::kSampleIntervalUs == 1024, "migrate the last applied sampling speed");
+  static_assert(experiment::rawLimitForMa(500) == 174763, "500 mA threshold rounding");
+  const int32_t zeros[] = {100, -100, 200, -200, 300};
+  int32_t raw[] = {100100, 99900, 100200, 99800, 100300};
+  // About 286mA on each channel: sum >500mA, but no individual channel trips.
+  assert(experiment::overcurrentChannel(raw, zeros, 174763) == 0);
+  for (int ch = 0; ch < 5; ++ch) {
+    for (int sign : {-1, 1}) {
+      raw[ch] = zeros[ch] + sign * 174763;
+      assert(experiment::overcurrentChannel(raw, zeros, 174763) == 0);
+      raw[ch] += sign;
+      assert(experiment::overcurrentChannel(raw, zeros, 174763) == ch + 1);
+      raw[ch] = zeros[ch] + 100000;
+    }
+  }
+  for (uint32_t interval : {512u, 1024u, 2048u}) {
+    const auto saved = experiment::savedSettings(interval, 650);
+    assert(experiment::validSavedSettings(saved));
+    // Blank, torn and stale-version records must not become boot defaults.
+    assert(!experiment::validSavedSettings({}));
+    for (int field = 0; field < 5; ++field) {
+      auto damaged = saved;
+      uint32_t words[5]; memcpy(words, &damaged, sizeof(words));
+      words[field] ^= 1; memcpy(&damaged, words, sizeof(words));
+      assert(!experiment::validSavedSettings(damaged));
+    }
+  }
+  assert(!experiment::validSavedSettings(experiment::savedSettings(256, 650)));
+  assert(!experiment::validSavedSettings(experiment::savedSettings(512, 1001)));
   for (uint32_t ma = 1; ma <= 1000; ++ma) {
     const uint64_t codes = experiment::rawLimitForMa(ma);
     assert(codes * 375 >= uint64_t(ma) * 131072);

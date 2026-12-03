@@ -6,7 +6,7 @@
 namespace pnn {
 constexpr uint32_t kClockHz = 8000000;
 #ifndef PNN_ADC_OSR
-#define PNN_ADC_OSR 2048
+#define PNN_ADC_OSR 4096
 #endif
 constexpr uint16_t kOsr = PNN_ADC_OSR;
 static_assert(kOsr == 4096 || kOsr == 2048 || kOsr == 1024 || kOsr == 512, "Unsupported OSR");

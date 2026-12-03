@@ -73,6 +73,8 @@ class Wire:
                                 sample_interval_us=interval, sample_rate_hz=1e6/interval,
                                 sample_intervals_us=[dt for i,dt in enumerate(SAMPLE_INTERVALS) if capabilities & (1 << i)],
                                 device_settings_supported=settings, current_limit_ma=current,
+                                current_limit_scope="channel" if capabilities & 512 else "total",
+                                settings_persistent=bool(capabilities & 1024),
                                 min_current_limit_ma=minimum, max_current_limit_ma=maximum, **profile)
         raise OSError("未收到 EPX1 固件应答，请检查串口和所烧录固件")
 
@@ -99,7 +101,8 @@ class Wire:
             time.sleep(.02)
             info = self.info()
         if (not info["ready"] or not info["routes_off"] or info["fault"] != "none" or
-                not info["device_settings_supported"] or info["sample_interval_us"] != interval or
+                not info["device_settings_supported"] or info["current_limit_scope"] != "channel" or
+                not info["settings_persistent"] or info["sample_interval_us"] != interval or
                 info["current_limit_ma"] != current_ma or info["raw_limit"] != raw_limit_for_ma(current_ma)):
             raise OSError("主控未确认采样速率和电流保护上限，设置状态未知")
         return info
@@ -110,15 +113,17 @@ class Wire:
 
 class SimSerial:
     """Implements the same transaction boundary as the real board, no hardware access."""
-    def __init__(self):
+    def __init__(self, settings=None):
         self.buf = bytearray()
         self.todo = deque()
         self.host = pnn.Decoder()
         self.session = self.seq = self.sample = self.drdy = 0
         self.config = None
         self.last_time = 0
-        self.interval_us = 1024
-        self.current_limit_ma = 200
+        # Optional backing models a device's nonvolatile settings across resets.
+        self.saved_settings = settings if settings is not None else {}
+        self.interval_us = self.saved_settings.get("sample_interval_us", 1024)
+        self.current_limit_ma = self.saved_settings.get("current_limit_ma", 500)
         self.configured = False
 
     @property
@@ -179,12 +184,14 @@ class SimSerial:
                 interval = struct.unpack("<I", p.payload)[0]
                 if interval in SAMPLE_INTERVALS:
                     self.interval_us = interval
+                    self.saved_settings.update(sample_interval_us=interval, current_limit_ma=self.current_limit_ma)
                 self.session, self.seq = p.session, 0
                 self._info()
             elif p.kind == SET_DEVICE_SETTINGS and not self.todo and not self.configured and len(p.payload) == 8:
                 interval, current = struct.unpack("<II", p.payload)
                 if interval in SAMPLE_INTERVALS and MIN_CURRENT_MA <= current <= MAX_CURRENT_MA:
                     self.interval_us, self.current_limit_ma = interval, current
+                    self.saved_settings.update(sample_interval_us=interval, current_limit_ma=current)
                 self.session, self.seq = p.session, 0
                 self._info()
             elif p.kind == CONFIG and not self.todo and len(p.payload) == SEGMENT.size:
@@ -203,7 +210,7 @@ class SimSerial:
     def _info(self):
         self._packet(3, INFO.pack(SIGNATURE, 0, 1, 1, 0, MIN_MV, MAX_MV, STEP_MV,
                                  raw_limit_for_ma(self.current_limit_ma)) +
-                     struct.pack("<IIIIIII", self.interval_us, 0, 0, 7 | 256,
+                     struct.pack("<IIIIIII", self.interval_us, 0, 0, 7 | 256 | 512 | 1024,
                                  self.current_limit_ma, MIN_CURRENT_MA, MAX_CURRENT_MA))
 
     def _schedule(self):

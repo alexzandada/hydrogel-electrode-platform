@@ -12,6 +12,8 @@ import runtime_protocol as pnn
 from experiment_link import Wire, SimSerial, ident, CONFIG, START, STOP, KEEP, SAMPLE_INTERVALS
 from experiment_plan import SIGNATURE, PHASE, compile_plan, encode, run_name
 from experiment_records import Capture, manual_input, record_manual, time_iso
+from experiment_currents import MIN_ZERO_SAMPLES
+from experiment_feedback import fault_message, failure_detail, location, OPERATIONS
 
 PAGE_TIMEOUT = 8.0
 MANUAL_TIMEOUT = 600.0
@@ -24,7 +26,9 @@ class Stopped(Exception):
 
 
 class BoardFault(OSError):
-    pass
+    def __init__(self, reason, event=None):
+        super().__init__(reason)
+        self.reason, self.event = reason, event
 
 
 class Workbench:
@@ -88,6 +92,8 @@ class Workbench:
             self.refresh_device()
             if not self.device.get("device_settings_supported"):
                 raise ValueError("当前固件不支持可调电流保护，请烧录新版 Mac 固件")
+            if self.device.get("current_limit_scope") != "channel" or not self.device.get("settings_persistent"):
+                raise ValueError("当前是旧版总电流保护，请更新固件后设置每通道保护")
             if not self.device["ready"] or not self.device["routes_off"]:
                 raise ValueError("主控必须就绪且所有路由关断")
             if not self.device["min_current_limit_ma"] <= current_ma <= self.device["max_current_limit_ma"]:
@@ -153,6 +159,9 @@ class Workbench:
             if not self.wire or not self.device["ready"] or not self.device["routes_off"]:
                 raise ValueError("先在设备连接页连接并检查主控状态")
             sim = self.device["source"] == "simulation"
+            if not sim and (self.device.get("current_limit_scope") != "channel" or
+                            not self.device.get("settings_persistent")):
+                raise ValueError("开始检查：请先更新固件，启用每通道保护和设置记忆")
             if not sim and confirmed is not True:
                 raise ValueError("实板运行前需确认已经检查限流、负载及接线")
             lo, hi, step = (self.device[k] for k in ("min_mv", "max_mv", "step_mv"))
@@ -216,6 +225,9 @@ class Workbench:
         point = 0
         simulated = cap.sim
         sample_interval_us = self.device.get("sample_interval_us", SAMPLE_INTERVAL_US)
+        action, idx = None, 0
+        operation = "开始检查"
+        failure = None
 
         def send(kind, sid, payload=b""):
             cap.commands.write(wire.send(kind, sid, payload))
@@ -225,13 +237,16 @@ class Workbench:
                 self._check()
                 kind = action["kind"]
                 if kind != "segment":
+                    operation = "等待确认" if kind == "manual" else "静置"
+                    self._state(action_label=location(action, idx))
                     self._pause(cap, action)
                     continue
                 step = action
                 idx = step["index"]
+                operation = "下发配置"
                 session = ident()
                 last = idx == cap.plan["segments"]
-                self._state(status="configuring", step=idx, name=step["name"], stage=step["stage"],
+                self._state(status="configuring", action_label=location(action), step=idx, name=step["name"], stage=step["stage"],
                             cycle=step.get("cycle"), read_round=step.get("read_round"),
                             board_stage="idle", target_mv=step["mv"], upper=step["upper"],
                             lower=step["lower"], pulse=0, pulses=step["count"], detail="")
@@ -244,6 +259,7 @@ class Workbench:
                 first_sample = None
                 prev_point_at = 0
                 prev_stage = None
+                zero_confirmed = False
                 result = None
                 now = time.monotonic()
                 timeout = now + 2
@@ -277,6 +293,8 @@ class Workbench:
                         packet_seq = (packet_seq + 1) & 0xFFFFFFFF
                         if p.kind == 2:
                             e = pnn.event(p)
+                            if e["stage"] in OPERATIONS and e["event"] != "configured":
+                                operation = OPERATIONS[e["stage"]]
                             cap.log("board_" + e["event"], step=idx, board=e)
                             self._state(board_stage=e["stage"], pulse=e["sample"],
                                         observed_upper=e["upper_mask"], observed_lower=e["lower_mask"],
@@ -285,11 +303,12 @@ class Workbench:
                                 if (acked or e["arg0"] != SIGNATURE or e["arg1"] != binascii.crc32(payload)):
                                     raise OSError("配置确认与已发送参数不一致")
                                 if e["reason"] != "none":
-                                    raise BoardFault(e["reason"])
+                                    raise BoardFault(e["reason"], e)
                                 if (e["round"], e["pattern"], e["phase"]) != (
                                         idx, step["pattern"], pnn.PHASES[PHASE[step["stage"]]]):
                                     raise BoardFault("配置确认的步骤、图案或阶段不一致")
                                 self._check()
+                                operation = "启动激励"
                                 send(START, session)
                                 acked = True
                                 timeout = time.monotonic() + 7
@@ -309,9 +328,7 @@ class Workbench:
                                         or e["sample"] != step["count"] or e["stage"] != "complete"):
                                     raise OSError("完成事件的步骤、图案、阶段或脉冲编号与计划不一致")
                                 if e["event"] == "fault":
-                                    if e["reason"] == "voltage":
-                                        raise BoardFault(f"第 {idx} 段 VEXC 检查失败（目标 {step['mv']/1000:g} V），主控已停止激励")
-                                    raise BoardFault(e["reason"])
+                                    raise BoardFault(e["reason"], e)
                                 if not e["routes_confirmed"] or e["upper_mask"] or e["lower_mask"]:
                                     raise BoardFault("主控未确认所有路由关断")
                                 if e["event"] == "completed" and (
@@ -363,6 +380,13 @@ class Workbench:
                                     raise OSError("有效采样 VEXC 超出目标 ±75 mV")
                             sample_seq = (sample_seq + 1) & 0xFFFFFFFF
                             prev_drdy, prev_sample = s["drdy"], s["time_us"]
+                            if s["flags"] & 1 and not zero_confirmed:
+                                base = cap.baselines[idx]
+                                if not cap.cal and base.n < MIN_ZERO_SAMPLES:
+                                    raise OSError("自动校零未完成，请重新连接后重试")
+                                cap.log("zero_confirmed", step=idx, zero_samples=base.n,
+                                        offsets=base.mean, kind="calibrated" if cap.cal else "nominal")
+                                zero_confirmed = True
                             cap.record(s, step)
                             values = cap.current_ma(s["raw"], idx)
                             if s["stage"] != prev_stage or prev_sample - prev_point_at >= 16000:
@@ -375,6 +399,7 @@ class Workbench:
                                         self.state["measured_rate_hz"] = (sample_seq - 1) * 1e6 / (prev_sample - first_sample)
                         else:
                             raise OSError("主控在采集中发回未知消息")
+                operation = "结束检查"
                 if result != "completed" or pending_stop:
                     raise Stopped(detail if result == "stopped" else "实验已停止")
                 if not started or idx not in cap.stats:
@@ -399,11 +424,14 @@ class Workbench:
         except Stopped as e:
             status, detail = "stopped", str(e)
         except BoardFault as e:
-            status, detail = "fault", str(e)
+            status = "fault"
+            failure = dict(code=e.reason, event=e.event, location=location(action, idx), operation=operation)
+            detail = fault_message(e.reason, self.device, e.event) if e.reason in pnn.REASONS.values() else str(e)
             with self.lock:
                 self.device.update(ready=False, fault=detail)
         except Exception as e:
             status, detail = "error", str(e)
+            failure = dict(code="host_error", technical_detail=repr(e), location=location(action, idx), operation=operation)
             disconnect = True
         finally:
             if status != "completed" and session is not None:
@@ -419,20 +447,29 @@ class Workbench:
                     except OSError:
                         pass
             try:
+                if status != "completed":
+                    off = (self.state.get("routes_confirmed") is True and
+                           self.state.get("observed_upper") == self.state.get("observed_lower") == 0)
+                    detail = failure_detail(detail, action, idx, off, operation)
+                    cap.failure = failure
                 cap.log("run_" + status, detail=detail)
+                if failure:
+                    cap.log("failure_diagnostic", diagnostic=failure)
                 summary = cap.finish(status, detail)
             except Exception as e:
+                if failure is not None:
+                    failure["record_error"] = repr(e)
                 for f in cap.files:
                     if not f.closed:
                         f.close()
-                status, detail, summary = "error", f"记录写入失败：{e}", None
+                status, detail, summary = "error", failure_detail("记录保存失败，请检查磁盘空间与权限", action, idx), None
             with self.lock:
                 if self.disconnect_requested:
                     try:
                         self._close_locked()
                     except OSError:
                         pass
-                self.state.update(status=status, detail=detail, summary=summary, samples=cap.sample_n,
+                self.state.update(status=status, detail=detail, failure=failure, summary=summary, samples=cap.sample_n,
                                   ended_at=time_iso())
                 self.worker = None
 

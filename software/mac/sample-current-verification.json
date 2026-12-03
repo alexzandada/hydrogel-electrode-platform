@@ -1,0 +1,17 @@
+{
+  "runs": 48,
+  "rows": 245069,
+  "valid_rows": 201158,
+  "current_rows": 245069,
+  "max_step_mean_difference_ma": 3.0411229090532288e-12,
+  "original_samples_unchanged": true,
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "task": "T034-sample-currents",
+  "python_tests": 68,
+  "browser_download_checks": 4,
+  "firmware_changed": false,
+  "hardware_excitation_runs": 0,
+  "original_existing_files_unchanged": 458,
+  "notes": "Nominal per-step baseline-subtracted mA; independent gain calibration not performed"
+}

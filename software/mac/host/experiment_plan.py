@@ -78,6 +78,14 @@ def stimulus(d):
     return dict(mv=mv, on_ms=on, off_ms=off, count=count, rest_ms=rest, wave=d["wave"])
 
 
+def checked(context, fn, *args):
+    try:
+        return fn(*args)
+    except (ValueError, KeyError, TypeError, AttributeError, OverflowError) as exc:
+        message = str(exc) if isinstance(exc, ValueError) else "参数缺失或格式错误"
+        raise ValueError(f"{context}：{message}") from exc
+
+
 def _compile(d):
     mode = d["mode"]
     if mode not in MODES:
@@ -104,7 +112,7 @@ def _compile(d):
                                 stage=stage, pattern=ident, name=name, repeat=rep, **wave, **extra))
 
     if mode == "01":
-        add(*routes(d, True), stimulus(d["stimulus"]), "excitation", "单对激励")
+        add(*checked("第1步电极", routes, d, True), checked("第1步波形", stimulus, d["stimulus"]), "excitation", "单对激励")
     elif mode == "02":
         upper, lower = routes(d, True)
         resistance = None
@@ -118,7 +126,7 @@ def _compile(d):
                 resistance = i
             elif row.get("kind") == "segment":
                 rep = bounded(row.get("repeat", 1), 1, 200, "步骤重复次数")
-                add(upper, lower, stimulus(row), "excitation", f"电压步骤 {i}", rep,
+                add(upper, lower, checked(f"电压序列第{i}项", stimulus, row), "excitation", f"电压步骤 {i}", rep,
                     manual_row=resistance)
             else:
                 raise ValueError("未知电压步骤")
@@ -141,7 +149,7 @@ def _compile(d):
                     f"T{upper + 1:02d}–B{lower + 1:02d}", rep, top=upper + 1, bottom=lower + 1)
         elif d.get("scan") is False:
             for i, row in enumerate(entries(d["routes"], 70, "电极组合"), 1):
-                add(*routes(row), wave, "combination", f"组合 {i}", rep)
+                add(*checked(f"电极组合第{i}项", routes, row), wave, "combination", f"组合 {i}", rep)
         else:
             raise ValueError("请选择扫描或组合")
     else:
@@ -171,14 +179,14 @@ def _compile(d):
             raise ValueError("请至少安排一轮读出或训练")
         metadata.update(before_rounds=before, after_rounds=after, read_order=order,
                         read_after_cycles=sorted(checkpoints), checkpoint_rounds=checkpoint_rounds)
-        read_wave = stimulus(d["read_wave"]) if has_readout else None
+        read_wave = checked("读出波形", stimulus, d["read_wave"]) if has_readout else None
         readouts, seen = [], set()
         for row in entries(d["readouts"], 40, "读出图案") if has_readout else []:
             name = label(row["name"], "读出图案名", 48, True)
             if name in seen:
                 raise ValueError("读出图案名称不能重复")
             seen.add(name)
-            readouts.append((routes(row), name))
+            readouts.append((checked(f"读出图案 {name}", routes, row), name))
         def add_readout(stage, rounds, **extra):
             if not rounds:
                 return
@@ -199,7 +207,8 @@ def _compile(d):
                 if name in names_seen:
                     raise ValueError("同一训练序列内的图案名称不能重复")
                 names_seen.add(name)
-                training.append((routes(row), stimulus(row), name, bounded(row.get("repeat", 1), 1, 200, "图案重复次数")))
+                training.append((checked(f"训练图案 {name}", routes, row), checked(f"训练图案 {name}", stimulus, row), name,
+                                 checked(f"训练图案 {name}", bounded, row.get("repeat", 1), 1, 200, "图案重复次数")))
             for cycle in range(1, cycles + 1):
                 for masks, wave, name, rep in training:
                     add(*masks, wave, "training", name, rep, cycle=cycle)

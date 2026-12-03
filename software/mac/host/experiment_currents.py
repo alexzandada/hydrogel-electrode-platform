@@ -3,10 +3,106 @@ import csv
 import io
 import json
 import math
+import os
 import statistics
+import tempfile
 from collections import defaultdict
 
 MA_PER_CODE = 1.2 / (1 << 23) / .05 * 1000
+MIN_ZERO_SAMPLES = 4
+SAMPLE_CURRENT_FIELDS = [f"B{i:02d}_mA" for i in range(1, 6)] + [
+    "current_kind", "zero_samples", "current_status", "valid_current"]
+
+
+def sample_current_fields(raw, calibration, baseline, zero_samples, flags, good, simulation=False):
+    """One conversion for live capture, completed files and historical exports."""
+    calibrated = bool(calibration and calibration.get("measured"))
+    kind = "独立标定" if calibrated else "名义换算（未标定）"
+    if simulation:
+        kind = "模拟·" + kind
+    values = [None] * 5
+    if flags & (2 | 4 | 8 | 128):
+        status = "采样异常"
+    elif calibrated:
+        offsets, gains = calibration["offset_codes"], calibration["amps_per_code"]
+        values = [(x - offset) * gain * 1000 for x, offset, gain in zip(raw, offsets, gains)]
+        status = "有效采样" if good else "非有效窗口"
+    elif zero_samples < MIN_ZERO_SAMPLES or any(x is None for x in baseline):
+        status = "校零不足"
+    else:
+        values = [(x - zero) * MA_PER_CODE for x, zero in zip(raw, baseline)]
+        status = "有效采样" if good else "非有效窗口"
+    return dict(zip(SAMPLE_CURRENT_FIELDS, [*values, kind, zero_samples, status,
+                                           int(good and all(x is not None for x in values))]))
+
+
+def write_sample_currents(path, output):
+    """Stream an enriched CSV to a binary output; never change source records."""
+    for name in ("experiment.json", "steps.csv", "samples.csv"):
+        if (path / name).resolve().parent != path.resolve():
+            raise PermissionError("电流换算源文件不在本轮记录目录内")
+    meta = json.loads((path / "experiment.json").read_text(encoding="utf-8"))
+    calibration = meta.get("calibration")
+    if calibration and calibration.get("measured"):
+        for key in ("offset_codes", "amps_per_code"):
+            values = calibration.get(key)
+            if (not isinstance(values, list) or len(values) != 5 or
+                    any(finite(value) is None for value in values)):
+                raise ValueError("电流标定参数不完整，无法导出mA明细")
+        if any(value <= 0 for value in calibration["amps_per_code"]):
+            raise ValueError("电流标定系数须大于零")
+    baselines = {}
+    with (path / "steps.csv").open(encoding="utf-8-sig", newline="") as stream:
+        for row in csv.DictReader(stream):
+            baselines[int(row["step"])] = (int(row.get("baseline_samples") or 0),
+                [finite(row.get(f"B{i:02d}_baseline_raw_code")) for i in range(1, 6)])
+    count = valid = available = 0
+    text = io.TextIOWrapper(output, encoding="utf-8-sig", newline="")
+    try:
+        with (path / "samples.csv").open(encoding="utf-8-sig", newline="") as source:
+            reader = csv.DictReader(source)
+            if reader.fieldnames is None:
+                raise ValueError("采样明细缺少表头")
+            required = [f"B{i:02d}_raw_code" for i in range(1, 6)] + ["step", "flags", "board_stage", "routes_confirmed"]
+            if not set(required).issubset(reader.fieldnames):
+                raise ValueError("采样明细缺少原始码或状态字段")
+            fields = reader.fieldnames + [key for key in SAMPLE_CURRENT_FIELDS if key not in reader.fieldnames]
+            writer = csv.DictWriter(text, fieldnames=fields)
+            writer.writeheader()
+            for row in reader:
+                flags = int(row["flags"])
+                good = bool(flags & 1 and not flags & (2 | 4 | 8 | 64 | 128) and
+                            row["routes_confirmed"] == "1" and row["board_stage"] == "pulse")
+                zero_n, zero = baselines.get(int(row["step"]), (0, [None] * 5))
+                raw = [int(row[f"B{i:02d}_raw_code"]) for i in range(1, 6)]
+                extra = sample_current_fields(raw, calibration, zero, zero_n, flags, good,
+                                              meta.get("source") == "simulation")
+                row.update(extra)
+                writer.writerow(row)
+                count += 1
+                valid += extra["valid_current"]
+                available += int(extra["B01_mA"] is not None)
+        text.flush()
+    finally:
+        text.detach()
+    return dict(rows=count, valid_rows=valid, current_rows=available)
+
+
+def finalize_sample_currents(path):
+    """Complete new capture files using each step's final zero, including prep rows."""
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile(mode="w+b", dir=path, prefix=".samples-", suffix=".tmp", delete=False) as output:
+            temporary = output.name
+            result = write_sample_currents(path, output)
+        os.replace(temporary, path / "samples.csv")
+        return result
+    finally:
+        if temporary is not None:
+            try:
+                os.unlink(temporary)
+            except FileNotFoundError:
+                pass
 
 
 def finite(value):
@@ -32,7 +128,7 @@ def current_view(path):
         for ch in range(1, 6):
             key = f"B{ch:02d}_mean_A" if calibrated else f"B{ch:02d}_baseline_subtracted_mean_code"
             value = finite(row.get(key))
-            if not calibrated and (finite(row.get("baseline_samples")) or 0) < 4:
+            if not calibrated and (finite(row.get("baseline_samples")) or 0) < MIN_ZERO_SAMPLES:
                 value = None
             values.append(value * (1000 if calibrated else MA_PER_CODE) if value is not None else None)
         complete = row.get("completed") == "True" and (finite(row.get("valid_samples")) or 0) > 0

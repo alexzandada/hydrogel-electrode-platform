@@ -8,7 +8,8 @@ async (page) => {
   const fakeDevice = {firmware:"EPX1",source:"usb",port:"BROWSER-REGRESSION-NO-HARDWARE",
     ready:true,routes_off:true,fault:"none",min_mv:2000,max_mv:9000,step_mv:1,raw_limit:69906,
     sample_interval_us:1024,sample_rate_hz:976.5625,device_settings_supported:true,
-    current_limit_ma:200,min_current_limit_ma:1,max_current_limit_ma:1000};
+    current_limit_ma:200,min_current_limit_ma:1,max_current_limit_ma:1000,
+    current_limit_scope:"channel",settings_persistent:true};
   let starts = 0, holdNext = false, received, release;
   await page.route("**/api/state?**", route => dropState ? route.abort() : route.fulfill({
     json:{device:fakeDevice,run:fakeRun,generation:0,points:[]}}));

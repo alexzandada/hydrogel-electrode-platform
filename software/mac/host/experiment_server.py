@@ -12,6 +12,7 @@ import re
 import socket
 import subprocess
 import threading
+import tempfile
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -21,8 +22,9 @@ from urllib.request import ProxyHandler, build_opener
 from experiment_archive import choose_folder, delete_runs, export_csvs
 from experiment_plan import MODES, compile_plan, native_calibration
 from experiment_records import FILES, record_readout
-from experiment_currents import current_view, current_csv
+from experiment_currents import current_view, current_csv, write_sample_currents
 from experiment_runner import Workbench
+from experiment_feedback import REASONS, OPERATIONS, fault_message, failure_detail
 
 PROJECT = Path(__file__).resolve().parents[1]
 WEB = Path(__file__).with_name("experiment_web")
@@ -71,12 +73,39 @@ def list_runs(root):
                 items.append(dict(ref=ref, mode=mode, sample=sample,
                                   batch=plan.get("metadata", {}).get("batch", ""),
                                   time=meta["created_at"], source=meta["source"],
-                                  status=summary.get("status", "incomplete"), samples=summary.get("samples"),
+                                  status=summary.get("status", "incomplete"), detail=record_feedback(meta, summary, path), samples=summary.get("samples"),
                                   segments_done=summary.get("segments_done"),
                                   segments_total=summary.get("segments_total", plan.get("segments"))))
             except (OSError, ValueError, KeyError, TypeError):
                 continue
     return sorted(items, key=lambda k: (k["time"], k["ref"]), reverse=True)
+
+
+def record_feedback(meta, summary, path=None):
+    detail = summary.get("detail", "")
+    if detail not in REASONS:
+        return detail
+    # Explain older records without rewriting any original experiment files.
+    device = meta.get("device", {})
+    index = summary.get("segments_done", 0) + 1
+    off, operation, event = False, None, None
+    if path is not None:
+        try:
+            with (path / "events.jsonl").open(encoding="utf-8") as stream:
+                for line in stream:
+                    row = json.loads(line)
+                    board = row.get("board", {})
+                    if board.get("stage") in OPERATIONS:
+                        operation = OPERATIONS[board["stage"]]
+                    if row.get("event") == "board_fault":
+                        index = row.get("step", index)
+                        event = board
+                        off = board.get("routes_confirmed") == 1 and board.get("upper_mask") == board.get("lower_mask") == 0
+        except (OSError, ValueError, TypeError):
+            pass
+    action = next((a for a in meta["compiled_plan"]["actions"]
+                   if a.get("index") == index), None)
+    return failure_detail(fault_message(detail, device, event), action, index, off, operation)
 
 
 def selected_runs(workbench, refs):
@@ -145,6 +174,23 @@ class Handler(BaseHTTPRequestHandler):
     def json(self, code, obj):
         self.respond(code, json.dumps(obj, ensure_ascii=False, allow_nan=False).encode("utf-8"))
 
+    def download(self, content, name):
+        content.seek(0, os.SEEK_END)
+        size = content.tell()
+        content.seek(0)
+        self.send_response(200)
+        self.send_header("Content-Type", "text/csv; charset=utf-8" if name.endswith(".csv") else "application/octet-stream")
+        self.send_header("Content-Length", str(size))
+        self.send_header("Content-Disposition", f"attachment; filename*=UTF-8''{quote(name)}")
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        while size:
+            chunk = content.read(min(size, 65536))
+            if not chunk:
+                break
+            self.wfile.write(chunk)
+            size -= len(chunk)
+
     def _route(self):
         if self.headers.get("Host") != self.server.address:
             raise PermissionError("请使用启动器打开的本地网址")
@@ -192,10 +238,21 @@ class Handler(BaseHTTPRequestHandler):
                 files = sorted(f.name for f in path.iterdir() if f.name in FILES)
                 if current:
                     files.insert(0, "current.csv")
-                self.json(200, dict(path=str(path), files=files, summary=data, steps=steps, current=current))
+                if "samples.csv" in files:
+                    files.insert(files.index("samples.csv") + 1, "samples_original.csv")
+                meta = json.loads((path / "experiment.json").read_text(encoding="utf-8"))
+                self.json(200, dict(path=str(path), files=files, summary=data, steps=steps, current=current,
+                                    feedback=record_feedback(meta, data, path) if data else ""))
             elif route == "/api/file":
                 path = run_path(wb.root, q.get("ref"))
                 file = q.get("name")
+                if file == "samples.csv":
+                    if not (path / "summary.json").is_file():
+                        raise ValueError("请等本轮结束后下载带mA的采样明细")
+                    with tempfile.SpooledTemporaryFile(max_size=1024 * 1024) as content:
+                        write_sample_currents(path, content)
+                        self.download(content, "samples.csv")
+                    return
                 if file == "current.csv":
                     view = current_view(path)
                     if view is None:
@@ -203,26 +260,13 @@ class Handler(BaseHTTPRequestHandler):
                     self.respond(200, current_csv(view), "text/csv; charset=utf-8",
                                  {"Content-Disposition": "attachment; filename=current.csv"})
                     return
-                if file not in FILES:
+                if file not in FILES and file != "samples_original.csv":
                     raise ValueError("未知文件")
-                target = (path / file).resolve()
+                target = (path / ("samples.csv" if file == "samples_original.csv" else file)).resolve()
                 if not target.is_relative_to(path):
                     raise PermissionError("文件不在记录目录中")
                 with target.open("rb") as f:
-                    size = os.fstat(f.fileno()).st_size
-                    self.send_response(200)
-                    self.send_header("Content-Type", "application/octet-stream")
-                    self.send_header("Content-Length", str(size))
-                    self.send_header("Content-Disposition", f"attachment; filename*=UTF-8''{quote(file)}")
-                    self.send_header("Cache-Control", "no-store")
-                    self.end_headers()
-                    # Do not stream beyond the advertised length if still being written.
-                    while size:
-                        chunk = f.read(min(size, 65536))
-                        if not chunk:
-                            break
-                        self.wfile.write(chunk)
-                        size -= len(chunk)
+                    self.download(f, file)
             else:
                 self.json(404, {"error": "页面不存在"})
         except (ValueError, OSError, AttributeError, TypeError, ImportError) as e:

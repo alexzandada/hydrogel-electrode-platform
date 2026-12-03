@@ -8,7 +8,7 @@ import subprocess
 import sys
 import tempfile
 
-from experiment_currents import current_csv, current_view
+from experiment_currents import current_csv, current_view, write_sample_currents
 
 
 def choose_folder(initial: Path) -> Path | None:
@@ -67,8 +67,15 @@ def export_csvs(runs: list[Path], destination: Path) -> dict:
                 relative = "__".join(source.relative_to(run).with_suffix("").parts)
                 stem = f"{run.parent.name}__{run.name}__{relative}"
                 try:
-                    created.append(_copy_csv(source, destination, stem))
-                except OSError as exc:
+                    if source == run / "samples.csv":
+                        with tempfile.SpooledTemporaryFile(max_size=1024 * 1024) as content:
+                            write_sample_currents(run, content)
+                            content.seek(0)
+                            created.append(_write_csv(content, destination, stem))
+                        created.append(_copy_csv(source, destination, stem + "_original"))
+                    else:
+                        created.append(_copy_csv(source, destination, stem))
+                except (OSError, ValueError, KeyError, TypeError) as exc:
                     failed.append({"file": source.relative_to(run.parent.parent).as_posix(), "error": str(exc)})
         # The mA download is a derived view, so it does not exist among the raw
         # acquisition files. Include the same result in a bulk export.

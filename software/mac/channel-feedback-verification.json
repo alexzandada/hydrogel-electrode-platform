@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "task": "T034",
+  "python_tests": 60,
+  "native_checks": [
+    "CRC16/CRC32",
+    "1..1000mA ceil conversion",
+    "500mA independent channels, both signs and boundary",
+    "sum above limit with each below limit does not trip",
+    "invalid/blank/corrupted/versioned saved settings"
+  ],
+  "browser_regressions": 12,
+  "browser_channel_feedback": 13,
+  "browser_settings_source": "simulation",
+  "hardware_excitation_runs": 0,
+  "hardware_flash_verified": false,
+  "hardware_blocker": "No USB serial device connected",
+  "firmware_sha256": "cd10ab728e921a773ace4327f9149d4e1585c02457e7b3cd69d63c1187ef8ed9",
+  "firmware_bytes": 64916,
+  "migrated_sample_interval_us": 1024
+}
