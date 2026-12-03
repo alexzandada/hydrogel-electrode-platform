@@ -9,7 +9,7 @@ from collections import defaultdict
 from datetime import datetime
 
 from experiment_plan import bounded, label, number
-from experiment_currents import MA_PER_CODE
+from experiment_currents import MA_PER_CODE, MIN_ZERO_SAMPLES, SAMPLE_CURRENT_FIELDS, sample_current_fields, finalize_sample_currents
 
 CHANNELS = [f"B{i + 1:02d}" for i in range(5)]
 FILES = {"experiment.json", "commands.pnn", "raw.pnn", "samples.csv", "events.jsonl",
@@ -59,10 +59,13 @@ class Capture:
         self.path = path
         self.plan = plan
         self.sim = device["source"] == "simulation"
-        self.cal = calibration if not self.sim else None
+        self.cal = calibration if not self.sim and calibration and calibration.get("measured") else None
         self.units = "A" if self.cal else "code"
         self.sample_interval_us = device.get("sample_interval_us", 1024)
         self.current_limit_ma = device.get("current_limit_ma")
+        self.current_limit_scope = device.get("current_limit_scope", "total")
+        self.settings_persistent = device.get("settings_persistent", False)
+        self.failure = None
         self.raw_limit = device.get("raw_limit")
         self.sample_n = 0
         self.stats = {}
@@ -84,6 +87,10 @@ class Capture:
             json_file(path / "experiment.json", dict(created_at=time_iso(), source=device["source"],
                       device=device, run_id=run_id, configuration=request, compiled_plan=plan,
                       calibration=self.cal, channels=CHANNELS,
+                      sample_current=dict(units="mA", zero_method="每步关断窗口自动校零", minimum_zero_samples=MIN_ZERO_SAMPLES,
+                                          kind="calibrated" if self.cal else "nominal",
+                                          nominal_amps_per_code=MA_PER_CODE / 1000,
+                                          valid_rows="valid_current=1", calibrated_values="独立标定参数换算，不重复扣零"),
                       valid_window="verified routes, after switching blank time; VEXC is asynchronous",
                       vexc_meaning="common excitation voltage, not sample terminal voltage"))
             self.raw = self._open("raw.pnn", "wb")
@@ -94,7 +101,7 @@ class Capture:
             self.writer.writerow(["session", "packet_sequence", "sequence", "drdy", "time_us", "step",
                                   "pulse", "pattern", "experiment_stage", "board_stage", "upper_mask",
                                   "lower_mask", "routes_confirmed", "flags", "vexc_mv", "adc_status"] +
-                                 [f"{ch}_raw_code" for ch in CHANNELS] + [f"{ch}_A" for ch in CHANNELS])
+                                 [f"{ch}_raw_code" for ch in CHANNELS] + [f"{ch}_A" for ch in CHANNELS] + SAMPLE_CURRENT_FIELDS)
         except BaseException:
             for f in self.files:
                 f.close()
@@ -173,16 +180,18 @@ class Capture:
         raw = s["raw"]
         cur = ([(x - off) * gain for x, off, gain in zip(raw, self.cal["offset_codes"], self.cal["amps_per_code"])]
                if self.cal and not s["flags"] & (2 | 4 | 8 | 128) else None)
-        self.writer.writerow([s[k] for k in ("session", "packet_sequence", "sequence", "drdy", "time_us")] +
-                             [step["index"], s["sample"], s["pattern"], step["stage"], s["stage"],
-                              s["upper_mask"], s["lower_mask"], s["routes_confirmed"], s["flags"],
-                              s["voltage_mv"], s["adc_status"], *raw, *(cur or [""] * 5)])
-        self.sample_n += 1
         idx = step["index"]
         if (not s["upper_mask"] and s["routes_confirmed"] and
                 s["stage"] in ("idle", "off_guard", "lower_settle") and
                 not s["flags"] & (2 | 4 | 8 | 64 | 128)):
             self.baselines[idx].add(raw)
+        base = self.baselines[idx]
+        extra = sample_current_fields(raw, self.cal, base.mean, base.n, s["flags"], good, self.sim)
+        self.writer.writerow([s[k] for k in ("session", "packet_sequence", "sequence", "drdy", "time_us")] +
+                             [step["index"], s["sample"], s["pattern"], step["stage"], s["stage"],
+                              s["upper_mask"], s["lower_mask"], s["routes_confirmed"], s["flags"],
+                              s["voltage_mv"], s["adc_status"], *raw, *(cur or [""] * 5), *extra.values()])
+        self.sample_n += 1
         if good:
             values = cur or raw
             self.moments[idx].add(values)
@@ -219,7 +228,7 @@ class Capture:
             return [(x - off) * gain * 1000 for x, off, gain in
                     zip(raw, self.cal["offset_codes"], self.cal["amps_per_code"])]
         base = self.baselines[index]
-        return [(x - zero) * MA_PER_CODE for x, zero in zip(raw, base.mean)] if base.n >= 4 else [None] * 5
+        return [(x - zero) * MA_PER_CODE for x, zero in zip(raw, base.mean)] if base.n >= MIN_ZERO_SAMPLES else [None] * 5
 
     def finish(self, status, detail):
         for f in self.files:
@@ -255,6 +264,7 @@ class Capture:
                  [f"{ch}_baseline_subtracted_mean_{self.units}" for ch in CHANNELS] +
                  ["integrated_valid_duration_s"] + [f"{ch}_valid_window_integral_{self.units}_s" for ch in CHANNELS] +
                  ["read_round"], rows)
+        sample_current = finalize_sample_currents(self.path)
         csv_file(self.path / "pulses.csv", ["step", "pulse", "valid_samples"] +
                  [f"{ch}_mean_{self.units}" for ch in CHANNELS] + [f"{ch}_sample_sd_{self.units}" for ch in CHANNELS],
                  [[idx, pulse, m.n, *m.mean, *m.sd()] for (idx, pulse), m in sorted(self.pulse_moments.items())])
@@ -277,6 +287,9 @@ class Capture:
         summary = dict(status=status, detail=detail, ended_at=time_iso(), units=self.units,
                        sample_interval_us=self.sample_interval_us, sample_rate_hz=1e6 / self.sample_interval_us,
                        current_limit_ma=self.current_limit_ma, raw_limit=self.raw_limit,
+                       current_limit_scope=self.current_limit_scope, settings_persistent=self.settings_persistent,
+                       failure=self.failure,
+                       sample_current=dict(units="mA", kind="calibrated" if self.cal else "nominal", **sample_current),
                        segments_done=len(self.completed), segments_total=self.plan["segments"],
                        samples=self.sample_n, integrity=self.integrity, analysis=analysis)
         json_file(self.path / "summary.json", summary)

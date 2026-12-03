@@ -124,7 +124,7 @@ class CaptureMathTests(unittest.TestCase):
             lower_mask=1,routes_confirmed=1,flags=1 if good else 0,voltage_mv=5000 if good else 0,
             adc_status=0x11f,raw=[raw]*5)
     def test_known_baseline_sd_and_integral_for_codes_and_amperes(self):
-        for cal in (None,dict(offset_codes=[90]*5,amps_per_code=[.001]*5)):
+        for cal in (None,dict(measured=True,offset_codes=[90]*5,amps_per_code=[.001]*5)):
             with self.subTest(calibrated=bool(cal)),tempfile.TemporaryDirectory() as td,ExitStack() as closers:
                 plan=compile_plan(request());step=plan['actions'][0]
                 cap=Capture(Path(td)/'run',plan,request(),dict(source='usb'),cal,1)

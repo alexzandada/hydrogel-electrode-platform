@@ -69,7 +69,10 @@ class ExperimentsTest(unittest.TestCase):
         self.assertTrue(any(s["stage"] == "rest" and s["upper_mask"] == 0 for s in samples))
         self.assertTrue(all(s["flags"] & 32 for s in samples))
         with (target / "samples.csv").open(encoding="utf-8-sig", newline="") as f:
-            self.assertTrue(all(not r["B05_A"] for r in csv.DictReader(f)))
+            rows = list(csv.DictReader(f))
+            self.assertTrue(all(not r["B05_A"] for r in rows))
+            self.assertTrue(all(r["B05_mA"] for r in rows))
+            self.assertTrue(any(r["valid_current"] == "1" for r in rows))
         request["stimulus"]["duty"] = 1
         with self.assertRaisesRegex(ValueError, "每个 ON/OFF"):
             compile_plan(request)
@@ -231,7 +234,11 @@ class ExperimentsTest(unittest.TestCase):
                 with patch("experiment_server.choose_folder", return_value=destination):
                     exported = post("export-csv", refs=[first_ref, second_ref])
                     self.assertFalse(exported["failed"])
-                    self.assertEqual(len(exported["files"]), 9)
+                    self.assertEqual(len(exported["files"]), 11)
+                    samples_file = next(name for name in exported["files"] if name.endswith("__samples.csv"))
+                    self.assertIn("B05_mA", (destination / samples_file).read_text(encoding="utf-8-sig"))
+                    original_file = next(name for name in exported["files"] if name.endswith("__samples_original.csv"))
+                    self.assertEqual((destination / original_file).read_bytes(), (first / "samples.csv").read_bytes())
                     current_files = [name for name in exported["files"] if name.endswith("__current.csv")]
                     self.assertEqual(len(current_files), 2)
                     self.assertIn("电流1_T15_mA", (destination / current_files[0]).read_text(encoding="utf-8-sig"))

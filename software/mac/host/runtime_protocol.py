@@ -15,7 +15,7 @@ STAGES = dict(enumerate(['idle', 'off_guard', 'lower_settle', 'power_settle',
 REASONS = dict(enumerate(['none', 'not_integrated', 'not_ready', 'config', 'busy',
     'route', 'voltage', 'transport', 'crc', 'sequence', 'timestamp', 'saturation',
     'overcurrent', 'sample_overflow', 'event_overflow', 'drdy_timeout', 'host_timeout',
-    'resync', 'aborted']))
+    'resync', 'aborted', 'settings_storage']))
 EVENTS = {1: 'configured', 2: 'started', 3: 'transition', 4: 'stopped',
           5: 'completed', 6: 'fault', 7: 'gap'}
 TIMES = ('off_guard_us', 'lower_settle_us', 'power_settle_us', 'settle_us',

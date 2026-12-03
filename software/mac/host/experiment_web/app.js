@@ -1,5 +1,7 @@
 "use strict";
 const $ = (id) => document.getElementById(id);
+new ResizeObserver(([entry]) => document.documentElement.style.setProperty("--header-height",
+  Math.ceil(entry.target.getBoundingClientRect().height)+"px")).observe(document.querySelector(".top"));
 const modes = {
   "01": ["单对电极激励", "选一对电极，施加持续电压或脉冲。"],
   "02": ["单对电极变压序列", "固定电极对，依次关断、设定并核对下一档电压。"],
@@ -8,9 +10,19 @@ const modes = {
 };
 const statuses = {idle:"待运行", starting:"准备中", configuring:"下发计划", awaiting_button:"等待主控按钮",
   running:"运行中", stopping:"正在停止", manual:"等待换阻", waiting:"关断静置", completed:"已完成",
-  stopped:"已停止", fault:"主控故障", error:"记录或连接异常", incomplete:"未完成"};
-const stages = {idle:"空闲", off_guard:"检查关断", lower_settle:"回流稳定", power_settle:"VEXC 建立",
-  settling:"开关稳定", pulse:"有效采样", rest:"休息", complete:"已关断", fault:"故障"};
+  stopped:"已停止", fault:"故障停机", error:"运行异常", incomplete:"未完成"};
+const stages = {idle:"空闲", off_guard:"关断校零", lower_settle:"回流稳定", power_settle:"VEXC 建立",
+  settling:"开关稳定", pulse:"有效采样", rest:"休息", ramp_down:"关闭激励", open_routes:"断开电极", complete:"已关断", fault:"故障"};
+const faultLabels = {overcurrent:"电流超过保护值，请减小电压或负载", voltage:"激励电压异常，请检查供电与负载",
+  route:"电极开关检查失败，请检查接线", transport:"采样芯片通信失败，请检查连接", crc:"数据校验失败，请检查USB与接线",
+  sequence:"采样不连续，请降低采样速度", timestamp:"采样时间异常，请重新连接", saturation:"采样超量程，请减小电压或负载",
+  sample_overflow:"采样缓存已满，请降低采样速度", event_overflow:"状态缓存已满，请降低采样速度",
+  drdy_timeout:"采样芯片无应答，请检查连接", host_timeout:"电脑连接超时，请重新连接", resync:"采样芯片已复位，请重新连接",
+  not_ready:"主控未就绪，请重新连接", not_integrated:"固件不匹配，请更新固件", config:"参数检查失败，请校验计划",
+  busy:"主控忙，请先停止当前实验", aborted:"实验已取消", settings_storage:"设置保存失败，请重新应用"};
+function readableMessage(message) {
+  return faultLabels[message] || (/[\u3400-\u9fff]/.test(message || "") ? message : "连接或记录异常，请检查USB与保存目录");
+}
 const stageNames = {before:"前测", training:"训练", checkpoint:"轮后读出", after:"最终后测", excitation:"激励", scan:"逐对扫描", combination:"组合"};
 const activeStates = new Set(["starting","configuring","awaiting_button","running","stopping","manual","waiting"]);
 const colors = ["#007887","#2762b2","#ad6110","#8050aa","#a83755"];
@@ -34,7 +46,8 @@ const RECORDS_PER_PAGE = 15;
 const fileLabels = {
   "current.csv":"电流结果（mA）CSV",
   "experiment.json":"实验配置", "summary.json":"结果摘要", "steps.csv":"步骤统计 CSV（原始单位）",
-  "samples.csv":"采样明细 CSV（原始）", "scan.csv":"扫描矩阵 CSV（原始单位）", "training.csv":"训练读出 CSV（原始单位）", "pulses.csv":"逐脉冲统计 CSV（原始单位）",
+  "samples.csv":"采样明细（含 mA）CSV", "samples_original.csv":"采样文件（原样）CSV",
+  "scan.csv":"扫描矩阵 CSV（原始单位）", "training.csv":"训练读出 CSV（原始单位）", "pulses.csv":"逐脉冲统计 CSV（原始单位）",
   "manual.csv":"换阻记录 CSV", "readout.csv":"独立测量 CSV", "events.jsonl":"事件日志",
   "commands.pnn":"发送指令", "raw.pnn":"原始采样包"
 };
@@ -535,7 +548,10 @@ function invalidate() {
 function configurationKey(value) { return JSON.stringify(value); }
 function notice(message="", error=false) {
   const n = $("notice");
-  n.textContent = message; n.hidden = !message; n.classList.toggle("error", error);
+  n.textContent = error && message ? readableMessage(message) : message;
+  n.hidden = !message; n.classList.toggle("error", error);
+  n.setAttribute("role", error ? "alert" : "status");
+  if (error && message) n.scrollIntoView({block:"nearest"});
 }
 async function api(path, data) {
   const result = await fetch(path, data === undefined ? {} : {method:"POST",
@@ -695,7 +711,8 @@ function settingsPending() {
 }
 function settingsDescription() {
   if (!device) return "尚未连接主控";
-  return `每路 ${(device.sample_rate_hz || 976.5625).toFixed(1)} 次/秒 · 总电流保护 ${device.current_limit_ma != null ? device.current_limit_ma+" mA" : "固定阈值（旧固件）"}`;
+  const scope = device.current_limit_scope === "channel" ? "每通道保护" : "旧版总电流保护";
+  return `每路 ${(device.sample_rate_hz || 976.5625).toFixed(1)} 次/秒 · ${scope} ${device.current_limit_ma != null ? device.current_limit_ma+" mA" : "固定阈值"}`;
 }
 function syncDeviceSettings(force = false) {
   const key = device ? JSON.stringify([device.source,device.port,device.sample_interval_us,
@@ -706,7 +723,7 @@ function syncDeviceSettings(force = false) {
   if (force) settingsEdited = false;
   if (device && !settingsEdited) {
     $("sample-rate").value = device.sample_interval_us || 1024;
-    $("current-limit-ma").value = device.current_limit_ma ?? 200;
+    $("current-limit-ma").value = device.current_limit_ma ?? 500;
     $("current-limit-ma").min = device.min_current_limit_ma ?? 1;
     $("current-limit-ma").max = device.max_current_limit_ma ?? 1000;
   }
@@ -715,13 +732,15 @@ function syncDeviceSettings(force = false) {
 function drawState() {
   syncDeviceSettings();
   const locked=active() || busy;
-  const settingsReady = !!device?.device_settings_supported && device.ready && device.routes_off && !locked;
+  const compatible = device?.current_limit_scope === "channel" && device.settings_persistent;
+  const settingsReady = !!device?.device_settings_supported && compatible && device.ready && device.routes_off && !locked;
   for (const id of ["sample-rate","current-limit-ma"]) $(id).disabled=!settingsReady;
   $("apply-device-settings").disabled = !settingsReady || !settingsPending() || !$("current-limit-ma").validity.valid;
   $("reset-device-settings").disabled = locked || !device || !settingsEdited;
   $("device-settings-status").textContent = !device ? "请先连接主控。" :
     !device.device_settings_supported ? "当前固件不支持连接页设置，请烧录新版 Mac 固件。" :
-    `已生效：${settingsDescription()}。${settingsPending() ? " 有修改尚未应用，请应用或还原后再开始实验。" : ""}`;
+    !compatible ? "旧固件仍按总电流保护，请更新固件后使用。" :
+    `已生效：${settingsDescription()}。${settingsPending() ? " 有修改尚未应用，请应用或还原。" : device.source === "simulation" ? "模拟设备。" : "已记住，断电保留。"}`;
   $("run-device-settings").textContent = settingsDescription();
   for (const control of document.querySelectorAll("#preset-builtins button, #preset-personal button, #preset-save, #preset-update, #preset-name, #recipe-load")) control.disabled=locked;
   $("preset-undo").disabled=locked || !presetUndo[page];
@@ -729,12 +748,12 @@ function drawState() {
   $("connection").textContent = !device ? "未连接" : device.source === "simulation" ? "SIM · 模拟" :
     device.port + (device.ready ? " · USB 已连接" : " · 主控未就绪");
   $("connection").className = "status "+(device?.source === "simulation" ? "sim" : device ? "usb" : "");
-  $("device-detail").textContent = device ? `${device.firmware} · ${device.ready ? "已就绪" : "未就绪："+device.fault}
+  $("device-detail").textContent = device ? `${device.firmware} · ${device.ready ? "已就绪" : "未就绪："+readableMessage(device.fault)}
     · ${device.routes_off ? "连接检查时路由已关断" : "请检查路由"} · 可设 ${device.min_mv/1000}–${device.max_mv/1000} V · 每路采样 ${(device.sample_rate_hz || 976.5625).toFixed(1)} 次/秒` : "";
   $("stop").disabled = !active();
-  $("start").disabled = !device?.ready || !device.routes_off || active() || busy || settingsPending();
+  $("start").disabled = !device?.ready || !device.routes_off || !compatible || active() || busy || settingsPending();
   const readiness = active() ? "实验进行中" : !device ? "" : !device.ready ? "主控未就绪" :
-    !device.routes_off ? "请在设备页检查路由" : settingsPending() ? "设备设置尚未应用，请前往连接页" : device.source === "simulation" ? "已连接模拟设备" : "主控就绪";
+    !device.routes_off ? "请在设备页检查路由" : !compatible ? "请更新固件以启用每通道保护" : settingsPending() ? "设备设置尚未应用，请前往连接页" : device.source === "simulation" ? "已连接模拟设备" : "主控就绪";
   if ($("run-readiness-text").textContent !== readiness) $("run-readiness-text").textContent = readiness;
   $("run-readiness").firstElementChild.hidden = !!device && device.ready && device.routes_off && !settingsPending();
   $("confirmed-wrap").hidden = device?.source !== "usb";
@@ -754,8 +773,14 @@ function drawState() {
   $("observed").textContent = (run.routes_confirmed === true
     ? masks(run.observed_upper,true)+" / "+masks(run.observed_lower,false) : "当前路由未知")+" · "+(run.samples||0)+" 帧"+
     (run.measured_rate_hz ? ` · 实测每路 ${run.measured_rate_hz.toFixed(1)} 次/秒` : "");
+  const failed = ["fault","error","stopped"].includes(run.status);
+  const detail = run.detail ? readableMessage(run.detail) : "";
+  const feedback = failed ? (run.action_label && !detail.startsWith("第") ? run.action_label+"：" : "")+detail : detail;
+  $("run-alert").hidden = !failed || !run.run;
+  $("run-alert").textContent = feedback;
+  $("run-detail").classList.toggle("failure",failed);
   $("run-detail").textContent = run.status === "awaiting_button" ? "请检查主控固件是否为本地免按键版本。" :
-    (run.detail || (active() && run.pulses ? `${stepStage(run)} · 波形 ${run.pulse || 0} / ${run.pulses}` : "")) +
+    (feedback || (active() ? `${run.action_label || stepStage(run)} · ${stages[run.board_stage] || statuses[run.status]}${run.pulses ? ` · 脉冲 ${run.pulse || 0}/${run.pulses}` : ""}` : "")) +
     (["manual","waiting"].includes(run.status) ? ` · 剩余 ${run.remaining_s ?? 0} s` : "");
   $("manual").hidden = run.status !== "manual";
   if (run.status === "manual" && manualKey !== run.run+":"+run.step) {
@@ -1015,6 +1040,8 @@ function renderRuns() {
         elem("div", {className:"record-actions"}, [result,folder])
       ]), folderFeedback
     ]);
+    if (["fault","error","stopped"].includes(state) && r.detail)
+      row.querySelector(".record-description").append(elem("p",{className:"record-reason",textContent:readableMessage(r.detail)}));
     if (selected) row.append(details);
     content.append(row);
   }
@@ -1069,7 +1096,8 @@ async function showRecord(ref) {
   if (request !== activeRecordRequest || reference !== ref) return;
   $("run-view").hidden = false;
   $("record-path").textContent = rec.path;
-  $("record-summary").textContent = rec.summary ? rec.summary.detail :
+  $("record-summary").classList.toggle("failure",["fault","error","stopped"].includes(rec.summary?.status));
+  $("record-summary").textContent = rec.summary ? rec.feedback || readableMessage(rec.summary.detail) :
     "运行尚未生成结果。";
   if (rec.summary?.sample_rate_hz)
     $("record-summary").textContent += ` · 每路采样 ${rec.summary.sample_rate_hz.toFixed(1)} 次/秒`;
@@ -1164,7 +1192,7 @@ async function currentRun() {
 }
 function action(id, fn) {
   $(id).addEventListener("click", async () => {
-    try { await fn(); } catch (e) { notice(e.message,true); }
+    try { await fn(); } catch (e) { notice($(id).textContent.trim()+"："+readableMessage(e.message),true); }
   });
 }
 function deviceAction(url, body) {

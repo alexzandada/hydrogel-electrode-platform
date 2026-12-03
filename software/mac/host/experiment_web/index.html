@@ -23,6 +23,7 @@
   </header>
   <main class="shell">
     <p id="notice" role="status" hidden></p>
+    <p id="run-alert" class="run-alert" role="alert" aria-live="assertive" aria-atomic="true" hidden></p>
     <section id="device" data-page>
       <div class="heading"><h2>设备连接</h2>
         <p>四个实验共用一个 EPX1 主控串口。</p></div>
@@ -41,15 +42,15 @@
         <div class="row">
           <label>每路采样速率<select id="sample-rate">
             <option value="2048">488.3 次/秒/路</option>
-            <option value="1024">976.6 次/秒/路</option>
-            <option value="512" selected>1953.1 次/秒/路</option>
+            <option value="1024" selected>976.6 次/秒/路</option>
+            <option value="512">1953.1 次/秒/路</option>
           </select></label>
-          <label>总电流保护上限（mA）<input id="current-limit-ma" type="number" min="1" max="1000" step="1" value="200" required></label>
-          <button id="apply-device-settings" class="primary">应用到主控</button>
+          <label>每通道保护上限（mA）<input id="current-limit-ma" type="number" min="1" max="1000" step="1" value="500" required></label>
+          <button id="apply-device-settings" class="primary">应用并记住</button>
           <button id="reset-device-settings">还原为已生效值</button>
         </div>
         <p id="device-settings-status" class="muted"></p>
-        <p class="muted">保护可设 1～1000 mA，按五路绝对电流之和判断。五路同步采样。空闲且路由关闭时可改，运行或暂停期间锁定。主控重启恢复 200 mA 默认值。mA 是名义换算，设置范围不代表硬件额定电流。</p>
+        <p class="muted">五个采样通道各自保护，首次默认每路 500 mA（可设 1～1000 mA）。任一路超限即停机。应用后记住速度和电流，断电保留。mA 为名义换算。</p>
       </div>
       <div class="card"><h3>离线模拟</h3><p class="muted">模拟用于验证操作和文件结构。不会打开 USB，数据标为 SIM。</p><button id="simulate">连接模拟设备</button></div>
     </section>
@@ -168,6 +169,7 @@
         <div class="card">
           <p id="record-summary"></p>
           <div id="analysis"></div><div id="downloads" class="downloads"></div>
+          <p class="muted">采样明细含五路 mA 电流；每步自动校零。未做仪表标定时标为名义换算，分析时选 valid_current=1。</p>
           <p id="record-path" class="path"></p>
         </div>
         <form id="readout" class="card" hidden>

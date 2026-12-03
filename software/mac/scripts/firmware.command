@@ -23,7 +23,7 @@ case "${1:-}" in
     ;;
   build)
     "$cli" compile --config-file "$config" --fqbn "$fqbn" \
-      --build-property 'compiler.cpp.extra_flags=-DPNN_ADC_OSR=2048 -O2' \
+      --build-property 'compiler.cpp.extra_flags=-DPNN_ADC_OSR=4096 -O2' \
       --build-path "$MAC_ROOT/build/firmware" firmware/pnn_experiments
     shasum -a 256 build/firmware/pnn_experiments.ino.bin
     ;;

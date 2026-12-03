@@ -5,6 +5,10 @@
 #include "device_settings.h"
 #include "voltage_control.h"
 #include "voltage_trim.h"
+#ifndef PNN_FIXTURE_TEST
+#include <FlashStorage.h>
+FlashStorage(epxSettings, experiment::SavedSettings);
+#endif
 
 // USB/ADC routines are based on pnn_usb_bench; this sketch owns the configurable sequencer.
 namespace {
@@ -19,7 +23,7 @@ constexpr uint64_t kBlankUs = 10000;
 constexpr size_t kTxCapacity = 96;
 constexpr uint8_t kUsbPacketsPerBurst = 8;
 // The experiment rail uses the same bounded trim and verified sampling window
-// as the fixture. The EPX1 bench copy uses the user-requested 200 mA total limit.
+// as the fixture. EPX1 protects each measured channel independently.
 constexpr uint16_t kFixtureTargetToleranceMv = 75;
 experiment::VoltageTrim voltageTrim;
 // PGA=1、50 mΩ 分流器的名义换算。保护不依赖上位机继续运行。
@@ -32,14 +36,15 @@ constexpr uint64_t kRampDownUs = 500000;
 // discharge curve. Added bleeders and connected loads can change its duration.
 constexpr uint64_t kOffDischargeTimeoutUs = 20000000;
 #else
-// 电阻板四实验台架验证：总绝对码差保护，名义约 200.003 mA。
-// ceil(0.200 A * 2^23 * 0.05 ohm / 1.2 V), PGA=1。
-constexpr int32_t kRawDeltaLimit = 69906;
+// 每个采样通道独立保护，首次上电默认名义500mA。
+constexpr int32_t kRawDeltaLimit = experiment::rawLimitForMa(experiment::DefaultCurrentLimitMa);
 constexpr uint64_t kOffDischargeTimeoutUs = 5000000;
 #endif
 
 uint32_t currentLimitMa = experiment::DefaultCurrentLimitMa;
 int32_t rawDeltaLimit = kRawDeltaLimit;
+uint8_t tripChannel = 0;
+uint32_t tripRaw = 0;
 
 BoundedI2c bus;
 Mcp23017<BoundedI2c> mcp(bus);
@@ -203,7 +208,9 @@ void finishCapture(bool routeOff) {
   publish(fault != Reason::None ? Stage::Fault :
           terminal == EventKind::Completed ? Stage::Complete : Stage::Idle, 0, 0, off);
   if (streaming && hostOpen()) {
-    event(fault != Reason::None ? EventKind::Fault : terminal, fault != Reason::None ? fault : stopReason, lostEdges, ads.crcErrors);
+    event(fault != Reason::None ? EventKind::Fault : terminal, fault != Reason::None ? fault : stopReason,
+          fault == Reason::Overcurrent ? tripChannel : lostEdges,
+          fault == Reason::Overcurrent ? tripRaw : ads.crcErrors);
   } else if (!hostOpen()) clearTx();
   streaming = false;
   routeAction = RouteAction::Idle;
@@ -268,7 +275,7 @@ void initHardware() {
     return;
   }
   setEnaLow();
-  if (!startAdcClock() || !startCaptureClock() || !spi.begin() || !resetAdc() || !ads.configure()) {
+  if (!startAdcClock() || !startCaptureClock() || !spi.begin() || !resetAdc() || !ads.configure(uint16_t(sampleIntervalUs * 4))) {
     finishInitializationFault(Reason::Transport);
     return;
   }
@@ -344,17 +351,26 @@ void serviceAdc() {
     }
   }
   if (enaReleased) {
+#ifdef PNN_FIXTURE_TEST
     int32_t total = 0;
     for (uint8_t ch = 0; ch < 5; ++ch) {
       const int32_t delta = frame.raw[ch] - zeroCode[ch];
-#ifdef PNN_FIXTURE_TEST
       if (delta > kChannelRawDeltaLimit || delta < -kChannelRawDeltaLimit) {
         fail(Reason::Overcurrent); return;
       }
-#endif
       total += delta < 0 ? -delta : delta;
     }
     if (total > rawDeltaLimit) { fail(Reason::Overcurrent); return; }
+#else
+    const uint8_t channel = experiment::overcurrentChannel(frame.raw, zeroCode, rawDeltaLimit);
+    if (channel) {
+      const int32_t delta = frame.raw[channel - 1] - zeroCode[channel - 1];
+      tripChannel = channel;
+      tripRaw = delta < 0 ? -delta : delta;
+      fail(Reason::Overcurrent);
+      return;
+    }
+#endif
   }
   if (!streaming || closing()) return;
 
@@ -651,7 +667,7 @@ void sendInfo(uint32_t id) {
 #ifdef PNN_FIXTURE_TEST
   w.u32(7);
 #else
-  w.u32(7 | 256); // Rate bits 0..2; bit 8 = combined device settings.
+  w.u32(7 | 256 | 512 | 1024); // Combined settings, per-channel limit, persistent settings.
   w.u32(currentLimitMa);
   w.u32(experiment::MinCurrentLimitMa); w.u32(experiment::MaxCurrentLimitMa);
 #endif
@@ -670,7 +686,11 @@ void setSampleRate(const wire::View &msg) {
     sendInfo(msg.session);
     return;
   }
-  if (interval != sampleIntervalUs) {
+  bool changed = interval != sampleIntervalUs || limit != currentLimitMa;
+#ifndef PNN_FIXTURE_TEST
+  changed = changed || !experiment::validSavedSettings(epxSettings.read());
+#endif
+  if (changed) {
     ready = false; adcRunning = false;
     NVIC_DisableIRQ(EIC_IRQn);
     const bool ok = resetAdc() && ads.configure(uint16_t(interval * 4));
@@ -679,6 +699,23 @@ void setSampleRate(const wire::View &msg) {
       fail(Reason::Transport);
       return;
     }
+#ifndef PNN_FIXTURE_TEST
+    // Flash writes only occur with all routes and ENA off. Pause acquisition,
+    // then synchronize and acquire fresh zeros before reporting ready.
+    const auto saved = experiment::savedSettings(interval, limit);
+    const uint32_t mask = __get_PRIMASK();
+    __disable_irq();
+    epxSettings.write(saved);
+    if (!mask) __enable_irq();
+    const auto readback = epxSettings.read();
+    if (!experiment::validSavedSettings(readback) ||
+        readback.interval != interval || readback.currentMa != limit) {
+      NVIC_EnableIRQ(EIC_IRQn);
+      fail(Reason::SettingsStorage);
+      sendInfo(msg.session);
+      return;
+    }
+#endif
     sampleIntervalUs = interval;
     warmup = 8; zeros = 0; zeroStart = 0;
     memset(zeroSum, 0, sizeof(zeroSum)); memset(zeroCode, 0, sizeof(zeroCode));
@@ -775,6 +812,14 @@ void serviceCommands() {
 
 void setupExperiments() {
   setEnaLow(); directAllOff();
+#ifndef PNN_FIXTURE_TEST
+  const auto saved = epxSettings.read();
+  if (experiment::validSavedSettings(saved)) {
+    sampleIntervalUs = saved.interval;
+    currentLimitMa = saved.currentMa;
+    rawDeltaLimit = experiment::rawLimitForMa(currentLimitMa);
+  }
+#endif
   Serial.begin(115200);
   heartbeat.begin(millis());
   initHardware();

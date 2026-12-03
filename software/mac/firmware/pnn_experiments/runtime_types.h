@@ -13,7 +13,7 @@ enum class Stage : uint8_t { Idle=0, OffGuard=1, LowerSettle=2, PowerSettle=3,
 enum class Reason : uint16_t { None=0, NotIntegrated=1, NotReady=2, Config=3, Busy=4,
   Route=5, Voltage=6, Transport=7, Crc=8, Sequence=9, Timestamp=10, Saturation=11,
   Overcurrent=12, SampleOverflow=13, EventOverflow=14, DrdyTimeout=15, HostTimeout=16,
-  Resync=17, Aborted=18 };
+  Resync=17, Aborted=18, SettingsStorage=19 };
 enum class EventKind : uint16_t { Configured=1, Started=2, Transition=3, Stopped=4,
                                  Completed=5, Fault=6, Gap=7 };
 enum Flag : uint32_t { ValidWindow=1, CrcBad=2, Gap=4, Clipped=8, Uncalibrated=16,
