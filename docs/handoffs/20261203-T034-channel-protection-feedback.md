@@ -1,5 +1,7 @@
 # T034 · 每通道保护、设置记忆与逐步中文报错
 
+- 上传完成：[草稿PR #23](https://github.com/alexzandada/hydrogel-electrode-platform/pull/23)，源码`284655f534936dd8be265a3354519cd71619b416`；GitHub读回全树773文件（含Mac软件及配套固件60文件）的blob SHA和权限均与本地提交一致。证据：[上传核验](20261203-T034-upload-verification.json)。未合并main，实板验证待续。
+
 - 分支：`task/T034-mac-channel-protection`；基准`7f9078ce449ed233cbfc36971f3d97edeb790eea`。本机修改已获用户明确要求；后续用户明确要求“把软硬件一起上传吧github吧”，授权本次软件与配套固件提交/推送及审阅PR，未授权合并main。
 - 用户要求：每一步报错简短可读；每个通道首次默认500mA，不按总和；采样速度和电流应用后作为下次默认。
 - 范围：`software/mac/`网页、协议、主机、固件、镜像、测试与说明；必要状态/任务/决策/交接。本机运行副本已安装，独立数据及旧工程保留。

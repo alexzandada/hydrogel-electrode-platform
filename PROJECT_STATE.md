@@ -4,6 +4,8 @@
 
 本轮用户明确要求“把软硬件一起上传吧github吧”，授权将本次Mac工作台、主控固件源码/镜像及必要测试和说明提交、推送到`task/T034-mac-channel-protection`并建立审阅PR；未授权合并main。原始实验数据、导出ZIP、本机环境和旧工程不纳入上传，PCB/机械设计没有本次改动。上传结果以本节后续回读记录为准。
 
+已上传[草稿PR #23](https://github.com/alexzandada/hydrogel-electrode-platform/pull/23)，源码提交`284655f534936dd8be265a3354519cd71619b416`。GitHub读回确认该提交全树773个文件的blob SHA/权限均与本地一致，其中Mac软件及配套固件60个文件。68项Python、原生保护/保存/CRC检查及包清单通过；实板烧录仍待接USB，PR未合并main。证据见[上传核验](docs/handoffs/20261203-T034-upload-verification.json)。
+
 追加完成：采样明细自动包含五路mA；每步关断自动校零并检查零点完整性，单次下载与批量导出兼容旧记录，保留原样下载。68项Python及新增4项浏览器下载检查通过。今天48组245069帧已另导出mA副本，原有458个文件保持哈希不变。详见[采样明细追加交接](docs/handoffs/20261203-T034-sample-current-csv.md)。本次不改固件镜像，T034烧录待用户接USB的状态不变。
 
 用户要求每一步报错简短可读，保护首次默认500mA且逐通道判断，采样速度与电流应用后成为下次默认。分支`task/T034-mac-channel-protection`，基准`7f9078ce449ed233cbfc36971f3d97edeb790eea`。Mac源码、网页及预编译固件已更新并安装到本机日常目录；60项Python、原生保护/保存/CRC检查、12+13项浏览器回归及模拟设备设置验证通过，458个原始实验文件哈希不变。首次速率沿用本机最后设置1024μs，之后从Flash载入最后应用的两项设置。

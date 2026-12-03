@@ -4,8 +4,8 @@
 
 | ID | 状态 | 执行者/设备 | 任务与完成条件 | 分支/证据 |
 |---|---|---|---|---|
-| T034追加 | 完成 | Codex / Mac | 新采样与历史下载/批量导出包含五路mA、自动校零和有效性标记；68项Python、新增4项浏览器检查；今天48组数据补导出，原始记录不改；未提交/上传 | task/T034-mac-channel-protection；docs/handoffs/20261203-T034-sample-current-csv.md |
-| T034 | 进行中 | Codex / Mac | 本机软件/待烧录固件已安装，逐步中文告警、每通道500mA与设置记忆、mA明细已实现；68项Python及原生检查通过；用户已授权上传软件和固件，提交/推送/审阅PR处理中；实板烧录和掉电验证仍待接USB | task/T034-mac-channel-protection；docs/handoffs/20261203-T034-channel-protection-feedback.md |
+| T034追加 | 完成 | Codex / Mac | 新采样与历史下载/批量导出包含五路mA、自动校零和有效性标记；68项Python、新增4项浏览器检查；今天48组数据补导出，原始记录不改；已随PR #23上传 | task/T034-mac-channel-protection；docs/handoffs/20261203-T034-sample-current-csv.md |
+| T034 | 待用户 | Codex / Mac | 本机软件/待烧录固件已安装，逐步中文告警、每通道500mA与设置记忆、mA明细已实现；68项Python及原生检查通过；已上传草稿PR #23并读回源码/固件全部60文件一致；未合并main，实板烧录和掉电验证待接USB | task/T034-mac-channel-protection；docs/handoffs/20261203-T034-upload-verification.json |
 | T001 | 完成 | Codex / Mac | 接入现有V3，五个根文件、目录入口、双机说明及交接脚本可用；原文件哈希不变；隔离测试通过 | 当前初始化；docs/WORKFLOW_VALIDATION.md |
 | T002 | 完成 | Codex / GitHub连接器 | 创建私有hydrogel-electrode-platform，完整初始基线上传并读回确认，记录SHA与可见性 | 基线ebf570b；远端72文件逐项哈希/权限核对，private已核实 |
 | T003 | 完成 | Codex / Mac → Windows → Mac | Windows接收Mac基准66b83ed后推回T009；Mac接收9d5900a、核对159项及49个V3原件，并提交T010接收交接 | docs/SYNC_STATUS.md；不表示Windows已拉取T010最终main |

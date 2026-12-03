@@ -1,5 +1,7 @@
 # T034追加 · 采样明细mA与自动校零
 
+- 已随本次软件和固件上传：[草稿PR #23](https://github.com/alexzandada/hydrogel-electrode-platform/pull/23)，源码`284655f534936dd8be265a3354519cd71619b416`。GitHub读回文件blob SHA/权限一致，未合并main；本机原始记录及补导出的CSV/ZIP未上传。核验见[上传结果](20261203-T034-upload-verification.json)。
+
 - 用户明确要求采样数据包含mA，并提出自动标定。接续当前`task/T034-mac-channel-protection`及其本机修改，不覆盖、不丢弃上一阶段内容；基准仍为`7f9078ce449ed233cbfc36971f3d97edeb790eea`。后续用户已明确授权本次软件及配套固件上传，未授权合并main。
 - 范围：Mac主机采集/换算、记录下载、批量导出、下载标签、测试及说明。固件镜像不变；主控尚未接USB，上一阶段烧录任务仍待续。
 - 新采样：五路`B01_mA`～`B05_mA`对应T15～T19；关断阶段按步自动收集零点，首次有效帧前至少4帧零点，否则停止并给中文错误。每步首次有效采样记录zero_confirmed事件。结束时原子替换本轮新建samples.csv，用最终零点统一补全准备帧，mA均值与步骤结果一致。
