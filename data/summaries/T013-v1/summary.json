@@ -1,0 +1,53 @@
+{
+  "task": "T013",
+  "captured": "2026-10-25",
+  "provenance": "predecessor_reference_project",
+  "local_source_files": 466,
+  "local_bytes": 7047674238,
+  "extension_counts": {
+    ".zip": 2,
+    ".csv": 333,
+    ".html": 131
+  },
+  "expanded_unique_parsed_csv": 312,
+  "unique_parsed_csv_including_archives": 610,
+  "duplicate_csv_aliases": 66,
+  "parse_failures": 0,
+  "unique_table_rows": 69153123,
+  "channel_statistics_rows": 3199,
+  "categories": {
+    "processed_signal": 220,
+    "voltage_candidate": 167,
+    "derived_comparison": 24,
+    "reference_table_unknown_units": 199
+  },
+  "condition_rows": 8,
+  "representative_datasets": 12,
+  "representative_envelope_rows": 9600,
+  "archives": [
+    {
+      "archive": "code/1newcode.zip",
+      "zip_bytes": 122369326,
+      "file_count": 12813,
+      "uncompressed_bytes": 364933405,
+      "csv_candidates": 0,
+      "environment_or_cache_files": 12710
+    },
+    {
+      "archive": "experiment.zip",
+      "zip_bytes": 1062365920,
+      "file_count": 7068,
+      "uncompressed_bytes": 5341944428,
+      "csv_candidates": 343,
+      "environment_or_cache_files": 2931
+    }
+  ],
+  "limitations": [
+    "No legacy program was executed.",
+    "No automatic condition-to-CSV join.",
+    "No timestamps/sample-rate assumptions or voltage-to-current conversion.",
+    "Raw and processed tables are separate; row totals are not independent experiments.",
+    "Statistics are exact over finite numeric values; envelopes are lossy bin summaries.",
+    "HTML not used as numerical source. Archives scanned without extracting files."
+  ]
+}

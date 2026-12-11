@@ -1,5 +1,11 @@
 # 项目当前状态
 
+## T036 / 合入历史机械及硬件分支（2026-12-11）
+
+按用户要求合入 [T016 V4 机械交付](outputs/T016/水凝胶平台_最新完整交付_V4_20261026/00_先读与总清单.md) 和 [T017 STM32 三板与 T013 六板资料](electronics/architecture/README.md)。T014 的尺寸链随 T016 历史一并进入主分支。[过去方案备份](过去方案备份/README.md)已提供主分支内的文件入口。
+
+当前接续仍由 [V3.3 开放式石墨棒原型](mechanical/open-top-graphite/README.md)及 [SAMD21 主控板](electronics/CURRENT.md)各自维护。
+
 ## T035 / 开放式石墨棒电极与旧方案归档（2026-12-11）
 
 当前机械方向切换到 [V3.3 开放式石墨棒电极](mechanical/open-top-graphite/README.md)。水凝胶顶部供观察枝晶，湿侧 PETG 托架可整体拔插，干侧用独立冠簧母座。新夹具、转接板和实物试验处于原型阶段。

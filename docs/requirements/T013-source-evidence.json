@@ -1,0 +1,28 @@
+{
+  "source_kind": "original_user_attachment_recovered_from_referenced_conversation",
+  "conversation_title": "搭建平台设计方案",
+  "conversation_id": "6adabab1-309c-83e9-b016-2f948faf4536",
+  "repository_path": "docs/requirements/实验流程(1)-原始附件.docx",
+  "bytes": 764860,
+  "sha256": "3c3d0b8271cf712ee39858528738bae26fc73f6929bab9a70cb0f0ea7ab56106",
+  "copy_integrity": "byte_identical_to_recovered_attachment",
+  "voltage_rating_in_attachment": "No explicit +/-12V numeric rating found in readable text or inspected figures",
+  "channel_figure_note": "Historical illustration has2x7 on both sides;later V3 specification14top+5bottom takes precedence",
+  "source_relation": "User project workflow attachment;separate from predecessor reference code and data",
+  "extracted_paragraphs": [
+    "多电极枝晶策略制备坚韧的导电水凝胶实验方案",
+    "",
+    "",
+    "               单电极方案",
+    "",
+    "                                   多电极方案",
+    "硅胶体尺寸：上下表面25mm*75mm, 厚度1mm-10mm不等",
+    "电极尺寸：5mm*5mm, 边缘+电极间隔5mm，",
+    "电极材质：锌，铜，石墨电极",
+    "实验流程：",
+    "单电极实验，固定电压输入，确定单电极晶枝生成所需要的电压和效果，测量电阻，以及形变后的电阻变化；",
+    "单电极实验，变电压输入，分析电压变化（序列信号）对于生成晶枝效果的影响，测量电阻和形变后电阻的变化，加入外部电阻，分析外部电阻的变化；",
+    "多电极实验，固定电压输入，分析多电极分布变化对于晶枝生成的影响，是否发生连接方向和电阻的变化；",
+    "多电极实验，编码电压输入，分析编码+多电极分布变化对于晶枝生成的影响，是否会引起电极之间电压的改变，验证训练集和验证集的预测效果，复现液体结果，分析去除电解质之后纯生成晶枝的电阻分布变化。"
+  ]
+}

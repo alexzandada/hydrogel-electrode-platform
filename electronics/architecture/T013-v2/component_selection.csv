@@ -1,0 +1,28 @@
+﻿function,selected_series_or_part,budget_quantity,preferred_package,selection_notes,manufacturer_source,status
+MCU,STM32F407VGT6,1,LQFP-100,USB/SDIO/SPI/DMA/timers; no internal ADC substitution,https://www.st.com/en/microcontrollers-microprocessors/stm32f407vg.html,architecture_selection_not_production_BOM
+DAC,DAC8568IAPW,2,TSSOP-16,A grade gain1;external2.5V;TSSOP16 LDAC;14 active+2 self-test;reset zero DAC code maps to-12V drive;ports stay off,https://www.ti.com/lit/gpn/DAC8568,architecture_selection_not_production_BOM
+Reference,REF5025,1,SOIC-8,2.5V shared reference; buffer 1.25V for DAC/reference shift,https://www.ti.com/product/REF5025,architecture_selection_not_production_BOM
+Drive/sense/protection op amps,OPA4197,11,SOIC-14,9 quad packages +/-15V drive/sense;2 quad +/-12V fault scaling;fixed drive gain9.6,https://www.ti.com/product/OPA4197,architecture_selection_not_production_BOM
+Slow monitor op amp,OPA2197,1,SOIC-8,+/-15V; Vmon=1.65+0.08*Vdrive; buffer/level-shift;calibrate,https://www.ti.com/lit/ds/symlink/opa4197.pdf,architecture_selection_not_production_BOM
+Bottom TIA,OPA551,5,SOIC-8 or TO-263,One per B port; heat/stability to be verified,https://www.ti.com/lit/gpn/OPA551,architecture_selection_not_production_BOM
+Fast simultaneous ADC,AD7606B,3,LQFP-64,24 channels; common CONVST; separate BUSY/CS;top14 buffered then fixed2:1 attenuation;ADC range+/-10V,https://www.analog.com/en/products/ad7606b.html,architecture_selection_not_production_BOM
+Slow monitor MUX,MUX506,1,TSSOP-28,16:1 buffered drive-monitor only; not pulse acquisition;+/-15V supply,https://www.ti.com/product/MUX506,architecture_selection_not_production_BOM
+Slow ADC,ADS1115,1,VSSOP-10,3.3V supply; scaled nonnegative inputs; per-sample timestamps,https://www.ti.com/product/ADS1115,architecture_selection_not_production_BOM
+Signal and feedback relay,G6K-2F-Y 5V non-latching,34,SMT relay,19 force+sense disconnect;15 NC feedback bypass; suffix/footprint pending,https://components.omron.com/us-en/products/relays/G6K,architecture_selection_not_production_BOM
+Relay logic,SN74HC595,5,SOIC-16,3.3V supply; OE defaults disabled;40 control bits,https://www.ti.com/product/SN74HC595,architecture_selection_not_production_BOM
+Relay driver,TPL7407L,5,SOIC-16,35 low-side outputs; return clamps to coil supply,https://www.ti.com/product/TPL7407L,architecture_selection_not_production_BOM
+Protection comparator,LM339B,5,SOIC-14,20 comparators;10 TIA;8 analog rail windows;2 spare;5V_D supply;3.3V pullups,https://www.ti.com/product/LM339B,architecture_selection_not_production_BOM
+External watchdog,TPS3431,1,VSON-8,Approximately200ms heartbeat timeout; reflow assembly exception,https://www.ti.com/product/TPS3431,architecture_selection_not_production_BOM
+Bipolar DC/DC,DKE15B-15,1,Through-hole module,24V input class; +/-15V;minimum load/thermal derating;filtered +/-15V drive/sense;branch to +/-12V TIA,https://www.meanwell.com/Upload/PDF/DKE15/DKE15-SPEC.PDF,architecture_selection_not_production_BOM
+Positive regulator,L7812CV,1,TO-220,+12V; heat and input margin;TIA/protection only;upper drivers use filtered raw+/-15V,https://www.st.com/resource/en/datasheet/l78.pdf,architecture_selection_not_production_BOM
+Negative regulator,L7912CV,1,TO-220,-12V; pinout differs from positive regulator;TIA/protection only;upper drivers use filtered raw+/-15V,https://www.st.com/resource/en/datasheet/l79.pdf,architecture_selection_not_production_BOM
+Buck regulator,TPS5430,2,SO PowerPAD,Separate analog pre-reg and digital/coil rails,https://www.ti.com/product/TPS5430,architecture_selection_not_production_BOM
+Analog5V LDO,TLV76150,1,SOT-223,From6.5-7V pre-reg; not directly from24V,https://www.ti.com/product/TLV761,architecture_selection_not_production_BOM
+Digital3.3V LDO,TLV76133,1,SOT-223,MCU/logic rail;heat review,https://www.ti.com/product/TLV761,architecture_selection_not_production_BOM
+Pogo,P70-2100045R,19,SMT with peg,Mechanical reference retained;4.6mm assembly target,https://www.harwin.com/products/P70-2100045R,architecture_selection_not_production_BOM
+Fixed source limiter,1k ohm 0.1% >=3W low-TCR resistor,14,Axial power resistor,Fixed cannot bypass;33V fault model1.089W;thermal derating and voltage rating pending,passive_specification_final_vendor_part_pending,architecture_selection_not_production_BOM
+Experimental series resistor module,0/100/1k/10k ohm offline selectable,14,Keyed insulated module,One per top port;not a safety limiter replacement;record ID/calibrated resistance;no live switching,passive_specification_final_vendor_part_pending,architecture_selection_not_production_BOM
+Top voltage attenuator,10k/10k matched resistor pair,14,0805/1206 or resistor network,After high-Z buffer;nominal1/2;include ADC5Mohm loading and filters in calibration,passive_specification_final_vendor_part_pending,architecture_selection_not_production_BOM
+Drive gain network,10k/96k matched network,14,0805/1206 or resistor network,9.6 difference gain;96k may use47k+47k+2k;0.05% matching/low TCR;verify actual topology,passive_specification_final_vendor_part_pending,architecture_selection_not_production_BOM
+NTC sensing,10k NTC characterized curve,3,0805 or insulated probe,Sample vicinity/drive board/TIA board;record temperature;derive trip thresholds from materials/thermal test,passive_specification_final_vendor_part_pending,architecture_selection_not_production_BOM
+DAC digital level translator,SN74LVC8T245PWR,1,TSSOP-24,A=3.3V_D;B=5V_A;fixed AtoB;OE default disabled;7 control lines;partial power-down protection,https://www.ti.com/product/SN74LVC8T245,architecture_selection_not_production_BOM

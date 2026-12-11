@@ -17,3 +17,5 @@
 旧 T017 STM32、T013 六板已退出当前方案，保留历史 [PR #9](https://github.com/alexzandada/hydrogel-electrode-platform/pull/9) 和 [PR #5](https://github.com/alexzandada/hydrogel-electrode-platform/pull/5)。原 V3 的 [PCB 机械图](../PCB_mechanical_only/)不作为电路接续依据。
 
 [回项目首页](../README.md) · [目录与文件归属](../docs/PROJECT_LAYOUT.md)
+
+[历史硬件候选索引](architecture/README.md)提供 T017 STM32 三板、T013 六板及相关资料。

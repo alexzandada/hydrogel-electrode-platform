@@ -1,0 +1,109 @@
+{
+  "task": "T013",
+  "architecture": "T013-v2",
+  "result": "PASS_document_math_and_integrity_checks_only",
+  "source_attachment_bytes": 764860,
+  "source_attachment_sha256": "3c3d0b8271cf712ee39858528738bae26fc73f6929bab9a70cb0f0ea7ab56106",
+  "electrical_checks": [
+    "24 unique ADC channels;top14 gain0.5;B5voltages+5TIA",
+    "27 component groups;34 relays<=35 outputs;18<=20 comparators",
+    "DAC9.6 transfer;65536 codes exhaustively checked against each ideal limit",
+    "top12V->6V ADC;16.5V fault budget->8.25V below10V nominal measurement range",
+    "slow monitor fault0.33..2.97V;TIA threshold mapping+/-2.5V",
+    "33V across1k=1.089W<3W;feedback chain100/1k/10k/100k",
+    "72-byte frame;259.2MB/h normal;1.296GB/h burst"
+  ],
+  "ideal_software_limit_code_boundaries": [
+    {
+      "limit_abs_V": 1,
+      "code_low": 30038,
+      "code_high": 35498,
+      "nominal_min_V": -0.999755859375,
+      "nominal_max_V": 0.999755859375
+    },
+    {
+      "limit_abs_V": 5,
+      "code_low": 19115,
+      "code_high": 46421,
+      "nominal_min_V": -4.9998779296875,
+      "nominal_max_V": 4.9998779296875
+    },
+    {
+      "limit_abs_V": 12,
+      "code_low": 0,
+      "code_high": 65535,
+      "nominal_min_V": -12.0,
+      "nominal_max_V": 11.9996337890625
+    }
+  ],
+  "preflight_math_examples": [
+    {
+      "case": "one+12",
+      "current_bound_A": 0.012,
+      "passes_initial_budget": true
+    },
+    {
+      "case": "two+12",
+      "current_bound_A": 0.024,
+      "passes_initial_budget": false
+    },
+    {
+      "case": "two+12_extra1k",
+      "current_bound_A": 0.012,
+      "passes_initial_budget": true
+    },
+    {
+      "case": "opposite12",
+      "current_bound_A": 0.048,
+      "passes_initial_budget": false
+    },
+    {
+      "case": "opposite12_extra10k",
+      "current_bound_A": 0.004363636363636364,
+      "passes_initial_budget": true
+    },
+    {
+      "case": "+12_and_connected0",
+      "current_bound_A": 0.024,
+      "passes_initial_budget": false
+    },
+    {
+      "case": "all_disconnected",
+      "current_bound_A": 0,
+      "passes_initial_budget": true
+    },
+    {
+      "case": "14_same+1",
+      "current_bound_A": 0.014,
+      "passes_initial_budget": true
+    },
+    {
+      "case": "14_same+12",
+      "current_bound_A": 0.168,
+      "passes_initial_budget": false
+    }
+  ],
+  "integrity_commands": [
+    {
+      "command": "py -3 scripts/project.py verify",
+      "result": "PASS: 49 original V3 files unchanged."
+    },
+    {
+      "command": "py -3 scripts/verify_imports.py",
+      "result": "PASS: 263 matched; 466 local-data entries excluded by default; 0 errors."
+    }
+  ],
+  "preserved_paths": [
+    "electronics/architecture/T013-v1",
+    "data/summaries/T013-v1",
+    "software/legacy",
+    "software/analysis",
+    "source",
+    "STL_mm",
+    "PCB_mechanical_only",
+    "mechanical/archive"
+  ],
+  "prior_full_raw_data_integrity": "729 items passed in previous T013-v1 validation;not unnecessarily rehashed this revision",
+  "visual_review": "V2 framework PNG inspected;source attachment readable figures inspected",
+  "physical_validation": "NOT PERFORMED: no schematic,PCB,firmware,simulation,bench,thermal,or sample test"
+}

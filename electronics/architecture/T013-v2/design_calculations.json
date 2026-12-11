@@ -1,0 +1,116 @@
+{
+  "status": "analytical_checks_only_no_physical_test",
+  "fast_frame_bytes": 72,
+  "nominal_frames_per_second": 1000,
+  "nominal_bytes_per_second": 72000,
+  "nominal_bytes_per_hour": 259200000,
+  "burst_frames_per_second": 5000,
+  "burst_bytes_per_second": 360000,
+  "burst_bytes_per_hour": 1296000000,
+  "buffer_bytes": 98304,
+  "nominal_buffer_seconds": 1.3653333333333333,
+  "burst_buffer_seconds": 0.2730666666666667,
+  "adc_data_bits_per_frame": 384,
+  "dac_channels_available": 16,
+  "dac_channels_used": 14,
+  "adc_channels_available": 24,
+  "adc_channels_assigned": 24,
+  "relays_force": 19,
+  "relays_feedback": 15,
+  "coil_power_budget_W": 3.57,
+  "driver_channels_available": 35,
+  "shift_register_bits": 40,
+  "source_R_ohm": 1000,
+  "normal_single_source_into_0V_A": 0.012,
+  "source_R_selected_power_rating_W": 3,
+  "small_opamp_channels_budget": 46,
+  "typical_per_analog_rail_idle_A": 0.081,
+  "adc_5V_range_LSB_V": 0.000152587890625,
+  "ranges": [
+    {
+      "Rf_nominal_ohm": 100,
+      "working_current_A": 0.02,
+      "trip_current_A": 0.025,
+      "quantization_A_per_code_at_ADC_5V_range": 1.52587890625e-06
+    },
+    {
+      "Rf_nominal_ohm": 1000,
+      "working_current_A": 0.002,
+      "trip_current_A": 0.0025,
+      "quantization_A_per_code_at_ADC_5V_range": 1.52587890625e-07
+    },
+    {
+      "Rf_nominal_ohm": 10000,
+      "working_current_A": 0.0002,
+      "trip_current_A": 0.00025,
+      "quantization_A_per_code_at_ADC_5V_range": 1.52587890625e-08
+    },
+    {
+      "Rf_nominal_ohm": 100000,
+      "working_current_A": 2e-05,
+      "trip_current_A": 2.5e-05,
+      "quantization_A_per_code_at_ADC_5V_range": 1.52587890625e-09
+    }
+  ],
+  "feedback_bypass_state": [
+    {
+      "range": "R0",
+      "insert900": 0,
+      "insert9k": 0,
+      "insert90k": 0
+    },
+    {
+      "range": "R1",
+      "insert900": 1,
+      "insert9k": 0,
+      "insert90k": 0
+    },
+    {
+      "range": "R2",
+      "insert900": 1,
+      "insert9k": 1,
+      "insert90k": 0
+    },
+    {
+      "range": "R3",
+      "insert900": 1,
+      "insert9k": 1,
+      "insert90k": 1
+    }
+  ],
+  "architecture_version": "T013-v2",
+  "excitation_target_abs_V": 12,
+  "excitation_software_limits_V": [
+    1,
+    5,
+    12
+  ],
+  "drive_opamp_rail_abs_V": 15,
+  "tia_opamp_rail_abs_V": 12,
+  "drive_transfer_gain": 9.6,
+  "dac_ideal_LSB_at_drive_V": 0.0003662109375,
+  "dac_code_zero": 32768,
+  "dac_max_positive_V": 11.9996337890625,
+  "conservative_single_R_fault_voltage_V": 33,
+  "conservative_single_R_fault_power_W": 1.089,
+  "conservative_nominal_T_to_T_direct_current_A": 0.012,
+  "top_port_to_adc_nominal_gain": 0.5,
+  "top_default_equivalent_port_fullscale_V": 20,
+  "top_adc_code_width_referred_to_port_V": 0.0006103515625,
+  "slow_scale_gain": 0.08,
+  "slow_scale_offset_V": 1.65,
+  "slow_fault_input_abs_V": 16.5,
+  "slow_fault_scaled_min_V": 0.32999999999999985,
+  "slow_fault_scaled_max_V": 2.9699999999999998,
+  "tia_comparator_scale_gain": 0.08,
+  "tia_comparator_offset_V": 1.65,
+  "tia_comparator_threshold_low_V": 1.45,
+  "tia_comparator_threshold_high_V": 1.85,
+  "comparator_units_used": 18,
+  "comparator_units_available": 20,
+  "typical_15V_direct_idle_per_rail_A": 0.038,
+  "typical_12V_idle_per_rail_A": 0.043,
+  "top_divider_worst_load_per_loaded_rail_A": 0.0084,
+  "preflight_limit_A": 0.02,
+  "typical_raw_rail_running_budget_A": 0.10940000000000001
+}
