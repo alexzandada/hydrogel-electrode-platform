@@ -1,0 +1,7014 @@
+{
+  "project": "物理神经网络",
+  "captured_date": "2026-11-10",
+  "evidence": "live EasyEDA exports, three separate board netlists",
+  "counts": {
+    "main": 142,
+    "upper": 20,
+    "lower": 10
+  },
+  "controller": {
+    "module_ref": "U9",
+    "module_part": "XIAO SAMD21 Plus",
+    "mcu_part": "ATSAMD21G18A",
+    "logic_V": 3.3,
+    "arduino_variant": "XIAO_m0_plus"
+  },
+  "mcu_pins": [
+    {
+      "module": "U9",
+      "module_pad": 1,
+      "label": "D0",
+      "arduino_plus_index": 0,
+      "mcu_port": "PA02",
+      "net": "MCU_DAC",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 2,
+      "label": "D1",
+      "arduino_plus_index": 1,
+      "mcu_port": "PA04",
+      "net": "VEXC_ADC",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 3,
+      "label": "D2",
+      "arduino_plus_index": 2,
+      "mcu_port": "PA10",
+      "net": "EXC_EN_OD",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 4,
+      "label": "D3",
+      "arduino_plus_index": 3,
+      "mcu_port": "PA11",
+      "net": "",
+      "connected": false,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 5,
+      "label": "D4",
+      "arduino_plus_index": 4,
+      "mcu_port": "PA08",
+      "net": "I2C_SDA",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 6,
+      "label": "D5",
+      "arduino_plus_index": 5,
+      "mcu_port": "PA09",
+      "net": "I2C_SCL",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 7,
+      "label": "D6",
+      "arduino_plus_index": 6,
+      "mcu_port": "PB08",
+      "net": "UART_TX",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 8,
+      "label": "D7",
+      "arduino_plus_index": 7,
+      "mcu_port": "PB09",
+      "net": "UART_RX",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 9,
+      "label": "D8",
+      "arduino_plus_index": 8,
+      "mcu_port": "PA07",
+      "net": "SPI_SCLK",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 10,
+      "label": "D9",
+      "arduino_plus_index": 9,
+      "mcu_port": "PA05",
+      "net": "SPI_MISO",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 11,
+      "label": "D10",
+      "arduino_plus_index": 10,
+      "mcu_port": "PA06",
+      "net": "SPI_MOSI",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 12,
+      "label": "3V3_OUT",
+      "arduino_plus_index": null,
+      "mcu_port": "",
+      "net": "RST_3V3",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 13,
+      "label": "GND",
+      "arduino_plus_index": null,
+      "mcu_port": "",
+      "net": "GND",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 14,
+      "label": "VBUS",
+      "arduino_plus_index": null,
+      "mcu_port": "",
+      "net": "V5V",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 15,
+      "label": "D19",
+      "arduino_plus_index": 19,
+      "mcu_port": "PA19",
+      "net": "KEY2",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 16,
+      "label": "D20",
+      "arduino_plus_index": 20,
+      "mcu_port": "PA20",
+      "net": "ADC_CLK",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 17,
+      "label": "D21",
+      "arduino_plus_index": 21,
+      "mcu_port": "PA21",
+      "net": "KEY3",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 18,
+      "label": "D22",
+      "arduino_plus_index": 22,
+      "mcu_port": "PB10",
+      "net": "LED2",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 19,
+      "label": "D23",
+      "arduino_plus_index": 23,
+      "mcu_port": "PB11",
+      "net": "",
+      "connected": false,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 20,
+      "label": "D24",
+      "arduino_plus_index": 24,
+      "mcu_port": "PB23",
+      "net": "I1_CTRL",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 21,
+      "label": "D27",
+      "arduino_plus_index": 27,
+      "mcu_port": "PA18",
+      "net": "I3_CTRL",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 22,
+      "label": "D26",
+      "arduino_plus_index": 26,
+      "mcu_port": "PA22",
+      "net": "",
+      "connected": false,
+      "note": "D26 is unused; Wiki PB02 differs from official Plus variant PA22; confirm physical module before reuse."
+    },
+    {
+      "module": "U9",
+      "module_pad": 23,
+      "label": "D25",
+      "arduino_plus_index": 25,
+      "mcu_port": "PA23",
+      "net": "I2_CTRL",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 24,
+      "label": "NC",
+      "arduino_plus_index": null,
+      "mcu_port": "",
+      "net": "",
+      "connected": false,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 25,
+      "label": "D12",
+      "arduino_plus_index": 12,
+      "mcu_port": "PA28",
+      "net": "SPI_CS_N",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 26,
+      "label": "D13",
+      "arduino_plus_index": 13,
+      "mcu_port": "PA17",
+      "net": "",
+      "connected": false,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 27,
+      "label": "D14",
+      "arduino_plus_index": 14,
+      "mcu_port": "PA16",
+      "net": "",
+      "connected": false,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 28,
+      "label": "D15",
+      "arduino_plus_index": 15,
+      "mcu_port": "PA15",
+      "net": "ADC_SYNC_N",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 29,
+      "label": "D16",
+      "arduino_plus_index": 16,
+      "mcu_port": "PA14",
+      "net": "LED1",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 30,
+      "label": "D17",
+      "arduino_plus_index": 17,
+      "mcu_port": "PA13",
+      "net": "ADC_DRDY_N",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 31,
+      "label": "D18",
+      "arduino_plus_index": 18,
+      "mcu_port": "PA12",
+      "net": "KEY1",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 32,
+      "label": "SWDIO",
+      "arduino_plus_index": null,
+      "mcu_port": "PA31",
+      "net": "MCU_SWDIO",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 33,
+      "label": "SWCLK",
+      "arduino_plus_index": null,
+      "mcu_port": "PA30",
+      "net": "MCU_SWCLK",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 34,
+      "label": "RST",
+      "arduino_plus_index": null,
+      "mcu_port": "RESETN",
+      "net": "MCU_RST",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 35,
+      "label": "GND",
+      "arduino_plus_index": null,
+      "mcu_port": "",
+      "net": "GND",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 36,
+      "label": "NC",
+      "arduino_plus_index": null,
+      "mcu_port": "",
+      "net": "",
+      "connected": false,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 37,
+      "label": "NC",
+      "arduino_plus_index": null,
+      "mcu_port": "",
+      "net": "",
+      "connected": false,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 38,
+      "label": "NC",
+      "arduino_plus_index": null,
+      "mcu_port": "",
+      "net": "",
+      "connected": false,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 39,
+      "label": "3V3_OUT",
+      "arduino_plus_index": null,
+      "mcu_port": "",
+      "net": "ADC_D3V3",
+      "connected": true,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 40,
+      "label": "VBAT",
+      "arduino_plus_index": null,
+      "mcu_port": "",
+      "net": "",
+      "connected": false,
+      "note": ""
+    },
+    {
+      "module": "U9",
+      "module_pad": 41,
+      "label": "GND",
+      "arduino_plus_index": null,
+      "mcu_port": "",
+      "net": "GND",
+      "connected": true,
+      "note": ""
+    }
+  ],
+  "electrodes": [
+    {
+      "electrode": "E01",
+      "net": "T01",
+      "board": "upper",
+      "logical_group": "upper_input",
+      "logical_channel": 1,
+      "mask_bit": 0,
+      "control_net": "I1_CTRL",
+      "control_device": "U9",
+      "control_pin": 20,
+      "control_label": "D24",
+      "mcu_port": "PB23",
+      "arduino_plus_index": 24,
+      "mcp_bank": "",
+      "mcp_bit": null,
+      "uln_ref": "U25",
+      "uln_input_pin": 1,
+      "uln_output_pin": 18,
+      "led_resistor": "R36",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U15",
+      "ssr_led_anode_pin": 1,
+      "ssr_led_cathode_pin": 2,
+      "ssr_load_pins": [
+        7,
+        8
+      ],
+      "main_connector": "U28",
+      "connector_pin": 5,
+      "remote_connector": "U28",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E02",
+      "net": "T02",
+      "board": "upper",
+      "logical_group": "upper_input",
+      "logical_channel": 2,
+      "mask_bit": 1,
+      "control_net": "I2_CTRL",
+      "control_device": "U9",
+      "control_pin": 23,
+      "control_label": "D25",
+      "mcu_port": "PA23",
+      "arduino_plus_index": 25,
+      "mcp_bank": "",
+      "mcp_bit": null,
+      "uln_ref": "U25",
+      "uln_input_pin": 2,
+      "uln_output_pin": 17,
+      "led_resistor": "R41",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U15",
+      "ssr_led_anode_pin": 3,
+      "ssr_led_cathode_pin": 4,
+      "ssr_load_pins": [
+        5,
+        6
+      ],
+      "main_connector": "U28",
+      "connector_pin": 4,
+      "remote_connector": "U28",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E03",
+      "net": "T03",
+      "board": "upper",
+      "logical_group": "upper_input",
+      "logical_channel": 3,
+      "mask_bit": 2,
+      "control_net": "I3_CTRL",
+      "control_device": "U9",
+      "control_pin": 21,
+      "control_label": "D27",
+      "mcu_port": "PA18",
+      "arduino_plus_index": 27,
+      "mcp_bank": "",
+      "mcp_bit": null,
+      "uln_ref": "U25",
+      "uln_input_pin": 3,
+      "uln_output_pin": 16,
+      "led_resistor": "R37",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U16",
+      "ssr_led_anode_pin": 1,
+      "ssr_led_cathode_pin": 2,
+      "ssr_load_pins": [
+        7,
+        8
+      ],
+      "main_connector": "U28",
+      "connector_pin": 3,
+      "remote_connector": "U28",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E04",
+      "net": "T04",
+      "board": "upper",
+      "logical_group": "upper_input",
+      "logical_channel": 4,
+      "mask_bit": 3,
+      "control_net": "I4_CTRL",
+      "control_device": "U31",
+      "control_pin": 21,
+      "control_label": "GPA0",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "A",
+      "mcp_bit": 0,
+      "uln_ref": "U25",
+      "uln_input_pin": 4,
+      "uln_output_pin": 15,
+      "led_resistor": "R42",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U16",
+      "ssr_led_anode_pin": 3,
+      "ssr_led_cathode_pin": 4,
+      "ssr_load_pins": [
+        5,
+        6
+      ],
+      "main_connector": "U28",
+      "connector_pin": 2,
+      "remote_connector": "U28",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E05",
+      "net": "T05",
+      "board": "upper",
+      "logical_group": "upper_input",
+      "logical_channel": 5,
+      "mask_bit": 4,
+      "control_net": "I5_CTRL",
+      "control_device": "U31",
+      "control_pin": 22,
+      "control_label": "GPA1",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "A",
+      "mcp_bit": 1,
+      "uln_ref": "U25",
+      "uln_input_pin": 5,
+      "uln_output_pin": 14,
+      "led_resistor": "R38",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U17",
+      "ssr_led_anode_pin": 1,
+      "ssr_led_cathode_pin": 2,
+      "ssr_load_pins": [
+        7,
+        8
+      ],
+      "main_connector": "U28",
+      "connector_pin": 1,
+      "remote_connector": "U28",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E06",
+      "net": "T06",
+      "board": "upper",
+      "logical_group": "upper_input",
+      "logical_channel": 6,
+      "mask_bit": 5,
+      "control_net": "I6_CTRL",
+      "control_device": "U31",
+      "control_pin": 23,
+      "control_label": "GPA2",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "A",
+      "mcp_bit": 2,
+      "uln_ref": "U25",
+      "uln_input_pin": 6,
+      "uln_output_pin": 13,
+      "led_resistor": "R43",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U17",
+      "ssr_led_anode_pin": 3,
+      "ssr_led_cathode_pin": 4,
+      "ssr_load_pins": [
+        5,
+        6
+      ],
+      "main_connector": "U29",
+      "connector_pin": 9,
+      "remote_connector": "U29",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E07",
+      "net": "T07",
+      "board": "upper",
+      "logical_group": "upper_input",
+      "logical_channel": 7,
+      "mask_bit": 6,
+      "control_net": "I7_CTRL",
+      "control_device": "U31",
+      "control_pin": 24,
+      "control_label": "GPA3",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "A",
+      "mcp_bit": 3,
+      "uln_ref": "U25",
+      "uln_input_pin": 7,
+      "uln_output_pin": 12,
+      "led_resistor": "R39",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U18",
+      "ssr_led_anode_pin": 1,
+      "ssr_led_cathode_pin": 2,
+      "ssr_load_pins": [
+        7,
+        8
+      ],
+      "main_connector": "U29",
+      "connector_pin": 8,
+      "remote_connector": "U29",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E08",
+      "net": "T08",
+      "board": "upper",
+      "logical_group": "upper_input",
+      "logical_channel": 8,
+      "mask_bit": 7,
+      "control_net": "I8_CTRL",
+      "control_device": "U31",
+      "control_pin": 25,
+      "control_label": "GPA4",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "A",
+      "mcp_bit": 4,
+      "uln_ref": "U25",
+      "uln_input_pin": 8,
+      "uln_output_pin": 11,
+      "led_resistor": "R44",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U18",
+      "ssr_led_anode_pin": 3,
+      "ssr_led_cathode_pin": 4,
+      "ssr_load_pins": [
+        5,
+        6
+      ],
+      "main_connector": "U29",
+      "connector_pin": 7,
+      "remote_connector": "U29",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E09",
+      "net": "T09",
+      "board": "upper",
+      "logical_group": "upper_input",
+      "logical_channel": 9,
+      "mask_bit": 8,
+      "control_net": "I9_CTRL",
+      "control_device": "U31",
+      "control_pin": 26,
+      "control_label": "GPA5",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "A",
+      "mcp_bit": 5,
+      "uln_ref": "U26",
+      "uln_input_pin": 1,
+      "uln_output_pin": 18,
+      "led_resistor": "R40",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U19",
+      "ssr_led_anode_pin": 1,
+      "ssr_led_cathode_pin": 2,
+      "ssr_load_pins": [
+        7,
+        8
+      ],
+      "main_connector": "U29",
+      "connector_pin": 6,
+      "remote_connector": "U29",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E10",
+      "net": "T10",
+      "board": "upper",
+      "logical_group": "upper_input",
+      "logical_channel": 10,
+      "mask_bit": 9,
+      "control_net": "I10_CTRL",
+      "control_device": "U31",
+      "control_pin": 27,
+      "control_label": "GPA6",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "A",
+      "mcp_bit": 6,
+      "uln_ref": "U26",
+      "uln_input_pin": 2,
+      "uln_output_pin": 17,
+      "led_resistor": "R45",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U19",
+      "ssr_led_anode_pin": 3,
+      "ssr_led_cathode_pin": 4,
+      "ssr_load_pins": [
+        5,
+        6
+      ],
+      "main_connector": "U29",
+      "connector_pin": 5,
+      "remote_connector": "U29",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E11",
+      "net": "T11",
+      "board": "upper",
+      "logical_group": "upper_input",
+      "logical_channel": 11,
+      "mask_bit": 10,
+      "control_net": "I11_CTRL",
+      "control_device": "U31",
+      "control_pin": 28,
+      "control_label": "GPA7",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "A",
+      "mcp_bit": 7,
+      "uln_ref": "U26",
+      "uln_input_pin": 3,
+      "uln_output_pin": 16,
+      "led_resistor": "R46",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U20",
+      "ssr_led_anode_pin": 1,
+      "ssr_led_cathode_pin": 2,
+      "ssr_load_pins": [
+        7,
+        8
+      ],
+      "main_connector": "U29",
+      "connector_pin": 4,
+      "remote_connector": "U29",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E12",
+      "net": "T12",
+      "board": "upper",
+      "logical_group": "upper_input",
+      "logical_channel": 12,
+      "mask_bit": 11,
+      "control_net": "I12_CTRL",
+      "control_device": "U31",
+      "control_pin": 1,
+      "control_label": "GPB0",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "B",
+      "mcp_bit": 0,
+      "uln_ref": "U26",
+      "uln_input_pin": 4,
+      "uln_output_pin": 15,
+      "led_resistor": "R51",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U20",
+      "ssr_led_anode_pin": 3,
+      "ssr_led_cathode_pin": 4,
+      "ssr_load_pins": [
+        5,
+        6
+      ],
+      "main_connector": "U29",
+      "connector_pin": 3,
+      "remote_connector": "U29",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E13",
+      "net": "T13",
+      "board": "upper",
+      "logical_group": "upper_input",
+      "logical_channel": 13,
+      "mask_bit": 12,
+      "control_net": "I13_CTRL",
+      "control_device": "U31",
+      "control_pin": 2,
+      "control_label": "GPB1",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "B",
+      "mcp_bit": 1,
+      "uln_ref": "U26",
+      "uln_input_pin": 5,
+      "uln_output_pin": 14,
+      "led_resistor": "R47",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U21",
+      "ssr_led_anode_pin": 1,
+      "ssr_led_cathode_pin": 2,
+      "ssr_load_pins": [
+        7,
+        8
+      ],
+      "main_connector": "U29",
+      "connector_pin": 2,
+      "remote_connector": "U29",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E14",
+      "net": "T14",
+      "board": "upper",
+      "logical_group": "upper_input",
+      "logical_channel": 14,
+      "mask_bit": 13,
+      "control_net": "I14_CTRL",
+      "control_device": "U31",
+      "control_pin": 3,
+      "control_label": "GPB2",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "B",
+      "mcp_bit": 2,
+      "uln_ref": "U26",
+      "uln_input_pin": 6,
+      "uln_output_pin": 13,
+      "led_resistor": "R52",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U21",
+      "ssr_led_anode_pin": 3,
+      "ssr_led_cathode_pin": 4,
+      "ssr_load_pins": [
+        5,
+        6
+      ],
+      "main_connector": "U29",
+      "connector_pin": 1,
+      "remote_connector": "U29",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E15",
+      "net": "T15",
+      "board": "lower",
+      "logical_group": "lower_return",
+      "logical_channel": 1,
+      "mask_bit": 0,
+      "control_net": "O1_CTRL",
+      "control_device": "U31",
+      "control_pin": 4,
+      "control_label": "GPB3",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "B",
+      "mcp_bit": 3,
+      "uln_ref": "U26",
+      "uln_input_pin": 7,
+      "uln_output_pin": 12,
+      "led_resistor": "R48",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U22",
+      "ssr_led_anode_pin": 1,
+      "ssr_led_cathode_pin": 2,
+      "ssr_load_pins": [
+        7,
+        8
+      ],
+      "main_connector": "U30",
+      "connector_pin": 1,
+      "remote_connector": "U30",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E16",
+      "net": "T16",
+      "board": "lower",
+      "logical_group": "lower_return",
+      "logical_channel": 2,
+      "mask_bit": 1,
+      "control_net": "O2_CTRL",
+      "control_device": "U31",
+      "control_pin": 5,
+      "control_label": "GPB4",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "B",
+      "mcp_bit": 4,
+      "uln_ref": "U26",
+      "uln_input_pin": 8,
+      "uln_output_pin": 11,
+      "led_resistor": "R53",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U22",
+      "ssr_led_anode_pin": 3,
+      "ssr_led_cathode_pin": 4,
+      "ssr_load_pins": [
+        5,
+        6
+      ],
+      "main_connector": "U30",
+      "connector_pin": 2,
+      "remote_connector": "U30",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E17",
+      "net": "T17",
+      "board": "lower",
+      "logical_group": "lower_return",
+      "logical_channel": 3,
+      "mask_bit": 2,
+      "control_net": "O3_CTRL",
+      "control_device": "U31",
+      "control_pin": 6,
+      "control_label": "GPB5",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "B",
+      "mcp_bit": 5,
+      "uln_ref": "U27",
+      "uln_input_pin": 1,
+      "uln_output_pin": 18,
+      "led_resistor": "R49",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U23",
+      "ssr_led_anode_pin": 1,
+      "ssr_led_cathode_pin": 2,
+      "ssr_load_pins": [
+        7,
+        8
+      ],
+      "main_connector": "U30",
+      "connector_pin": 3,
+      "remote_connector": "U30",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E18",
+      "net": "T18",
+      "board": "lower",
+      "logical_group": "lower_return",
+      "logical_channel": 4,
+      "mask_bit": 3,
+      "control_net": "O4_CTRL",
+      "control_device": "U31",
+      "control_pin": 7,
+      "control_label": "GPB6",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "B",
+      "mcp_bit": 6,
+      "uln_ref": "U27",
+      "uln_input_pin": 2,
+      "uln_output_pin": 17,
+      "led_resistor": "R54",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U23",
+      "ssr_led_anode_pin": 3,
+      "ssr_led_cathode_pin": 4,
+      "ssr_load_pins": [
+        5,
+        6
+      ],
+      "main_connector": "U30",
+      "connector_pin": 4,
+      "remote_connector": "U30",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    },
+    {
+      "electrode": "E19",
+      "net": "T19",
+      "board": "lower",
+      "logical_group": "lower_return",
+      "logical_channel": 5,
+      "mask_bit": 4,
+      "control_net": "O5_CTRL",
+      "control_device": "U31",
+      "control_pin": 8,
+      "control_label": "GPB7",
+      "mcu_port": "",
+      "arduino_plus_index": null,
+      "mcp_bank": "B",
+      "mcp_bit": 7,
+      "uln_ref": "U27",
+      "uln_input_pin": 3,
+      "uln_output_pin": 16,
+      "led_resistor": "R50",
+      "led_resistor_value": "620Ω",
+      "ssr_ref": "U24",
+      "ssr_led_anode_pin": 1,
+      "ssr_led_cathode_pin": 2,
+      "ssr_load_pins": [
+        7,
+        8
+      ],
+      "main_connector": "U30",
+      "connector_pin": 5,
+      "remote_connector": "U30",
+      "active_level": "HIGH enables ULN sink and closes SSR; LOW disables"
+    }
+  ],
+  "adc_channels": [
+    {
+      "adc_channel": 0,
+      "electrode": "E15",
+      "electrode_net": "T15",
+      "return_channel": 1,
+      "sense_net": "IS01_P",
+      "shunt_ref": "RS1",
+      "shunt_ohm": 0.05,
+      "shunt_part": "WSL2512R0500FEA",
+      "positive_series_resistor": "R22",
+      "negative_series_resistor": "R20",
+      "positive_resistor_ohm": 1000,
+      "negative_resistor_ohm": 1000,
+      "differential_capacitor": "C27",
+      "differential_capacitance_F": 1e-08,
+      "positive_adc_pin": 29,
+      "negative_adc_pin": 30
+    },
+    {
+      "adc_channel": 1,
+      "electrode": "E16",
+      "electrode_net": "T16",
+      "return_channel": 2,
+      "sense_net": "IS02_P",
+      "shunt_ref": "RS4",
+      "shunt_ohm": 0.05,
+      "shunt_part": "WSL2512R0500FEA",
+      "positive_series_resistor": "R16",
+      "negative_series_resistor": "R18",
+      "positive_resistor_ohm": 1000,
+      "negative_resistor_ohm": 1000,
+      "differential_capacitor": "C25",
+      "differential_capacitance_F": 1e-08,
+      "positive_adc_pin": 32,
+      "negative_adc_pin": 31
+    },
+    {
+      "adc_channel": 2,
+      "electrode": "E17",
+      "electrode_net": "T17",
+      "return_channel": 3,
+      "sense_net": "IS03_P",
+      "shunt_ref": "RS2",
+      "shunt_ohm": 0.05,
+      "shunt_part": "WSL2512R0500FEA",
+      "positive_series_resistor": "R14",
+      "negative_series_resistor": "R15",
+      "positive_resistor_ohm": 1000,
+      "negative_resistor_ohm": 1000,
+      "differential_capacitor": "C24",
+      "differential_capacitance_F": 1e-08,
+      "positive_adc_pin": 1,
+      "negative_adc_pin": 2
+    },
+    {
+      "adc_channel": 3,
+      "electrode": "E18",
+      "electrode_net": "T18",
+      "return_channel": 4,
+      "sense_net": "IS04_P",
+      "shunt_ref": "RS5",
+      "shunt_ohm": 0.05,
+      "shunt_part": "WSL2512R0500FEA",
+      "positive_series_resistor": "R19",
+      "negative_series_resistor": "R17",
+      "positive_resistor_ohm": 1000,
+      "negative_resistor_ohm": 1000,
+      "differential_capacitor": "C26",
+      "differential_capacitance_F": 1e-08,
+      "positive_adc_pin": 4,
+      "negative_adc_pin": 3
+    },
+    {
+      "adc_channel": 4,
+      "electrode": "E19",
+      "electrode_net": "T19",
+      "return_channel": 5,
+      "sense_net": "IS05_P",
+      "shunt_ref": "RS3",
+      "shunt_ohm": 0.05,
+      "shunt_part": "WSL2512R0500FEA",
+      "positive_series_resistor": "R21",
+      "negative_series_resistor": "R23",
+      "positive_resistor_ohm": 1000,
+      "negative_resistor_ohm": 1000,
+      "differential_capacitor": "C28",
+      "differential_capacitance_F": 1e-08,
+      "positive_adc_pin": 5,
+      "negative_adc_pin": 6
+    }
+  ],
+  "mcp23017": {
+    "ref": "U31",
+    "part": "MCP23017T-E/SS",
+    "i2c_address_7bit": 32,
+    "reset_gpio": null,
+    "interrupts_connected": false,
+    "control_high_is_on": true,
+    "mapping_formula": {
+      "OLATA": "(upper_mask >> 3) & 0xff",
+      "OLATB": "((upper_mask >> 11) & 0x07) | ((return_mask & 0x1f) << 3)"
+    }
+  },
+  "all_components": {
+    "main": {
+      "U1": {
+        "part": "TPS5430DDAR",
+        "value": null,
+        "footprint_uuid": "370ee509e0629e08",
+        "pins": {
+          "1": {
+            "name": "BOOT",
+            "number": "1",
+            "net": "$1I123\\$1N442",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "NC",
+            "number": "2",
+            "net": "",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "NC",
+            "number": "3",
+            "net": "",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "VSENSE",
+            "number": "4",
+            "net": "$1I123\\FB",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "ENA",
+            "number": "5",
+            "net": "EXC_EN_OD",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "GND",
+            "number": "6",
+            "net": "GND",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "VIN",
+            "number": "7",
+            "net": "VIN_EXC",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "PH",
+            "number": "8",
+            "net": "$1I123\\$1N869",
+            "props": {
+              "Pin Number": "8"
+            }
+          },
+          "9": {
+            "name": "PowerPAD",
+            "number": "9",
+            "net": "GND",
+            "props": {
+              "Pin Number": "9"
+            }
+          }
+        }
+      },
+      "C6": {
+        "part": "HGC1206R7106K500NSPJ",
+        "value": "10uF",
+        "footprint_uuid": "d6b17f3d104c0f68",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "VIN_EXC",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C7": {
+        "part": "HGC1206R7106K500NSPJ",
+        "value": "10uF",
+        "footprint_uuid": "d6b17f3d104c0f68",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "VIN_EXC",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C4": {
+        "part": "0603B103K500NT",
+        "value": "10nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$1I123\\$1N442",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$1I123\\$1N869",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R1": {
+        "part": "0603WAF100JT5E",
+        "value": "10Ω",
+        "footprint_uuid": "b24a88e29a975f08",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$1I123\\$1N869",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$1I123\\$1N644",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C1": {
+        "part": "0603B471K500NT",
+        "value": "470pF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$1I123\\$1N644",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "D1": {
+        "part": "SS54",
+        "value": null,
+        "footprint_uuid": "536e4b7f957d8916",
+        "pins": {
+          "1": {
+            "name": "A",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "K",
+            "number": "2",
+            "net": "$1I123\\$1N869",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "L1": {
+        "part": "FXL0630-150-M",
+        "value": "15uH",
+        "footprint_uuid": "7a1b9b83639c98c7",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$1I123\\$1N869",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C2": {
+        "part": "CC0603KRX7R9BB104",
+        "value": "100nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C5": {
+        "part": "CC0603KRX7R9BB104",
+        "value": "100nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "VIN_EXC",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "U2$CBB1": {
+        "part": "TCJD227M016R0035E",
+        "value": "220uF",
+        "footprint_uuid": "d91eff57a1ecafc5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "U2": {
+        "part": "TPS5430DDAR",
+        "value": null,
+        "footprint_uuid": "370ee509e0629e08",
+        "pins": {
+          "1": {
+            "name": "BOOT",
+            "number": "1",
+            "net": "$1I159\\$1N442",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "NC",
+            "number": "2",
+            "net": "",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "NC",
+            "number": "3",
+            "net": "",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "VSENSE",
+            "number": "4",
+            "net": "$1I159\\FB",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "ENA",
+            "number": "5",
+            "net": "$1I159\\ENABLE",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "GND",
+            "number": "6",
+            "net": "GND",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "VIN",
+            "number": "7",
+            "net": "VIN_POWER",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "PH",
+            "number": "8",
+            "net": "$1I159\\$1N869",
+            "props": {
+              "Pin Number": "8"
+            }
+          },
+          "9": {
+            "name": "PowerPAD",
+            "number": "9",
+            "net": "GND",
+            "props": {
+              "Pin Number": "9"
+            }
+          }
+        }
+      },
+      "C13": {
+        "part": "HGC1206R7106K500NSPJ",
+        "value": "10uF",
+        "footprint_uuid": "d6b17f3d104c0f68",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "VIN_POWER",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C14": {
+        "part": "HGC1206R7106K500NSPJ",
+        "value": "10uF",
+        "footprint_uuid": "d6b17f3d104c0f68",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "VIN_POWER",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C11": {
+        "part": "0603B103K500NT",
+        "value": "10nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$1I159\\$1N442",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$1I159\\$1N869",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R2": {
+        "part": "0603WAF100JT5E",
+        "value": "10Ω",
+        "footprint_uuid": "b24a88e29a975f08",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$1I159\\$1N869",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$1I159\\$1N644",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C8": {
+        "part": "0603B471K500NT",
+        "value": "470pF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$1I159\\$1N644",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "D2": {
+        "part": "SS54",
+        "value": null,
+        "footprint_uuid": "536e4b7f957d8916",
+        "pins": {
+          "1": {
+            "name": "A",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "K",
+            "number": "2",
+            "net": "$1I159\\$1N869",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "L2": {
+        "part": "FXL0630-150-M",
+        "value": "15uH",
+        "footprint_uuid": "7a1b9b83639c98c7",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$1I159\\$1N869",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C9": {
+        "part": "CC0603KRX7R9BB104",
+        "value": "100nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C12": {
+        "part": "CC0603KRX7R9BB104",
+        "value": "100nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "VIN_POWER",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "U2$CBB2": {
+        "part": "TCJD227M016R0035E",
+        "value": "220uF",
+        "footprint_uuid": "d91eff57a1ecafc5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C22": {
+        "part": "FCC0603B104K500CT",
+        "value": "100nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "VEXC_ADC",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R8": {
+        "part": "0603WAF4992T5E",
+        "value": "49.9kΩ",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "VEXC_ADC",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R9": {
+        "part": "0603WAF1002T5E",
+        "value": "10kΩ",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "VEXC_ADC",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "DC1": {
+        "part": "DC-005-A200",
+        "value": null,
+        "footprint_uuid": "26af8e749f31c617",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "VIN_DC",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "GND",
+            "props": {
+              "Pin Number": "3"
+            }
+          }
+        }
+      },
+      "R3": {
+        "part": "FRC0603F3162TS",
+        "value": "31.6kΩ",
+        "footprint_uuid": "b24a88e29a975f08",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$1I123\\FB",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R6": {
+        "part": "0603WAF5601T5E",
+        "value": "5.6kΩ",
+        "footprint_uuid": "b24a88e29a975f08",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$1I123\\FB",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "U6": {
+        "part": "RT9013-33GB",
+        "value": null,
+        "footprint_uuid": "859b661174574937",
+        "pins": {
+          "1": {
+            "name": "VIN",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "GND",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "EN",
+            "number": "3",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "NC",
+            "number": "4",
+            "net": "",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "VOUT",
+            "number": "5",
+            "net": "V3V3",
+            "props": {
+              "Pin Number": "5"
+            }
+          }
+        }
+      },
+      "C19": {
+        "part": "0603B105K250NT",
+        "value": "1uF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C23": {
+        "part": "0603B105K250NT",
+        "value": "1uF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "V3V3",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C18": {
+        "part": "CL10A106MA8NRNC",
+        "value": "10uF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R4": {
+        "part": "0603WAF1002T5E",
+        "value": "10kΩ",
+        "footprint_uuid": "b24a88e29a975f08",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$1I159\\FB",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R7": {
+        "part": "0603WAF3241T5E",
+        "value": "3.24kΩ",
+        "footprint_uuid": "b24a88e29a975f08",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$1I159\\FB",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "U3": {
+        "part": "RT9013-33GB",
+        "value": null,
+        "footprint_uuid": "859b661174574937",
+        "pins": {
+          "1": {
+            "name": "VIN",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "GND",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "EN",
+            "number": "3",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "NC",
+            "number": "4",
+            "net": "",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "VOUT",
+            "number": "5",
+            "net": "ADC_3V3",
+            "props": {
+              "Pin Number": "5"
+            }
+          }
+        }
+      },
+      "C16": {
+        "part": "0603B105K250NT",
+        "value": "1uF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C17": {
+        "part": "0603B105K250NT",
+        "value": "1uF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "ADC_3V3",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C15": {
+        "part": "CL10A106MA8NRNC",
+        "value": "10uF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "D3": {
+        "part": "BZT52C15",
+        "value": null,
+        "footprint_uuid": "8ea90ca1538b5a5a",
+        "pins": {
+          "1": {
+            "name": "C",
+            "number": "1",
+            "net": "$1N96",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "A",
+            "number": "2",
+            "net": "$1N97",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "D4": {
+        "part": "BZT52C15",
+        "value": null,
+        "footprint_uuid": "8ea90ca1538b5a5a",
+        "pins": {
+          "1": {
+            "name": "C",
+            "number": "1",
+            "net": "$1N99",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "A",
+            "number": "2",
+            "net": "$1N101",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C20": {
+        "part": "CC0603KRX7R9BB104",
+        "value": "100nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "PWR_SIG",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "VIN_DC",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C21": {
+        "part": "CC0603KRX7R9BB104",
+        "value": "100nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$1N100",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "VIN_DC",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R10": {
+        "part": "0603WAF1002T5E",
+        "value": "10kΩ",
+        "footprint_uuid": "bac6a248b07d4e66",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$1N96",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "VIN_DC",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R11": {
+        "part": "0603WAF1002T5E",
+        "value": "10kΩ",
+        "footprint_uuid": "bac6a248b07d4e66",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$1N99",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "VIN_DC",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R12": {
+        "part": "RC0603FR-071KL",
+        "value": "1kΩ",
+        "footprint_uuid": "bac6a248b07d4e66",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$1N97",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R13": {
+        "part": "RC0603FR-071KL",
+        "value": "1kΩ",
+        "footprint_uuid": "bac6a248b07d4e66",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$1N101",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "U8": {
+        "part": "MTS-102",
+        "value": null,
+        "footprint_uuid": "e8fe14e4cdc9194c",
+        "pins": {
+          "1": {
+            "name": "ON",
+            "number": "1",
+            "net": "PWR_SIG",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "COMM",
+            "number": "2",
+            "net": "$1N100",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "NC",
+            "number": "3",
+            "net": "$1N99",
+            "props": {
+              "Pin Number": "3"
+            }
+          }
+        }
+      },
+      "U7": {
+        "part": "MTS-102",
+        "value": null,
+        "footprint_uuid": "e8fe14e4cdc9194c",
+        "pins": {
+          "1": {
+            "name": "ON",
+            "number": "1",
+            "net": "$1N97",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "COMM",
+            "number": "2",
+            "net": "PWR_SIG",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "NC",
+            "number": "3",
+            "net": "$1N96",
+            "props": {
+              "Pin Number": "3"
+            }
+          }
+        }
+      },
+      "U4": {
+        "part": "AGM30P110A",
+        "value": null,
+        "footprint_uuid": "6e553aa6d4e02106",
+        "pins": {
+          "1": {
+            "name": "S",
+            "number": "1",
+            "net": "VIN_DC",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "S",
+            "number": "2",
+            "net": "VIN_DC",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "S",
+            "number": "3",
+            "net": "VIN_DC",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "G",
+            "number": "4",
+            "net": "PWR_SIG",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "D",
+            "number": "5",
+            "net": "VIN_POWER",
+            "props": {
+              "Pin Number": "5"
+            }
+          }
+        }
+      },
+      "U5": {
+        "part": "AGM30P110A",
+        "value": null,
+        "footprint_uuid": "6e553aa6d4e02106",
+        "pins": {
+          "1": {
+            "name": "S",
+            "number": "1",
+            "net": "VIN_DC",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "S",
+            "number": "2",
+            "net": "VIN_DC",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "S",
+            "number": "3",
+            "net": "VIN_DC",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "G",
+            "number": "4",
+            "net": "$1N100",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "D",
+            "number": "5",
+            "net": "VIN_EXC",
+            "props": {
+              "Pin Number": "5"
+            }
+          }
+        }
+      },
+      "R5": {
+        "part": "0603WAF1002T5E",
+        "value": "10kΩ",
+        "footprint_uuid": "b24a88e29a975f08",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$1I123\\FB",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "MCU_DAC",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "M1": {
+        "part": "梅花焊盘 m3_3",
+        "value": null,
+        "footprint_uuid": "3cb513112c521eb9",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "",
+            "props": {
+              "Pin Number": "1"
+            }
+          }
+        }
+      },
+      "M2": {
+        "part": "梅花焊盘 m3_3",
+        "value": null,
+        "footprint_uuid": "3cb513112c521eb9",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "",
+            "props": {
+              "Pin Number": "1"
+            }
+          }
+        }
+      },
+      "M3": {
+        "part": "梅花焊盘 m3_3",
+        "value": null,
+        "footprint_uuid": "3cb513112c521eb9",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "",
+            "props": {
+              "Pin Number": "1"
+            }
+          }
+        }
+      },
+      "J1": {
+        "part": "2.54-1*4P母",
+        "value": null,
+        "footprint_uuid": "bd2cd9dcf204fed2",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "V3V3",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "I2C_SCL",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "I2C_SDA",
+            "props": {
+              "Pin Number": "4"
+            }
+          }
+        }
+      },
+      "U9": {
+        "part": "XIAO-SAMD21-Plus-SMD",
+        "value": "XIAO SAMD21 Plus",
+        "footprint_uuid": "5f961ec088c408e7",
+        "pins": {
+          "1": {
+            "name": "D0",
+            "number": "1",
+            "net": "MCU_DAC",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "D1",
+            "number": "2",
+            "net": "VEXC_ADC",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "D2",
+            "number": "3",
+            "net": "EXC_EN_OD",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "D3",
+            "number": "4",
+            "net": "",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "D4",
+            "number": "5",
+            "net": "I2C_SDA",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "D5",
+            "number": "6",
+            "net": "I2C_SCL",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "D6",
+            "number": "7",
+            "net": "UART_TX",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "D7",
+            "number": "8",
+            "net": "UART_RX",
+            "props": {
+              "Pin Number": "8"
+            }
+          },
+          "9": {
+            "name": "D8",
+            "number": "9",
+            "net": "SPI_SCLK",
+            "props": {
+              "Pin Number": "9"
+            }
+          },
+          "10": {
+            "name": "D9",
+            "number": "10",
+            "net": "SPI_MISO",
+            "props": {
+              "Pin Number": "10"
+            }
+          },
+          "11": {
+            "name": "D10",
+            "number": "11",
+            "net": "SPI_MOSI",
+            "props": {
+              "Pin Number": "11"
+            }
+          },
+          "12": {
+            "name": "3V3_OUT",
+            "number": "12",
+            "net": "RST_3V3",
+            "props": {
+              "Pin Number": "12"
+            }
+          },
+          "13": {
+            "name": "GND",
+            "number": "13",
+            "net": "GND",
+            "props": {
+              "Pin Number": "13"
+            }
+          },
+          "14": {
+            "name": "VBUS",
+            "number": "14",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "14"
+            }
+          },
+          "15": {
+            "name": "D19",
+            "number": "15",
+            "net": "KEY2",
+            "props": {
+              "Pin Number": "15"
+            }
+          },
+          "16": {
+            "name": "D20",
+            "number": "16",
+            "net": "ADC_CLK",
+            "props": {
+              "Pin Number": "16"
+            }
+          },
+          "17": {
+            "name": "D21",
+            "number": "17",
+            "net": "KEY3",
+            "props": {
+              "Pin Number": "17"
+            }
+          },
+          "18": {
+            "name": "D22",
+            "number": "18",
+            "net": "LED2",
+            "props": {
+              "Pin Number": "18"
+            }
+          },
+          "19": {
+            "name": "D23",
+            "number": "19",
+            "net": "",
+            "props": {
+              "Pin Number": "19"
+            }
+          },
+          "20": {
+            "name": "D24",
+            "number": "20",
+            "net": "I1_CTRL",
+            "props": {
+              "Pin Number": "20"
+            }
+          },
+          "21": {
+            "name": "D27",
+            "number": "21",
+            "net": "I3_CTRL",
+            "props": {
+              "Pin Number": "21"
+            }
+          },
+          "22": {
+            "name": "D26",
+            "number": "22",
+            "net": "",
+            "props": {
+              "Pin Number": "22"
+            }
+          },
+          "23": {
+            "name": "D25",
+            "number": "23",
+            "net": "I2_CTRL",
+            "props": {
+              "Pin Number": "23"
+            }
+          },
+          "24": {
+            "name": "NC",
+            "number": "24",
+            "net": "",
+            "props": {
+              "Pin Number": "24"
+            }
+          },
+          "25": {
+            "name": "D12",
+            "number": "25",
+            "net": "SPI_CS_N",
+            "props": {
+              "Pin Number": "25"
+            }
+          },
+          "26": {
+            "name": "D13",
+            "number": "26",
+            "net": "",
+            "props": {
+              "Pin Number": "26"
+            }
+          },
+          "27": {
+            "name": "D14",
+            "number": "27",
+            "net": "",
+            "props": {
+              "Pin Number": "27"
+            }
+          },
+          "28": {
+            "name": "D15",
+            "number": "28",
+            "net": "ADC_SYNC_N",
+            "props": {
+              "Pin Number": "28"
+            }
+          },
+          "29": {
+            "name": "D16",
+            "number": "29",
+            "net": "LED1",
+            "props": {
+              "Pin Number": "29"
+            }
+          },
+          "30": {
+            "name": "D17",
+            "number": "30",
+            "net": "ADC_DRDY_N",
+            "props": {
+              "Pin Number": "30"
+            }
+          },
+          "31": {
+            "name": "D18",
+            "number": "31",
+            "net": "KEY1",
+            "props": {
+              "Pin Number": "31"
+            }
+          },
+          "32": {
+            "name": "SWDIO",
+            "number": "32",
+            "net": "MCU_SWDIO",
+            "props": {
+              "Pin Number": "32"
+            }
+          },
+          "33": {
+            "name": "SWCLK",
+            "number": "33",
+            "net": "MCU_SWCLK",
+            "props": {
+              "Pin Number": "33"
+            }
+          },
+          "34": {
+            "name": "RST",
+            "number": "34",
+            "net": "MCU_RST",
+            "props": {
+              "Pin Number": "34"
+            }
+          },
+          "35": {
+            "name": "GND",
+            "number": "35",
+            "net": "GND",
+            "props": {
+              "Pin Number": "35"
+            }
+          },
+          "36": {
+            "name": "NC",
+            "number": "36",
+            "net": "",
+            "props": {
+              "Pin Number": "36"
+            }
+          },
+          "37": {
+            "name": "NC",
+            "number": "37",
+            "net": "",
+            "props": {
+              "Pin Number": "37"
+            }
+          },
+          "38": {
+            "name": "NC",
+            "number": "38",
+            "net": "",
+            "props": {
+              "Pin Number": "38"
+            }
+          },
+          "39": {
+            "name": "3V3_OUT",
+            "number": "39",
+            "net": "ADC_D3V3",
+            "props": {
+              "Pin Number": "39"
+            }
+          },
+          "40": {
+            "name": "VBAT",
+            "number": "40",
+            "net": "",
+            "props": {
+              "Pin Number": "40"
+            }
+          },
+          "41": {
+            "name": "GND",
+            "number": "41",
+            "net": "GND",
+            "props": {
+              "Pin Number": "41"
+            }
+          }
+        }
+      },
+      "U10": {
+        "part": "ADS131M08IPBS",
+        "value": null,
+        "footprint_uuid": "3f546745660c3d95",
+        "pins": {
+          "1": {
+            "name": "AIN2P",
+            "number": "1",
+            "net": "$2N174",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "AIN2N",
+            "number": "2",
+            "net": "$2N175",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "AIN3N",
+            "number": "3",
+            "net": "$2N178",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "AIN3P",
+            "number": "4",
+            "net": "$2N179",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "AIN4P",
+            "number": "5",
+            "net": "$2N182",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "AIN4N",
+            "number": "6",
+            "net": "$2N183",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "AIN5N",
+            "number": "7",
+            "net": "GND",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "AIN5P",
+            "number": "8",
+            "net": "GND",
+            "props": {
+              "Pin Number": "8"
+            }
+          },
+          "9": {
+            "name": "AIN6P",
+            "number": "9",
+            "net": "GND",
+            "props": {
+              "Pin Number": "9"
+            }
+          },
+          "10": {
+            "name": "AIN6N",
+            "number": "10",
+            "net": "GND",
+            "props": {
+              "Pin Number": "10"
+            }
+          },
+          "11": {
+            "name": "AIN7N",
+            "number": "11",
+            "net": "GND",
+            "props": {
+              "Pin Number": "11"
+            }
+          },
+          "12": {
+            "name": "AIN7P",
+            "number": "12",
+            "net": "GND",
+            "props": {
+              "Pin Number": "12"
+            }
+          },
+          "13": {
+            "name": "AGND",
+            "number": "13",
+            "net": "GND",
+            "props": {
+              "Pin Number": "13"
+            }
+          },
+          "14": {
+            "name": "REFIN",
+            "number": "14",
+            "net": "",
+            "props": {
+              "Pin Number": "14"
+            }
+          },
+          "15": {
+            "name": "AVDD",
+            "number": "15",
+            "net": "ADC_3V3",
+            "props": {
+              "Pin Number": "15"
+            }
+          },
+          "16": {
+            "name": "SYNC#/RESET#",
+            "number": "16",
+            "net": "ADC_SYNC_N",
+            "props": {
+              "Pin Number": "16"
+            }
+          },
+          "17": {
+            "name": "CS#",
+            "number": "17",
+            "net": "SPI_CS_N",
+            "props": {
+              "Pin Number": "17"
+            }
+          },
+          "18": {
+            "name": "DRDY#",
+            "number": "18",
+            "net": "ADC_DRDY_N",
+            "props": {
+              "Pin Number": "18"
+            }
+          },
+          "19": {
+            "name": "SCLK",
+            "number": "19",
+            "net": "SPI_SCLK",
+            "props": {
+              "Pin Number": "19"
+            }
+          },
+          "20": {
+            "name": "DOUT",
+            "number": "20",
+            "net": "SPI_MISO",
+            "props": {
+              "Pin Number": "20"
+            }
+          },
+          "21": {
+            "name": "DIN",
+            "number": "21",
+            "net": "SPI_MOSI",
+            "props": {
+              "Pin Number": "21"
+            }
+          },
+          "22": {
+            "name": "XTAL2",
+            "number": "22",
+            "net": "",
+            "props": {
+              "Pin Number": "22"
+            }
+          },
+          "23": {
+            "name": "STAL1/CLKIN",
+            "number": "23",
+            "net": "$2N195",
+            "props": {
+              "Pin Number": "23"
+            }
+          },
+          "24": {
+            "name": "CAP",
+            "number": "24",
+            "net": "$2N219",
+            "props": {
+              "Pin Number": "24"
+            }
+          },
+          "25": {
+            "name": "DGND",
+            "number": "25",
+            "net": "GND",
+            "props": {
+              "Pin Number": "25"
+            }
+          },
+          "26": {
+            "name": "DVDD",
+            "number": "26",
+            "net": "ADC_D3V3",
+            "props": {
+              "Pin Number": "26"
+            }
+          },
+          "27": {
+            "name": "NC",
+            "number": "27",
+            "net": "",
+            "props": {
+              "Pin Number": "27"
+            }
+          },
+          "28": {
+            "name": "AGND",
+            "number": "28",
+            "net": "GND",
+            "props": {
+              "Pin Number": "28"
+            }
+          },
+          "29": {
+            "name": "AIN0P",
+            "number": "29",
+            "net": "$2N162",
+            "props": {
+              "Pin Number": "29"
+            }
+          },
+          "30": {
+            "name": "AIN0N",
+            "number": "30",
+            "net": "$2N163",
+            "props": {
+              "Pin Number": "30"
+            }
+          },
+          "31": {
+            "name": "AIN1N",
+            "number": "31",
+            "net": "$2N169",
+            "props": {
+              "Pin Number": "31"
+            }
+          },
+          "32": {
+            "name": "AIN1P",
+            "number": "32",
+            "net": "$2N170",
+            "props": {
+              "Pin Number": "32"
+            }
+          }
+        }
+      },
+      "C27": {
+        "part": "0603B103K500NT",
+        "value": "10nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N162",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$2N163",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R20": {
+        "part": "0603WAF1001T5E",
+        "value": "1kΩ",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N163",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R22": {
+        "part": "0603WAF1001T5E",
+        "value": "1kΩ",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N162",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "IS01_P",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C25": {
+        "part": "0603B103K500NT",
+        "value": "10nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N169",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$2N170",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R16": {
+        "part": "0603WAF1001T5E",
+        "value": "1kΩ",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N170",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "IS02_P",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R18": {
+        "part": "0603WAF1001T5E",
+        "value": "1kΩ",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N169",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C24": {
+        "part": "0603B103K500NT",
+        "value": "10nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N174",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$2N175",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R15": {
+        "part": "0603WAF1001T5E",
+        "value": "1kΩ",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N175",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R14": {
+        "part": "0603WAF1001T5E",
+        "value": "1kΩ",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N174",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "IS03_P",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C26": {
+        "part": "0603B103K500NT",
+        "value": "10nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N178",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$2N179",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R19": {
+        "part": "0603WAF1001T5E",
+        "value": "1kΩ",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N179",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "IS04_P",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R17": {
+        "part": "0603WAF1001T5E",
+        "value": "1kΩ",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N178",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C28": {
+        "part": "0603B103K500NT",
+        "value": "10nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N182",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$2N183",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R23": {
+        "part": "0603WAF1001T5E",
+        "value": "1kΩ",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N183",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R21": {
+        "part": "0603WAF1001T5E",
+        "value": "1kΩ",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N182",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "IS05_P",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C32": {
+        "part": "FCC0603B104K500CT",
+        "value": "100nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "ADC_3V3",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C30": {
+        "part": "FCC0603B104K500CT",
+        "value": "100nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "ADC_D3V3",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R24": {
+        "part": "0603WAF330JT5E",
+        "value": "33Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N195",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "ADC_CLK",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C31": {
+        "part": "CL10A105KB8NNNC",
+        "value": "1uF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "ADC_D3V3",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C29": {
+        "part": "CC0603KRX7R9BB224",
+        "value": "220nF",
+        "footprint_uuid": "9936fd7734fa8246",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$2N219",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R28": {
+        "part": "0603WAF1002T5E",
+        "value": "10kΩ",
+        "footprint_uuid": "bac6a248b07d4e66",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N206",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "ADC_D3V3",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R32": {
+        "part": "0603WAF1002T5E",
+        "value": "10kΩ",
+        "footprint_uuid": "bac6a248b07d4e66",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N215",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "ADC_D3V3",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R34": {
+        "part": "0603WAF1002T5E",
+        "value": "10kΩ",
+        "footprint_uuid": "bac6a248b07d4e66",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N203",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "V3V3",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "U11": {
+        "part": "TS665WS 250gf",
+        "value": null,
+        "footprint_uuid": "77a0d7617392de36",
+        "pins": {
+          "1": {
+            "name": "A",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "B",
+            "number": "2",
+            "net": "$2N206",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "U12": {
+        "part": "TS665WS 250gf",
+        "value": null,
+        "footprint_uuid": "77a0d7617392de36",
+        "pins": {
+          "1": {
+            "name": "A",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "B",
+            "number": "2",
+            "net": "$2N215",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "U13": {
+        "part": "TS665WS 250gf",
+        "value": null,
+        "footprint_uuid": "77a0d7617392de36",
+        "pins": {
+          "1": {
+            "name": "A",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "B",
+            "number": "2",
+            "net": "$2N203",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "LED1": {
+        "part": "KT-0603R",
+        "value": null,
+        "footprint_uuid": "8e436d239ca9866f",
+        "pins": {
+          "1": {
+            "name": "C",
+            "number": "1",
+            "net": "$2N213",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "A",
+            "number": "2",
+            "net": "V3V3",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "LED2": {
+        "part": "KT-0603R",
+        "value": null,
+        "footprint_uuid": "8e436d239ca9866f",
+        "pins": {
+          "1": {
+            "name": "C",
+            "number": "1",
+            "net": "$2N214",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "A",
+            "number": "2",
+            "net": "V3V3",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R30": {
+        "part": "0603WAF1001T5E",
+        "value": "1kΩ",
+        "footprint_uuid": "bac6a248b07d4e66",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "LED1",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$2N213",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R31": {
+        "part": "0603WAF1001T5E",
+        "value": "1kΩ",
+        "footprint_uuid": "bac6a248b07d4e66",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "LED2",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$2N214",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C34": {
+        "part": "FCC0603B104K500CT",
+        "value": "100nF",
+        "footprint_uuid": "3bd85880c32366f2",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "KEY1",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C36": {
+        "part": "FCC0603B104K500CT",
+        "value": "100nF",
+        "footprint_uuid": "3bd85880c32366f2",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "KEY3",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C35": {
+        "part": "FCC0603B104K500CT",
+        "value": "100nF",
+        "footprint_uuid": "3bd85880c32366f2",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "KEY2",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R27": {
+        "part": "0603WAF1002T5E",
+        "value": "10kΩ",
+        "footprint_uuid": "472ba05c988296a1",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N206",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "KEY1",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R33": {
+        "part": "0603WAF1002T5E",
+        "value": "10kΩ",
+        "footprint_uuid": "472ba05c988296a1",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$2N203",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "KEY3",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R29": {
+        "part": "0603WAF1002T5E",
+        "value": "10kΩ",
+        "footprint_uuid": "472ba05c988296a1",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "KEY2",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$2N215",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "H1": {
+        "part": "HDR-M_2.54_1x5P",
+        "value": null,
+        "footprint_uuid": "83d763638d4ceb64",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "MCU_SWCLK",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "MCU_SWDIO",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "UART_RX",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "UART_TX",
+            "props": {
+              "Pin Number": "5"
+            }
+          }
+        }
+      },
+      "U14": {
+        "part": "TS665WS 250gf",
+        "value": null,
+        "footprint_uuid": "77a0d7617392de36",
+        "pins": {
+          "1": {
+            "name": "A",
+            "number": "1",
+            "net": "GND",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "B",
+            "number": "2",
+            "net": "MCU_RST",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C37": {
+        "part": "FCC0603B104K500CT",
+        "value": "100nF",
+        "footprint_uuid": "3bd85880c32366f2",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "MCU_RST",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R35": {
+        "part": "0603WAF1002T5E",
+        "value": "10kΩ",
+        "footprint_uuid": "472ba05c988296a1",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "RST_3V3",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "MCU_RST",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "C33": {
+        "part": "FCC0603B104K500CT",
+        "value": "100nF",
+        "footprint_uuid": "3bd85880c32366f2",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "U31": {
+        "part": "MCP23017T-E/SS",
+        "value": null,
+        "footprint_uuid": "f37d8549ed588b51",
+        "pins": {
+          "1": {
+            "name": "GPB0",
+            "number": "1",
+            "net": "I12_CTRL",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "GPB1",
+            "number": "2",
+            "net": "I13_CTRL",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "GPB2",
+            "number": "3",
+            "net": "I14_CTRL",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "GPB3",
+            "number": "4",
+            "net": "O1_CTRL",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "GPB4",
+            "number": "5",
+            "net": "O2_CTRL",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "GPB5",
+            "number": "6",
+            "net": "O3_CTRL",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "GPB6",
+            "number": "7",
+            "net": "O4_CTRL",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "GPB7",
+            "number": "8",
+            "net": "O5_CTRL",
+            "props": {
+              "Pin Number": "8"
+            }
+          },
+          "9": {
+            "name": "VDD",
+            "number": "9",
+            "net": "V3V3",
+            "props": {
+              "Pin Number": "9"
+            }
+          },
+          "10": {
+            "name": "VSS",
+            "number": "10",
+            "net": "GND",
+            "props": {
+              "Pin Number": "10"
+            }
+          },
+          "11": {
+            "name": "NC",
+            "number": "11",
+            "net": "",
+            "props": {
+              "Pin Number": "11"
+            }
+          },
+          "12": {
+            "name": "SCK",
+            "number": "12",
+            "net": "I2C_SCL",
+            "props": {
+              "Pin Number": "12"
+            }
+          },
+          "13": {
+            "name": "SDA",
+            "number": "13",
+            "net": "I2C_SDA",
+            "props": {
+              "Pin Number": "13"
+            }
+          },
+          "14": {
+            "name": "NC",
+            "number": "14",
+            "net": "",
+            "props": {
+              "Pin Number": "14"
+            }
+          },
+          "15": {
+            "name": "A0",
+            "number": "15",
+            "net": "GND",
+            "props": {
+              "Pin Number": "15"
+            }
+          },
+          "16": {
+            "name": "A1",
+            "number": "16",
+            "net": "GND",
+            "props": {
+              "Pin Number": "16"
+            }
+          },
+          "17": {
+            "name": "A2",
+            "number": "17",
+            "net": "GND",
+            "props": {
+              "Pin Number": "17"
+            }
+          },
+          "18": {
+            "name": "RESET#",
+            "number": "18",
+            "net": "$3N199",
+            "props": {
+              "Pin Number": "18"
+            }
+          },
+          "19": {
+            "name": "INTB",
+            "number": "19",
+            "net": "",
+            "props": {
+              "Pin Number": "19"
+            }
+          },
+          "20": {
+            "name": "INTA",
+            "number": "20",
+            "net": "",
+            "props": {
+              "Pin Number": "20"
+            }
+          },
+          "21": {
+            "name": "GPA0",
+            "number": "21",
+            "net": "I4_CTRL",
+            "props": {
+              "Pin Number": "21"
+            }
+          },
+          "22": {
+            "name": "GPA1",
+            "number": "22",
+            "net": "I5_CTRL",
+            "props": {
+              "Pin Number": "22"
+            }
+          },
+          "23": {
+            "name": "GPA2",
+            "number": "23",
+            "net": "I6_CTRL",
+            "props": {
+              "Pin Number": "23"
+            }
+          },
+          "24": {
+            "name": "GPA3",
+            "number": "24",
+            "net": "I7_CTRL",
+            "props": {
+              "Pin Number": "24"
+            }
+          },
+          "25": {
+            "name": "GPA4",
+            "number": "25",
+            "net": "I8_CTRL",
+            "props": {
+              "Pin Number": "25"
+            }
+          },
+          "26": {
+            "name": "GPA5",
+            "number": "26",
+            "net": "I9_CTRL",
+            "props": {
+              "Pin Number": "26"
+            }
+          },
+          "27": {
+            "name": "GPA6",
+            "number": "27",
+            "net": "I10_CTRL",
+            "props": {
+              "Pin Number": "27"
+            }
+          },
+          "28": {
+            "name": "GPA7",
+            "number": "28",
+            "net": "I11_CTRL",
+            "props": {
+              "Pin Number": "28"
+            }
+          }
+        }
+      },
+      "U15": {
+        "part": "GAQW212G2EH",
+        "value": null,
+        "footprint_uuid": "ce34067aa2343687",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$3N421",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "I1",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "$3N422",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "I2",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "6",
+            "number": "6",
+            "net": "T02",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "7",
+            "number": "7",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "8",
+            "number": "8",
+            "net": "T01",
+            "props": {
+              "Pin Number": "8"
+            }
+          }
+        }
+      },
+      "U25": {
+        "part": "ULN2803A",
+        "value": null,
+        "footprint_uuid": "032abd7277d16caa",
+        "pins": {
+          "1": {
+            "name": "Input",
+            "number": "1",
+            "net": "I1_CTRL",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "Input",
+            "number": "2",
+            "net": "I2_CTRL",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "Input",
+            "number": "3",
+            "net": "I3_CTRL",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "Input",
+            "number": "4",
+            "net": "I4_CTRL",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "Input",
+            "number": "5",
+            "net": "I5_CTRL",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "Input",
+            "number": "6",
+            "net": "I6_CTRL",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "Input",
+            "number": "7",
+            "net": "I7_CTRL",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "Input",
+            "number": "8",
+            "net": "I8_CTRL",
+            "props": {
+              "Pin Number": "8"
+            }
+          },
+          "9": {
+            "name": "GND",
+            "number": "9",
+            "net": "GND",
+            "props": {
+              "Pin Number": "9"
+            }
+          },
+          "10": {
+            "name": "COM",
+            "number": "10",
+            "net": "",
+            "props": {
+              "Pin Number": "10"
+            }
+          },
+          "11": {
+            "name": "Output",
+            "number": "11",
+            "net": "I8",
+            "props": {
+              "Pin Number": "11"
+            }
+          },
+          "12": {
+            "name": "Output",
+            "number": "12",
+            "net": "I7",
+            "props": {
+              "Pin Number": "12"
+            }
+          },
+          "13": {
+            "name": "Output",
+            "number": "13",
+            "net": "I6",
+            "props": {
+              "Pin Number": "13"
+            }
+          },
+          "14": {
+            "name": "Output",
+            "number": "14",
+            "net": "I5",
+            "props": {
+              "Pin Number": "14"
+            }
+          },
+          "15": {
+            "name": "Output",
+            "number": "15",
+            "net": "I4",
+            "props": {
+              "Pin Number": "15"
+            }
+          },
+          "16": {
+            "name": "Output",
+            "number": "16",
+            "net": "I3",
+            "props": {
+              "Pin Number": "16"
+            }
+          },
+          "17": {
+            "name": "Output",
+            "number": "17",
+            "net": "I2",
+            "props": {
+              "Pin Number": "17"
+            }
+          },
+          "18": {
+            "name": "Output",
+            "number": "18",
+            "net": "I1",
+            "props": {
+              "Pin Number": "18"
+            }
+          }
+        }
+      },
+      "U27": {
+        "part": "ULN2803A",
+        "value": null,
+        "footprint_uuid": "032abd7277d16caa",
+        "pins": {
+          "1": {
+            "name": "Input",
+            "number": "1",
+            "net": "O3_CTRL",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "Input",
+            "number": "2",
+            "net": "O4_CTRL",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "Input",
+            "number": "3",
+            "net": "O5_CTRL",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "Input",
+            "number": "4",
+            "net": "GND",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "Input",
+            "number": "5",
+            "net": "GND",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "Input",
+            "number": "6",
+            "net": "GND",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "Input",
+            "number": "7",
+            "net": "GND",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "Input",
+            "number": "8",
+            "net": "GND",
+            "props": {
+              "Pin Number": "8"
+            }
+          },
+          "9": {
+            "name": "GND",
+            "number": "9",
+            "net": "GND",
+            "props": {
+              "Pin Number": "9"
+            }
+          },
+          "10": {
+            "name": "COM",
+            "number": "10",
+            "net": "",
+            "props": {
+              "Pin Number": "10"
+            }
+          },
+          "11": {
+            "name": "Output",
+            "number": "11",
+            "net": "",
+            "props": {
+              "Pin Number": "11"
+            }
+          },
+          "12": {
+            "name": "Output",
+            "number": "12",
+            "net": "",
+            "props": {
+              "Pin Number": "12"
+            }
+          },
+          "13": {
+            "name": "Output",
+            "number": "13",
+            "net": "",
+            "props": {
+              "Pin Number": "13"
+            }
+          },
+          "14": {
+            "name": "Output",
+            "number": "14",
+            "net": "",
+            "props": {
+              "Pin Number": "14"
+            }
+          },
+          "15": {
+            "name": "Output",
+            "number": "15",
+            "net": "",
+            "props": {
+              "Pin Number": "15"
+            }
+          },
+          "16": {
+            "name": "Output",
+            "number": "16",
+            "net": "O5",
+            "props": {
+              "Pin Number": "16"
+            }
+          },
+          "17": {
+            "name": "Output",
+            "number": "17",
+            "net": "O4",
+            "props": {
+              "Pin Number": "17"
+            }
+          },
+          "18": {
+            "name": "Output",
+            "number": "18",
+            "net": "O3",
+            "props": {
+              "Pin Number": "18"
+            }
+          }
+        }
+      },
+      "U26": {
+        "part": "ULN2803A",
+        "value": null,
+        "footprint_uuid": "032abd7277d16caa",
+        "pins": {
+          "1": {
+            "name": "Input",
+            "number": "1",
+            "net": "I9_CTRL",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "Input",
+            "number": "2",
+            "net": "I10_CTRL",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "Input",
+            "number": "3",
+            "net": "I11_CTRL",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "Input",
+            "number": "4",
+            "net": "I12_CTRL",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "Input",
+            "number": "5",
+            "net": "I13_CTRL",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "Input",
+            "number": "6",
+            "net": "I14_CTRL",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "Input",
+            "number": "7",
+            "net": "O1_CTRL",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "Input",
+            "number": "8",
+            "net": "O2_CTRL",
+            "props": {
+              "Pin Number": "8"
+            }
+          },
+          "9": {
+            "name": "GND",
+            "number": "9",
+            "net": "GND",
+            "props": {
+              "Pin Number": "9"
+            }
+          },
+          "10": {
+            "name": "COM",
+            "number": "10",
+            "net": "",
+            "props": {
+              "Pin Number": "10"
+            }
+          },
+          "11": {
+            "name": "Output",
+            "number": "11",
+            "net": "O2",
+            "props": {
+              "Pin Number": "11"
+            }
+          },
+          "12": {
+            "name": "Output",
+            "number": "12",
+            "net": "O1",
+            "props": {
+              "Pin Number": "12"
+            }
+          },
+          "13": {
+            "name": "Output",
+            "number": "13",
+            "net": "I14",
+            "props": {
+              "Pin Number": "13"
+            }
+          },
+          "14": {
+            "name": "Output",
+            "number": "14",
+            "net": "I13",
+            "props": {
+              "Pin Number": "14"
+            }
+          },
+          "15": {
+            "name": "Output",
+            "number": "15",
+            "net": "I12",
+            "props": {
+              "Pin Number": "15"
+            }
+          },
+          "16": {
+            "name": "Output",
+            "number": "16",
+            "net": "I11",
+            "props": {
+              "Pin Number": "16"
+            }
+          },
+          "17": {
+            "name": "Output",
+            "number": "17",
+            "net": "I10",
+            "props": {
+              "Pin Number": "17"
+            }
+          },
+          "18": {
+            "name": "Output",
+            "number": "18",
+            "net": "I9",
+            "props": {
+              "Pin Number": "18"
+            }
+          }
+        }
+      },
+      "U16": {
+        "part": "GAQW212G2EH",
+        "value": null,
+        "footprint_uuid": "ce34067aa2343687",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$3N429",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "I3",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "$3N430",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "I4",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "6",
+            "number": "6",
+            "net": "T04",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "7",
+            "number": "7",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "8",
+            "number": "8",
+            "net": "T03",
+            "props": {
+              "Pin Number": "8"
+            }
+          }
+        }
+      },
+      "U17": {
+        "part": "GAQW212G2EH",
+        "value": null,
+        "footprint_uuid": "ce34067aa2343687",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$3N427",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "I5",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "$3N428",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "I6",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "6",
+            "number": "6",
+            "net": "T06",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "7",
+            "number": "7",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "8",
+            "number": "8",
+            "net": "T05",
+            "props": {
+              "Pin Number": "8"
+            }
+          }
+        }
+      },
+      "U18": {
+        "part": "GAQW212G2EH",
+        "value": null,
+        "footprint_uuid": "ce34067aa2343687",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$3N425",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "I7",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "$3N426",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "I8",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "6",
+            "number": "6",
+            "net": "T08",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "7",
+            "number": "7",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "8",
+            "number": "8",
+            "net": "T07",
+            "props": {
+              "Pin Number": "8"
+            }
+          }
+        }
+      },
+      "U19": {
+        "part": "GAQW212G2EH",
+        "value": null,
+        "footprint_uuid": "ce34067aa2343687",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$3N423",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "I9",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "$3N424",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "I10",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "6",
+            "number": "6",
+            "net": "T10",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "7",
+            "number": "7",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "8",
+            "number": "8",
+            "net": "T09",
+            "props": {
+              "Pin Number": "8"
+            }
+          }
+        }
+      },
+      "U20": {
+        "part": "GAQW212G2EH",
+        "value": null,
+        "footprint_uuid": "ce34067aa2343687",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$3N431",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "I11",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "$3N432",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "I12",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "6",
+            "number": "6",
+            "net": "T12",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "7",
+            "number": "7",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "8",
+            "number": "8",
+            "net": "T11",
+            "props": {
+              "Pin Number": "8"
+            }
+          }
+        }
+      },
+      "U21": {
+        "part": "GAQW212G2EH",
+        "value": null,
+        "footprint_uuid": "ce34067aa2343687",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$3N433",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "I13",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "$3N434",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "I14",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "6",
+            "number": "6",
+            "net": "T14",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "7",
+            "number": "7",
+            "net": "VEXC",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "8",
+            "number": "8",
+            "net": "T13",
+            "props": {
+              "Pin Number": "8"
+            }
+          }
+        }
+      },
+      "U22": {
+        "part": "GAQW212G2EH",
+        "value": null,
+        "footprint_uuid": "ce34067aa2343687",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$3N435",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "O1",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "$3N436",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "O2",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "IS02_P",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "6",
+            "number": "6",
+            "net": "T16",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "7",
+            "number": "7",
+            "net": "IS01_P",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "8",
+            "number": "8",
+            "net": "T15",
+            "props": {
+              "Pin Number": "8"
+            }
+          }
+        }
+      },
+      "RS1": {
+        "part": "WSL2512R0500FEA",
+        "value": null,
+        "footprint_uuid": "7d35e9641edbf6c2",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "IS01_P",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "RS4": {
+        "part": "WSL2512R0500FEA",
+        "value": null,
+        "footprint_uuid": "7d35e9641edbf6c2",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "IS02_P",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "U23": {
+        "part": "GAQW212G2EH",
+        "value": null,
+        "footprint_uuid": "ce34067aa2343687",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$3N437",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "O3",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "$3N438",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "O4",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "IS04_P",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "6",
+            "number": "6",
+            "net": "T18",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "7",
+            "number": "7",
+            "net": "IS03_P",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "8",
+            "number": "8",
+            "net": "T17",
+            "props": {
+              "Pin Number": "8"
+            }
+          }
+        }
+      },
+      "RS2": {
+        "part": "WSL2512R0500FEA",
+        "value": null,
+        "footprint_uuid": "7d35e9641edbf6c2",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "IS03_P",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "RS5": {
+        "part": "WSL2512R0500FEA",
+        "value": null,
+        "footprint_uuid": "7d35e9641edbf6c2",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "IS04_P",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "U24": {
+        "part": "GAQW212G2EH",
+        "value": null,
+        "footprint_uuid": "ce34067aa2343687",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$3N439",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "O5",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "6",
+            "number": "6",
+            "net": "",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "7",
+            "number": "7",
+            "net": "IS05_P",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "8",
+            "number": "8",
+            "net": "T19",
+            "props": {
+              "Pin Number": "8"
+            }
+          }
+        }
+      },
+      "RS3": {
+        "part": "WSL2512R0500FEA",
+        "value": null,
+        "footprint_uuid": "7d35e9641edbf6c2",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "IS05_P",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "GND",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R56": {
+        "part": "0603WAF4701T5E",
+        "value": "4.7kΩ",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "I2C_SCL",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "V3V3",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R55": {
+        "part": "0603WAF4701T5E",
+        "value": "4.7kΩ",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "I2C_SDA",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "V3V3",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R57": {
+        "part": "0603WAF1002T5E",
+        "value": "10kΩ",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "$3N199",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "V3V3",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R36": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N421",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R41": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N422",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R40": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N423",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R45": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N424",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R39": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N425",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R44": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N426",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R38": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N427",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R43": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N428",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R37": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N429",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R42": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N430",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R46": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N431",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R51": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N432",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R47": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N433",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R52": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N434",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R48": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N435",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R53": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N436",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R49": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N437",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R54": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N438",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "R50": {
+        "part": "0603WAF6200T5E",
+        "value": "620Ω",
+        "footprint_uuid": "a952c5a1b0192a99",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "V5V",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "$3N439",
+            "props": {
+              "Pin Number": "2"
+            }
+          }
+        }
+      },
+      "U29": {
+        "part": "2.54mm-9P WZ",
+        "value": null,
+        "footprint_uuid": "62a742ac5ea3e7bc",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T14",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "T13",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "T12",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "T11",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "T10",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "6",
+            "number": "6",
+            "net": "T09",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "7",
+            "number": "7",
+            "net": "T08",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "8",
+            "number": "8",
+            "net": "T07",
+            "props": {
+              "Pin Number": "8"
+            }
+          },
+          "9": {
+            "name": "9",
+            "number": "9",
+            "net": "T06",
+            "props": {
+              "Pin Number": "9"
+            }
+          }
+        }
+      },
+      "U28": {
+        "part": "2.54mm-5P WZ",
+        "value": null,
+        "footprint_uuid": "754180940b68afa2",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T05",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "T04",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "T03",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "T02",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "T01",
+            "props": {
+              "Pin Number": "5"
+            }
+          }
+        }
+      },
+      "U30": {
+        "part": "2.54mm-5P WZ",
+        "value": null,
+        "footprint_uuid": "754180940b68afa2",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T15",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "T16",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "T17",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "T18",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "T19",
+            "props": {
+              "Pin Number": "5"
+            }
+          }
+        }
+      }
+    },
+    "upper": {
+      "E01": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T01",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "M1": {
+        "part": "梅花焊盘 m3_3",
+        "value": null,
+        "footprint_uuid": "3cb513112c521eb9",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "",
+            "props": {
+              "Pin Number": "1"
+            }
+          }
+        }
+      },
+      "M2": {
+        "part": "梅花焊盘 m3_3",
+        "value": null,
+        "footprint_uuid": "3cb513112c521eb9",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "",
+            "props": {
+              "Pin Number": "1"
+            }
+          }
+        }
+      },
+      "M3": {
+        "part": "梅花焊盘 m3_3",
+        "value": null,
+        "footprint_uuid": "3cb513112c521eb9",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "",
+            "props": {
+              "Pin Number": "1"
+            }
+          }
+        }
+      },
+      "E02": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T02",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "E03": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T03",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "U29": {
+        "part": "2.54mm-9P WZ",
+        "value": null,
+        "footprint_uuid": "62a742ac5ea3e7bc",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T14",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "T13",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "T12",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "T11",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "T10",
+            "props": {
+              "Pin Number": "5"
+            }
+          },
+          "6": {
+            "name": "6",
+            "number": "6",
+            "net": "T09",
+            "props": {
+              "Pin Number": "6"
+            }
+          },
+          "7": {
+            "name": "7",
+            "number": "7",
+            "net": "T08",
+            "props": {
+              "Pin Number": "7"
+            }
+          },
+          "8": {
+            "name": "8",
+            "number": "8",
+            "net": "T07",
+            "props": {
+              "Pin Number": "8"
+            }
+          },
+          "9": {
+            "name": "9",
+            "number": "9",
+            "net": "T06",
+            "props": {
+              "Pin Number": "9"
+            }
+          }
+        }
+      },
+      "U28": {
+        "part": "2.54mm-5P WZ",
+        "value": null,
+        "footprint_uuid": "754180940b68afa2",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T05",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "T04",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "T03",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "T02",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "T01",
+            "props": {
+              "Pin Number": "5"
+            }
+          }
+        }
+      },
+      "E04": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T04",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "E05": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T05",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "E06": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T06",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "E07": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T07",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "E08": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T08",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "E09": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T09",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "E10": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T10",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "E11": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T11",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "E12": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T12",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "E13": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T13",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "E14": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T14",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "M4": {
+        "part": "梅花焊盘 m3_3",
+        "value": null,
+        "footprint_uuid": "3cb513112c521eb9",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "",
+            "props": {
+              "Pin Number": "1"
+            }
+          }
+        }
+      }
+    },
+    "lower": {
+      "U30": {
+        "part": "2.54mm-5P WZ",
+        "value": null,
+        "footprint_uuid": "754180940b68afa2",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T15",
+            "props": {
+              "Pin Number": "1"
+            }
+          },
+          "2": {
+            "name": "2",
+            "number": "2",
+            "net": "T16",
+            "props": {
+              "Pin Number": "2"
+            }
+          },
+          "3": {
+            "name": "3",
+            "number": "3",
+            "net": "T17",
+            "props": {
+              "Pin Number": "3"
+            }
+          },
+          "4": {
+            "name": "4",
+            "number": "4",
+            "net": "T18",
+            "props": {
+              "Pin Number": "4"
+            }
+          },
+          "5": {
+            "name": "5",
+            "number": "5",
+            "net": "T19",
+            "props": {
+              "Pin Number": "5"
+            }
+          }
+        }
+      },
+      "E15": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T15",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "E16": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T16",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "E17": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T17",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "E18": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T18",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "E19": {
+        "part": "2mm电极",
+        "value": null,
+        "footprint_uuid": "15702cb7c44d5ca5",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "T19",
+            "props": {
+              "Pin Number": "1",
+              "Simulide Pin": "",
+              "NGspice Pin": ""
+            }
+          }
+        }
+      },
+      "M1": {
+        "part": "",
+        "value": null,
+        "footprint_uuid": "3cb513112c521eb9",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "",
+            "props": {
+              "Pin Number": "1"
+            }
+          }
+        }
+      },
+      "M2": {
+        "part": "",
+        "value": null,
+        "footprint_uuid": "3cb513112c521eb9",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "",
+            "props": {
+              "Pin Number": "1"
+            }
+          }
+        }
+      },
+      "M3": {
+        "part": "",
+        "value": null,
+        "footprint_uuid": "3cb513112c521eb9",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "",
+            "props": {
+              "Pin Number": "1"
+            }
+          }
+        }
+      },
+      "M4": {
+        "part": "",
+        "value": null,
+        "footprint_uuid": "3cb513112c521eb9",
+        "pins": {
+          "1": {
+            "name": "1",
+            "number": "1",
+            "net": "",
+            "props": {
+              "Pin Number": "1"
+            }
+          }
+        }
+      }
+    }
+  },
+  "source_hashes": {
+    "source\\main\\netlist.enet": "63e07c3f0f47577356be0ba37f83a2e2e8095038c06ccc976a795ff55ec19daf",
+    "source\\upper\\netlist.enet": "81a9ce4342700a14997f3c2babf2cf63769fd415fa1f3a6ddd63759b69804c4e",
+    "source\\lower\\netlist.enet": "89b47616359f8248466ba366288ebc1320e800a2fe271257558542b331754dab"
+  }
+}

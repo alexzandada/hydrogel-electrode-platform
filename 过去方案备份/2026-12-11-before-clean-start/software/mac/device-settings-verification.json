@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "python_tests": 52,
+  "browser_regressions": 12,
+  "current_settings_browser": {
+    "applied": [
+      {
+        "sample_interval_us": 512,
+        "current_limit_ma": 1,
+        "raw_limit": 350
+      },
+      {
+        "sample_interval_us": 1024,
+        "current_limit_ma": 1000,
+        "raw_limit": 349526
+      },
+      {
+        "sample_interval_us": 2048,
+        "current_limit_ma": 500,
+        "raw_limit": 174763
+      },
+      {
+        "sample_interval_us": 512,
+        "current_limit_ma": 200,
+        "raw_limit": 69906
+      }
+    ],
+    "invalid_current_values_rejected": [
+      0,
+      1001,
+      1.5
+    ],
+    "settings_page": "device",
+    "hardware_excitation_runs": 0
+  },
+  "sampling_and_layout": {
+    "hardware_runs": [
+      {
+        "ref": "01_single_pair/20261202_004701_USB_RATE-WEB-RESISTOR_2b6bcf5a",
+        "interval_us": 2048,
+        "measured_rate_hz": 488.28125,
+        "samples": 638
+      },
+      {
+        "ref": "01_single_pair/20261202_004703_USB_RATE-WEB-RESISTOR_289a2e53",
+        "interval_us": 1024,
+        "measured_rate_hz": 976.5625,
+        "samples": 1277
+      },
+      {
+        "ref": "01_single_pair/20261202_004705_USB_RATE-WEB-RESISTOR_1ed8b9d3",
+        "interval_us": 512,
+        "measured_rate_hz": 1953.125,
+        "samples": 2565
+      },
+      {
+        "ref": "01_single_pair/20261202_004707_USB_RATE-WEB-RESISTOR_4f1ef00b",
+        "interval_us": 2048,
+        "measured_rate_hz": 488.28087630345357,
+        "samples": 641
+      },
+      {
+        "ref": "01_single_pair/20261202_004708_USB_RATE-WEB-RESISTOR_67d80052",
+        "interval_us": 512,
+        "measured_rate_hz": 1953.1235063843585,
+        "samples": 2556
+      }
+    ],
+    "layout": "T01–T07 / T08–T14",
+    "desktop_rows": 2,
+    "narrow_rows": 2
+  },
+  "normal_sampling_frames": 7677,
+  "low_threshold_protection": {
+    "ref": "01_single_pair/20261202_004833_USB_PROTECTION-1MA_195eda0d",
+    "expected": "fault/overcurrent",
+    "observed_status": "fault",
+    "observed_detail": "overcurrent",
+    "current_limit_ma": 1,
+    "raw_limit": 350,
+    "voltage_target_mv": 2000,
+    "upper": [
+      1
+    ],
+    "lower": [
+      1
+    ],
+    "routes_confirmed_off": true,
+    "samples": 325,
+    "summary": {
+      "status": "fault",
+      "detail": "overcurrent",
+      "ended_at": "2026-12-02T00:48:33.874+08:00",
+      "units": "code",
+      "sample_interval_us": 512,
+      "sample_rate_hz": 1953.125,
+      "current_limit_ma": 1,
+      "raw_limit": 350,
+      "segments_done": 0,
+      "segments_total": 1,
+      "samples": 325,
+      "integrity": {
+        "packet_gaps": 0,
+        "sample_gaps": 0,
+        "drdy_gaps": 0,
+        "time_errors": 0
+      },
+      "analysis": {}
+    }
+  },
+  "reset_and_invalid_firmware_commands": {
+    "reset_default_current_ma": 200,
+    "reset_default_interval_us": 512,
+    "raw_invalid_settings": [
+      {
+        "requested_interval_us": 1024,
+        "requested_current_ma": 1001,
+        "unchanged_interval_us": 512,
+        "unchanged_current_ma": 200
+      },
+      {
+        "requested_interval_us": 256,
+        "requested_current_ma": 500,
+        "unchanged_interval_us": 512,
+        "unchanged_current_ma": 200
+      },
+      {
+        "requested_interval_us": 2048,
+        "requested_current_ma": 0,
+        "unchanged_interval_us": 512,
+        "unchanged_current_ma": 200
+      }
+    ],
+    "routes_off": true,
+    "ready": true
+  },
+  "firmware_sha256": "1362c12ff1a43d627f9d674fd4c82ef03224354c3be59ef5570f83bc514e2405",
+  "flash_readback_verified": true,
+  "desktop_finder_alias_verified": true
+}

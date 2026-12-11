@@ -1,0 +1,869 @@
+{
+    "version": "2.0.0",
+    "components": {
+        "PNN_UPPER_E01": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Designator": "E01",
+                "Symbol": "73bffa7366d291f7",
+                "Device": "df6fa790a6032fe0",
+                "Unique ID": "PNN_UPPER_E01",
+                "Name": "2mm电极",
+                "Footprint": "15702cb7c44d5ca5",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I5",
+                "Description": "",
+                "DeviceName": "2mm电极",
+                "FootprintName": "2mm电极"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T01",
+                    "props": {
+                        "Pin Number": "1",
+                        "Simulide Pin": "",
+                        "NGspice Pin": ""
+                    }
+                }
+            }
+        },
+        "gge54_0": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "6af4f21f0cf5a5da",
+                "Designator": "M1",
+                "Device": "67a2eb4b3221ac87",
+                "Name": "M3",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I6",
+                "Unique ID": "gge54_0",
+                "Description": "",
+                "Footprint": "3cb513112c521eb9",
+                "3D Model": "",
+                "3D Model Title": "",
+                "3D Model Transform": "",
+                "DeviceName": "梅花焊盘 m3_3",
+                "FootprintName": "M3 125X300"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                }
+            }
+        },
+        "gge54_1": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "6af4f21f0cf5a5da",
+                "Designator": "M2",
+                "Device": "67a2eb4b3221ac87",
+                "Name": "M3",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I7",
+                "Unique ID": "gge54_1",
+                "Description": "",
+                "Footprint": "3cb513112c521eb9",
+                "3D Model": "",
+                "3D Model Title": "",
+                "3D Model Transform": "",
+                "DeviceName": "梅花焊盘 m3_3",
+                "FootprintName": "M3 125X300"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                }
+            }
+        },
+        "gge54_2": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "6af4f21f0cf5a5da",
+                "Designator": "M3",
+                "Device": "67a2eb4b3221ac87",
+                "Name": "M3",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I8",
+                "Unique ID": "gge54_2",
+                "Description": "",
+                "Footprint": "3cb513112c521eb9",
+                "3D Model": "",
+                "3D Model Title": "",
+                "3D Model Transform": "",
+                "DeviceName": "梅花焊盘 m3_3",
+                "FootprintName": "M3 125X300"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                }
+            }
+        },
+        "PNN_UPPER_E02": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Designator": "E02",
+                "Symbol": "73bffa7366d291f7",
+                "Device": "df6fa790a6032fe0",
+                "Name": "2mm电极",
+                "Footprint": "15702cb7c44d5ca5",
+                "Unique ID": "PNN_UPPER_E02",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I9",
+                "Description": "",
+                "DeviceName": "2mm电极",
+                "FootprintName": "2mm电极"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T02",
+                    "props": {
+                        "Pin Number": "1",
+                        "Simulide Pin": "",
+                        "NGspice Pin": ""
+                    }
+                }
+            }
+        },
+        "PNN_UPPER_E03": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Designator": "E03",
+                "Symbol": "73bffa7366d291f7",
+                "Device": "df6fa790a6032fe0",
+                "Name": "2mm电极",
+                "Footprint": "15702cb7c44d5ca5",
+                "Unique ID": "PNN_UPPER_E03",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I10",
+                "Description": "",
+                "DeviceName": "2mm电极",
+                "FootprintName": "2mm电极"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T03",
+                    "props": {
+                        "Pin Number": "1",
+                        "Simulide Pin": "",
+                        "NGspice Pin": ""
+                    }
+                }
+            }
+        },
+        "gge320": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Name": "={Manufacturer Part}",
+                "Designator": "U29",
+                "Symbol": "2c3f0c221fbccf22",
+                "Device": "ec6995310d8ca1e1",
+                "Unique ID": "gge320",
+                "Footprint": "62a742ac5ea3e7bc",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I11",
+                "LCSC Part Name": "1x9P 间距:2.54mm 弯插 系列:XH",
+                "Supplier Part": "C5368795",
+                "Manufacturer": "SHOU HAN(首韩)",
+                "Manufacturer Part": "2.54mm-9P WZ",
+                "Supplier Footprint": "弯插,P=2.5mm",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/2.54mm-9P%2520WZ/6208437.html",
+                "Supplier": "LCSC",
+                "Pins Structure": "1x9P",
+                "Pitch": "2.54mm",
+                "Mounting Type": "弯插",
+                "Reference Series": "XH",
+                "Number of Pins": "9P",
+                "Number of Rows": "1",
+                "Number of PINs Per Row": "9",
+                "Row Spacing": "-",
+                "Current Rating": "3A",
+                "Contact Material": "黄铜",
+                "Contact Plating": "锡",
+                "Operating Temperature": "-25℃~+85℃",
+                "Voltage Rating": "250V",
+                "Plastic Material": "PA66",
+                "Flame Retardant Rating": "UL94V-0",
+                "Color": "白色",
+                "Description": "插针结构:1x9P;间距:2.54mm;安装方式:弯插;参考系列:XH;总PIN数:9P;排数:1;每排PIN数:9;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;",
+                "DeviceName": "2.54mm-9P WZ",
+                "FootprintName": "CONN-TH_9P-P2.50_2.54MM-9PWZ"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T14",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "T13",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "3",
+                    "number": "3",
+                    "net": "T12",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                },
+                "4": {
+                    "name": "4",
+                    "number": "4",
+                    "net": "T11",
+                    "props": {
+                        "Pin Number": "4"
+                    }
+                },
+                "5": {
+                    "name": "5",
+                    "number": "5",
+                    "net": "T10",
+                    "props": {
+                        "Pin Number": "5"
+                    }
+                },
+                "6": {
+                    "name": "6",
+                    "number": "6",
+                    "net": "T09",
+                    "props": {
+                        "Pin Number": "6"
+                    }
+                },
+                "7": {
+                    "name": "7",
+                    "number": "7",
+                    "net": "T08",
+                    "props": {
+                        "Pin Number": "7"
+                    }
+                },
+                "8": {
+                    "name": "8",
+                    "number": "8",
+                    "net": "T07",
+                    "props": {
+                        "Pin Number": "8"
+                    }
+                },
+                "9": {
+                    "name": "9",
+                    "number": "9",
+                    "net": "T06",
+                    "props": {
+                        "Pin Number": "9"
+                    }
+                }
+            }
+        },
+        "gge321": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "ba6f4be5efb5d622",
+                "Designator": "U28",
+                "Device": "7077249ac66d65ca",
+                "Unique ID": "gge321",
+                "Footprint": "754180940b68afa2",
+                "Name": "={Manufacturer Part}",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I12",
+                "LCSC Part Name": "1x5P 间距:2.54mm 弯插 系列:XH",
+                "Supplier Part": "C5368791",
+                "Manufacturer": "SHOU HAN(首韩)",
+                "Manufacturer Part": "2.54mm-5P WZ",
+                "Supplier Footprint": "弯插,P=2.5mm",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/2.54mm-5P%2520WZ/6208433.html",
+                "Supplier": "LCSC",
+                "3D Model": "2bf93a1ef0d74738a4270021b6a8a368|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "CONN-TH_5P-P2.50_HX-2.54MM-5P-WZ-MS",
+                "3D Model Transform": "590.58937,300.393,0,0,0,0,0,-137.795,-137.795",
+                "Pins Structure": "1x5P",
+                "Pitch": "2.54mm",
+                "Mounting Type": "弯插",
+                "Reference Series": "XH",
+                "Number of Pins": "5P",
+                "Number of Rows": "1",
+                "Number of PINs Per Row": "5",
+                "Row Spacing": "-",
+                "Current Rating": "3A",
+                "Contact Material": "黄铜",
+                "Contact Plating": "锡",
+                "Operating Temperature": "-25℃~+85℃",
+                "Voltage Rating": "250V",
+                "Plastic Material": "PA66",
+                "Flame Retardant Rating": "UL94V-0",
+                "Color": "白色",
+                "Description": "插针结构:1x5P;间距:2.54mm;安装方式:弯插;参考系列:XH;总PIN数:5P;排数:1;每排PIN数:5;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;",
+                "DeviceName": "2.54mm-5P WZ",
+                "FootprintName": "CONN-TH_5P-P2.50_HX-2.54MM-5P-WZ-MS"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T05",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "T04",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "3",
+                    "number": "3",
+                    "net": "T03",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                },
+                "4": {
+                    "name": "4",
+                    "number": "4",
+                    "net": "T02",
+                    "props": {
+                        "Pin Number": "4"
+                    }
+                },
+                "5": {
+                    "name": "5",
+                    "number": "5",
+                    "net": "T01",
+                    "props": {
+                        "Pin Number": "5"
+                    }
+                }
+            }
+        },
+        "PNN_UPPER_E04": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Designator": "E04",
+                "Symbol": "73bffa7366d291f7",
+                "Device": "df6fa790a6032fe0",
+                "Name": "2mm电极",
+                "Footprint": "15702cb7c44d5ca5",
+                "Unique ID": "PNN_UPPER_E04",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I13",
+                "Description": "",
+                "DeviceName": "2mm电极",
+                "FootprintName": "2mm电极"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T04",
+                    "props": {
+                        "Pin Number": "1",
+                        "Simulide Pin": "",
+                        "NGspice Pin": ""
+                    }
+                }
+            }
+        },
+        "PNN_UPPER_E05": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Designator": "E05",
+                "Symbol": "73bffa7366d291f7",
+                "Device": "df6fa790a6032fe0",
+                "Name": "2mm电极",
+                "Footprint": "15702cb7c44d5ca5",
+                "Unique ID": "PNN_UPPER_E05",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I14",
+                "Description": "",
+                "DeviceName": "2mm电极",
+                "FootprintName": "2mm电极"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T05",
+                    "props": {
+                        "Pin Number": "1",
+                        "Simulide Pin": "",
+                        "NGspice Pin": ""
+                    }
+                }
+            }
+        },
+        "PNN_UPPER_E06": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Designator": "E06",
+                "Symbol": "73bffa7366d291f7",
+                "Device": "df6fa790a6032fe0",
+                "Name": "2mm电极",
+                "Footprint": "15702cb7c44d5ca5",
+                "Unique ID": "PNN_UPPER_E06",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I15",
+                "Description": "",
+                "DeviceName": "2mm电极",
+                "FootprintName": "2mm电极"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T06",
+                    "props": {
+                        "Pin Number": "1",
+                        "Simulide Pin": "",
+                        "NGspice Pin": ""
+                    }
+                }
+            }
+        },
+        "PNN_UPPER_E07": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Designator": "E07",
+                "Symbol": "73bffa7366d291f7",
+                "Device": "df6fa790a6032fe0",
+                "Name": "2mm电极",
+                "Footprint": "15702cb7c44d5ca5",
+                "Unique ID": "PNN_UPPER_E07",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I16",
+                "Description": "",
+                "DeviceName": "2mm电极",
+                "FootprintName": "2mm电极"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T07",
+                    "props": {
+                        "Pin Number": "1",
+                        "Simulide Pin": "",
+                        "NGspice Pin": ""
+                    }
+                }
+            }
+        },
+        "PNN_UPPER_E08": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Designator": "E08",
+                "Symbol": "73bffa7366d291f7",
+                "Device": "df6fa790a6032fe0",
+                "Name": "2mm电极",
+                "Footprint": "15702cb7c44d5ca5",
+                "Unique ID": "PNN_UPPER_E08",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I17",
+                "Description": "",
+                "DeviceName": "2mm电极",
+                "FootprintName": "2mm电极"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T08",
+                    "props": {
+                        "Pin Number": "1",
+                        "Simulide Pin": "",
+                        "NGspice Pin": ""
+                    }
+                }
+            }
+        },
+        "PNN_UPPER_E09": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Designator": "E09",
+                "Symbol": "73bffa7366d291f7",
+                "Device": "df6fa790a6032fe0",
+                "Name": "2mm电极",
+                "Footprint": "15702cb7c44d5ca5",
+                "Unique ID": "PNN_UPPER_E09",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I18",
+                "Description": "",
+                "DeviceName": "2mm电极",
+                "FootprintName": "2mm电极"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T09",
+                    "props": {
+                        "Pin Number": "1",
+                        "Simulide Pin": "",
+                        "NGspice Pin": ""
+                    }
+                }
+            }
+        },
+        "PNN_UPPER_E10": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Designator": "E10",
+                "Symbol": "73bffa7366d291f7",
+                "Device": "df6fa790a6032fe0",
+                "Name": "2mm电极",
+                "Footprint": "15702cb7c44d5ca5",
+                "Unique ID": "PNN_UPPER_E10",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I19",
+                "Description": "",
+                "DeviceName": "2mm电极",
+                "FootprintName": "2mm电极"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T10",
+                    "props": {
+                        "Pin Number": "1",
+                        "Simulide Pin": "",
+                        "NGspice Pin": ""
+                    }
+                }
+            }
+        },
+        "PNN_UPPER_E11": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Designator": "E11",
+                "Symbol": "73bffa7366d291f7",
+                "Device": "df6fa790a6032fe0",
+                "Name": "2mm电极",
+                "Footprint": "15702cb7c44d5ca5",
+                "Unique ID": "PNN_UPPER_E11",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I20",
+                "Description": "",
+                "DeviceName": "2mm电极",
+                "FootprintName": "2mm电极"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T11",
+                    "props": {
+                        "Pin Number": "1",
+                        "Simulide Pin": "",
+                        "NGspice Pin": ""
+                    }
+                }
+            }
+        },
+        "PNN_UPPER_E12": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Designator": "E12",
+                "Symbol": "73bffa7366d291f7",
+                "Device": "df6fa790a6032fe0",
+                "Name": "2mm电极",
+                "Footprint": "15702cb7c44d5ca5",
+                "Unique ID": "PNN_UPPER_E12",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I21",
+                "Description": "",
+                "DeviceName": "2mm电极",
+                "FootprintName": "2mm电极"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T12",
+                    "props": {
+                        "Pin Number": "1",
+                        "Simulide Pin": "",
+                        "NGspice Pin": ""
+                    }
+                }
+            }
+        },
+        "PNN_UPPER_E13": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Designator": "E13",
+                "Symbol": "73bffa7366d291f7",
+                "Device": "df6fa790a6032fe0",
+                "Name": "2mm电极",
+                "Footprint": "15702cb7c44d5ca5",
+                "Unique ID": "PNN_UPPER_E13",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I22",
+                "Description": "",
+                "DeviceName": "2mm电极",
+                "FootprintName": "2mm电极"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T13",
+                    "props": {
+                        "Pin Number": "1",
+                        "Simulide Pin": "",
+                        "NGspice Pin": ""
+                    }
+                }
+            }
+        },
+        "PNN_UPPER_E14": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Designator": "E14",
+                "Symbol": "73bffa7366d291f7",
+                "Device": "df6fa790a6032fe0",
+                "Name": "2mm电极",
+                "Footprint": "15702cb7c44d5ca5",
+                "Unique ID": "PNN_UPPER_E14",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I23",
+                "Description": "",
+                "DeviceName": "2mm电极",
+                "FootprintName": "2mm电极"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "T14",
+                    "props": {
+                        "Pin Number": "1",
+                        "Simulide Pin": "",
+                        "NGspice Pin": ""
+                    }
+                }
+            }
+        },
+        "gge54_3": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Symbol": "6af4f21f0cf5a5da",
+                "Designator": "M4",
+                "Device": "67a2eb4b3221ac87",
+                "Name": "M3",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I24",
+                "Unique ID": "gge54_3",
+                "Description": "",
+                "Footprint": "3cb513112c521eb9",
+                "3D Model": "",
+                "3D Model Title": "",
+                "3D Model Transform": "",
+                "DeviceName": "梅花焊盘 m3_3",
+                "FootprintName": "M3 125X300"
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                }
+            }
+        }
+    },
+    "designRule": {
+        "trackPhysics": {
+            "copperThickness1oz": {
+                "name": "copperThickness1oz",
+                "isDefault": true,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.127,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            },
+            "copperThickness2oz": {
+                "name": "copperThickness2oz",
+                "isDefault": false,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.203,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            }
+        },
+        "netRule": {
+            "T14": {
+                "net": "T14",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "T13": {
+                "net": "T13",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "T12": {
+                "net": "T12",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "T11": {
+                "net": "T11",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "T10": {
+                "net": "T10",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "T09": {
+                "net": "T09",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "T08": {
+                "net": "T08",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "T07": {
+                "net": "T07",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "T05": {
+                "net": "T05",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "T04": {
+                "net": "T04",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "T03": {
+                "net": "T03",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "T02": {
+                "net": "T02",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "T06": {
+                "net": "T06",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "T01": {
+                "net": "T01",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            }
+        }
+    },
+    "differentialPair": {},
+    "netClass": {},
+    "equalLengthNetGroup": {}
+}
