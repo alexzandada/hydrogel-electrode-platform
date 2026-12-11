@@ -1,0 +1,127 @@
+{
+  "source_scheme": "Two guide columns + one central M6 swivel spindle + three equal-height stops; upper14/lower5 PCB pogo arrays",
+  "sample_mm": [
+    75,
+    25
+  ],
+  "target_gap_range_mm": [
+    1,
+    10
+  ],
+  "default_gap_mm": 6.0,
+  "contact_proud_mm": 0.05,
+  "electrode_mm": [
+    5,
+    5,
+    5.0
+  ],
+  "electrode_pocket_mm": [
+    5.3,
+    5.3,
+    4.95
+  ],
+  "pitch_mm": 10,
+  "array_envelope_top_mm": [
+    65,
+    15
+  ],
+  "array_envelope_bottom_mm": [
+    45,
+    5
+  ],
+  "lower_wet_plane_z_mm": 33.0,
+  "upper_wet_plane_z_gap6_mm": 39.1,
+  "stop_base_z_mm": 24,
+  "stop_height_formula_mm": "g + 9.10",
+  "three_stop_centres_mm": [
+    [
+      -53,
+      -32
+    ],
+    [
+      53,
+      -32
+    ],
+    [
+      0,
+      40
+    ]
+  ],
+  "guide_centres_mm": [
+    [
+      -70,
+      0
+    ],
+    [
+      70,
+      0
+    ]
+  ],
+  "guide_shaft_mm": [
+    8,
+    120
+  ],
+  "beam_z_interval_mm": [
+    82,
+    98
+  ],
+  "pogo_model_reference": "HarwinP70-2100045R",
+  "pogo_free_height_mm": 5.5,
+  "pogo_free_height_tolerance_mm": 0.15,
+  "pogo_installed_height_nominal_mm": 4.6,
+  "pogo_assembly_acceptance_height_mm": [
+    4.5,
+    4.7
+  ],
+  "manufacturer_allowed_working_height_mm": [
+    4.2,
+    4.7
+  ],
+  "PCB_pogo_face_to_wet_datum_mm": 9.55,
+  "PCB_thickness_mm": 1.6,
+  "upper_wet_to_cap_top_mm": 23.15,
+  "upper_cap_height_mm": 14.149999999999999,
+  "spindle_reference": "GN632.1-M6-50 + GN631-15-4,5",
+  "spindle_plus_swivel_total_mm": 53.6,
+  "connector_height_limit_mm": 18,
+  "loading_open_gap_mm": 14,
+  "carrier_thickness_mm": 9.0,
+  "task": "T016",
+  "source_architecture": "T014-v1",
+  "physical_verified": false,
+  "basic_unique_STLs": 10,
+  "basic_printed_quantity": 12,
+  "sample_frame_mm": {
+    "outer_xy": [
+      80,
+      30
+    ],
+    "inner_xy": [
+      76,
+      26
+    ],
+    "thickness": 1.8,
+    "pocket_depth": 1.2,
+    "side_clearance": 0.2,
+    "corner_clip": 3,
+    "ledge_height": 1.2,
+    "ledge_top_z": 33,
+    "top_z": 33.6,
+    "min_gap_upper_clearance": 0.5
+  },
+  "main_footprint_mm": [
+    170,
+    112
+  ],
+  "electrode_retention": "Rigid seat floor with structural side bond; separate noncorrosive RTV edge sealing. Not a glue-free quick-release design.",
+  "pcb_rear_clearance_v4": {
+    "assembly_plane_changed": false,
+    "rib_setback_mm": 3,
+    "assumed_max_rear_protrusion_mm": 2,
+    "nominal_spare_gap_mm": 1,
+    "support_boss_diameter_mm": 10,
+    "mount_solder_copper_component_keepout_diameter_mm": 12,
+    "support": "four existing mounting bosses per PCB; ribs no longer contact board",
+    "physical_verified": false
+  }
+}

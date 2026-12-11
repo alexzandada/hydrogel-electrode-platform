@@ -8,7 +8,7 @@
 | V2.6 · 2 mm 电极四脚杯 | [原交付目录](../../outputs/T022/four-post-v2-6/) · [原装配入口](../../过去方案备份/2026-12-11-main/mechanical/README.md) · [原下载](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t022-four-post-v2.6)。 |
 | V2.4 · 2 mm 电极四脚杯 | [原交付目录](../../outputs/T020/four-post-v2-4/) · [原下载](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t020-four-post-v2.4)。 |
 | V3 · 原项目基线 | [原说明](../../README_先读.md) · [Blender](../../hydrogel_pogo_V3.blend) · [STL](../../STL_mm/) · [首件验收](../../首件验收.md)。 |
-| T016 V4 · 5 mm 电极 | 已下架，未合并。保留[关闭的 PR #8](https://github.com/alexzandada/hydrogel-electrode-platform/pull/8)供追溯。 |
+| T016 V4 · 5 mm 电极 | [完整 V4 交付](../../outputs/T016/水凝胶平台_最新完整交付_V4_20261026/00_先读与总清单.md) · [T014 尺寸链](../architecture/README.md) · [原 PR #8](https://github.com/alexzandada/hydrogel-electrode-platform/pull/8)。 |
 
 ## 更早的来源快照
 

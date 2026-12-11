@@ -1,0 +1,285 @@
+{
+  "scope": "V4 changed2 print meshes validated manifold and positive; other18 STL files inherited exactly. Independent readback follows. No physical testing.",
+  "parts": [
+    {
+      "file": "STL_mm/01_basic/P01_base_lower_dry_housing.stl",
+      "role": "底座及下PCB干腔",
+      "qty": 1,
+      "bbox_mm": [
+        170.0,
+        112.0,
+        24.0
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 308.773,
+      "notes": "Open chamber up; top-open collar pockets and underside nut pockets already modelled. Two backing rails do not touch pogo tails. V4: backing ribs recessed3mm; PCB and Ø10 mounting bosses unchanged."
+    },
+    {
+      "file": "STL_mm/01_basic/P02_lower_5_electrode_carrier.stl",
+      "role": "下5电极载板",
+      "qty": 1,
+      "bbox_mm": [
+        160.0,
+        100.0,
+        9.0
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 119.84,
+      "notes": "Rigid seat depth4.95mm for5mm blocks; side bond cured with PCB removed. V2 keyed 1.2mm recessed frame seat, corner ledge reliefs, 4mm continuous front drain and side pickup notches."
+    },
+    {
+      "file": "STL_mm/01_basic/P10_removable_sample_frame.stl",
+      "role": "可拆卸样品定位框",
+      "qty": 1,
+      "bbox_mm": [
+        80.0,
+        30.0,
+        1.8
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 0.796,
+      "notes": "80x30 outline,76x26 sample aperture,1.8 thick; seats1.2mm into matching P02. Four ledges end0.05mm below electrode plane. Rear-right clipped corner keys orientation;6mm front drain gap. One piece; do not force wet gel into a snap-fit."
+    },
+    {
+      "file": "STL_mm/01_basic/P03_upper_14_electrode_carrier.stl",
+      "role": "上14电极载板",
+      "qty": 1,
+      "bbox_mm": [
+        160.0,
+        100.0,
+        9.0
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 122.488,
+      "notes": "Printed wet seats up; flip for assembly. Two guide sleeves pass through14.4mm bores."
+    },
+    {
+      "file": "STL_mm/01_basic/P04_upper_moving_dry_housing.stl",
+      "role": "上移动干腔及承压板",
+      "qty": 1,
+      "bbox_mm": [
+        170.0,
+        112.0,
+        14.15
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 204.922,
+      "notes": "Inside cavity up on bed;8mm closed pressure floor;Four upper PCB bosses and three backing rails have electronic keepouts. V4: backing ribs recessed3mm; PCB and Ø10 mounting bosses unchanged."
+    },
+    {
+      "file": "STL_mm/01_basic/P05_M6_crossbar.stl",
+      "role": "固定横梁",
+      "qty": 1,
+      "bbox_mm": [
+        170.0,
+        40.0,
+        16.0
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 105.911,
+      "notes": "M6 nut pocket is underneath. Sandwich beam between two shaft collars on each rod."
+    },
+    {
+      "file": "STL_mm/01_basic/P06_guide_sleeve_round.stl",
+      "role": "圆孔导向套",
+      "qty": 1,
+      "bbox_mm": [
+        18.0,
+        30.0,
+        23.0
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 3.345,
+      "notes": "Print flange on bed. Bores are clearances, not precision bearing claims. Ream/fit to actual8mm shafts. Right sleeve relieved along X to avoid binding."
+    },
+    {
+      "file": "STL_mm/01_basic/P07_guide_sleeve_relief_X.stl",
+      "role": "X放松导向套",
+      "qty": 1,
+      "bbox_mm": [
+        18.0,
+        30.0,
+        23.0
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 3.154,
+      "notes": "Print flange on bed. Bores are clearances, not precision bearing claims. Ream/fit to actual8mm shafts. Right sleeve relieved along X to avoid binding."
+    },
+    {
+      "file": "STL_mm/01_basic/P08_gap6_stop_height15p1.stl",
+      "role": "6mm接触间距等高限位块",
+      "qty": 3,
+      "bbox_mm": [
+        14.0,
+        14.0,
+        15.1
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 2.318,
+      "notes": "Print three; measure and match heights. Bottom sits on baseZ24 through lower carrier. Contact gap = stopheight -9.10mm."
+    },
+    {
+      "file": "STL_mm/02_choose_one_stop_height/G01_stop_gap1_height10p1.stl",
+      "role": "可选1mm间距等高限位块",
+      "qty": 3,
+      "bbox_mm": [
+        14.0,
+        14.0,
+        10.1
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 1.55,
+      "notes": "Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated."
+    },
+    {
+      "file": "STL_mm/02_choose_one_stop_height/G02_stop_gap2_height11p1.stl",
+      "role": "可选2mm间距等高限位块",
+      "qty": 3,
+      "bbox_mm": [
+        14.0,
+        14.0,
+        11.1
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 1.704,
+      "notes": "Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated."
+    },
+    {
+      "file": "STL_mm/02_choose_one_stop_height/G03_stop_gap3_height12p1.stl",
+      "role": "可选3mm间距等高限位块",
+      "qty": 3,
+      "bbox_mm": [
+        14.0,
+        14.0,
+        12.1
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 1.857,
+      "notes": "Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated."
+    },
+    {
+      "file": "STL_mm/02_choose_one_stop_height/G04_stop_gap4_height13p1.stl",
+      "role": "可选4mm间距等高限位块",
+      "qty": 3,
+      "bbox_mm": [
+        14.0,
+        14.0,
+        13.1
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 2.011,
+      "notes": "Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated."
+    },
+    {
+      "file": "STL_mm/02_choose_one_stop_height/G05_stop_gap5_height14p1.stl",
+      "role": "可选5mm间距等高限位块",
+      "qty": 3,
+      "bbox_mm": [
+        14.0,
+        14.0,
+        14.1
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 2.164,
+      "notes": "Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated."
+    },
+    {
+      "file": "STL_mm/02_choose_one_stop_height/G07_stop_gap7_height16p1.stl",
+      "role": "可选7mm间距等高限位块",
+      "qty": 3,
+      "bbox_mm": [
+        14.0,
+        14.0,
+        16.1
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 2.471,
+      "notes": "Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated."
+    },
+    {
+      "file": "STL_mm/02_choose_one_stop_height/G08_stop_gap8_height17p1.stl",
+      "role": "可选8mm间距等高限位块",
+      "qty": 3,
+      "bbox_mm": [
+        14.0,
+        14.0,
+        17.1
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 2.625,
+      "notes": "Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated."
+    },
+    {
+      "file": "STL_mm/02_choose_one_stop_height/G09_stop_gap9_height18p1.stl",
+      "role": "可选9mm间距等高限位块",
+      "qty": 3,
+      "bbox_mm": [
+        14.0,
+        14.0,
+        18.1
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 2.778,
+      "notes": "Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated."
+    },
+    {
+      "file": "STL_mm/02_choose_one_stop_height/G10_stop_gap10_height19p1.stl",
+      "role": "可选10mm间距等高限位块",
+      "qty": 3,
+      "bbox_mm": [
+        14.0,
+        14.0,
+        19.1
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 2.932,
+      "notes": "Print three identical pieces; replace all three defaultP08. Never mix heights or stack. Actual gap must be calibrated."
+    },
+    {
+      "file": "STL_mm/01_basic/P09_M6_hand_knob.stl",
+      "role": "M6手拧旋钮",
+      "qty": 1,
+      "bbox_mm": [
+        32.0,
+        28.9186,
+        13.0
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 7.367,
+      "notes": "Closed face on bed, open hex pocket up. TwoM6nuts jam directly on spindle; knob hex walls transmit torque. Small adhesive only retains knob axially, never carries clamp load."
+    },
+    {
+      "file": "STL_mm/03_optional/A02_5mm_fit_coupon.stl",
+      "role": "建议先打的电极导向限位试配片",
+      "qty": 1,
+      "bbox_mm": [
+        60.0,
+        30.0,
+        9.0
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 14.051,
+      "notes": "Checks5.3mm seat,4.95mm depth,2.4mm pogo passage,8.3mm guide and14.4mm stop fit. Not a full pogo compression test without PCB."
+    }
+  ]
+}

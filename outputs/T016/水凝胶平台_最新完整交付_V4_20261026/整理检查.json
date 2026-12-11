@@ -1,0 +1,686 @@
+{
+  "status": "PASS",
+  "source_version": "T016 V4 PCB rear clearance",
+  "geometry_changed": false,
+  "snapshot_original_files_verified": 102,
+  "check_count": 169,
+  "checks": [
+    {
+      "name": "Original V4 snapshot PCB_mechanical_only/PCB_lower5_mechanical_mm.dxf",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot PCB_mechanical_only/PCB_lower5_mechanical_mm.svg",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot PCB_mechanical_only/PCB_upper14_mechanical_mm.dxf",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot PCB_mechanical_only/PCB_upper14_mechanical_mm.svg",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot PCB_mechanical_only/interfaces.json",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot PCB_mechanical_only/mechanical_holes_and_channels.csv",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot PCB_mechanical_only/mechanical_interface_checks.json",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot PCB_mechanical_only/机械接口使用说明.txt",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot PCB焊点避空示意.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot PCB背面避空_Blender.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot QA_recheck/build_changes.json",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot QA_recheck/delivery_audit.json",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot QA_recheck/independent_access_qa_5mm.json",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot QA_recheck/independent_geometry_qa_5mm.json",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot QA_recheck/pcb_rear_clearance_audit.json",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot QA_recheck/stl_changes.json",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot QA_recheck/summary.json",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/01_basic/P01_base_lower_dry_housing.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/01_basic/P02_lower_5_electrode_carrier.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/01_basic/P03_upper_14_electrode_carrier.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/01_basic/P04_upper_moving_dry_housing.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/01_basic/P05_M6_crossbar.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/01_basic/P06_guide_sleeve_round.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/01_basic/P07_guide_sleeve_relief_X.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/01_basic/P08_gap6_stop_height15p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/01_basic/P09_M6_hand_knob.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/01_basic/P10_removable_sample_frame.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/02_choose_one_stop_height/G01_stop_gap1_height10p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/02_choose_one_stop_height/G02_stop_gap2_height11p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/02_choose_one_stop_height/G03_stop_gap3_height12p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/02_choose_one_stop_height/G04_stop_gap4_height13p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/02_choose_one_stop_height/G05_stop_gap5_height14p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/02_choose_one_stop_height/G07_stop_gap7_height16p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/02_choose_one_stop_height/G08_stop_gap8_height17p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/02_choose_one_stop_height/G09_stop_gap9_height18p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/02_choose_one_stop_height/G10_stop_gap10_height19p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot STL_mm/03_optional/A02_5mm_fit_coupon.stl",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B01.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B02.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B03.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B04.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B05.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B06.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B07.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B08.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B09.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B10.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B11.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B12.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B13.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B14.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B15.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot buy_previews/B16.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot design_parameters.json",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot electrode_channels.csv",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot inputs/architecture_parameters.json",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot inputs/dimension_chain.csv",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot inputs/mechanical_architecture.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot inputs/mechanical_architecture.svg",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot inputs/v3_complete_before_clearance.blend",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot inputs/v3_stl_sha256.json",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot inputs/完整机械架构_5mm电极.md",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot part_previews/A02_5mm_fit_coupon.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot part_previews/P01_base_lower_dry_housing.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot part_previews/P02_lower_5_electrode_carrier.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot part_previews/P03_upper_14_electrode_carrier.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot part_previews/P04_upper_moving_dry_housing.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot part_previews/P05_M6_crossbar.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot part_previews/P06_guide_sleeve_round.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot part_previews/P07_guide_sleeve_relief_X.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot part_previews/P08_gap6_stop_height15p1.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot part_previews/P09_M6_hand_knob.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot part_previews/P10_removable_sample_frame.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot print_inventory.json",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot print_manifest.csv",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot sample_frame_installed.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot sample_frame_removed.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot sample_frame_slot.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot source/audit_delivery.py",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot source/audit_pcb_clearance.py",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot source/audit_sample_frame.py",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot source/build_pcb_clearance.py",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot source/independent_access_qa_5mm.py",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot source/independent_geometry_qa_5mm.py",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot source/make_pcb_interfaces.py",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot source/package_clearance.py",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot validation_report.json",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot 仅打印件.blend",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot 先打试配片.csv",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot 其他间距限位_每档三只.csv",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot 只打印这些_默认6mm.csv",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot 完整总装与分解示意_V3外观参考.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot 完整机械总装_PCB焊点避空.blend",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot 打印与装配说明.md",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot 打印件示意图.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot 打印包_先读.md",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot 样品框装拆展示.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot 清单与使用说明.md",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot 焊点避空修改说明.md",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot 采购件示意图.png",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot 采购清单.json",
+      "passed": true
+    },
+    {
+      "name": "Original V4 snapshot 验证摘要.md",
+      "passed": true
+    },
+    {
+      "name": "Complete native identical to V4",
+      "passed": true
+    },
+    {
+      "name": "Print-only native identical to V4",
+      "passed": true
+    },
+    {
+      "name": "Current STL P08_gap6_stop_height15p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL P06_guide_sleeve_round.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL P05_M6_crossbar.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL P07_guide_sleeve_relief_X.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL P09_M6_hand_knob.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL P01_base_lower_dry_housing.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL P02_lower_5_electrode_carrier.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL P04_upper_moving_dry_housing.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL P10_removable_sample_frame.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL P03_upper_14_electrode_carrier.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL A02_5mm_fit_coupon.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL G05_stop_gap5_height14p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL G04_stop_gap4_height13p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL G08_stop_gap8_height17p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL G01_stop_gap1_height10p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL G07_stop_gap7_height16p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL G09_stop_gap9_height18p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL G02_stop_gap2_height11p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL G03_stop_gap3_height12p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Current STL G10_stop_gap10_height19p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Print10 unique /12 pieces",
+      "passed": true
+    },
+    {
+      "name": "20 STL files total",
+      "passed": true
+    },
+    {
+      "name": "Purchase16 groups",
+      "passed": true
+    },
+    {
+      "name": "Link 00_先读与总清单.md -> 01_完整Blender模型/完整机械总装_V4.blend",
+      "passed": true
+    },
+    {
+      "name": "Link 00_先读与总清单.md -> 02_需要打印/打印清单.md",
+      "passed": true
+    },
+    {
+      "name": "Link 00_先读与总清单.md -> 03_需要购买或定制/采购清单.md",
+      "passed": true
+    },
+    {
+      "name": "Link 00_先读与总清单.md -> 04_PCB机械接口_非制板文件/先读.md",
+      "passed": true
+    },
+    {
+      "name": "Link 00_先读与总清单.md -> 05_装配说明与示意/装配与首件检查.md",
+      "passed": true
+    },
+    {
+      "name": "Link 00_先读与总清单.md -> 06_参数与验证/先读.md",
+      "passed": true
+    },
+    {
+      "name": "Link 00_先读与总清单.md -> 07_源文件与重建/先读.md",
+      "passed": true
+    },
+    {
+      "name": "Link 00_暂用方案说明.md -> 00_先读与总清单.md",
+      "passed": true
+    },
+    {
+      "name": "Link 03_需要购买或定制/采购清单.md -> 采购件示意图.png",
+      "passed": true
+    },
+    {
+      "name": "Link 03_需要购买或定制/采购清单.md -> ../04_PCB机械接口_非制板文件/",
+      "passed": true
+    },
+    {
+      "name": "Link 03_需要购买或定制/采购清单.md -> ../07_源文件与重建/完整可重建工程_V4/清单与使用说明.md",
+      "passed": true
+    },
+    {
+      "name": "Link 04_PCB机械接口_非制板文件/先读.md -> PCB_upper14_mechanical_mm.svg",
+      "passed": true
+    },
+    {
+      "name": "Link 04_PCB机械接口_非制板文件/先读.md -> PCB_lower5_mechanical_mm.svg",
+      "passed": true
+    },
+    {
+      "name": "Link 04_PCB机械接口_非制板文件/先读.md -> 机械接口使用说明.txt",
+      "passed": true
+    },
+    {
+      "name": "Link 04_PCB机械接口_非制板文件/先读.md -> interfaces.json",
+      "passed": true
+    },
+    {
+      "name": "Link 06_参数与验证/先读.md -> design_parameters.json",
+      "passed": true
+    },
+    {
+      "name": "Link 06_参数与验证/先读.md -> validation_report.json",
+      "passed": true
+    },
+    {
+      "name": "Link 06_参数与验证/先读.md -> 验证报告/summary.json",
+      "passed": true
+    },
+    {
+      "name": "Link 06_参数与验证/先读.md -> 验证报告/pcb_rear_clearance_audit.json",
+      "passed": true
+    },
+    {
+      "name": "Link 06_参数与验证/先读.md -> 验证报告/independent_geometry_qa_5mm.json",
+      "passed": true
+    },
+    {
+      "name": "Link 06_参数与验证/先读.md -> 验证报告/independent_access_qa_5mm.json",
+      "passed": true
+    },
+    {
+      "name": "Link 06_参数与验证/先读.md -> 验证报告/delivery_audit.json",
+      "passed": true
+    },
+    {
+      "name": "Link 02_需要打印/打印清单.md -> 01_默认6mm_必打10种12件/P01_base_lower_dry_housing.stl",
+      "passed": true
+    },
+    {
+      "name": "Link 02_需要打印/打印清单.md -> 01_默认6mm_必打10种12件/P02_lower_5_electrode_carrier.stl",
+      "passed": true
+    },
+    {
+      "name": "Link 02_需要打印/打印清单.md -> 01_默认6mm_必打10种12件/P03_upper_14_electrode_carrier.stl",
+      "passed": true
+    },
+    {
+      "name": "Link 02_需要打印/打印清单.md -> 01_默认6mm_必打10种12件/P04_upper_moving_dry_housing.stl",
+      "passed": true
+    },
+    {
+      "name": "Link 02_需要打印/打印清单.md -> 01_默认6mm_必打10种12件/P05_M6_crossbar.stl",
+      "passed": true
+    },
+    {
+      "name": "Link 02_需要打印/打印清单.md -> 01_默认6mm_必打10种12件/P06_guide_sleeve_round.stl",
+      "passed": true
+    },
+    {
+      "name": "Link 02_需要打印/打印清单.md -> 01_默认6mm_必打10种12件/P07_guide_sleeve_relief_X.stl",
+      "passed": true
+    },
+    {
+      "name": "Link 02_需要打印/打印清单.md -> 01_默认6mm_必打10种12件/P08_gap6_stop_height15p1.stl",
+      "passed": true
+    },
+    {
+      "name": "Link 02_需要打印/打印清单.md -> 01_默认6mm_必打10种12件/P09_M6_hand_knob.stl",
+      "passed": true
+    },
+    {
+      "name": "Link 02_需要打印/打印清单.md -> 01_默认6mm_必打10种12件/P10_removable_sample_frame.stl",
+      "passed": true
+    },
+    {
+      "name": "Link 02_需要打印/打印清单.md -> 打印件示意图.png",
+      "passed": true
+    },
+    {
+      "name": "Link 02_需要打印/打印清单.md -> 02_试配片_建议先打1件/A02_5mm_fit_coupon.stl",
+      "passed": true
+    },
+    {
+      "name": "Link 02_需要打印/打印清单.md -> 03_其他间距限位_按需选一档/",
+      "passed": true
+    },
+    {
+      "name": "Link 02_需要打印/打印清单.md -> 仅打印件_V4.blend",
+      "passed": true
+    },
+    {
+      "name": "Link 02_需要打印/打印清单.md -> ../03_需要购买或定制/采购清单.md",
+      "passed": true
+    },
+    {
+      "name": "Link 05_装配说明与示意/装配与首件检查.md -> PCB焊点避空示意.png",
+      "passed": true
+    },
+    {
+      "name": "Link 05_装配说明与示意/装配与首件检查.md -> 样品框装拆展示.png",
+      "passed": true
+    },
+    {
+      "name": "Link 05_装配说明与示意/装配与首件检查.md -> ../07_源文件与重建/完整可重建工程_V4/焊点避空修改说明.md",
+      "passed": true
+    },
+    {
+      "name": "Latest V4 render 整机总装_V4.png",
+      "passed": true
+    },
+    {
+      "name": "Latest V4 render 整机分解_V4.png",
+      "passed": true
+    }
+  ],
+  "provisional": true
+}

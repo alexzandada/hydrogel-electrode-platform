@@ -1,0 +1,68 @@
+[
+  {
+    "cell": 0,
+    "part": "P01_base_lower_dry_housing.stl",
+    "quantity": 1,
+    "role": "底座及下PCB干腔"
+  },
+  {
+    "cell": 1,
+    "part": "P02_lower_5_electrode_carrier.stl",
+    "quantity": 1,
+    "role": "下5电极载板"
+  },
+  {
+    "cell": 2,
+    "part": "P03_upper_14_electrode_carrier.stl",
+    "quantity": 1,
+    "role": "上14电极载板"
+  },
+  {
+    "cell": 3,
+    "part": "P04_upper_moving_dry_housing.stl",
+    "quantity": 1,
+    "role": "上移动干腔及承压板"
+  },
+  {
+    "cell": 4,
+    "part": "P05_M6_crossbar.stl",
+    "quantity": 1,
+    "role": "固定横梁"
+  },
+  {
+    "cell": 5,
+    "part": "P06_guide_sleeve_round.stl",
+    "quantity": 1,
+    "role": "圆孔导向套"
+  },
+  {
+    "cell": 6,
+    "part": "P07_guide_sleeve_relief_X.stl",
+    "quantity": 1,
+    "role": "X放松导向套"
+  },
+  {
+    "cell": 7,
+    "part": "P08_gap6_stop_height15p1.stl",
+    "quantity": 3,
+    "role": "6mm接触间距等高限位块"
+  },
+  {
+    "cell": 8,
+    "part": "P09_M6_hand_knob.stl",
+    "quantity": 1,
+    "role": "M6手拧旋钮"
+  },
+  {
+    "cell": 9,
+    "part": "P10_removable_sample_frame.stl",
+    "quantity": 1,
+    "role": "可拆卸样品定位框"
+  },
+  {
+    "cell": 10,
+    "part": "A02_5mm_fit_coupon.stl",
+    "quantity": 1,
+    "role": "建议先打的电极导向限位试配片"
+  }
+]

@@ -1,0 +1,1216 @@
+{
+  "status": "PASS",
+  "check_count": 131,
+  "checks": [
+    {
+      "name": "P02 assembly Z",
+      "passed": true,
+      "evidence": [
+        24.0,
+        33.0
+      ]
+    },
+    {
+      "name": "P03 assembly Z",
+      "passed": true,
+      "evidence": [
+        39.09999465942383,
+        48.10000228881836
+      ]
+    },
+    {
+      "name": "P04 assembly Z",
+      "passed": true,
+      "evidence": [
+        48.09999465942383,
+        62.250003814697266
+      ]
+    },
+    {
+      "name": "P05 assembly Z",
+      "passed": true,
+      "evidence": [
+        82.0,
+        98.00000762939453
+      ]
+    },
+    {
+      "name": "BUY T electrode count",
+      "passed": true,
+      "evidence": 14
+    },
+    {
+      "name": "BUY T01 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        4.999996185302734
+      ]
+    },
+    {
+      "name": "BUY T01 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        39.05000305175781,
+        44.04999923706055
+      ]
+    },
+    {
+      "name": "BUY T02 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        4.999996185302734
+      ]
+    },
+    {
+      "name": "BUY T02 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        39.05000305175781,
+        44.04999923706055
+      ]
+    },
+    {
+      "name": "BUY T03 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        4.999996185302734
+      ]
+    },
+    {
+      "name": "BUY T03 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        39.05000305175781,
+        44.04999923706055
+      ]
+    },
+    {
+      "name": "BUY T04 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        4.999996185302734
+      ]
+    },
+    {
+      "name": "BUY T04 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        39.05000305175781,
+        44.04999923706055
+      ]
+    },
+    {
+      "name": "BUY T05 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        4.999996185302734
+      ]
+    },
+    {
+      "name": "BUY T05 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        39.05000305175781,
+        44.04999923706055
+      ]
+    },
+    {
+      "name": "BUY T06 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        4.999996185302734
+      ]
+    },
+    {
+      "name": "BUY T06 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        39.05000305175781,
+        44.04999923706055
+      ]
+    },
+    {
+      "name": "BUY T07 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        4.999996185302734
+      ]
+    },
+    {
+      "name": "BUY T07 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        39.05000305175781,
+        44.04999923706055
+      ]
+    },
+    {
+      "name": "BUY T08 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        4.999996185302734
+      ]
+    },
+    {
+      "name": "BUY T08 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        39.05000305175781,
+        44.04999923706055
+      ]
+    },
+    {
+      "name": "BUY T09 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        4.999996185302734
+      ]
+    },
+    {
+      "name": "BUY T09 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        39.05000305175781,
+        44.04999923706055
+      ]
+    },
+    {
+      "name": "BUY T10 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        4.999996185302734
+      ]
+    },
+    {
+      "name": "BUY T10 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        39.05000305175781,
+        44.04999923706055
+      ]
+    },
+    {
+      "name": "BUY T11 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        4.999996185302734
+      ]
+    },
+    {
+      "name": "BUY T11 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        39.05000305175781,
+        44.04999923706055
+      ]
+    },
+    {
+      "name": "BUY T12 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        4.999996185302734
+      ]
+    },
+    {
+      "name": "BUY T12 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        39.05000305175781,
+        44.04999923706055
+      ]
+    },
+    {
+      "name": "BUY T13 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        4.999996185302734
+      ]
+    },
+    {
+      "name": "BUY T13 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        39.05000305175781,
+        44.04999923706055
+      ]
+    },
+    {
+      "name": "BUY T14 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        4.999996185302734
+      ]
+    },
+    {
+      "name": "BUY T14 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        39.05000305175781,
+        44.04999923706055
+      ]
+    },
+    {
+      "name": "BUY B electrode count",
+      "passed": true,
+      "evidence": 5
+    },
+    {
+      "name": "BUY B01 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "name": "BUY B01 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        28.049999237060547,
+        33.04999923706055
+      ]
+    },
+    {
+      "name": "BUY B02 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "name": "BUY B02 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        28.049999237060547,
+        33.04999923706055
+      ]
+    },
+    {
+      "name": "BUY B03 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "name": "BUY B03 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        28.049999237060547,
+        33.04999923706055
+      ]
+    },
+    {
+      "name": "BUY B04 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "name": "BUY B04 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        28.049999237060547,
+        33.04999923706055
+      ]
+    },
+    {
+      "name": "BUY B05 electrode5x5x5 dimensions",
+      "passed": true,
+      "evidence": [
+        5.0,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "name": "BUY B05 electrode5x5x5 faces",
+      "passed": true,
+      "evidence": [
+        28.049999237060547,
+        33.04999923706055
+      ]
+    },
+    {
+      "name": "BUY precision guide shaft D8 L120 length/position",
+      "passed": true,
+      "evidence": [
+        1.0,
+        121.0
+      ]
+    },
+    {
+      "name": "BUY precision guide shaft D8 L120.001 length/position",
+      "passed": true,
+      "evidence": [
+        1.0,
+        121.0
+      ]
+    },
+    {
+      "name": "P08 Gap6 stop 1 height",
+      "passed": true,
+      "evidence": [
+        24.0,
+        39.099998474121094
+      ]
+    },
+    {
+      "name": "P08 Gap6 stop 2 height",
+      "passed": true,
+      "evidence": [
+        24.0,
+        39.099998474121094
+      ]
+    },
+    {
+      "name": "P08 Gap6 stop 3 height",
+      "passed": true,
+      "evidence": [
+        24.0,
+        39.099998474121094
+      ]
+    },
+    {
+      "name": "20 unique STL files",
+      "passed": true,
+      "evidence": 20
+    },
+    {
+      "name": "STL_mm/01_basic/P01_base_lower_dry_housing.stl binary length",
+      "passed": true,
+      "evidence": [
+        176784,
+        3534
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P01_base_lower_dry_housing.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 308772.49962595204
+      }
+    },
+    {
+      "name": "STL_mm/01_basic/P01_base_lower_dry_housing.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -85.0,
+          85.0
+        ],
+        [
+          -56.0,
+          56.0
+        ],
+        [
+          0.0,
+          24.0
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P01_base_lower_dry_housing.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/01_basic/P02_lower_5_electrode_carrier.stl binary length",
+      "passed": true,
+      "evidence": [
+        382084,
+        7640
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P02_lower_5_electrode_carrier.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 119839.5537233305
+      }
+    },
+    {
+      "name": "STL_mm/01_basic/P02_lower_5_electrode_carrier.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -80.0,
+          80.0
+        ],
+        [
+          -50.0,
+          50.0
+        ],
+        [
+          0.0,
+          9.0
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P02_lower_5_electrode_carrier.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/01_basic/P10_removable_sample_frame.stl binary length",
+      "passed": true,
+      "evidence": [
+        16884,
+        336
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P10_removable_sample_frame.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 796.2350951516203
+      }
+    },
+    {
+      "name": "STL_mm/01_basic/P10_removable_sample_frame.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -40.0,
+          40.0
+        ],
+        [
+          -15.0,
+          15.0
+        ],
+        [
+          0.0,
+          1.7999999523162842
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P10_removable_sample_frame.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/01_basic/P03_upper_14_electrode_carrier.stl binary length",
+      "passed": true,
+      "evidence": [
+        632284,
+        12644
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P03_upper_14_electrode_carrier.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 122488.2327835942
+      }
+    },
+    {
+      "name": "STL_mm/01_basic/P03_upper_14_electrode_carrier.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -80.0,
+          80.0
+        ],
+        [
+          -50.0,
+          50.0
+        ],
+        [
+          0.0,
+          9.0
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P03_upper_14_electrode_carrier.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/01_basic/P04_upper_moving_dry_housing.stl binary length",
+      "passed": true,
+      "evidence": [
+        192884,
+        3856
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P04_upper_moving_dry_housing.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 204922.10423206986
+      }
+    },
+    {
+      "name": "STL_mm/01_basic/P04_upper_moving_dry_housing.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -85.0,
+          85.0
+        ],
+        [
+          -56.0,
+          56.0
+        ],
+        [
+          0.0,
+          14.15000057220459
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P04_upper_moving_dry_housing.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/01_basic/P05_M6_crossbar.stl binary length",
+      "passed": true,
+      "evidence": [
+        28284,
+        564
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P05_M6_crossbar.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 105911.15551261498
+      }
+    },
+    {
+      "name": "STL_mm/01_basic/P05_M6_crossbar.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -85.0,
+          85.0
+        ],
+        [
+          -20.0,
+          20.0
+        ],
+        [
+          0.0,
+          16.0
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P05_M6_crossbar.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/01_basic/P06_guide_sleeve_round.stl binary length",
+      "passed": true,
+      "evidence": [
+        59484,
+        1188
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P06_guide_sleeve_round.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 3344.560266114431
+      }
+    },
+    {
+      "name": "STL_mm/01_basic/P06_guide_sleeve_round.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -9.0,
+          9.0
+        ],
+        [
+          -15.0,
+          15.0
+        ],
+        [
+          0.0,
+          23.0
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P06_guide_sleeve_round.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/01_basic/P07_guide_sleeve_relief_X.stl binary length",
+      "passed": true,
+      "evidence": [
+        60084,
+        1200
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P07_guide_sleeve_relief_X.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 3153.6602001986803
+      }
+    },
+    {
+      "name": "STL_mm/01_basic/P07_guide_sleeve_relief_X.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -9.0,
+          9.0
+        ],
+        [
+          -15.0,
+          15.0
+        ],
+        [
+          0.0,
+          23.0
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P07_guide_sleeve_relief_X.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/01_basic/P08_gap6_stop_height15p1.stl binary length",
+      "passed": true,
+      "evidence": [
+        9484,
+        188
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P08_gap6_stop_height15p1.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 2317.831997103574
+      }
+    },
+    {
+      "name": "STL_mm/01_basic/P08_gap6_stop_height15p1.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          0.0,
+          15.100000381469727
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P08_gap6_stop_height15p1.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G01_stop_gap1_height10p1.stl binary length",
+      "passed": true,
+      "evidence": [
+        9484,
+        188
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G01_stop_gap1_height10p1.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 1550.3378313288094
+      }
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G01_stop_gap1_height10p1.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          0.0,
+          10.09999942779541
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G01_stop_gap1_height10p1.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G02_stop_gap2_height11p1.stl binary length",
+      "passed": true,
+      "evidence": [
+        9484,
+        188
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G02_stop_gap2_height11p1.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 1703.8366352061885
+      }
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G02_stop_gap2_height11p1.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          0.0,
+          11.09999942779541
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G02_stop_gap2_height11p1.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G03_stop_gap3_height12p1.stl binary length",
+      "passed": true,
+      "evidence": [
+        9484,
+        188
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G03_stop_gap3_height12p1.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 1857.3355854714366
+      }
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G03_stop_gap3_height12p1.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          0.0,
+          12.100000381469727
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G03_stop_gap3_height12p1.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G04_stop_gap4_height13p1.stl binary length",
+      "passed": true,
+      "evidence": [
+        9484,
+        188
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G04_stop_gap4_height13p1.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 2010.834389348815
+      }
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G04_stop_gap4_height13p1.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          0.0,
+          13.100000381469727
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G04_stop_gap4_height13p1.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G05_stop_gap5_height14p1.stl binary length",
+      "passed": true,
+      "evidence": [
+        9484,
+        188
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G05_stop_gap5_height14p1.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 2164.3331932261926
+      }
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G05_stop_gap5_height14p1.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          0.0,
+          14.100000381469727
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G05_stop_gap5_height14p1.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G07_stop_gap7_height16p1.stl binary length",
+      "passed": true,
+      "evidence": [
+        9484,
+        188
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G07_stop_gap7_height16p1.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 2471.3308009809543
+      }
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G07_stop_gap7_height16p1.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          0.0,
+          16.100000381469727
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G07_stop_gap7_height16p1.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G08_stop_gap8_height17p1.stl binary length",
+      "passed": true,
+      "evidence": [
+        9484,
+        188
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G08_stop_gap8_height17p1.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 2624.829604858332
+      }
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G08_stop_gap8_height17p1.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          0.0,
+          17.100000381469727
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G08_stop_gap8_height17p1.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G09_stop_gap9_height18p1.stl binary length",
+      "passed": true,
+      "evidence": [
+        9484,
+        188
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G09_stop_gap9_height18p1.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 2778.3284087357106
+      }
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G09_stop_gap9_height18p1.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          0.0,
+          18.100000381469727
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G09_stop_gap9_height18p1.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G10_stop_gap10_height19p1.stl binary length",
+      "passed": true,
+      "evidence": [
+        9484,
+        188
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G10_stop_gap10_height19p1.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 2931.826919837355
+      }
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G10_stop_gap10_height19p1.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          0.0,
+          19.099998474121094
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/02_choose_one_stop_height/G10_stop_gap10_height19p1.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/01_basic/P09_M6_hand_knob.stl binary length",
+      "passed": true,
+      "evidence": [
+        93084,
+        1860
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P09_M6_hand_knob.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 7367.372725433818
+      }
+    },
+    {
+      "name": "STL_mm/01_basic/P09_M6_hand_knob.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -16.0,
+          16.0
+        ],
+        [
+          -14.4592924118042,
+          14.4592924118042
+        ],
+        [
+          0.0,
+          13.0
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/01_basic/P09_M6_hand_knob.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "STL_mm/03_optional/A02_5mm_fit_coupon.stl binary length",
+      "passed": true,
+      "evidence": [
+        63784,
+        1274
+      ]
+    },
+    {
+      "name": "STL_mm/03_optional/A02_5mm_fit_coupon.stl closed positive mesh",
+      "passed": true,
+      "evidence": {
+        "nonmanifold_edges": 0,
+        "volume_mm3": 14051.285438140718
+      }
+    },
+    {
+      "name": "STL_mm/03_optional/A02_5mm_fit_coupon.stl mm scale",
+      "passed": true,
+      "evidence": [
+        [
+          -30.0,
+          30.0
+        ],
+        [
+          -15.0,
+          15.0
+        ],
+        [
+          0.0,
+          9.0
+        ]
+      ]
+    },
+    {
+      "name": "STL_mm/03_optional/A02_5mm_fit_coupon.stl grounded",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "Standalone print file has 13 meshes",
+      "passed": true,
+      "evidence": [
+        "P01_base_lower_dry_housing__copy1",
+        "P02_lower_5_electrode_carrier__copy1",
+        "P03_upper_14_electrode_carrier__copy1",
+        "P04_upper_moving_dry_housing__copy1",
+        "P05_M6_crossbar__copy1",
+        "P06_guide_sleeve_round__copy1",
+        "P07_guide_sleeve_relief_X__copy1",
+        "P08_gap6_stop_height15p1__copy1",
+        "P08_gap6_stop_height15p1__copy2",
+        "P08_gap6_stop_height15p1__copy3",
+        "P09_M6_hand_knob__copy1",
+        "P10_removable_sample_frame__copy1",
+        "A02_5mm_fit_coupon__copy1"
+      ]
+    }
+  ],
+  "scope": "Saved meshes and binary STL units/mesh structure. No physical manufacture or performance validation."
+}

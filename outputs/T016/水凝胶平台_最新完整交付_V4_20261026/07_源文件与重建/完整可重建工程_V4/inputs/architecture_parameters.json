@@ -1,0 +1,142 @@
+{
+  "status": "工程架构方案值；非已重建CAD/制造尺寸",
+  "task": "T014",
+  "version": "v1",
+  "date": "2026-10-25",
+  "timezone": "Asia/Hong_Kong",
+  "base_commit": "087c18e9573cf332a0be2c34a27a4a3e421e2629",
+  "sample_mm": [
+    75,
+    25
+  ],
+  "working_gap_range_mm": [
+    1,
+    10
+  ],
+  "loading_gap_target_mm": 14,
+  "default_gap_mm": 6,
+  "electrode_mm": [
+    5,
+    5,
+    5
+  ],
+  "electrode_pocket_mm": [
+    5.3,
+    5.3,
+    4.95
+  ],
+  "carrier_mm": [
+    160,
+    100,
+    9
+  ],
+  "remaining_seat_floor_mm": 4.05,
+  "contact_proud_nominal_mm": 0.05,
+  "pogo_working_height_target_mm": 4.6,
+  "pogo_project_acceptance_mm": [
+    4.5,
+    4.7
+  ],
+  "PCB_thickness_mm": 1.6,
+  "PCB_pogo_face_to_wet_datum_mm": 9.55,
+  "base_mm": [
+    170,
+    112,
+    24
+  ],
+  "upper_cap_height_mm": 14.15,
+  "upper_cap_pressure_floor_mm": 8,
+  "beam_mm": [
+    170,
+    40,
+    16
+  ],
+  "beam_z_interval_mm": [
+    82,
+    98
+  ],
+  "guide_shaft_mm": [
+    8,
+    120
+  ],
+  "guide_shaft_z_interval_mm": [
+    1,
+    121
+  ],
+  "guide_centres_mm": [
+    [
+      -70,
+      0
+    ],
+    [
+      70,
+      0
+    ]
+  ],
+  "guide_collar_intervals_mm": [
+    [
+      16,
+      24
+    ],
+    [
+      74,
+      82
+    ],
+    [
+      98,
+      106
+    ]
+  ],
+  "stops_centres_mm": [
+    [
+      -53,
+      -32
+    ],
+    [
+      53,
+      -32
+    ],
+    [
+      0,
+      40
+    ]
+  ],
+  "stop_diameter_mm": 14,
+  "stop_height_formula": "g + 9.10",
+  "default_stop_height_mm": 15.1,
+  "carrier_screw_nominal_candidate": "M3x22 countersunk, 8 pcs",
+  "connector_status": "保留33.5×9×18包络；20/16位候选及实际料号/针号未统一",
+  "derived_default_gap6": {
+    "gap_mm": 6,
+    "stop_height_mm": 15.1,
+    "lower_wet_datum_z_mm": 33.0,
+    "lower_contact_z_mm": 33.05,
+    "lower_electrode_back_z_mm": 28.05,
+    "lower_pcb_pogo_face_z_mm": 23.45,
+    "lower_pcb_other_face_z_mm": 21.85,
+    "upper_wet_datum_z_mm": 39.1,
+    "upper_contact_z_mm": 39.05,
+    "upper_electrode_back_z_mm": 44.05,
+    "upper_pcb_pogo_face_z_mm": 48.65,
+    "upper_pcb_other_face_z_mm": 50.25,
+    "upper_carrier_dry_face_z_mm": 48.1,
+    "cap_top_z_mm": 62.25,
+    "sleeve_top_z_mm": 65.25,
+    "sleeve_bottom_z_mm": 42.25,
+    "sleeve_to_beam_lower_collar_mm": 8.75,
+    "sleeve_to_base_collar_mm": 18.25,
+    "cap_to_beam_mm": 19.75,
+    "spindle_thread_start_z_mm": 70.35,
+    "spindle_thread_end_z_mm": 115.85,
+    "beam_nut_bottom_z_mm": 83,
+    "beam_nut_top_z_mm": 88,
+    "upper_carrier_screw_tip_z_mm": 61.1,
+    "upper_carrier_nut_bottom_z_mm": 56.75,
+    "upper_carrier_nut_top_z_mm": 59.15,
+    "upper_screw_to_cap_top_mm": 1.15
+  },
+  "no_new_individual_clamps": true,
+  "no_added_preload_springs": true,
+  "cad_regenerated": false,
+  "physical_verified": false
+}
