@@ -1,0 +1,228 @@
+{
+  "availability": {
+    "components.json": "available",
+    "drc.json": "available",
+    "nets.json": "available",
+    "pours.json": "available",
+    "snapshot.png": "available",
+    "tracks.json": "available",
+    "vias.json": "available"
+  },
+  "blank": false,
+  "capture": {
+    "windowId": "e5b3122e-9275-4b80-8b69-c448ceca6e33",
+    "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+    "projectName": "模拟膜_200R_1K_文件复查_20261122",
+    "documentUuid": "8c35406eb253a96a",
+    "documentType": "pcb",
+    "tabId": "8c35406eb253a96a@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+    "startedAt": "2026-11-22T15:06:39.915309Z",
+    "completedAt": "2026-11-22T15:06:41.38428Z",
+    "consistency": "sequential-response-boundaries",
+    "identityVerified": true,
+    "requests": [
+      {
+        "action": "pcb.snapshot",
+        "requestId": "req_2062",
+        "windowId": "e5b3122e-9275-4b80-8b69-c448ceca6e33",
+        "startedAt": "2026-11-22T15:06:39.915314Z",
+        "completedAt": "2026-11-22T15:06:40.142365Z",
+        "responseCreatedAt": "2026-11-22T15:06:40.141376Z",
+        "resultSha256": "cf354afa57e74df53a0f18d709fbc6fbbcb10808acc2871fa45bf4e5709835e5",
+        "context": {
+          "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+          "projectName": "模拟膜_200R_1K_文件复查_20261122",
+          "documentUuid": "8c35406eb253a96a",
+          "documentType": "pcb",
+          "tabId": "8c35406eb253a96a@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2103,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.components.list",
+        "requestId": "req_2063",
+        "windowId": "e5b3122e-9275-4b80-8b69-c448ceca6e33",
+        "startedAt": "2026-11-22T15:06:40.160114Z",
+        "completedAt": "2026-11-22T15:06:40.19007Z",
+        "responseCreatedAt": "2026-11-22T15:06:40.182103Z",
+        "resultSha256": "c6aa9f3abe1c8490df674e398d49fe6cd69c4f0ece508a7f2047c2c276283e73",
+        "context": {
+          "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+          "projectName": "模拟膜_200R_1K_文件复查_20261122",
+          "documentUuid": "8c35406eb253a96a",
+          "documentType": "pcb",
+          "tabId": "8c35406eb253a96a@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2104,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.line.list",
+        "requestId": "req_2064",
+        "windowId": "e5b3122e-9275-4b80-8b69-c448ceca6e33",
+        "startedAt": "2026-11-22T15:06:40.192402Z",
+        "completedAt": "2026-11-22T15:06:40.205225Z",
+        "responseCreatedAt": "2026-11-22T15:06:40.199038Z",
+        "resultSha256": "5783021bce433ce3a2101182a21bf3e78cfe73ac752cac96fd1e25d41902c91c",
+        "context": {
+          "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+          "projectName": "模拟膜_200R_1K_文件复查_20261122",
+          "documentUuid": "8c35406eb253a96a",
+          "documentType": "pcb",
+          "tabId": "8c35406eb253a96a@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2105,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.via.list",
+        "requestId": "req_2065",
+        "windowId": "e5b3122e-9275-4b80-8b69-c448ceca6e33",
+        "startedAt": "2026-11-22T15:06:40.207455Z",
+        "completedAt": "2026-11-22T15:06:40.211043Z",
+        "responseCreatedAt": "2026-11-22T15:06:40.210667Z",
+        "resultSha256": "0715702dedc759d464944e77647dfc2ff791af0a5ed95723b42b1805f25e494c",
+        "context": {
+          "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+          "projectName": "模拟膜_200R_1K_文件复查_20261122",
+          "documentUuid": "8c35406eb253a96a",
+          "documentType": "pcb",
+          "tabId": "8c35406eb253a96a@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2106,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.pour.list",
+        "requestId": "req_2066",
+        "windowId": "e5b3122e-9275-4b80-8b69-c448ceca6e33",
+        "startedAt": "2026-11-22T15:06:40.211294Z",
+        "completedAt": "2026-11-22T15:06:40.214002Z",
+        "responseCreatedAt": "2026-11-22T15:06:40.213788Z",
+        "resultSha256": "450c1cb71382370ba8aaffcab65e3f244b157175ee7fdae5ee286b048694be4d",
+        "context": {
+          "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+          "projectName": "模拟膜_200R_1K_文件复查_20261122",
+          "documentUuid": "8c35406eb253a96a",
+          "documentType": "pcb",
+          "tabId": "8c35406eb253a96a@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2107,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.nets.list",
+        "requestId": "req_2067",
+        "windowId": "e5b3122e-9275-4b80-8b69-c448ceca6e33",
+        "startedAt": "2026-11-22T15:06:40.214178Z",
+        "completedAt": "2026-11-22T15:06:40.218067Z",
+        "responseCreatedAt": "2026-11-22T15:06:40.217556Z",
+        "resultSha256": "2975277cdc4b02a8f6ae432f5bd540fe561babe25698f621ae3cc7d2aac36c5b",
+        "context": {
+          "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+          "projectName": "模拟膜_200R_1K_文件复查_20261122",
+          "documentUuid": "8c35406eb253a96a",
+          "documentType": "pcb",
+          "tabId": "8c35406eb253a96a@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2108,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.drc.check",
+        "requestId": "req_2068",
+        "windowId": "e5b3122e-9275-4b80-8b69-c448ceca6e33",
+        "startedAt": "2026-11-22T15:06:40.218338Z",
+        "completedAt": "2026-11-22T15:06:41.38428Z",
+        "responseCreatedAt": "2026-11-22T15:06:41.383892Z",
+        "resultSha256": "154d017e77ddc9ccb55157c420637a672eab22e3c2f9d362c4371698592b2b42",
+        "context": {
+          "projectUuid": "21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc",
+          "projectName": "模拟膜_200R_1K_文件复查_20261122",
+          "documentUuid": "8c35406eb253a96a",
+          "documentType": "pcb",
+          "tabId": "8c35406eb253a96a@21506084786f89fa60ea01a92406e8e22df7b968d53a77071c91968d06c16fdc"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2109,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      }
+    ]
+  },
+  "captureKind": "board-fitted-viewport-png",
+  "dataFiles": [
+    "components.json",
+    "tracks.json",
+    "vias.json",
+    "pours.json",
+    "nets.json",
+    "drc.json"
+  ],
+  "dir": "outputs/annotated-alignment/native-view/enlarged-final",
+  "drcPassKnown": true,
+  "drcPassed": true,
+  "fileHashes": {
+    "components.json": "055b7fd9774ba5284f24ddd2f837e4b5ff50d96164da807ae9a285c8f45320f8",
+    "drc.json": "0adf2161214843baf9b6ed41e8cfad06e2c8474843e04ca775077787e2174b89",
+    "nets.json": "b2d6c6d9fed393379195247bbac5762fb617324c24f37613b0f11115dc8dadd2",
+    "pours.json": "a83d614fa38eae9421abdddb355a6e01d76b7f98a16578d245b8283e476200dc",
+    "snapshot.png": "8bd8965f5f8123624799e2ceb530e6ec761df8a88a8e40655c9981f746cc1351",
+    "tracks.json": "aad72bb8652936602e934802685a0f26ef6c660ff0a2e96dfffb3f838740f900",
+    "vias.json": "0a8419a927432842386f49c38e646738087e863b04fa72a6f664adfa7aad67e1"
+  },
+  "fitApi": "eda.pcb_Document.zoomToBoardOutline",
+  "fitMode": "board",
+  "frameColors": 144,
+  "frameContent": 0.9665722728392022,
+  "imageValid": true,
+  "objectLevelExport": false,
+  "partial": [],
+  "sameImageAsPrevious": false,
+  "sha256": "8bd8965f5f8123624799e2ceb530e6ec761df8a88a8e40655c9981f746cc1351",
+  "sha256Source": "cli-artifact",
+  "snapshot": "outputs/annotated-alignment/native-view/enlarged-final/snapshot.png",
+  "stage": "enlarged-final",
+  "stale": false
+}

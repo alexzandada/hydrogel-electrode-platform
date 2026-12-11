@@ -1,0 +1,48 @@
+{
+  "scenes": [
+    "01_ASSEMBLY_gap_1mm",
+    "02_EXPLODED_reference",
+    "03_LIFT_OUT_TRAY_detail"
+  ],
+  "scene_unit_scale": 0.0010000000474974513,
+  "print_objects": {
+    "P01_lower_carrier_PRINT_150x110x29p5": [
+      150.0,
+      110.0,
+      29.5
+    ],
+    "P02_upper_carrier_PRINT_150x110x6": [
+      150.0,
+      110.0,
+      6.0
+    ],
+    "P04_LIFT_OUT_GEL_TRAY_PRINT": [
+      118.0,
+      46.0,
+      2.3999996185302734
+    ],
+    "P06_M3_SEAT_LOWER_1": [
+      6.800000190734863,
+      6.800000190734863,
+      1.7000000476837158
+    ]
+  },
+  "hardware_object_count": 73,
+  "pcb_object_count": 2,
+  "electrode_count": 19,
+  "foot_count": 4,
+  "pcb_seat_count": 8,
+  "standoff_count": 8,
+  "m3_screw_count": 16,
+  "connector_headers": [
+    "XH_UP_A_5P_HEADER",
+    "XH_UP_B_9P_HEADER",
+    "XH_LOW_C_5P_HEADER"
+  ],
+  "harness_count": 3,
+  "tray_object_dimensions_mm": [
+    118.0,
+    46.0,
+    2.3999996185302734
+  ]
+}

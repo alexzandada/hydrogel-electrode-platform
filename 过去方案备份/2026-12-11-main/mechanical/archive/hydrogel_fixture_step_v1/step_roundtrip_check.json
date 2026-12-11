@@ -1,0 +1,82 @@
+{
+  "01_base.step": {
+    "bodies": 1,
+    "all_brep_valid": true,
+    "size_bytes": 258708
+  },
+  "02_bridge.step": {
+    "bodies": 1,
+    "all_brep_valid": true,
+    "size_bytes": 147314
+  },
+  "03_upper_carriage.step": {
+    "bodies": 1,
+    "all_brep_valid": true,
+    "size_bytes": 164438
+  },
+  "04_upper_face_14.step": {
+    "bodies": 1,
+    "all_brep_valid": true,
+    "size_bytes": 496891
+  },
+  "05_upper_cover_14.step": {
+    "bodies": 1,
+    "all_brep_valid": true,
+    "size_bytes": 347016
+  },
+  "06_lower_face_5.step": {
+    "bodies": 1,
+    "all_brep_valid": true,
+    "size_bytes": 222460
+  },
+  "07_lower_cover_5.step": {
+    "bodies": 1,
+    "all_brep_valid": true,
+    "size_bytes": 156975
+  },
+  "08_knob.step": {
+    "bodies": 1,
+    "all_brep_valid": true,
+    "size_bytes": 137799
+  },
+  "09_thrust_cup.step": {
+    "bodies": 1,
+    "all_brep_valid": true,
+    "size_bytes": 10213
+  },
+  "10_spacer_1mm.step": {
+    "bodies": 1,
+    "all_brep_valid": true,
+    "size_bytes": 15429
+  },
+  "11_spacer_5mm.step": {
+    "bodies": 1,
+    "all_brep_valid": true,
+    "size_bytes": 15429
+  },
+  "12_spacer_10mm.step": {
+    "bodies": 1,
+    "all_brep_valid": true,
+    "size_bytes": 15442
+  },
+  "13_fit_coupon.step": {
+    "bodies": 1,
+    "all_brep_valid": true,
+    "size_bytes": 86926
+  },
+  "assembly_gap5.step": {
+    "bodies": 85,
+    "all_brep_valid": true,
+    "size_bytes": 4169175
+  },
+  "assembly_loading20.step": {
+    "bodies": 83,
+    "all_brep_valid": true,
+    "size_bytes": 4134559
+  },
+  "electrode_5x5_stepped.step": {
+    "bodies": 1,
+    "all_brep_valid": true,
+    "size_bytes": 29118
+  }
+}

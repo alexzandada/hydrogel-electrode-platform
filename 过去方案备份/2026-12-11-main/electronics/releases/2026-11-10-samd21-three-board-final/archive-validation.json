@@ -1,0 +1,89 @@
+{
+  "hardware_version": "HW-FINAL-2026-11-10",
+  "archive_crc": "passed",
+  "archive_entries": [
+    "IMAGE/",
+    "IMAGE/3633ba222f3dc355.webp",
+    "IMAGE/f219f436848c1e20.webp",
+    "IMAGE/d08bf68d2c82c634.webp",
+    "IMAGE/405e56d9718d0687.webp",
+    "IMAGE/559970fcf9ca08df.webp",
+    "IMAGE/4049711cfb3699fc.webp",
+    "IMAGE/ac881f153cbb642b.webp",
+    "IMAGE/efc71be28ba93efb.webp",
+    "IMAGE/89e5dc580a1a6202.webp",
+    "IMAGE/e1677c5cd09bcb79.webp",
+    "project2.json",
+    "物理神经网络.epru"
+  ],
+  "pdf_pages": {
+    "buck-cbb-schematic.pdf": 1,
+    "lower-schematic.pdf": 1,
+    "main-schematic.pdf": 5,
+    "upper-schematic.pdf": 1
+  },
+  "netlists_match_software_handoff": {
+    "main": true,
+    "upper": true,
+    "lower": true
+  },
+  "component_counts": {
+    "main": 142,
+    "upper": 20,
+    "lower": 10
+  },
+  "source_files": {
+    "schematic_pages": 5,
+    "pcb_documents": 3
+  },
+  "hardware_tests_run": false,
+  "firmware_compilation_run": false,
+  "new_drc_erc_run": false,
+  "import_roundtrip_test_run": false,
+  "scope": "Read-only live EDA snapshot and documentation archive, no circuit modifications",
+  "original_validation_date": "2026-11-10",
+  "project_file_update": {
+    "date": "2026-11-18",
+    "source_file": "ProPrj_物理神经网络_2026-11-18.epro2",
+    "repository_path": "eda/hardware-final-20261110.epro2",
+    "bytes": 2462859,
+    "sha256": "91cb0a149e534b4423efebc69131a2dd91c2779c5332b6d72a5b6f11fab16c1c",
+    "archive_crc": "passed",
+    "boards": [
+      "主控",
+      "上极板",
+      "下极板",
+      "测试板"
+    ],
+    "comparisons": [
+      {
+        "board": "main",
+        "pcb_pin_nets": 531,
+        "pin_nets_equal": true,
+        "connection_groups_equal": true,
+        "component_count": 142,
+        "component_identity_and_values_equal": true
+      },
+      {
+        "board": "upper",
+        "pcb_pin_nets": 32,
+        "pin_nets_equal": true,
+        "connection_groups_equal": true,
+        "component_count": 20,
+        "component_identity_and_values_equal": true
+      },
+      {
+        "board": "lower",
+        "pcb_pin_nets": 14,
+        "pin_nets_equal": true,
+        "connection_groups_equal": true,
+        "component_count": 10,
+        "component_identity_and_values_equal": true
+      }
+    ],
+    "pinmaps_and_firmware_handoff": "Retained byte for byte from main",
+    "historical_exports": "PDF, schematic/PCB text snapshots and old capture metadata remain dated 2026-11-10",
+    "new_drc_erc_run": false,
+    "hardware_tests_run": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "fresh_actual": {
+    "fillMode": "solid",
+    "geometryAvailable": true,
+    "layer": 1,
+    "lineWidth": 0.2,
+    "locked": true,
+    "net": "T01",
+    "primitiveId": "d1ab787a099b500c",
+    "source": [
+      137.8197,
+      147.6874,
+      "L",
+      137.8197,
+      246.1126,
+      452.7803,
+      246.1126,
+      452.7803,
+      147.6874,
+      137.8197,
+      147.6874
+    ]
+  },
+  "rounded_source_points": [
+    [
+      137.8197,
+      147.6874
+    ],
+    [
+      452.7803,
+      147.6874
+    ],
+    [
+      452.7803,
+      246.1126
+    ],
+    [
+      137.8197,
+      246.1126
+    ],
+    [
+      137.8197,
+      147.6874
+    ]
+  ],
+  "persisted_geometry_verified": true,
+  "reason": "host rounds region vertices to 0.0001 mil; recomputed source to match supported precision"
+}

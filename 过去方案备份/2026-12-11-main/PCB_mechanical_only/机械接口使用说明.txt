@@ -1,0 +1,39 @@
+V3 上下独立 PCB：仅机械接口，不能直接下单制板
+
+文件：
+PCB_upper14_mechanical_mm.dxf / .svg：上方 14 通道板。
+PCB_lower5_mechanical_mm.dxf / .svg：下方 5 通道板。
+mechanical_holes_and_channels.csv：19 个顶针中心和 8 个板安装特征。
+mechanical_interface_checks.json：程序检查结果。
+interfaces.json：与 Blender 模型共用的机械参数。
+
+1. 坐标及板面
+两板均使用装配世界坐标 XY，从上往下看；+X 向右，+Y 为夹具后方。
+上板 TOP 指其处于上方，不是顶针的安装铜层：上板顶针在 BOTTOM 面；下板顶针在 TOP 面。
+导入布板软件时保持这些 XY 中心坐标，将顶针放在正确铜层。切换底面视图由软件处理，不要再次手动镜像坐标。
+
+2. 图层含义
+BOARD_OUTLINE：唯一 PCB 切割外形；单位 mm，板厚 1.60。
+MOUNT_DRILL：3 个 Ø3.20 圆孔，1 个沿 X 的 4.20×3.20 长圆槽。槽中心 (+40,-17)。
+POGO_DRILL：定位孔 Ø1.00，厂家尺寸公差 ±0.05；是否金属化以及工艺由最终 PCB 设计确认。
+POGO_PAD_REF：厂家参考焊盘 Ø2.64，不能当作已完成的器件封装。
+CONTACT_FACE_REF：5×5 电极面的参考投影，不是铜层、开窗或钻孔。
+BACK_COMPONENT_KEEPOUT：PCB 背面与壳体接触的支承条带、四个 Ø10 安装柱。
+这些位置不能放元件或凸出的焊点、过孔等；其余干侧元件高度上限 3.00。
+FRONT_SCREW_HEAD_REF：顶针所在一面的 M3 盘头参考包络 Ø5.50。
+CONNECTOR_ENVELOPE：接头及配合插头合计 33.50×9.00 的平面包络，向顶针面伸出不超过 18.00。
+它不是已选连接器的引脚、焊盘或外壳图。上板在后左、下板在后右。
+CHANNEL_LABEL / NOTES：说明文字，不能导入制造层。
+
+3. 电路交付边界
+DXF 是几何交接图，包含互相重叠的参考图层。只把 BOARD_OUTLINE 用作板外形。
+未提供原理图、走线、过孔、电气规则、连接器封装、制造钻孔文件或 Gerber。
+CSV 的 logical_signal_index 是逻辑通道序号，不是已确定的排针针脚；接头实物方向和引脚编号需在电路设计中分配。
+上板 14 路、下板 5 路；任何未使用触点不能未经电路设计擅自并地。
+PCB 设计完成后仍须检查孔、焊盘、支承禁布、接头配合方向和线束净空，先做首件装配及通断验收。
+
+4. 顶针参考
+Harwin P70-2100045R，仅为本模型的机械接口参考。
+名义安装工作高度 4.60；装配实测验收范围 4.50–4.70，需量测、调垫及首件验证。
+厂家图：https://content.harwin.com/asset/b01de6db-fc49-44cc-a1c6-da4fa66d21c9/DRG-02623-Technical-Drawing-Datasheet-P70-210-pdf.pdf
+厂家产品：https://www.harwin.com/products/P70-2100045R

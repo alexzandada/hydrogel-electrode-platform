@@ -1,0 +1,304 @@
+{
+  "passed": false,
+  "summary": {
+    "danglingEnds": 0,
+    "acuteAngles": 3,
+    "nonOrthogonal": 1,
+    "trackOverPad": 0,
+    "clearance": 0,
+    "silkscreenFlipped": 0,
+    "overlappingVias": 0,
+    "singleLayerVias": 0,
+    "widthMismatches": 0,
+    "duplicateSegments": 0,
+    "parallelCoupling": 13,
+    "antennaKeepout": 0,
+    "netlessPours": 0,
+    "viaCrossesPlane": 0,
+    "floatingIslands": 0,
+    "powerNotPoured": 0,
+    "netlessViaInPad": 0,
+    "widthUnderSpec": 0,
+    "silkOverPad": 0,
+    "silkOffBoard": 0,
+    "decapTooFar": 0,
+    "viaInPad": 0,
+    "copperNearEdge": 0,
+    "fiducialMissing": 1,
+    "zoneViolation": 0,
+    "internalOnEdge": 0,
+    "connectorPlugClearance": 0,
+    "connectorMatingBlocked": 0,
+    "connectorOpeningInward": 0,
+    "errors": 0,
+    "warnings": 17,
+    "total": 18
+  },
+  "trackCount": 322,
+  "viaCount": 10,
+  "padCount": 97,
+  "findings": [
+    {
+      "type": "acute-angle",
+      "level": "WARN",
+      "net": "T14",
+      "layer": 1,
+      "primitives": [
+        "a5d9711dd6186fc1",
+        "347a687c3c22492c"
+      ],
+      "angleDeg": 89.35,
+      "message": "trace bends 89° (\u003c90°) — acid-trap acute angle [规范 §4.1 转角禁直角/锐角 — pcb-design-rules.md]",
+      "at": {
+        "x": 2590.8,
+        "y": 648.6
+      }
+    },
+    {
+      "type": "acute-angle",
+      "level": "WARN",
+      "net": "T15",
+      "layer": 1,
+      "primitives": [
+        "c1a06ab5f51566cc",
+        "2205d93e21f17f0a"
+      ],
+      "angleDeg": 45,
+      "message": "trace bends 45° (\u003c90°) — acid-trap acute angle [规范 §4.1 转角禁直角/锐角 — pcb-design-rules.md]",
+      "at": {
+        "x": 272,
+        "y": 303.2
+      }
+    },
+    {
+      "type": "acute-angle",
+      "level": "WARN",
+      "net": "T18",
+      "layer": 1,
+      "primitives": [
+        "8af4013f6c230d3c",
+        "01e4a865a8c2b595"
+      ],
+      "angleDeg": 45,
+      "message": "trace bends 45° (\u003c90°) — acid-trap acute angle [规范 §4.1 转角禁直角/锐角 — pcb-design-rules.md]",
+      "at": {
+        "x": 1609.8,
+        "y": 366.1
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "T05",
+      "layer": 1,
+      "primitives": [
+        "4f0add46419cc09f"
+      ],
+      "angleDeg": 136.97,
+      "message": "trace runs at 137.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1915.95,
+        "y": 245.1
+      }
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T04",
+        "T18"
+      ],
+      "layer": 1,
+      "primitives": [
+        "0fe9bb044b5b1c6d",
+        "9b53042d2b7fc242"
+      ],
+      "message": "parallel traces 29.8 mil apart over 82 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T04",
+        "T18"
+      ],
+      "layer": 1,
+      "primitives": [
+        "f3d3f37777a10f1d",
+        "b72c542d0ce6f8f6"
+      ],
+      "message": "parallel traces 28.2 mil apart over 25 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T04",
+        "T18"
+      ],
+      "layer": 1,
+      "primitives": [
+        "f3d3f37777a10f1d",
+        "aea12c1ddb2e084e"
+      ],
+      "message": "parallel traces 22.9 mil apart over 23 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T08",
+        "T17"
+      ],
+      "layer": 1,
+      "primitives": [
+        "108816aa7e86d27e",
+        "fb0f037e78b1ab46"
+      ],
+      "message": "parallel traces 22.9 mil apart over 23 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T09",
+        "T18"
+      ],
+      "layer": 1,
+      "primitives": [
+        "6365508fa2cc315d",
+        "ce83fb6013784354"
+      ],
+      "message": "parallel traces 22.9 mil apart over 23 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T10",
+        "T19"
+      ],
+      "layer": 1,
+      "primitives": [
+        "3d3cbd3f5d629c36",
+        "b157c0d49ff09c90"
+      ],
+      "message": "parallel traces 22.9 mil apart over 23 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T12",
+        "T16"
+      ],
+      "layer": 1,
+      "primitives": [
+        "a99ac61f1f518285",
+        "8222d0f150d34827"
+      ],
+      "message": "parallel traces 18.1 mil apart over 40 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T12",
+        "T16"
+      ],
+      "layer": 1,
+      "primitives": [
+        "292786da3d827109",
+        "d4d6748cae4755cc"
+      ],
+      "message": "parallel traces 22.9 mil apart over 23 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T13",
+        "T17"
+      ],
+      "layer": 1,
+      "primitives": [
+        "93de5ab2b9a8f25b",
+        "cb409cc8a6afe76e"
+      ],
+      "message": "parallel traces 28.3 mil apart over 25 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T13",
+        "T17"
+      ],
+      "layer": 1,
+      "primitives": [
+        "296ccc116b21af68",
+        "cb409cc8a6afe76e"
+      ],
+      "message": "parallel traces 22.9 mil apart over 23 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T14",
+        "T18"
+      ],
+      "layer": 1,
+      "primitives": [
+        "d48047e85316e77b",
+        "155d39f27ea0fdd3"
+      ],
+      "message": "parallel traces 28.3 mil apart over 25 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T15",
+        "T19"
+      ],
+      "layer": 2,
+      "primitives": [
+        "4071d415d2764772",
+        "36d9f8332cb5b57a"
+      ],
+      "message": "parallel traces 29.8 mil apart over 129 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "T18",
+        "T19"
+      ],
+      "layer": 1,
+      "primitives": [
+        "9b53042d2b7fc242",
+        "09d822a5619aee68"
+      ],
+      "message": "parallel traces 27.1 mil apart over 188 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "fiducial-missing",
+      "level": "INFO",
+      "message": "board has 92 top-layer pads (SMT-scale) but only 0 fiducial(s) (FID*/MARK*) — SMT wants ≥3 non-collinear 1mm marks (JLC panel rails add their own; local marks needed for fine-pitch) [规范 §9 Mark点设计 — pcb-design-rules.md]"
+    }
+  ],
+  "incomplete": false,
+  "coverage": {
+    "complete": true,
+    "componentsInventoryKnown": true,
+    "padsInventoryKnown": true,
+    "componentCount": 58,
+    "totalPads": 97,
+    "knownGeometryPads": 97,
+    "unsupportedGeometryPads": 0,
+    "unknownGeometryPads": 0,
+    "legacyGeometryPads": 0
+  }
+}

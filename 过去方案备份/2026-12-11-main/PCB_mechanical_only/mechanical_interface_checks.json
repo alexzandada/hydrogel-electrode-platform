@@ -1,0 +1,53 @@
+{
+  "checks_passed": true,
+  "boards": [
+    {
+      "side": "BOTTOM",
+      "pogo_count": 5,
+      "pogo_face": "TOP",
+      "electrode_contact_envelope_mm": [
+        45,
+        5
+      ],
+      "three_round_holes_plus_one_slot": true,
+      "slot_mm": [
+        4.2,
+        3.2
+      ],
+      "minimum_pad_to_outline_clearance_mm": 20.68,
+      "connector_envelope_fits_outline": true,
+      "support_lands_clear_pins_and_pads": true,
+      "units": "mm",
+      "view": "world XY, looking down +Z to -Z; no coordinate mirroring",
+      "not_electrical_fabrication_data": true
+    },
+    {
+      "side": "TOP",
+      "pogo_count": 14,
+      "pogo_face": "BOTTOM",
+      "electrode_contact_envelope_mm": [
+        65,
+        15
+      ],
+      "three_round_holes_plus_one_slot": true,
+      "slot_mm": [
+        4.2,
+        3.2
+      ],
+      "minimum_pad_to_outline_clearance_mm": 13.68,
+      "connector_envelope_fits_outline": true,
+      "support_lands_clear_pins_and_pads": true,
+      "units": "mm",
+      "view": "world XY, looking down +Z to -Z; no coordinate mirroring",
+      "not_electrical_fabrication_data": true
+    }
+  ],
+  "total_electrodes": 19,
+  "total_mount_features": 8,
+  "supplemental_keepout_basis": {
+    "mounting_support_boss_diameter_mm": 10.0,
+    "pogo_face_pan_head_diameter_mm": 5.5,
+    "source": "build_v3.py mechanical support / screw envelopes"
+  },
+  "scope": "Mechanical only. Not ready to order PCB fabrication. Physical connector pins unassigned."
+}

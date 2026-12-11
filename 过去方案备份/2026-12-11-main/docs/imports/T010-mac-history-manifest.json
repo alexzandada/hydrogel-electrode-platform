@@ -1,0 +1,1033 @@
+{
+  "task": "T010",
+  "captured": "2026-10-25",
+  "timezone": "Asia/Shanghai",
+  "source_device": "Mac",
+  "source_root_label": "Documents/Codex",
+  "method": "copy2; source and destination SHA256 matched; original locations unchanged",
+  "scope": "Three historical mechanical snapshots; no duplicate ZIPs, current V3, environments or experiment data",
+  "summary": {
+    "hydrogel_platform_v1": {
+      "files": 44,
+      "bytes": 9917212
+    },
+    "hydrogel_simple_v2": {
+      "files": 34,
+      "bytes": 6203901
+    },
+    "hydrogel_fixture_step_v1": {
+      "files": 48,
+      "bytes": 16149145
+    }
+  },
+  "files": [
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/BOM.csv",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/BOM.csv",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 5108,
+      "sha256": "a27c282b5afbf07e1395d2b855defe76f2d264f873f1db9215c007a51071a2ca"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/README.md",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/README.md",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 4395,
+      "sha256": "f2bc76f7302ebbe408cc28c2d2ec7500cbc7ca86aeb4d9f05e40b70797ee9ccc"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P01_wet_base.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P01_wet_base.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 267484,
+      "sha256": "4bcb3c6c6647a7f7235129b9af712745d941617551a152bc4d6ec351e872aa6a"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P02_lower_wiring_guard.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P02_lower_wiring_guard.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 15284,
+      "sha256": "75ed7949a8879484f361d9b95a12b563a4ee88db66c9d044fa13957934c7142d"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P03_lower_electrode_cassette_5.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P03_lower_electrode_cassette_5.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 147784,
+      "sha256": "bcf1e98a151b47a779d7ac380eb56d79cedab4581dd7dd16fb64ef45e654a3be"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P04_upper_electrode_cassette_14.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P04_upper_electrode_cassette_14.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 273084,
+      "sha256": "275d126c0d72b48a0b448868b655deb4cf9d78cd13f5cddbcebbb767891d7725"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P05_upper_wiring_guard.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P05_upper_wiring_guard.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 16084,
+      "sha256": "075bb55d36fdbc9392c4fb329650a96ab5cf0dd3d23743d9e6556bbd41d9c732"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P06_moving_platen.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P06_moving_platen.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 100684,
+      "sha256": "6a781d4873379aa6c130ff76de0cb8fce22ed3f67c4cd113df7a31f826dcc6e2"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P07_sample_locator_75x25.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P07_sample_locator_75x25.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 14484,
+      "sha256": "7857fadb561a9952e577a8350d44aafed10750475506bb00e6258c3900bebf73"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P08_fixed_stop_34p3mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P08_fixed_stop_34p3mm.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 16284,
+      "sha256": "34c507c51d43e82ce235e66408323371246e2b987c7e3053768400670468f6dd"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P09_gap_gauge_0p2mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P09_gap_gauge_0p2mm.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 11884,
+      "sha256": "78ddbed163b532034222766711271657fb57cf31792af7bfd52b03246e946e30"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P09_gap_gauge_0p5mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P09_gap_gauge_0p5mm.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 11884,
+      "sha256": "799d1ebee1d199b47a14e0212247cc95e6a0952316abf647bc8886dbb2a48706"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P09_gap_gauge_10mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P09_gap_gauge_10mm.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 12084,
+      "sha256": "8c34a015d665e910cbbbb150975539fca96d791533d08e182906b5fb0c7eba24"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P09_gap_gauge_1mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P09_gap_gauge_1mm.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 11884,
+      "sha256": "e971fe41e9d9f57e9ae63c7f5a2639f5f1c0d10280a8651a59d949a4e4f2cc56"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P09_gap_gauge_2mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P09_gap_gauge_2mm.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 11884,
+      "sha256": "bebf7ff4aed5c480cd49c0087e11f1d9477d9fafabef85f4f9fa5d6fbde7c129"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P09_gap_gauge_3mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P09_gap_gauge_3mm.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 11884,
+      "sha256": "5896e4594053e8b031ccdebe7d3b9371e93242302a103400767edfd8c5d6953d"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P09_gap_gauge_4mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P09_gap_gauge_4mm.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 11884,
+      "sha256": "de05f29c9eb7da82a520fa4e7af88553f0fa7f12397c891b4f02172d9e82dd67"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P09_gap_gauge_5mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P09_gap_gauge_5mm.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 12084,
+      "sha256": "7661098a4b8fbbf961bb447679d3f1662fa09619de66f8e881d1f8369f8c009f"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P09_gap_gauge_6mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P09_gap_gauge_6mm.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 12084,
+      "sha256": "082d7561d6e953559acb486878adb8dd36202981d45c616bf1bbc494349ac817"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P09_gap_gauge_7mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P09_gap_gauge_7mm.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 12084,
+      "sha256": "ae9b5a22d563d487a1b9df1372b87665d1bfbded68132e7b9cbff3ab43d0d6c8"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P09_gap_gauge_8mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P09_gap_gauge_8mm.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 12084,
+      "sha256": "1d79799033495f5e7ecc5e0f526284ac7a8fdc6ef7bc7583bec7ffb4290a6dcd"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P09_gap_gauge_9mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P09_gap_gauge_9mm.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 12084,
+      "sha256": "948303e51d98f287393e0a4b9db59ebfcfcdde62facab74e400fdfcb23757c13"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P10_M4_hand_knob.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P10_M4_hand_knob.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 10284,
+      "sha256": "2861d2e13d4b05204e6568a99996eadf86c97f4fb6f04396de767d38a07742bd"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P11_strain_clamp_8mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P11_strain_clamp_8mm.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 25684,
+      "sha256": "0403809ff7e60b7179e3d9988319722d499bc0181dfcd2458d754fe7de301685"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P12_dry_electronics_bay.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P12_dry_electronics_bay.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 198584,
+      "sha256": "ba6eebf10bfbe833a91a48b6235daa6ebc407d9b8caf86e40cb3b2e342e8eccf"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P13_dry_bay_lid.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P13_dry_bay_lid.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 132084,
+      "sha256": "0d00c2240e1d928ca14389226c7c45b1b7cf33eeb9cbc54d80688d45caa83997"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P14_joining_strap.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P14_joining_strap.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 20484,
+      "sha256": "b4d7bc3a4749dfcb536c8f6df09fc832902f26fb9370e283c5365c7df0826af1"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P15_passive_19channel_patch_tray.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P15_passive_19channel_patch_tray.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 214784,
+      "sha256": "19459d73085dd93564ae42ad97af3aabf5deffb2e2f29a83378659a6be4c5edf"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P16_optional_PCB_sled.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P16_optional_PCB_sled.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 54284,
+      "sha256": "542934ca9e7e01afefbe9e29330113353342699dc9e868cdba8bf9e063f4d9e9"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P17_PCB_crossrail.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P17_PCB_crossrail.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 35984,
+      "sha256": "cf3fc93bff272170d7bdaddcdc72eebe078a69e3ee3bfe1feb0076905f3e917d"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P18_PCB_edge_clip.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P18_PCB_edge_clip.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 23884,
+      "sha256": "20efd0ff07c2974cf5fa2c874b5e0cdd8913dea12e287893a8555b7843df5806"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P19_fit_test_coupon.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P19_fit_test_coupon.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 59484,
+      "sha256": "b73b3aa480f02661e0b097c365a74f4605918eeb9d1cd5ca441a254f8ab1ad56"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/STL_mm/P20_front_cable_comb.stl",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/STL_mm/P20_front_cable_comb.stl",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 29184,
+      "sha256": "0b036a5ba07e54563c6e9ae77adb0ccfa8bbe150d826979b8178bb72944abd28"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/assembly_checks.json",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/assembly_checks.json",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 2709,
+      "sha256": "1ad50f2e27e74560296a1f61365b251d678def610687d89e3628e9545f7e4fc1"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/design_parameters.json",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/design_parameters.json",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 1130,
+      "sha256": "4f920dce0d24ef78e8d6d820be46564dab0f5d22e170d8e61f84fa20a5365b6d"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/electrode_coordinates_mm.csv",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/electrode_coordinates_mm.csv",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 533,
+      "sha256": "27048410ebf1eb0463519ab2b7b2ca5d2ef3340c1c6a68a0e34ac97b7a0a3946"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/hydrogel_fixture_14in_5out_V1.blend",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/hydrogel_fixture_14in_5out_V1.blend",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 899800,
+      "sha256": "fd2b013b14c9dc4497d014dcb0f0f4118d3de91a8260b382af571dd5cad20a1c"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/preview_assembly.png",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/preview_assembly.png",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 2395311,
+      "sha256": "a1ce67cb96c72fb8e158ff34c3c4e5fe70c7a05c7bb5f85674603d60e7bf1366"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/preview_exploded.png",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/preview_exploded.png",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 2312654,
+      "sha256": "cb164bb017233668b0c0c8d8ce6b82e2588038e1e7b2478c68e10dbab2a0f8e8"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/print_manifest.csv",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/print_manifest.csv",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 4587,
+      "sha256": "d39e151837c17909b109442d4ec7cb44bb5fac836a1ce6def89fb6d6d165d354"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/source/build_platform.py",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/source/build_platform.py",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 38590,
+      "sha256": "859c2c47c590e5a799953a833debf86e1eaf53961585369e81c76d879f6b8be3"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/validation_report.json",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/validation_report.json",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 17378,
+      "sha256": "7bc656eb9a513dffbabc302f1eacd0f98bc55b0052b2d1686e0df5aaab20a9ec"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/wiring_19_channels.csv",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/wiring_19_channels.csv",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 1529,
+      "sha256": "9248de8c26fa932588aa7183ec2cd43571ca303f4af392da339bf8904852889b"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_platform/装配打印与接线手册.pdf",
+      "repository_path": "mechanical/archive/hydrogel_platform_v1/装配打印与接线手册.pdf",
+      "category": "hydrogel_platform_v1",
+      "tracked": true,
+      "bytes": 2433784,
+      "sha256": "bc24c73acf8cad1270279198f075e165840828c0c0879a5e65a300f7c01f7a63"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/README_先读.md",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/README_先读.md",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 3017,
+      "sha256": "9b6bd4fb9821b05798ed6d71e3d385da0861899086b8858efe9ac484da69c615"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/SHA256.json",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/SHA256.json",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 3824,
+      "sha256": "98ecc094d1189466a91d984668d811277af1664ace9389186f4f7af80faea61c"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/01_basic_print_these_5/S01_lower_wiring_cover.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/01_basic_print_these_5/S01_lower_wiring_cover.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 57684,
+      "sha256": "9aaad9f1e578b072def5b25249d389ba435fae56dfe1d24a899a3c6112817afa"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/01_basic_print_these_5/S02_lower_5_electrode_plate.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/01_basic_print_these_5/S02_lower_5_electrode_plate.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 132384,
+      "sha256": "5bca4e2bff940bba24d58be756556b95512c5de83921c1f59151642f5cc41c2f"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/01_basic_print_these_5/S03_spacer_gap_6mm_height_6p3.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/01_basic_print_these_5/S03_spacer_gap_6mm_height_6p3.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 28484,
+      "sha256": "16fbeaaead7ee011e9308999411e4aee80bb9bf9685020d27d683428edf2b980"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/01_basic_print_these_5/S04_upper_14_electrode_plate.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/01_basic_print_these_5/S04_upper_14_electrode_plate.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 256484,
+      "sha256": "9876d882086c7fb0d28a142eb6292ea43fc464a99535b7ae067253c1e7abc14d"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/01_basic_print_these_5/S05_upper_wiring_cover.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/01_basic_print_these_5/S05_upper_wiring_cover.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 54484,
+      "sha256": "a4bd44ceafbde3bd795dcb839eed4fc8c073fffd499fa5806f254a205ecb02c2"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G01_spacer_gap_1mm_height_1p3.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G01_spacer_gap_1mm_height_1p3.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 28484,
+      "sha256": "6875977055a70d17bdfbb1044a1a3c6b5f81537252414cbd9c080e8bec69c01a"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G02_spacer_gap_2mm_height_2p3.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G02_spacer_gap_2mm_height_2p3.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 28484,
+      "sha256": "7302bbe70c55c7eff04b858e7bc5707f1197fe2d1e121d63eace1aa3334a25a6"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G03_spacer_gap_3mm_height_3p3.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G03_spacer_gap_3mm_height_3p3.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 28484,
+      "sha256": "cda6f0ec6c2ace0c112e54cfeb49357fd4e1beda5f1d67fa3c272266d129e66d"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G04_spacer_gap_4mm_height_4p3.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G04_spacer_gap_4mm_height_4p3.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 28484,
+      "sha256": "c18ac4cd27ca4683fbf7c9cacd61ca26d7d233d54b135da5cd1d77f96c7d2e53"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G05_spacer_gap_5mm_height_5p3.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G05_spacer_gap_5mm_height_5p3.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 28484,
+      "sha256": "41bce2b87b573173a7a35edd903929c2a19d5bbb8a09b266a0454c5a9088712d"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G07_spacer_gap_7mm_height_7p3.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G07_spacer_gap_7mm_height_7p3.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 28484,
+      "sha256": "eb748c8105b67c4fcb5adcf2798a5d4889d5a29362260d0bd3f779332313e062"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G08_spacer_gap_8mm_height_8p3.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G08_spacer_gap_8mm_height_8p3.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 28484,
+      "sha256": "32d4aba31486c2b945e73e8678bacacc2771bffee01bc2dd708e5652150e7cef"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G09_spacer_gap_9mm_height_9p3.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G09_spacer_gap_9mm_height_9p3.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 28484,
+      "sha256": "2aeed730e0d34cdcc9fab414df5c0bc1b4ac37ea70d8d81ca5fba8fde2d73688"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G10_spacer_gap_10mm_height_10p3.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/02_optional_gap_frames/G10_spacer_gap_10mm_height_10p3.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 28484,
+      "sha256": "12a071290bcc8d018dacff6d978ad9dfb1ac884a0189b98dc1329dc344dd998f"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/03_optional_accessories/A01_optional_PCB_tie_tray.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/03_optional_accessories/A01_optional_PCB_tie_tray.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 65684,
+      "sha256": "c76f53b756a127b50d2fd44a721a118235df71d81f1d043266f71e85ac287103"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/STL_mm/03_optional_accessories/A02_optional_fit_coupon.stl",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/STL_mm/03_optional_accessories/A02_optional_fit_coupon.stl",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 28884,
+      "sha256": "a111fefb98512fefd8ae18f3dd6db360f3d5a870a19434155e5cee2447917dc9"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/assembly_geometry_check.json",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/assembly_geometry_check.json",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 291914,
+      "sha256": "cd9a460aade3b7b64f771ea4ef991f0d05d4c17bb1ee81c7749e01ce64231380"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/design_parameters.json",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/design_parameters.json",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 993,
+      "sha256": "b14b860eddb575d512692ec48b9e4faa0300d75b382efb010742c7f3b502b535"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/electrode_channels.csv",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/electrode_channels.csv",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 539,
+      "sha256": "d1bfa9c1395700ed90201ca080cb7c443745dc10337db8d99f9671bd707c0035"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/hydrogel_simple_V2.blend",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/hydrogel_simple_V2.blend",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 364292,
+      "sha256": "11409d137560246d6b0b43471bf76d351a1eac1f5ccde385bc5b8ed05a1a0526"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/preview_five_parts_exploded.png",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/preview_five_parts_exploded.png",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 1608587,
+      "sha256": "e55c7e72f3900c5be59df2f44cbe0021d803c9e2f5de73b19a15e5590c5e306c"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/preview_simple_assembly.png",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/preview_simple_assembly.png",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 1567845,
+      "sha256": "dc3af0131cd85f75324ff09cc2101186e20f70edbecf16d775fa8f410430edd8"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/print_manifest.csv",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/print_manifest.csv",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 2801,
+      "sha256": "463466b0be3ec7063f4e87e7fbf656c1902db353268f3dde5b2d3602b0f9cbde"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/source/build_simple.py",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/source/build_simple.py",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 22393,
+      "sha256": "506da1c78e3e4d51eb2d620fa08948d5372e87c67b3c0173d87f6fdd24f7ab20"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/source/check_wires.py",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/source/check_wires.py",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 1841,
+      "sha256": "2c26802d5ec7f54d26a12fed331aa45016910ecf3497fdd3c7c723d94b5761e8"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/source/independent_geometry_qa.py",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/source/independent_geometry_qa.py",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 10817,
+      "sha256": "d4ac745c7eb8cf4a7702a6ede002f6f2363876bf7ff681c6e502a7b58b677637"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/validation_report.json",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/validation_report.json",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 7770,
+      "sha256": "e5fe4585f7425eaca877fdd808706a72b1537ba49151697ff1133faf20089a91"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/wiring_geometry_check.json",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/wiring_geometry_check.json",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 366,
+      "sha256": "2f978b2ad6456457dbb8b21622d04340af43cfbeb996c683d1905115f96f515c"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/简化版打印装配指南.pdf",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/简化版打印装配指南.pdf",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 1430480,
+      "sha256": "4fb4f887627d715c39f5e64ee5e77f379ac8c4ad98a36235d6cce78155f4ea85"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/装配几何检查.md",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/装配几何检查.md",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 2211,
+      "sha256": "6c391d64d8a65c202f814bfc7e4a8df08bc15b1a93e1b03fdf77fc0f811f9fa5"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/采购清单.csv",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/采购清单.csv",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 652,
+      "sha256": "ea94f4ada166e4c18a340de8b9d627191a9f48363baece4e824c54a975711c82"
+    },
+    {
+      "source_relative_path": "2026-10-23/xia/outputs/hydrogel_simple_v2/首件验收.md",
+      "repository_path": "mechanical/archive/hydrogel_simple_v2/首件验收.md",
+      "category": "hydrogel_simple_v2",
+      "tracked": true,
+      "bytes": 3115,
+      "sha256": "4a3ae004b6afc186992f995ed7b9c8ceba65725b0fc6efed6b6f72c13d997926"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/README_装配与尺寸.md",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/README_装配与尺寸.md",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 13967,
+      "sha256": "89322b8fbcc7317d4429e60e029e3731179f58885a0f2e9dda869cbb4ede2417"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/bom.csv",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/bom.csv",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 1697,
+      "sha256": "bb98266ca5e4e297d1de2d8377db8d17db1c6f6149b06f1c577457c2951f74e1"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/drawings/assembly_overview.png",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/drawings/assembly_overview.png",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 490541,
+      "sha256": "24ce46f4aa4228b8ccb1565102406cb3854271ddb15df95ee4e5263dcbe41413"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/drawings/assembly_overview.svg",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/drawings/assembly_overview.svg",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 244685,
+      "sha256": "06815aaa6707d8aadb3863f79bc4a30812b339bf6ae1bc53738cfaf034b7c618"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/drawings/cassette_exploded.png",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/drawings/cassette_exploded.png",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 272964,
+      "sha256": "cc357190d90cfa48b86d7dd1dda5ee3cf2aeb60d4af10e5e730f58652309073d"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/drawings/cassette_exploded.svg",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/drawings/cassette_exploded.svg",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 160338,
+      "sha256": "f61458c8a665bbd6eee63c1114e6a87710932a3ea5778314d839603224716c89"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/drawings/electrode_layout.png",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/drawings/electrode_layout.png",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 134819,
+      "sha256": "4757023d782730f7836e42b534990af96d3cbd22bf744f04b6c651f180e9ef66"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/drawings/electrode_layout.svg",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/drawings/electrode_layout.svg",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 87729,
+      "sha256": "83382c632b568aabdfabc46331687d8279aba829d6785bd23b081eecaf4f4ba7"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/drawings/electrode_section.png",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/drawings/electrode_section.png",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 84660,
+      "sha256": "3df654ef3956a44b333a70bd4ed383cfcf984730565927bac6463d77bbf6d90f"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/drawings/electrode_section.svg",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/drawings/electrode_section.svg",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 68553,
+      "sha256": "c2edca19e00c86ff1f80ce88ba6b79615373a28c3c4ec0025565e08f9f5428e6"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/drawings/front_dimensions.png",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/drawings/front_dimensions.png",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 83981,
+      "sha256": "aa8f71c2042cc77ed0c1ebeba8177335f4ee231cb5aad8fc3869a2de7b45284b"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/drawings/front_dimensions.svg",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/drawings/front_dimensions.svg",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 57048,
+      "sha256": "d8bf24bd0c00ff62debd77ccecd2b70c0b8714663bb38ff03eeb891388b04f95"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/electrode_coordinates.csv",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/electrode_coordinates.csv",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 538,
+      "sha256": "3098cdfc5298f14e574442bd1bee069374656718490b62d010319fb81f4101c9"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/source/build_fixture.py",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/source/build_fixture.py",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 16426,
+      "sha256": "11fc318618ef3dfe27d2ffa52ccdb821061efa74febbcd4cd804ca0c6f4dfb82"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/source/parameters.json",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/source/parameters.json",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 1403,
+      "sha256": "f52445db0a6ac8dbe22eb1bddf7640fc5bc479e12e85a78670ada0180e9413a7"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/source/requirements.txt",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/source/requirements.txt",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 31,
+      "sha256": "e275ea030012b8368ca1be95535e4519923934916e17327acd2e3c3b9ad69061"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/01_base.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/01_base.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 258708,
+      "sha256": "efaf298357373e7b2e3b24cb57cb753f5237942129adbe532ee8abffed9b2af6"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/02_bridge.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/02_bridge.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 147314,
+      "sha256": "e212cf0bfb2993105b1256fa7b6fb86c0028b980b2c162ebc9c99451bc3cb8e0"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/03_upper_carriage.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/03_upper_carriage.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 164438,
+      "sha256": "562fbf94dff7a2d720e737057bbbd424e17b3a9b0735d145ff121f5ca6a246eb"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/04_upper_face_14.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/04_upper_face_14.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 496891,
+      "sha256": "a5fa56aba09035ed07602a6ea8204df0d8875ae3abfba883975b9fdcefa36d50"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/05_upper_cover_14.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/05_upper_cover_14.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 347016,
+      "sha256": "1a2455d9ec59e40167d60832a504268b77fd87c7c57295407a0fc7ade52e3304"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/06_lower_face_5.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/06_lower_face_5.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 222460,
+      "sha256": "d4c352e4d2868ae1c800dd05d667abea2efc023480eadf64e4f17d0e933bb8a5"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/07_lower_cover_5.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/07_lower_cover_5.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 156975,
+      "sha256": "4705d09b903a698b9e2f8f158f35f711b3160c1da875a0b95bd69741d04a65d7"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/08_knob.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/08_knob.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 137799,
+      "sha256": "5e8b54d819b5f2eff4748f13b33e81475d7586ec0f44e945135f9fa73f284f12"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/09_thrust_cup.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/09_thrust_cup.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 10213,
+      "sha256": "8ab28dc4ea78fc2857227ea8d12970a5a40d88beb5a8ac2114fcbb134532ca4c"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/10_spacer_1mm.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/10_spacer_1mm.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 15429,
+      "sha256": "d69c075a40b2a738da74ca91adedb39d751695f551b812e6acb9e08c6760c8ce"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/11_spacer_5mm.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/11_spacer_5mm.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 15429,
+      "sha256": "e426bc3b514b831c8d4d8d23e81725253a2674d5f3a93dcf941a8781b0c17e95"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/12_spacer_10mm.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/12_spacer_10mm.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 15442,
+      "sha256": "d09e33325c4ff5566604427acf13733610f5307c3fbfeec73764a28a27ef9d0a"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/13_fit_coupon.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/13_fit_coupon.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 86926,
+      "sha256": "8ffbbbf6ded93ebec770ddaa4d1217210dd3e16c857b9e99e8ddd533f8745e3d"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/assembly_gap5.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/assembly_gap5.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 4169175,
+      "sha256": "fa29f9619c88dadedfea98a225adbec38cb1c4212b4e75079dd5bcfb88dfca2b"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/assembly_loading20.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/assembly_loading20.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 4134559,
+      "sha256": "19ccc034f6c0eaed7aaa228fe5e7d875c4d72370bbd7977f53a73d5c7a78d027"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step/electrode_5x5_stepped.step",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step/electrode_5x5_stepped.step",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 29118,
+      "sha256": "0443924a40522d5f7dd63a8a96360205cf1aa7275d7530ee6d227c520f31c8a4"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/step_roundtrip_check.json",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/step_roundtrip_check.json",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 1630,
+      "sha256": "d4b2e3433fd912ac6f789869288ef6c55b7a2d3fbb9d27a688bc3d992d95f99a"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/stl/01_base.stl",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/stl/01_base.stl",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 406484,
+      "sha256": "68cdc4ade96ab847677b8cf3fadb99583abf827f24db0b621fa0b1121f89a28b"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/stl/02_bridge.stl",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/stl/02_bridge.stl",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 236684,
+      "sha256": "64b89fdc96b2d0825591d896cc439d21fe44356c7aabf9b41cbbea4a23008a4a"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/stl/03_upper_carriage.stl",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/stl/03_upper_carriage.stl",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 291484,
+      "sha256": "fe516f09d8c65d3100673d64412b3cf533217124fb597b5fec18d626b7b7e3d6"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/stl/04_upper_face_14.stl",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/stl/04_upper_face_14.stl",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 288684,
+      "sha256": "f8ca96d79bc1ac1e05d7228f39d2fafca256a0469ae4d108ba132fa2ab2b835f"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/stl/05_upper_cover_14.stl",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/stl/05_upper_cover_14.stl",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 590684,
+      "sha256": "00c5d214797eeb7e10a46ab591fd00d3c78a102d54a360c2a0450018d5a461e2"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/stl/06_lower_face_5.stl",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/stl/06_lower_face_5.stl",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 272484,
+      "sha256": "40b22f57b59c6cf244052d237aece00d868269ea6bd64f01663381ea41246deb"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/stl/07_lower_cover_5.stl",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/stl/07_lower_cover_5.stl",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 299084,
+      "sha256": "bea32f9ab32415e1912de91eb12e056cf27e915acb734868fc0c72ef6265e556"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/stl/08_knob.stl",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/stl/08_knob.stl",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 224884,
+      "sha256": "5959eaa7836bd01f795dbd4b86abe7f04aea3e3587db88d70c8a71f253bba20f"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/stl/09_thrust_cup.stl",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/stl/09_thrust_cup.stl",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 63084,
+      "sha256": "2772e3f14e2ada17445b7777e3eb13c1f8011bb99dc9b8d3214a41e77860beb5"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/stl/10_spacer_1mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/stl/10_spacer_1mm.stl",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 684,
+      "sha256": "900175e7b8de556b35924784cccf09f4b1fde8ca1659d360382892eeb17d9500"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/stl/11_spacer_5mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/stl/11_spacer_5mm.stl",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 684,
+      "sha256": "5ecba304affb365b6093d6f1741c3223d16a707954678f9f73b7b004e5d4eb95"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/stl/12_spacer_10mm.stl",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/stl/12_spacer_10mm.stl",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 684,
+      "sha256": "9a377993a614bbe2495356da757a4e710bacdbb73e3d6ac02ebb4a1dd87d230b"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/stl/13_fit_coupon.stl",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/stl/13_fit_coupon.stl",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 130884,
+      "sha256": "f6975cfd6e32cdfe680a0d38b56dcc11de97cb2857bb2ff1f79e14b7ccbcbc2d"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/verification.json",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/verification.json",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 8873,
+      "sha256": "07ce389b0e21030bd550f106df10cc186635baf25ef590a20c44f20765cdc224"
+    },
+    {
+      "source_relative_path": "2026-10-23/referenced-chatgpt-conversation-this-is-an/outputs/hydrogel_fixture_v1/装配与加工说明.pdf",
+      "repository_path": "mechanical/archive/hydrogel_fixture_step_v1/装配与加工说明.pdf",
+      "category": "hydrogel_fixture_step_v1",
+      "tracked": true,
+      "bytes": 1204878,
+      "sha256": "99ca865071f538565a8133bd640fd142d91eb4c75db322b659359444a455f4c7"
+    }
+  ]
+}

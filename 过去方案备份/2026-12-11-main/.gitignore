@@ -1,0 +1,23 @@
+.DS_Store
+Thumbs.db
+Desktop.ini
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+work/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.blend1
+*.blend2
+~$*
+*.tmp
+*.log
+data/local/
+# Personal learning project excluded by user (T012).
+/electronics/reference/LM317_DC_Adjust_20261023/
+outputs/handoffs/

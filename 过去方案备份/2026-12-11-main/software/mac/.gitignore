@@ -1,0 +1,10 @@
+.venv/
+.toolchain/
+build/
+experiment_runs/
+output/
+.playwright-cli/
+__pycache__/
+*.pyc
+*.log
+.DS_Store

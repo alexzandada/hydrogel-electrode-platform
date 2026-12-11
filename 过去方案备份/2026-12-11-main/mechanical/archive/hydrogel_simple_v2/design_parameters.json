@@ -1,0 +1,60 @@
+{
+  "top_electrodes": 14,
+  "bottom_electrodes": 5,
+  "basic_printed_parts": 5,
+  "basic_mechanical_purchase_types": 3,
+  "M4_bolt_quantity": 2,
+  "main_body_mm": [
+    128,
+    64
+  ],
+  "body_with_integral_rear_ears_mm": [
+    128,
+    76
+  ],
+  "default_external_height_mm": 38.3,
+  "gap_range_mm": [
+    1,
+    10
+  ],
+  "carrier_thickness_mm": 8,
+  "spacer_height_formula_mm": "desired_gap + 0.15 + 0.15",
+  "pad_assumption_mm": [
+    5,
+    5,
+    2
+  ],
+  "pad_seat_mm": [
+    5.3,
+    5.3,
+    1.85
+  ],
+  "wire_bore_mm": 3,
+  "wire_OD_max_mm": 1.5,
+  "M4_head_pocket_AF_mm": 7.4,
+  "M4_head_recess_mm": 3,
+  "bolt_underhead_z_mm": 3,
+  "bolt_length_mm": 50,
+  "bolt_tip_z_mm": 53,
+  "washer_thickness_mm": 1,
+  "wingnut_body_height_limit_mm": 6,
+  "thread_above_wingnut_at_gap10_mm": 3.7,
+  "upper_port_mm": [
+    16,
+    5
+  ],
+  "lower_port_mm": [
+    12,
+    5
+  ],
+  "board_example_only_mm": [
+    65,
+    40,
+    1.6
+  ],
+  "contact_gap_verified_mm": [
+    1,
+    6,
+    10
+  ]
+}

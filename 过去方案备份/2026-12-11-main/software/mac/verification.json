@@ -1,0 +1,50 @@
+{
+  "hardware_runs": [
+    {
+      "interval_us": 2048,
+      "measured_rate_hz": 488.28125,
+      "samples": 641,
+      "record_id": "20261202_001204_USB_RATE-WEB-RESISTOR_45e27f7d"
+    },
+    {
+      "interval_us": 1024,
+      "measured_rate_hz": 976.5625,
+      "samples": 1282,
+      "record_id": "20261202_001206_USB_RATE-WEB-RESISTOR_06d16859"
+    },
+    {
+      "interval_us": 512,
+      "measured_rate_hz": 1953.125,
+      "samples": 2562,
+      "record_id": "20261202_001208_USB_RATE-WEB-RESISTOR_61a976b5"
+    },
+    {
+      "interval_us": 2048,
+      "measured_rate_hz": 488.28125,
+      "samples": 642,
+      "record_id": "20261202_001209_USB_RATE-WEB-RESISTOR_620f92b4"
+    },
+    {
+      "interval_us": 512,
+      "measured_rate_hz": 1953.125,
+      "samples": 2558,
+      "record_id": "20261202_001211_USB_RATE-WEB-RESISTOR_3d2566fe"
+    }
+  ],
+  "layout": "T01–T07 / T08–T14",
+  "desktop_rows": 2,
+  "narrow_rows": 2,
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "python_tests": 42,
+  "browser_regressions": 10,
+  "crc_random_cases": 3000,
+  "total_frames": 7685,
+  "bulk_export": {
+    "records": 5,
+    "csv_files": 20,
+    "current_csv_files": 5,
+    "failures": 0
+  },
+  "follow_up_linked_data_python_tests": 43
+}

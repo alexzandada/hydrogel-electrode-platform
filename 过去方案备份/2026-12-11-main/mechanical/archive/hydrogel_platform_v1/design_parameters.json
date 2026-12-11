@@ -1,0 +1,73 @@
+{
+  "sample_mm": [
+    75,
+    25
+  ],
+  "gap_mm": 6.0,
+  "gap_range_mm": [
+    1,
+    10
+  ],
+  "top_layout": [
+    2,
+    7
+  ],
+  "bottom_layout": [
+    1,
+    5
+  ],
+  "electrode_face_mm": [
+    5,
+    5
+  ],
+  "electrode_thickness_mm": 2,
+  "electrode_pitch_mm": 10,
+  "electrode_proud_mm": 0.15,
+  "wetbase_mm": [
+    140,
+    104,
+    12
+  ],
+  "drybay_mm": [
+    140,
+    100,
+    50
+  ],
+  "drybay_y_mm": 107,
+  "assembled_footprint_mm": [
+    146,
+    212
+  ],
+  "rods_mm": [
+    4,
+    80
+  ],
+  "rod_xy_mm": [
+    58,
+    37
+  ],
+  "cassette_mm": [
+    104,
+    46,
+    6
+  ],
+  "lower_cassette_z_mm": 18,
+  "fixed_stop_mm": 34.3,
+  "drybay_usable_mm": [
+    130,
+    90,
+    47
+  ],
+  "pcb_limit_mm": [
+    100,
+    64,
+    1.6
+  ],
+  "pcb_bottom_clearance_mm": 8,
+  "patch_connector": "WAGO 221-412, upright, conservative 13.5 x 9 x 19 mm",
+  "assumptions": [
+    "Coupon thickness 2 mm and PCB envelope are design assumptions, not source dimensions.",
+    "Nominal gap must be measured and calibrated after printing.",
+    "Passive 19-channel patch is baseline; active drive/DAQ is external and not supplied."
+  ]
+}
