@@ -1,0 +1,6 @@
+﻿adc_channel,electrode,electrode_net,return_channel,sense_net,shunt_ref,shunt_ohm,shunt_part,positive_series_resistor,negative_series_resistor,positive_resistor_ohm,negative_resistor_ohm,differential_capacitor,differential_capacitance_F,positive_adc_pin,negative_adc_pin
+0,E15,T15,1,IS01_P,RS1,0.05,WSL2512R0500FEA,R22,R20,1000,1000,C27,1e-08,29,30
+1,E16,T16,2,IS02_P,RS4,0.05,WSL2512R0500FEA,R16,R18,1000,1000,C25,1e-08,32,31
+2,E17,T17,3,IS03_P,RS2,0.05,WSL2512R0500FEA,R14,R15,1000,1000,C24,1e-08,1,2
+3,E18,T18,4,IS04_P,RS5,0.05,WSL2512R0500FEA,R19,R17,1000,1000,C26,1e-08,4,3
+4,E19,T19,5,IS05_P,RS3,0.05,WSL2512R0500FEA,R21,R23,1000,1000,C28,1e-08,5,6

@@ -1,0 +1,20 @@
+﻿electrode,net,board,logical_group,logical_channel,mask_bit,control_net,control_device,control_pin,control_label,mcu_port,arduino_plus_index,mcp_bank,mcp_bit,uln_ref,uln_input_pin,uln_output_pin,led_resistor,led_resistor_value,ssr_ref,ssr_led_anode_pin,ssr_led_cathode_pin,ssr_load_pins,main_connector,connector_pin,remote_connector,active_level
+E01,T01,upper,upper_input,1,0,I1_CTRL,U9,20,D24,PB23,24,,,U25,1,18,R36,620Ω,U15,1,2,"[7, 8]",U28,5,U28,HIGH enables ULN sink and closes SSR; LOW disables
+E02,T02,upper,upper_input,2,1,I2_CTRL,U9,23,D25,PA23,25,,,U25,2,17,R41,620Ω,U15,3,4,"[5, 6]",U28,4,U28,HIGH enables ULN sink and closes SSR; LOW disables
+E03,T03,upper,upper_input,3,2,I3_CTRL,U9,21,D27,PA18,27,,,U25,3,16,R37,620Ω,U16,1,2,"[7, 8]",U28,3,U28,HIGH enables ULN sink and closes SSR; LOW disables
+E04,T04,upper,upper_input,4,3,I4_CTRL,U31,21,GPA0,,,A,0,U25,4,15,R42,620Ω,U16,3,4,"[5, 6]",U28,2,U28,HIGH enables ULN sink and closes SSR; LOW disables
+E05,T05,upper,upper_input,5,4,I5_CTRL,U31,22,GPA1,,,A,1,U25,5,14,R38,620Ω,U17,1,2,"[7, 8]",U28,1,U28,HIGH enables ULN sink and closes SSR; LOW disables
+E06,T06,upper,upper_input,6,5,I6_CTRL,U31,23,GPA2,,,A,2,U25,6,13,R43,620Ω,U17,3,4,"[5, 6]",U29,9,U29,HIGH enables ULN sink and closes SSR; LOW disables
+E07,T07,upper,upper_input,7,6,I7_CTRL,U31,24,GPA3,,,A,3,U25,7,12,R39,620Ω,U18,1,2,"[7, 8]",U29,8,U29,HIGH enables ULN sink and closes SSR; LOW disables
+E08,T08,upper,upper_input,8,7,I8_CTRL,U31,25,GPA4,,,A,4,U25,8,11,R44,620Ω,U18,3,4,"[5, 6]",U29,7,U29,HIGH enables ULN sink and closes SSR; LOW disables
+E09,T09,upper,upper_input,9,8,I9_CTRL,U31,26,GPA5,,,A,5,U26,1,18,R40,620Ω,U19,1,2,"[7, 8]",U29,6,U29,HIGH enables ULN sink and closes SSR; LOW disables
+E10,T10,upper,upper_input,10,9,I10_CTRL,U31,27,GPA6,,,A,6,U26,2,17,R45,620Ω,U19,3,4,"[5, 6]",U29,5,U29,HIGH enables ULN sink and closes SSR; LOW disables
+E11,T11,upper,upper_input,11,10,I11_CTRL,U31,28,GPA7,,,A,7,U26,3,16,R46,620Ω,U20,1,2,"[7, 8]",U29,4,U29,HIGH enables ULN sink and closes SSR; LOW disables
+E12,T12,upper,upper_input,12,11,I12_CTRL,U31,1,GPB0,,,B,0,U26,4,15,R51,620Ω,U20,3,4,"[5, 6]",U29,3,U29,HIGH enables ULN sink and closes SSR; LOW disables
+E13,T13,upper,upper_input,13,12,I13_CTRL,U31,2,GPB1,,,B,1,U26,5,14,R47,620Ω,U21,1,2,"[7, 8]",U29,2,U29,HIGH enables ULN sink and closes SSR; LOW disables
+E14,T14,upper,upper_input,14,13,I14_CTRL,U31,3,GPB2,,,B,2,U26,6,13,R52,620Ω,U21,3,4,"[5, 6]",U29,1,U29,HIGH enables ULN sink and closes SSR; LOW disables
+E15,T15,lower,lower_return,1,0,O1_CTRL,U31,4,GPB3,,,B,3,U26,7,12,R48,620Ω,U22,1,2,"[7, 8]",U30,1,U30,HIGH enables ULN sink and closes SSR; LOW disables
+E16,T16,lower,lower_return,2,1,O2_CTRL,U31,5,GPB4,,,B,4,U26,8,11,R53,620Ω,U22,3,4,"[5, 6]",U30,2,U30,HIGH enables ULN sink and closes SSR; LOW disables
+E17,T17,lower,lower_return,3,2,O3_CTRL,U31,6,GPB5,,,B,5,U27,1,18,R49,620Ω,U23,1,2,"[7, 8]",U30,3,U30,HIGH enables ULN sink and closes SSR; LOW disables
+E18,T18,lower,lower_return,4,3,O4_CTRL,U31,7,GPB6,,,B,6,U27,2,17,R54,620Ω,U23,3,4,"[5, 6]",U30,4,U30,HIGH enables ULN sink and closes SSR; LOW disables
+E19,T19,lower,lower_return,5,4,O5_CTRL,U31,8,GPB7,,,B,7,U27,3,16,R50,620Ω,U24,1,2,"[7, 8]",U30,5,U30,HIGH enables ULN sink and closes SSR; LOW disables
