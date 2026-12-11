@@ -1,10 +1,12 @@
 # 历史机械方案
 
-[返回当前机械 V2.6](../README.md)
+[返回当前机械](../README.md) · [过去方案备份](../../过去方案备份/README.md)
 
 | 历史版本 | 位置与状态 |
 |---|---|
-| V2.4 · 2 mm 电极四脚杯 | [原交付目录](../../outputs/T020/four-post-v2-4/) · [原下载](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t020-four-post-v2.4)。新装和升级入口统一使用 V2.6。 |
+| V2.7 · 75×25 / 75×50 双尺寸 | [原交付目录](../../outputs/T028/four-post-v2-7-modular/README_先读.md)，含旧孔位和极板适配文件。 |
+| V2.6 · 2 mm 电极四脚杯 | [原交付目录](../../outputs/T022/four-post-v2-6/) · [原装配入口](../../过去方案备份/2026-12-11-main/mechanical/README.md) · [原下载](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t022-four-post-v2.6)。 |
+| V2.4 · 2 mm 电极四脚杯 | [原交付目录](../../outputs/T020/four-post-v2-4/) · [原下载](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t020-four-post-v2.4)。 |
 | V3 · 原项目基线 | [原说明](../../README_先读.md) · [Blender](../../hydrogel_pogo_V3.blend) · [STL](../../STL_mm/) · [首件验收](../../首件验收.md)。 |
 | T016 V4 · 5 mm 电极 | 已下架，未合并。保留[关闭的 PR #8](https://github.com/alexzandada/hydrogel-electrode-platform/pull/8)供追溯。 |
 

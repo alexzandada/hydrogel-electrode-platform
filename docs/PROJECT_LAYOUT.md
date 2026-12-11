@@ -11,7 +11,7 @@
 | 通用工具 | [scripts/](../scripts/) | 检查、校验和跨设备交接工具；被根目录启动脚本调用。 |
 | 实验数据 | [data/](../data/README.md) | 数据索引及忽略目录说明。Git 不同步的原始数据继续放 data/local/。 |
 
-## 主分支交付结构（T033 / 2026-12-02）
+## 主分支交付结构
 
 ```text
 hydrogel-electrode-platform/
@@ -24,7 +24,8 @@ hydrogel-electrode-platform/
 │   └── releases/
 │       ├── 2026-11-10-samd21-three-board-final/  当前三板，原生工程已更新至11月18日
 │       └── 2026-11-22-hydrogel-simulator-test-board/  仿水凝胶测试板完整工程
-├── mechanical/               V2.6入口和其他机械方案导航
+├── mechanical/               V3.3 开放式石墨棒原型入口和机械历史索引
+├── 过去方案备份/             重构前全量快照、备份引用和旧 Release 附件
 ├── outputs/
 │   ├── T020/four-post-v2-4/   V2.4交付
 │   ├── T022/four-post-v2-6/   V2.6交付
@@ -48,4 +49,6 @@ hydrogel-electrode-platform/
 
 ## 为什么根目录仍有 V3 文件
 
-仓库从 V3 项目迁入。根目录的原始 Blender、[STL_mm/](../STL_mm/)、[source/](../source/) 和 [PCB_mechanical_only/](../PCB_mechanical_only/)参与[原始基线校验](BASELINE_SHA256.json)。它们保持原位置，详见 [V3 原始资料索引](ASSET_INDEX.md)。新工作从三个区的当前入口开始，避免把根目录 V3 与 V2.6 或当前 EDA 混用。已发布 V2.4、V2.6 同样保留原链接和校验清单。
+仓库从 V3 项目迁入。根目录的原始 Blender、[STL_mm/](../STL_mm/)、[source/](../source/) 和 [PCB_mechanical_only/](../PCB_mechanical_only/)参与[原始基线校验](BASELINE_SHA256.json)。它们保持原位置，详见 [V3 原始资料索引](ASSET_INDEX.md)。新工作从各区的当前入口开始。原 V3、V2.6 的夹具和开放式石墨棒方案各用各的装配资料。已发布 V2.4、V2.6 同样保留原链接和校验清单。
+
+[过去方案备份](../过去方案备份/README.md)可查看导航切换前的完整目录、旧交付和其他分支出处。
