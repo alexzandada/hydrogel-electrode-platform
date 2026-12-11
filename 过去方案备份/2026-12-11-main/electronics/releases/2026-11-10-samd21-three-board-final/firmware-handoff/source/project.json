@@ -1,0 +1,51 @@
+{
+  "projectName": "物理神经网络",
+  "projectUuid": "8cebf0cc4bc0f9c6a7f8c95f07861d7d41f1a164d27e84e582d4af10eb8d6eeb",
+  "exportedAtUTC": "2026-11-10T08:16:48.167Z",
+  "boards": [
+    {
+      "name": "Board1",
+      "uuid": "97d612d1102d06d3",
+      "schematic": "c66afd7c38d0b35a",
+      "pcb": "4049711cfb3699fc",
+      "pages": [
+        {
+          "uuid": "559970fcf9ca08df",
+          "name": "p2"
+        },
+        {
+          "uuid": "405e56d9718d0687",
+          "name": "p3"
+        },
+        {
+          "uuid": "3633ba222f3dc355",
+          "name": "p1"
+        }
+      ]
+    },
+    {
+      "name": "上极板",
+      "uuid": "e1e95599959502bf",
+      "schematic": "d815929718e20f8c",
+      "pcb": "efc71be28ba93efb",
+      "pages": [
+        {
+          "uuid": "ac881f153cbb642b",
+          "name": "p1"
+        }
+      ]
+    },
+    {
+      "name": "下极板",
+      "uuid": "8ffd717ead7572fa",
+      "schematic": "cecccb37b1eadfc3",
+      "pcb": "e1677c5cd09bcb79",
+      "pages": [
+        {
+          "uuid": "89e5dc580a1a6202",
+          "name": "p1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "projectExport": {
+    "project": "8cebf0cc4bc0f9c6a7f8c95f07861d7d41f1a164d27e84e582d4af10eb8d6eeb",
+    "name": "物理神经网络",
+    "fileName": "hardware-final-20261110.epro2",
+    "size": 1690809,
+    "type": "zip",
+    "saved": true,
+    "capturedUTC": "2026-11-10T08:44:53.196Z"
+  },
+  "liveSnapshot": {
+    "exportedUTC": "2026-11-10T08:45:37.792Z",
+    "projectUuid": "8cebf0cc4bc0f9c6a7f8c95f07861d7d41f1a164d27e84e582d4af10eb8d6eeb",
+    "boards": [
+      {
+        "name": "Board1",
+        "key": "main",
+        "schematic": "c66afd7c38d0b35a",
+        "pcb": "4049711cfb3699fc",
+        "pages": [
+          {
+            "uuid": "559970fcf9ca08df",
+            "name": "P2",
+            "bytes": 620527,
+            "saved": true
+          },
+          {
+            "uuid": "405e56d9718d0687",
+            "name": "P3",
+            "bytes": 807480,
+            "saved": true
+          },
+          {
+            "uuid": "3633ba222f3dc355",
+            "name": "P1",
+            "bytes": 418273,
+            "saved": true
+          }
+        ],
+        "netSaved": true,
+        "componentCount": 142,
+        "pcbSaved": true,
+        "pcbBytes": 1042096
+      },
+      {
+        "name": "上极板",
+        "key": "upper",
+        "schematic": "d815929718e20f8c",
+        "pcb": "efc71be28ba93efb",
+        "pages": [
+          {
+            "uuid": "ac881f153cbb642b",
+            "name": "P1",
+            "bytes": 134412,
+            "saved": true
+          }
+        ],
+        "netSaved": true,
+        "componentCount": 20,
+        "pcbSaved": true,
+        "pcbBytes": 155457
+      },
+      {
+        "name": "下极板",
+        "key": "lower",
+        "schematic": "cecccb37b1eadfc3",
+        "pcb": "e1677c5cd09bcb79",
+        "pages": [
+          {
+            "uuid": "89e5dc580a1a6202",
+            "name": "P1",
+            "bytes": 78693,
+            "saved": true
+          }
+        ],
+        "netSaved": true,
+        "componentCount": 10,
+        "pcbSaved": true,
+        "pcbBytes": 109379
+      }
+    ]
+  },
+  "pdfExport": {
+    "name": "三板原理图_20261110.zip",
+    "size": 912695,
+    "type": "",
+    "saved": true
+  }
+}

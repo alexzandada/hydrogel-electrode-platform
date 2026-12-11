@@ -1,0 +1,12 @@
+{
+  "firmware": "EPX1",
+  "date": "2026-11-28",
+  "fqbn": "Seeeduino:samd:seeed_XIAO_m0_plus:usbstack=arduino,debug=off,sercom4=include,txrxled=off",
+  "bytes": 49632,
+  "sha256": "80d8be3fdd07ef531fb5d0ca2de58218aaa65eb7a575a39b614073e93e81ecbb",
+  "voltage_setpoint_mv": [
+    2000,
+    9000
+  ],
+  "flashed_in_this_task": false
+}

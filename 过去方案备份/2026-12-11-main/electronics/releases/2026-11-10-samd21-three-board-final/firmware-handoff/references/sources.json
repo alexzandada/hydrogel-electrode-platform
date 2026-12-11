@@ -1,0 +1,54 @@
+[
+  {
+    "file": "ads131m08.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/ads131m08.pdf",
+    "bytes": 4022821,
+    "sha256": "ce4fc7801d21b70154cad7a105b832065ae949a6bad8f90903a1e9f9fbebbbcd"
+  },
+  {
+    "file": "mcp23017.pdf",
+    "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/20001952C.pdf",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+  },
+  {
+    "file": "samd21.pdf",
+    "url": "https://files.seeedstudio.com/wiki/Seeeduino-XIAO/res/ATSAMD21G18A-MU-Datasheet.pdf",
+    "bytes": 16331727,
+    "sha256": "2699dfe8e20abf8d9b8d2bb0932022770705da95dd5a408b8a01bff68307840f"
+  },
+  {
+    "file": "xiao_plus_schematic.pdf",
+    "url": "https://files.seeedstudio.com/wiki/Seeeduino-XIAO/res/202004620_XIAO-SAMD21Plus_260422.pdf",
+    "bytes": 5404532,
+    "sha256": "8a6dfbfe79820dc90b57eba36a535a1c9ff8ab4bb75d567320539cd85f26795b"
+  },
+  {
+    "file": "variant_plus.cpp",
+    "url": "https://raw.githubusercontent.com/Seeed-Studio/ArduinoCore-samd/master/variants/XIAO_m0_plus/variant.cpp",
+    "bytes": 7804,
+    "sha256": "5a86aa7987bf62486c8b55bd51b3aaf402da2a4f376c5941488986e952759749"
+  },
+  {
+    "file": "variant_plus.h",
+    "url": "https://raw.githubusercontent.com/Seeed-Studio/ArduinoCore-samd/master/variants/XIAO_m0_plus/variant.h",
+    "bytes": 7122,
+    "sha256": "c1089bdc720544450fd7761e12150bbd138f655edfb6a43d09459d4d3cb6b5ba"
+  },
+  {
+    "file": "boards.txt",
+    "url": "https://raw.githubusercontent.com/Seeed-Studio/ArduinoCore-samd/master/boards.txt",
+    "bytes": 20944,
+    "sha256": "fe3745965ca1be81ff47eeaca6e5106c466dca9f1e12ede7d13f41c21a3fbf66"
+  },
+  {
+    "file": "gaqw212g2eh.pdf",
+    "url": "https://30678797.s21i.faiusr.com/61/1/ABUIABA9GAAg3sq5uwYojfaevAc.pdf",
+    "bytes": 2915651,
+    "sha256": "3243dc20b4b4575815f3df5d03dbd3184a9e84cbbc389f0cb8a9da8f5a4bc691"
+  },
+  {
+    "file": "uln2803a.pdf",
+    "url": "https://www.umw-ic.com/static/pdf/683f59d348fa496af212b658d23de707.pdf",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+  }
+]

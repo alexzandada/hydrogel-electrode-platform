@@ -1,0 +1,306 @@
+{
+  "status": "watertight single component STL meshes",
+  "scope": "Geometry validation only; no physical, liquid, electrical or force tests performed",
+  "parts": [
+    {
+      "file": "STL_mm/01_basic_print_these_5/S01_lower_wiring_cover.stl",
+      "role": "下收线盖",
+      "qty": 1,
+      "bbox_mm": [
+        128.0,
+        64.0,
+        8.0
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 41.88,
+      "solid_PETG_g": 53.19,
+      "notes": "Hex head recess down; open cavity up. Solid M4 bosses carry clamp load."
+    },
+    {
+      "file": "STL_mm/01_basic_print_these_5/S02_lower_5_electrode_plate.stl",
+      "role": "下电极承力板",
+      "qty": 1,
+      "bbox_mm": [
+        128.0,
+        76.0,
+        8.0
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 66.719,
+      "solid_PETG_g": 84.73,
+      "notes": "Five5x5x2mm pads; rear ear right; seats face up."
+    },
+    {
+      "file": "STL_mm/01_basic_print_these_5/S03_spacer_gap_6mm_height_6p3.stl",
+      "role": "整圈限位框，6mm接触间距",
+      "qty": 1,
+      "bbox_mm": [
+        128.0,
+        64.0,
+        6.3
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 38.845,
+      "solid_PETG_g": 49.33,
+      "notes": "Height6.30mm includes two0.15mm proud pads. Print only one spacer."
+    },
+    {
+      "file": "STL_mm/01_basic_print_these_5/S04_upper_14_electrode_plate.stl",
+      "role": "上电极承力板",
+      "qty": 1,
+      "bbox_mm": [
+        128.0,
+        76.0,
+        8.0
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 66.631,
+      "solid_PETG_g": 84.62,
+      "notes": "Fourteen5x5x2mm pads; rear ear left; flip seats downward in assembly."
+    },
+    {
+      "file": "STL_mm/01_basic_print_these_5/S05_upper_wiring_cover.stl",
+      "role": "上收线盖",
+      "qty": 1,
+      "bbox_mm": [
+        128.0,
+        64.0,
+        8.0
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 41.87,
+      "solid_PETG_g": 53.17,
+      "notes": "Open cavity downward in assembly. Print cavity upward."
+    },
+    {
+      "file": "STL_mm/02_optional_gap_frames/G01_spacer_gap_1mm_height_1p3.stl",
+      "role": "可选1mm接触间距限位框",
+      "qty": 1,
+      "bbox_mm": [
+        128.0,
+        64.0,
+        1.3
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 8.016,
+      "solid_PETG_g": 10.18,
+      "notes": "Replace S03; never stack several frames."
+    },
+    {
+      "file": "STL_mm/02_optional_gap_frames/G02_spacer_gap_2mm_height_2p3.stl",
+      "role": "可选2mm接触间距限位框",
+      "qty": 1,
+      "bbox_mm": [
+        128.0,
+        64.0,
+        2.3
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 14.181,
+      "solid_PETG_g": 18.01,
+      "notes": "Replace S03; never stack several frames."
+    },
+    {
+      "file": "STL_mm/02_optional_gap_frames/G03_spacer_gap_3mm_height_3p3.stl",
+      "role": "可选3mm接触间距限位框",
+      "qty": 1,
+      "bbox_mm": [
+        128.0,
+        64.0,
+        3.3
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 20.347,
+      "solid_PETG_g": 25.84,
+      "notes": "Replace S03; never stack several frames."
+    },
+    {
+      "file": "STL_mm/02_optional_gap_frames/G04_spacer_gap_4mm_height_4p3.stl",
+      "role": "可选4mm接触间距限位框",
+      "qty": 1,
+      "bbox_mm": [
+        128.0,
+        64.0,
+        4.3
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 26.513,
+      "solid_PETG_g": 33.67,
+      "notes": "Replace S03; never stack several frames."
+    },
+    {
+      "file": "STL_mm/02_optional_gap_frames/G05_spacer_gap_5mm_height_5p3.stl",
+      "role": "可选5mm接触间距限位框",
+      "qty": 1,
+      "bbox_mm": [
+        128.0,
+        64.0,
+        5.3
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 32.679,
+      "solid_PETG_g": 41.5,
+      "notes": "Replace S03; never stack several frames."
+    },
+    {
+      "file": "STL_mm/02_optional_gap_frames/G07_spacer_gap_7mm_height_7p3.stl",
+      "role": "可选7mm接触间距限位框",
+      "qty": 1,
+      "bbox_mm": [
+        128.0,
+        64.0,
+        7.3
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 45.01,
+      "solid_PETG_g": 57.16,
+      "notes": "Replace S03; never stack several frames."
+    },
+    {
+      "file": "STL_mm/02_optional_gap_frames/G08_spacer_gap_8mm_height_8p3.stl",
+      "role": "可选8mm接触间距限位框",
+      "qty": 1,
+      "bbox_mm": [
+        128.0,
+        64.0,
+        8.3
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 51.176,
+      "solid_PETG_g": 64.99,
+      "notes": "Replace S03; never stack several frames."
+    },
+    {
+      "file": "STL_mm/02_optional_gap_frames/G09_spacer_gap_9mm_height_9p3.stl",
+      "role": "可选9mm接触间距限位框",
+      "qty": 1,
+      "bbox_mm": [
+        128.0,
+        64.0,
+        9.3
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 57.342,
+      "solid_PETG_g": 72.82,
+      "notes": "Replace S03; never stack several frames."
+    },
+    {
+      "file": "STL_mm/02_optional_gap_frames/G10_spacer_gap_10mm_height_10p3.stl",
+      "role": "可选10mm接触间距限位框",
+      "qty": 1,
+      "bbox_mm": [
+        128.0,
+        64.0,
+        10.3
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 63.508,
+      "solid_PETG_g": 80.65,
+      "notes": "Replace S03; never stack several frames."
+    },
+    {
+      "file": "STL_mm/03_optional_accessories/A01_optional_PCB_tie_tray.stl",
+      "role": "可选板卡扎带托板",
+      "qty": 1,
+      "bbox_mm": [
+        85.0,
+        60.0,
+        6.0
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 15.82,
+      "solid_PETG_g": 20.09,
+      "notes": "Example65x40mm PCB; support components/clearances must be checked for the actual board. No electronics supplied."
+    },
+    {
+      "file": "STL_mm/03_optional_accessories/A02_optional_fit_coupon.stl",
+      "role": "建议先打的试配片",
+      "qty": 1,
+      "bbox_mm": [
+        34.0,
+        26.0,
+        8.0
+      ],
+      "manifold": true,
+      "surface_components": 1,
+      "volume_cm3": 6.727,
+      "solid_PETG_g": 8.54,
+      "notes": "Check pad seat, wire bore, M4 bore and hex head recess before five large parts."
+    }
+  ],
+  "fit_checks": {
+    "top_electrodes": 14,
+    "bottom_electrodes": 5,
+    "basic_printed_parts": 5,
+    "basic_mechanical_purchase_types": 3,
+    "M4_bolt_quantity": 2,
+    "main_body_mm": [
+      128,
+      64
+    ],
+    "body_with_integral_rear_ears_mm": [
+      128,
+      76
+    ],
+    "default_external_height_mm": 38.3,
+    "gap_range_mm": [
+      1,
+      10
+    ],
+    "carrier_thickness_mm": 8,
+    "spacer_height_formula_mm": "desired_gap + 0.15 + 0.15",
+    "pad_assumption_mm": [
+      5,
+      5,
+      2
+    ],
+    "pad_seat_mm": [
+      5.3,
+      5.3,
+      1.85
+    ],
+    "wire_bore_mm": 3,
+    "wire_OD_max_mm": 1.5,
+    "M4_head_pocket_AF_mm": 7.4,
+    "M4_head_recess_mm": 3,
+    "bolt_underhead_z_mm": 3,
+    "bolt_length_mm": 50,
+    "bolt_tip_z_mm": 53,
+    "washer_thickness_mm": 1,
+    "wingnut_body_height_limit_mm": 6,
+    "thread_above_wingnut_at_gap10_mm": 3.7,
+    "upper_port_mm": [
+      16,
+      5
+    ],
+    "lower_port_mm": [
+      12,
+      5
+    ],
+    "board_example_only_mm": [
+      65,
+      40,
+      1.6
+    ],
+    "contact_gap_verified_mm": [
+      1,
+      6,
+      10
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "method": "fresh output directory, copied delivered config/reference/build source, Blender 5.2.3 LTS, all printable outputs byte-identical",
+  "files": [
+    {
+      "file": "P01_lower_M6_long_guides_x1.stl",
+      "sha256": "0803b4c496e637bf494b5d85b6209dbb898d509f88f7c78eb94dd4a3b0af68c6",
+      "rebuild_sha256": "0803b4c496e637bf494b5d85b6209dbb898d509f88f7c78eb94dd4a3b0af68c6",
+      "identical": true
+    },
+    {
+      "file": "P02_upper_M6_XH_x1.stl",
+      "sha256": "0e92e1d37d315f2cd03006008dbde88e25c5609837196c4b56ea0726e7471fb8",
+      "rebuild_sha256": "0e92e1d37d315f2cd03006008dbde88e25c5609837196c4b56ea0726e7471fb8",
+      "identical": true
+    },
+    {
+      "file": "P03_OPTIONAL_fit_coupon_x1.stl",
+      "sha256": "d89cd4ed6c2fdc133e9e1b677a60bac43446d90c1654e52acff4e4cd9ef468f2",
+      "rebuild_sha256": "d89cd4ed6c2fdc133e9e1b677a60bac43446d90c1654e52acff4e4cd9ef468f2",
+      "identical": true
+    },
+    {
+      "file": "P04_COMPACT_tray_75x25_V26_REUSE_x1.stl",
+      "sha256": "8574dc5439541342f16b47fa6f47b0ab5e87e4ef85a7b2293a1fa4586c26241d",
+      "rebuild_sha256": "8574dc5439541342f16b47fa6f47b0ab5e87e4ef85a7b2293a1fa4586c26241d",
+      "identical": true
+    },
+    {
+      "file": "P04_WIDE_tray_75x50_LEGACY_x1.stl",
+      "sha256": "2e2049d9689d342664ab6ffe009326ea6afbc3120598e7dc9a6a75e6b4fea35f",
+      "rebuild_sha256": "2e2049d9689d342664ab6ffe009326ea6afbc3120598e7dc9a6a75e6b4fea35f",
+      "identical": true
+    },
+    {
+      "file": "P05_OPTIONAL_square_window_coupon_1p60.stl",
+      "sha256": "76029dab6b94224dad18551c2d15fd15f17cd812685ec0b0b05d796b9620608a",
+      "rebuild_sha256": "76029dab6b94224dad18551c2d15fd15f17cd812685ec0b0b05d796b9620608a",
+      "identical": true
+    },
+    {
+      "file": "P06_M3_countersunk_PCB_seat_x8.stl",
+      "sha256": "621077249669b2c8275d60f99b2e09924bc9c69d65f680a5bee7be85da151dc0",
+      "rebuild_sha256": "621077249669b2c8275d60f99b2e09924bc9c69d65f680a5bee7be85da151dc0",
+      "identical": true
+    },
+    {
+      "file": "P07_OPTIONAL_PCB_shim_0p40_x8.stl",
+      "sha256": "b51a663f3688d865d0ec3f58c9678330efaad78d82dfc81b8ca3418bcd67ec63",
+      "rebuild_sha256": "b51a663f3688d865d0ec3f58c9678330efaad78d82dfc81b8ca3418bcd67ec63",
+      "identical": true
+    }
+  ],
+  "passed": true
+}

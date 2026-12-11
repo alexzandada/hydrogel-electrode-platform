@@ -1,0 +1,301 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "final_live_netlist_matches_main",
+      "passed": true,
+      "detail": "Board1"
+    },
+    {
+      "check": "final_live_netlist_matches_upper",
+      "passed": true,
+      "detail": "上极板"
+    },
+    {
+      "check": "final_live_netlist_matches_lower",
+      "passed": true,
+      "detail": "下极板"
+    },
+    {
+      "check": "counts",
+      "passed": true,
+      "detail": {
+        "main": 142,
+        "upper": 20,
+        "lower": 10
+      }
+    },
+    {
+      "check": "mcu_41_unique_pads",
+      "passed": true,
+      "detail": 41
+    },
+    {
+      "check": "electrodes_unique",
+      "passed": true,
+      "detail": 19
+    },
+    {
+      "check": "control_sources_unique",
+      "passed": true,
+      "detail": 19
+    },
+    {
+      "check": "connector_pins_unique",
+      "passed": true,
+      "detail": 19
+    },
+    {
+      "check": "ssr_channels_unique",
+      "passed": true,
+      "detail": 19
+    },
+    {
+      "check": "adc_channels_shunts",
+      "passed": true,
+      "detail": 5
+    },
+    {
+      "check": "official_variant_D0",
+      "passed": true,
+      "detail": "PA02"
+    },
+    {
+      "check": "official_variant_D1",
+      "passed": true,
+      "detail": "PA04"
+    },
+    {
+      "check": "official_variant_D2",
+      "passed": true,
+      "detail": "PA10"
+    },
+    {
+      "check": "official_variant_D4",
+      "passed": true,
+      "detail": "PA08"
+    },
+    {
+      "check": "official_variant_D5",
+      "passed": true,
+      "detail": "PA09"
+    },
+    {
+      "check": "official_variant_D6",
+      "passed": true,
+      "detail": "PB08"
+    },
+    {
+      "check": "official_variant_D7",
+      "passed": true,
+      "detail": "PB09"
+    },
+    {
+      "check": "official_variant_D8",
+      "passed": true,
+      "detail": "PA07"
+    },
+    {
+      "check": "official_variant_D9",
+      "passed": true,
+      "detail": "PA05"
+    },
+    {
+      "check": "official_variant_D10",
+      "passed": true,
+      "detail": "PA06"
+    },
+    {
+      "check": "official_variant_D19",
+      "passed": true,
+      "detail": "PA19"
+    },
+    {
+      "check": "official_variant_D20",
+      "passed": true,
+      "detail": "PA20"
+    },
+    {
+      "check": "official_variant_D21",
+      "passed": true,
+      "detail": "PA21"
+    },
+    {
+      "check": "official_variant_D22",
+      "passed": true,
+      "detail": "PB10"
+    },
+    {
+      "check": "official_variant_D24",
+      "passed": true,
+      "detail": "PB23"
+    },
+    {
+      "check": "official_variant_D27",
+      "passed": true,
+      "detail": "PA18"
+    },
+    {
+      "check": "official_variant_D25",
+      "passed": true,
+      "detail": "PA23"
+    },
+    {
+      "check": "official_variant_D12",
+      "passed": true,
+      "detail": "PA28"
+    },
+    {
+      "check": "official_variant_D15",
+      "passed": true,
+      "detail": "PA15"
+    },
+    {
+      "check": "official_variant_D16",
+      "passed": true,
+      "detail": "PA14"
+    },
+    {
+      "check": "official_variant_D17",
+      "passed": true,
+      "detail": "PA13"
+    },
+    {
+      "check": "official_variant_D18",
+      "passed": true,
+      "detail": "PA12"
+    },
+    {
+      "check": "one_hot_E01",
+      "passed": true,
+      "detail": 24
+    },
+    {
+      "check": "one_hot_E02",
+      "passed": true,
+      "detail": 25
+    },
+    {
+      "check": "one_hot_E03",
+      "passed": true,
+      "detail": 27
+    },
+    {
+      "check": "one_hot_E04",
+      "passed": true,
+      "detail": "GPA0=1"
+    },
+    {
+      "check": "one_hot_E05",
+      "passed": true,
+      "detail": "GPA1=2"
+    },
+    {
+      "check": "one_hot_E06",
+      "passed": true,
+      "detail": "GPA2=4"
+    },
+    {
+      "check": "one_hot_E07",
+      "passed": true,
+      "detail": "GPA3=8"
+    },
+    {
+      "check": "one_hot_E08",
+      "passed": true,
+      "detail": "GPA4=16"
+    },
+    {
+      "check": "one_hot_E09",
+      "passed": true,
+      "detail": "GPA5=32"
+    },
+    {
+      "check": "one_hot_E10",
+      "passed": true,
+      "detail": "GPA6=64"
+    },
+    {
+      "check": "one_hot_E11",
+      "passed": true,
+      "detail": "GPA7=128"
+    },
+    {
+      "check": "one_hot_E12",
+      "passed": true,
+      "detail": "GPB0=1"
+    },
+    {
+      "check": "one_hot_E13",
+      "passed": true,
+      "detail": "GPB1=2"
+    },
+    {
+      "check": "one_hot_E14",
+      "passed": true,
+      "detail": "GPB2=4"
+    },
+    {
+      "check": "one_hot_E15",
+      "passed": true,
+      "detail": "GPB3=8"
+    },
+    {
+      "check": "one_hot_E16",
+      "passed": true,
+      "detail": "GPB4=16"
+    },
+    {
+      "check": "one_hot_E17",
+      "passed": true,
+      "detail": "GPB5=32"
+    },
+    {
+      "check": "one_hot_E18",
+      "passed": true,
+      "detail": "GPB6=64"
+    },
+    {
+      "check": "one_hot_E19",
+      "passed": true,
+      "detail": "GPB7=128"
+    },
+    {
+      "check": "mask_roundtrip_all_combinations",
+      "passed": true,
+      "detail": 524288
+    },
+    {
+      "check": "dac_formula_direction",
+      "passed": true,
+      "detail": {
+        "code0_V": 11.969288571428573,
+        "code1023_V": 1.5514721651785734,
+        "ideal_only": true
+      }
+    },
+    {
+      "check": "data_rate",
+      "passed": true,
+      "detail": "Hz; configured clock assumption"
+    },
+    {
+      "check": "markdown_fences_balanced",
+      "passed": true,
+      "detail": "code/mermaid blocks"
+    },
+    {
+      "check": "document_sections",
+      "passed": true,
+      "detail": 18
+    },
+    {
+      "check": "document_electrode_rows",
+      "passed": true,
+      "detail": 19
+    }
+  ],
+  "scope": "source consistency and document/mapping checks only; not firmware compilation or physical tests",
+  "source_verified_at_utc": "2026-11-10T08:28:20.059Z",
+  "guide_sha256": "8a1d0fa98a612e2555969b29c437f06b66889e10781b368feb69f44140f64787"
+}

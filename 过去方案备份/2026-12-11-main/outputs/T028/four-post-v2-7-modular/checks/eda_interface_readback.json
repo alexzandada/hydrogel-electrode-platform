@@ -1,0 +1,1884 @@
+{
+  "upper": {
+    "electrodes": [
+      {
+        "designator": "E01",
+        "component_center_relative_to_board_center_mm": [
+          -30.0,
+          -7.5
+        ],
+        "angle_deg": 0,
+        "layer": 2,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E02",
+        "component_center_relative_to_board_center_mm": [
+          -20.0,
+          -7.5
+        ],
+        "angle_deg": 0,
+        "layer": 2,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E03",
+        "component_center_relative_to_board_center_mm": [
+          -10.0,
+          -7.5
+        ],
+        "angle_deg": 0,
+        "layer": 2,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E04",
+        "component_center_relative_to_board_center_mm": [
+          0.0,
+          -7.5
+        ],
+        "angle_deg": 0,
+        "layer": 2,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E05",
+        "component_center_relative_to_board_center_mm": [
+          10.0,
+          -7.5
+        ],
+        "angle_deg": 0,
+        "layer": 2,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E06",
+        "component_center_relative_to_board_center_mm": [
+          20.0,
+          -7.5
+        ],
+        "angle_deg": 0,
+        "layer": 2,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E07",
+        "component_center_relative_to_board_center_mm": [
+          30.0,
+          -7.5
+        ],
+        "angle_deg": 0,
+        "layer": 2,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E08",
+        "component_center_relative_to_board_center_mm": [
+          -30.0,
+          7.5
+        ],
+        "angle_deg": 0,
+        "layer": 2,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E09",
+        "component_center_relative_to_board_center_mm": [
+          -20.0,
+          7.5
+        ],
+        "angle_deg": 0,
+        "layer": 2,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E10",
+        "component_center_relative_to_board_center_mm": [
+          -10.0,
+          7.5
+        ],
+        "angle_deg": 0,
+        "layer": 2,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E11",
+        "component_center_relative_to_board_center_mm": [
+          0.0,
+          7.5
+        ],
+        "angle_deg": 0,
+        "layer": 2,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E12",
+        "component_center_relative_to_board_center_mm": [
+          10.0,
+          7.5
+        ],
+        "angle_deg": 0,
+        "layer": 2,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E13",
+        "component_center_relative_to_board_center_mm": [
+          20.0,
+          7.5
+        ],
+        "angle_deg": 0,
+        "layer": 2,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E14",
+        "component_center_relative_to_board_center_mm": [
+          30.0,
+          7.5
+        ],
+        "angle_deg": 0,
+        "layer": 2,
+        "footprint": "15702cb7c44d5ca5"
+      }
+    ],
+    "mounts": [
+      {
+        "designator": "M1",
+        "component_center_relative_to_board_center_mm": [
+          -38.0,
+          -23.0
+        ],
+        "angle_deg": 0,
+        "layer": 1,
+        "footprint": "3cb513112c521eb9",
+        "pads": [
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              0.0,
+              0.254
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 125.2,
+              "height": 125
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 300,
+              "height": 300
+            },
+            "plated": true
+          }
+        ]
+      },
+      {
+        "designator": "M2",
+        "component_center_relative_to_board_center_mm": [
+          38.0,
+          -23.0
+        ],
+        "angle_deg": 0,
+        "layer": 1,
+        "footprint": "3cb513112c521eb9",
+        "pads": [
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              0.0,
+              0.254
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 125.2,
+              "height": 125
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 300,
+              "height": 300
+            },
+            "plated": true
+          }
+        ]
+      },
+      {
+        "designator": "M3",
+        "component_center_relative_to_board_center_mm": [
+          -38.0,
+          23.0
+        ],
+        "angle_deg": 0,
+        "layer": 1,
+        "footprint": "3cb513112c521eb9",
+        "pads": [
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              0.0,
+              0.254
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 125.2,
+              "height": 125
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 300,
+              "height": 300
+            },
+            "plated": true
+          }
+        ]
+      },
+      {
+        "designator": "M4",
+        "component_center_relative_to_board_center_mm": [
+          38.0,
+          23.0
+        ],
+        "angle_deg": 0,
+        "layer": 1,
+        "footprint": "3cb513112c521eb9",
+        "pads": [
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              0.0,
+              0.254
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 125.2,
+              "height": 125
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 300,
+              "height": 300
+            },
+            "plated": true
+          }
+        ]
+      }
+    ],
+    "connectors": [
+      {
+        "designator": "U28",
+        "component_center_relative_to_board_center_mm": [
+          -20.0,
+          29.25
+        ],
+        "angle_deg": 180,
+        "layer": 1,
+        "footprint": "754180940b68afa2",
+        "pads": [
+          {
+            "num": "5",
+            "local_xy_mm": [
+              4.99999,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 39.37,
+              "height": 39.37
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 62.992,
+              "height": 62.992
+            },
+            "plated": true
+          },
+          {
+            "num": "4",
+            "local_xy_mm": [
+              2.50012,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 39.37,
+              "height": 39.37
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 62.992,
+              "height": 62.992
+            },
+            "plated": true
+          },
+          {
+            "num": "3",
+            "local_xy_mm": [
+              0.0,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 39.37,
+              "height": 39.37
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 62.992,
+              "height": 62.992
+            },
+            "plated": true
+          },
+          {
+            "num": "2",
+            "local_xy_mm": [
+              -2.49987,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 39.37,
+              "height": 39.37
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 62.992,
+              "height": 62.992
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -4.99999,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 39.37,
+              "height": 39.37
+            },
+            "pad": {
+              "padType": "RECT",
+              "width": 59.055,
+              "height": 62.992,
+              "radius": 0
+            },
+            "plated": true
+          }
+        ]
+      },
+      {
+        "designator": "U29",
+        "component_center_relative_to_board_center_mm": [
+          13.0,
+          29.25
+        ],
+        "angle_deg": 180,
+        "layer": 1,
+        "footprint": "62a742ac5ea3e7bc",
+        "pads": [
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -9.99998,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 35.434,
+              "height": 35.434
+            },
+            "pad": {
+              "padType": "RECT",
+              "width": 59.055,
+              "height": 59.055,
+              "radius": 0
+            },
+            "plated": true
+          },
+          {
+            "num": "2",
+            "local_xy_mm": [
+              -7.49986,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 35.434,
+              "height": 35.434
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 59.055,
+              "height": 59.055
+            },
+            "plated": true
+          },
+          {
+            "num": "3",
+            "local_xy_mm": [
+              -4.99999,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 35.434,
+              "height": 35.434
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 59.055,
+              "height": 59.055
+            },
+            "plated": true
+          },
+          {
+            "num": "4",
+            "local_xy_mm": [
+              -2.49987,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 35.434,
+              "height": 35.434
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 59.055,
+              "height": 59.055
+            },
+            "plated": true
+          },
+          {
+            "num": "5",
+            "local_xy_mm": [
+              0.0,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 35.434,
+              "height": 35.434
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 59.055,
+              "height": 59.055
+            },
+            "plated": true
+          },
+          {
+            "num": "6",
+            "local_xy_mm": [
+              2.50012,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 35.434,
+              "height": 35.434
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 59.055,
+              "height": 59.055
+            },
+            "plated": true
+          },
+          {
+            "num": "7",
+            "local_xy_mm": [
+              4.99999,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 35.434,
+              "height": 35.434
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 59.055,
+              "height": 59.055
+            },
+            "plated": true
+          },
+          {
+            "num": "8",
+            "local_xy_mm": [
+              7.50011,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 35.434,
+              "height": 35.434
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 59.055,
+              "height": 59.055
+            },
+            "plated": true
+          },
+          {
+            "num": "9",
+            "local_xy_mm": [
+              9.99998,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 35.434,
+              "height": 35.434
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 59.055,
+              "height": 59.055
+            },
+            "plated": true
+          }
+        ]
+      }
+    ],
+    "physical_layers": [
+      {
+        "material": null,
+        "thickness": 0,
+        "permittivity": null,
+        "lossTangent": null,
+        "isKeepIsland": true,
+        "zIndex": 1
+      },
+      {
+        "material": null,
+        "thickness": 0,
+        "permittivity": null,
+        "lossTangent": null,
+        "isKeepIsland": true,
+        "zIndex": 2
+      },
+      {
+        "material": "",
+        "thickness": 0.394,
+        "permittivity": 3.3,
+        "lossTangent": 0.02,
+        "isKeepIsland": true,
+        "zIndex": 3
+      },
+      {
+        "material": null,
+        "thickness": 1.379,
+        "permittivity": null,
+        "lossTangent": null,
+        "isKeepIsland": true,
+        "zIndex": 1000
+      },
+      {
+        "material": "FR4",
+        "thickness": 59.449,
+        "permittivity": 4.5,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1001
+      },
+      {
+        "material": null,
+        "thickness": 1.378,
+        "permittivity": null,
+        "lossTangent": null,
+        "isKeepIsland": true,
+        "zIndex": 9000
+      },
+      {
+        "material": "",
+        "thickness": 0.394,
+        "permittivity": 3.3,
+        "lossTangent": 0.02,
+        "isKeepIsland": true,
+        "zIndex": 10000
+      },
+      {
+        "material": null,
+        "thickness": 0,
+        "permittivity": null,
+        "lossTangent": null,
+        "isKeepIsland": true,
+        "zIndex": 10001
+      },
+      {
+        "material": null,
+        "thickness": 0,
+        "permittivity": null,
+        "lossTangent": null,
+        "isKeepIsland": true,
+        "zIndex": 10002
+      }
+    ],
+    "outline": [
+      {
+        "partitionId": "",
+        "groupId": 0,
+        "netName": "",
+        "layerId": 11,
+        "width": 10,
+        "path": [
+          "R",
+          0,
+          2755.9055,
+          3779.5276,
+          2755.9055,
+          0,
+          196.8504
+        ],
+        "locked": false,
+        "zIndex": -1,
+        "polyType": "BOARD_OUTLINE"
+      }
+    ]
+  },
+  "lower": {
+    "electrodes": [
+      {
+        "designator": "E15",
+        "component_center_relative_to_board_center_mm": [
+          -30.0,
+          0.0
+        ],
+        "angle_deg": 0,
+        "layer": 1,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E16",
+        "component_center_relative_to_board_center_mm": [
+          -15.0,
+          0.0
+        ],
+        "angle_deg": 0,
+        "layer": 1,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E17",
+        "component_center_relative_to_board_center_mm": [
+          0.0,
+          0.0
+        ],
+        "angle_deg": 0,
+        "layer": 1,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E18",
+        "component_center_relative_to_board_center_mm": [
+          15.0,
+          0.0
+        ],
+        "angle_deg": 0,
+        "layer": 1,
+        "footprint": "15702cb7c44d5ca5"
+      },
+      {
+        "designator": "E19",
+        "component_center_relative_to_board_center_mm": [
+          30.0,
+          0.0
+        ],
+        "angle_deg": 0,
+        "layer": 1,
+        "footprint": "15702cb7c44d5ca5"
+      }
+    ],
+    "mounts": [
+      {
+        "designator": "M1",
+        "component_center_relative_to_board_center_mm": [
+          -42.0,
+          -29.0
+        ],
+        "angle_deg": 0,
+        "layer": 1,
+        "footprint": "3cb513112c521eb9",
+        "pads": [
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              0.0,
+              0.254
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 125.2,
+              "height": 125
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 300,
+              "height": 300
+            },
+            "plated": true
+          }
+        ]
+      },
+      {
+        "designator": "M2",
+        "component_center_relative_to_board_center_mm": [
+          42.0,
+          -29.0
+        ],
+        "angle_deg": 0,
+        "layer": 1,
+        "footprint": "3cb513112c521eb9",
+        "pads": [
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              0.0,
+              0.254
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 125.2,
+              "height": 125
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 300,
+              "height": 300
+            },
+            "plated": true
+          }
+        ]
+      },
+      {
+        "designator": "M3",
+        "component_center_relative_to_board_center_mm": [
+          -42.0,
+          29.0
+        ],
+        "angle_deg": 0,
+        "layer": 1,
+        "footprint": "3cb513112c521eb9",
+        "pads": [
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              0.0,
+              0.254
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 125.2,
+              "height": 125
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 300,
+              "height": 300
+            },
+            "plated": true
+          }
+        ]
+      },
+      {
+        "designator": "M4",
+        "component_center_relative_to_board_center_mm": [
+          42.0,
+          29.0
+        ],
+        "angle_deg": 0,
+        "layer": 1,
+        "footprint": "3cb513112c521eb9",
+        "pads": [
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -1.3462,
+              -2.33172
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -2.6924,
+              0.0
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 40.2,
+              "height": 40
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 40,
+              "height": 40
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              0.0,
+              0.254
+            ],
+            "hole": {
+              "holeType": "SLOT",
+              "width": 125.2,
+              "height": 125
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 300,
+              "height": 300
+            },
+            "plated": true
+          }
+        ]
+      }
+    ],
+    "connectors": [
+      {
+        "designator": "U30",
+        "component_center_relative_to_board_center_mm": [
+          0.0,
+          29.25
+        ],
+        "angle_deg": 0,
+        "layer": 2,
+        "footprint": "754180940b68afa2",
+        "pads": [
+          {
+            "num": "5",
+            "local_xy_mm": [
+              4.99999,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 39.37,
+              "height": 39.37
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 62.992,
+              "height": 62.992
+            },
+            "plated": true
+          },
+          {
+            "num": "4",
+            "local_xy_mm": [
+              2.50012,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 39.37,
+              "height": 39.37
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 62.992,
+              "height": 62.992
+            },
+            "plated": true
+          },
+          {
+            "num": "3",
+            "local_xy_mm": [
+              0.0,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 39.37,
+              "height": 39.37
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 62.992,
+              "height": 62.992
+            },
+            "plated": true
+          },
+          {
+            "num": "2",
+            "local_xy_mm": [
+              -2.49987,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 39.37,
+              "height": 39.37
+            },
+            "pad": {
+              "padType": "ELLIPSE",
+              "width": 62.992,
+              "height": 62.992
+            },
+            "plated": true
+          },
+          {
+            "num": "1",
+            "local_xy_mm": [
+              -4.99999,
+              0.0
+            ],
+            "hole": {
+              "holeType": "ROUND",
+              "width": 39.37,
+              "height": 39.37
+            },
+            "pad": {
+              "padType": "RECT",
+              "width": 59.055,
+              "height": 62.992,
+              "radius": 0
+            },
+            "plated": true
+          }
+        ]
+      }
+    ],
+    "physical_layers": [
+      {
+        "material": null,
+        "thickness": 0,
+        "permittivity": null,
+        "lossTangent": null,
+        "isKeepIsland": true,
+        "zIndex": 1
+      },
+      {
+        "material": null,
+        "thickness": 0,
+        "permittivity": null,
+        "lossTangent": null,
+        "isKeepIsland": true,
+        "zIndex": 2
+      },
+      {
+        "material": "",
+        "thickness": 0.394,
+        "permittivity": 3.3,
+        "lossTangent": 0.02,
+        "isKeepIsland": true,
+        "zIndex": 3
+      },
+      {
+        "material": null,
+        "thickness": 1.379,
+        "permittivity": null,
+        "lossTangent": null,
+        "isKeepIsland": true,
+        "zIndex": 1000
+      },
+      {
+        "material": "FR4",
+        "thickness": 59.449,
+        "permittivity": 4.5,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1001
+      },
+      {
+        "material": null,
+        "thickness": 1.378,
+        "permittivity": null,
+        "lossTangent": null,
+        "isKeepIsland": true,
+        "zIndex": 9000
+      },
+      {
+        "material": "",
+        "thickness": 0.394,
+        "permittivity": 3.3,
+        "lossTangent": 0.02,
+        "isKeepIsland": true,
+        "zIndex": 10000
+      },
+      {
+        "material": null,
+        "thickness": 0,
+        "permittivity": null,
+        "lossTangent": null,
+        "isKeepIsland": true,
+        "zIndex": 10001
+      },
+      {
+        "material": null,
+        "thickness": 0,
+        "permittivity": null,
+        "lossTangent": null,
+        "isKeepIsland": true,
+        "zIndex": 10002
+      }
+    ],
+    "outline": [
+      {
+        "partitionId": "",
+        "groupId": 0,
+        "netName": "",
+        "layerId": 11,
+        "width": 10,
+        "path": [
+          "R",
+          0,
+          2755.9055,
+          3779.5276,
+          2755.9055,
+          0,
+          196.8504
+        ],
+        "locked": false,
+        "zIndex": -1,
+        "polyType": "BOARD_OUTLINE"
+      }
+    ]
+  },
+  "remote_eda_blob_matches": true
+}

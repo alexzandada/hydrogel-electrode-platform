@@ -1,0 +1,324 @@
+{
+  "captured_date": "2026-12-11",
+  "timezone": "Asia/Hong_Kong",
+  "repository": "alexzandada/hydrogel-electrode-platform",
+  "default_branch": "main",
+  "main_commit": "7f9078ce449ed233cbfc36971f3d97edeb790eea",
+  "main_tree": "81a0cbeaf14ac3790cc151db802e9a58a811cf56",
+  "main_tracked_files": 764,
+  "backup_refs": {
+    "backup/2026-12-11-before-open-top": "7f9078ce449ed233cbfc36971f3d97edeb790eea",
+    "backup/2026-12-11-t014-5mm-mechanical": "32e79484e86035715ee8d66d1cf76e4b7802101f",
+    "backup/2026-12-11-t016-v4-provisional": "a5c1bb0532857a53707b5884f65db9cbcd32275a",
+    "backup/2026-12-11-t017-hardware-candidates": "1be1c5c749575d1f624a6f788662860167444ecd",
+    "backup/2026-12-11-t034-channel-protection": "14f4f6a805bafd17b63356b871dae3509b5e8849"
+  },
+  "source_branches": {
+    "refs/heads/main": "7f9078ce449ed233cbfc36971f3d97edeb790eea",
+    "refs/heads/task/T008-mac-git-login": "5b0b02a6ae64a05f6b862659540d7c7e26c5e011",
+    "refs/heads/task/T009-win-import-legacy-experiments": "9d5900accfff5d9145f817d656cb334c75282fa4",
+    "refs/heads/task/T010-mac-reconcile-cloud-history": "8e7d384849c261d5aec453690eefae981f4e91b6",
+    "refs/heads/task/T012-mac-remove-personal-lm317": "99b97797d06ad5b6329a34796259e2ad43be194e",
+    "refs/heads/task/T014-win-mechanical-5mm-architecture": "32e79484e86035715ee8d66d1cf76e4b7802101f",
+    "refs/heads/task/T015-win-collaboration-confirmation": "f854d8c85e53f0f36f9783baa9475e968fff15a5",
+    "refs/heads/task/T018-win-hardware-final-20261110": "5880f4e7c676329213ef7a6c6fc6ca4d99aae38d",
+    "refs/heads/task/T019-win-retire-hardware-candidates": "2dfea147e01d974df18acc63729ccc4ed1133be8",
+    "refs/heads/task/T020-mac-four-post-v24": "44f19107015bbeff0f8631f544d5d19f2f0bff2e",
+    "refs/heads/task/T021-win-experiment-workbench": "39a2cb50424e25fe174d1258e9306cd4c5fb5389",
+    "refs/heads/task/T022-mac-gel-tray-v26": "5cc1a30faccf9553376e782bf0323122f161a93b",
+    "refs/heads/task/T025-mac-organize-mechanical": "94066eb93acda0bba47ccdc228631b39a5c62a51",
+    "refs/heads/task/T026-mac-organize-project-layout": "93e4fae28c9034255f4cb3d08c19e8ddecc41a8f",
+    "refs/heads/task/T027-mac-hydrogel-test-board": "e0a56c5a4367d73efab9a192ced8132d24d0685c",
+    "refs/heads/task/T028-mac-v27-modular-trays": "8f6f8299e8194ad9a1e0e1d1ea4138eb3c1718b3",
+    "refs/heads/task/T029-win-fxt1-fixture": "ab7b7d3ce9c59ad63e1a2fe1ad3a4a061202c24e",
+    "refs/heads/task/T030-mac-complete-workbench": "c4357edee000f2a2d68416bf322b8eeb955f83a1",
+    "refs/heads/task/T031-mac-linked-data-startup": "9fe4348e826c67c64aa6a2740ee0d35510133502",
+    "refs/heads/task/T032-mac-device-settings": "a1be7a6ace75eabc17e2ff11e4f72d985a251ac9",
+    "refs/heads/task/T033-mac-unify-project": "7f9078ce449ed233cbfc36971f3d97edeb790eea",
+    "refs/heads/task/T034-mac-channel-protection": "14f4f6a805bafd17b63356b871dae3509b5e8849",
+    "refs/heads/task/t023-win-hardware-20261118": "f1d5bf2d60ef4b2e0cffc668ebffc7a6ede65fa6"
+  },
+  "source_tags": {
+    "refs/tags/t020-four-post-v2.4": {
+      "sha": "44f19107015bbeff0f8631f544d5d19f2f0bff2e",
+      "type": "commit"
+    },
+    "refs/tags/t022-four-post-v2.6": {
+      "sha": "5cc1a30faccf9553376e782bf0323122f161a93b",
+      "type": "commit"
+    }
+  },
+  "pull_request_heads": [
+    {
+      "number": 23,
+      "state": "open",
+      "merged_at": null,
+      "title": "Mac：单通道保护、设置记忆与采样明细mA",
+      "head_ref": "task/T034-mac-channel-protection",
+      "head_sha": "14f4f6a805bafd17b63356b871dae3509b5e8849",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/23"
+    },
+    {
+      "number": 22,
+      "state": "closed",
+      "merged_at": "2026-12-01T17:07:39Z",
+      "title": "整合：Windows EPX1、FXT1、测试板与V2.7机械进入主分支",
+      "head_ref": "task/T033-mac-unify-project",
+      "head_sha": "5664ed85babbb0526ef5e42da4fc21757117f2ce",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/22"
+    },
+    {
+      "number": 21,
+      "state": "closed",
+      "merged_at": "2026-12-01T16:59:35Z",
+      "title": "Mac：连接页可调电流保护与采样速率",
+      "head_ref": "task/T032-mac-device-settings",
+      "head_sha": "49bacd4a0df6c1bc2b3626476d63ce23cf1c2a9c",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/21"
+    },
+    {
+      "number": 20,
+      "state": "closed",
+      "merged_at": "2026-12-01T16:30:55Z",
+      "title": "修复 Mac 数据目录链接下重复打开工作台",
+      "head_ref": "task/T031-mac-linked-data-startup",
+      "head_sha": "9fe4348e826c67c64aa6a2740ee0d35510133502",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/20"
+    },
+    {
+      "number": 19,
+      "state": "closed",
+      "merged_at": "2026-12-01T16:23:30Z",
+      "title": "Mac 版 EPX1：完整软件、固件与实测回归",
+      "head_ref": "task/T030-mac-complete-workbench",
+      "head_sha": "c4357edee000f2a2d68416bf322b8eeb955f83a1",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/19"
+    },
+    {
+      "number": 18,
+      "state": "closed",
+      "merged_at": "2026-12-01T17:07:41Z",
+      "title": "机械归档：V2.7 最小改动版，保留原螺孔",
+      "head_ref": "task/T028-mac-v27-modular-trays",
+      "head_sha": "8f6f8299e8194ad9a1e0e1d1ea4138eb3c1718b3",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/18"
+    },
+    {
+      "number": 17,
+      "state": "closed",
+      "merged_at": "2026-12-01T17:07:41Z",
+      "title": "硬件归档：仿水凝胶测试板子（完整工程）",
+      "head_ref": "task/T027-mac-hydrogel-test-board",
+      "head_sha": "e0a56c5a4367d73efab9a192ced8132d24d0685c",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/17"
+    },
+    {
+      "number": 16,
+      "state": "closed",
+      "merged_at": "2026-11-18T11:24:54Z",
+      "title": "划分机械、硬件和软件的项目入口",
+      "head_ref": "task/T026-mac-organize-project-layout",
+      "head_sha": "93e4fae28c9034255f4cb3d08c19e8ddecc41a8f",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/16"
+    },
+    {
+      "number": 15,
+      "state": "closed",
+      "merged_at": "2026-11-18T11:17:26Z",
+      "title": "整理机械导航：以 V2.6 为唯一现行方案",
+      "head_ref": "task/T025-mac-organize-mechanical",
+      "head_sha": "94066eb93acda0bba47ccdc228631b39a5c62a51",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/15"
+    },
+    {
+      "number": 14,
+      "state": "closed",
+      "merged_at": "2026-11-18T03:29:43Z",
+      "title": "T023：更新 SAMD21 三板工程包并沿用现有引脚映射",
+      "head_ref": "task/t023-win-hardware-20261118",
+      "head_sha": "f1d5bf2d60ef4b2e0cffc668ebffc7a6ede65fa6",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/14"
+    },
+    {
+      "number": 13,
+      "state": "closed",
+      "merged_at": "2026-11-18T03:13:28Z",
+      "title": "发布 V2.6：四脚杯平台加深托片导向孔",
+      "head_ref": "task/T022-mac-gel-tray-v26",
+      "head_sha": "5cc1a30faccf9553376e782bf0323122f161a93b",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/13"
+    },
+    {
+      "number": 12,
+      "state": "closed",
+      "merged_at": "2026-11-15T14:54:23Z",
+      "title": "T020：M6 四脚杯机械方案 V2.4",
+      "head_ref": "task/T020-mac-four-post-v24",
+      "head_sha": "44f19107015bbeff0f8631f544d5d19f2f0bff2e",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/12"
+    },
+    {
+      "number": 11,
+      "state": "closed",
+      "merged_at": "2026-11-10T09:05:04Z",
+      "title": "T019：同步硬件定稿合并及旧候选清理状态",
+      "head_ref": "task/T019-win-retire-hardware-candidates",
+      "head_sha": "2dfea147e01d974df18acc63729ccc4ed1133be8",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/11"
+    },
+    {
+      "number": 10,
+      "state": "closed",
+      "merged_at": "2026-11-10T09:00:37Z",
+      "title": "T018：归档SAMD21三板硬件设计定稿及完整软件交接",
+      "head_ref": "task/T018-win-hardware-final-20261110",
+      "head_sha": "5880f4e7c676329213ef7a6c6fc6ca4d99aae38d",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/10"
+    },
+    {
+      "number": 9,
+      "state": "closed",
+      "merged_at": null,
+      "title": "T017：三板STM32硬件总体方案与电流精度评估",
+      "head_ref": "task/T017-win-reviewed-hardware-plan",
+      "head_sha": "1be1c5c749575d1f624a6f788662860167444ecd",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/9"
+    },
+    {
+      "number": 8,
+      "state": "closed",
+      "merged_at": null,
+      "title": "暂用方案：V4完整机械模型、打印与采购交付（T016）",
+      "head_ref": "task/T016-mac-v4-provisional-delivery",
+      "head_sha": "a5c1bb0532857a53707b5884f65db9cbcd32275a",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/8"
+    },
+    {
+      "number": 7,
+      "state": "closed",
+      "merged_at": "2026-10-26T04:24:03Z",
+      "title": "T015：统一先解释、明确确认后提交与发布的协作规范",
+      "head_ref": "task/T015-win-collaboration-confirmation",
+      "head_sha": "f854d8c85e53f0f36f9783baa9475e968fff15a5",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/7"
+    },
+    {
+      "number": 6,
+      "state": "closed",
+      "merged_at": null,
+      "title": "T014：整理5 mm电极完整机械架构与尺寸链",
+      "head_ref": "task/T014-win-mechanical-5mm-architecture",
+      "head_sha": "32e79484e86035715ee8d66d1cf76e4b7802101f",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/6"
+    },
+    {
+      "number": 5,
+      "state": "closed",
+      "merged_at": null,
+      "title": "T013：轻量数据摘要与±12V可调14+5电路PCB框架",
+      "head_ref": "task/T013-win-data-summary-pcb-architecture",
+      "head_sha": "388586956e886094c5564ff972663bcd4b40e5b9",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/5"
+    },
+    {
+      "number": 4,
+      "state": "closed",
+      "merged_at": "2026-10-25T09:14:59Z",
+      "title": "T012：移出个人 LM317 学习资料",
+      "head_ref": "task/T012-mac-remove-personal-lm317",
+      "head_sha": "99b97797d06ad5b6329a34796259e2ad43be194e",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/4"
+    },
+    {
+      "number": 3,
+      "state": "closed",
+      "merged_at": "2026-10-25T09:09:21Z",
+      "title": "T010：汇总两端资料并归档 Mac 历史机械方案",
+      "head_ref": "task/T010-mac-reconcile-cloud-history",
+      "head_sha": "8e7d384849c261d5aec453690eefae981f4e91b6",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/3"
+    },
+    {
+      "number": 2,
+      "state": "closed",
+      "merged_at": "2026-10-25T09:09:23Z",
+      "title": "T008：完成 Mac Git 登录与隐私署名配置",
+      "head_ref": "task/T008-mac-git-login",
+      "head_sha": "5b0b02a6ae64a05f6b862659540d7c7e26c5e011",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/2"
+    },
+    {
+      "number": 1,
+      "state": "closed",
+      "merged_at": "2026-10-25T09:09:23Z",
+      "title": "T009：接入 Windows 资料并注明前人参考代码来源",
+      "head_ref": "task/T009-win-import-legacy-experiments",
+      "head_sha": "9d5900accfff5d9145f817d656cb334c75282fa4",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/pull/1"
+    }
+  ],
+  "releases": [
+    {
+      "tag": "t022-four-post-v2.6",
+      "title": "V2.6 四脚杯平台：加深托片导向孔（试装）",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t022-four-post-v2.6",
+      "notes": "V2.6 是 2 mm 电极四脚杯机械方案更新。导向孔沿柱轴加深至 5.20 mm，圆孔直径与 1.60 mm 中央托面不变。\n\n- **完整包**：Blender、全部打印件、装配/采购说明、源文件、尺寸及验证报告。\n- **整套打印包**：首次打印；含 P01–P06。\n- **升级打印包**：已有 V2.4/V2.5 只需重打 P01、P04，P05 试片可选。PCB 和五金沿用。\n- **SHA256SUMS**：核验下载的 ZIP。\n\n按首件试装版使用。换样先开到 9 mm，竖直抬 7.0 mm 再向前抽出。保留 [V2.4 下载](https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t020-four-post-v2.4)。\n",
+      "prerelease": true,
+      "published_at": "2026-11-18T03:12:40Z",
+      "assets": [
+        {
+          "name": "four-post-v2.6-complete.zip",
+          "size": 8878428,
+          "sha256": "8dfb0c5b4fda59b21fdfd7057a75c1cab9a95748a9a6b2210fff636894637d6c",
+          "url": "https://github.com/alexzandada/hydrogel-electrode-platform/releases/download/t022-four-post-v2.6/four-post-v2.6-complete.zip"
+        },
+        {
+          "name": "four-post-v2.6-print-stl-mm.zip",
+          "size": 218859,
+          "sha256": "bc1a0c629f041d56eff211dfdf361d38c608e5e8fe5d75588297defe2024d0cb",
+          "url": "https://github.com/alexzandada/hydrogel-electrode-platform/releases/download/t022-four-post-v2.6/four-post-v2.6-print-stl-mm.zip"
+        },
+        {
+          "name": "four-post-v2.6-upgrade-stl-mm.zip",
+          "size": 152046,
+          "sha256": "4262123f13933a307a89f772e35b05ce8ddbac20aca653b89b65ce143c51bf97",
+          "url": "https://github.com/alexzandada/hydrogel-electrode-platform/releases/download/t022-four-post-v2.6/four-post-v2.6-upgrade-stl-mm.zip"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 292,
+          "sha256": "687d258f9aeef07a2b0b461ed9e19a40a4da2a42755b09123b387a3392f6c34a",
+          "url": "https://github.com/alexzandada/hydrogel-electrode-platform/releases/download/t022-four-post-v2.6/SHA256SUMS.txt"
+        }
+      ]
+    },
+    {
+      "tag": "t020-four-post-v2.4",
+      "title": "V2.4 四脚杯机械｜2 mm 电极试装版",
+      "url": "https://github.com/alexzandada/hydrogel-electrode-platform/releases/tag/t020-four-post-v2.4",
+      "notes": "2 mm 方电极用四脚杯机械方案。四只 Ø35 / M6×100 带胶脚杯兼作立柱和脚垫；上下 PCB 使用 Ø3.2 mm 错位直通孔，M3×10 沉头坐入独立打印座。\n\n- full：Blender、毫米 STL、打印与采购说明、源脚本、尺寸参数和检查摘要。\n- print：只需要切片时用；P01、P02、P04 各 1 件，P06 8 件，P03/P05 试片可选。\n- SHA256SUMS：核对两个 ZIP 的下载完整性。\n\n这是首件试装版，先核对脚杯有效牙段以及螺钉头、座相对于实测电极的高度。T016 V4 5 mm 机械方案独立保留。\n",
+      "prerelease": true,
+      "published_at": "2026-11-15T14:54:09Z",
+      "assets": [
+        {
+          "name": "four-post-v2.4-complete.zip",
+          "size": 7008948,
+          "sha256": "12a37d6364983f8ee1ed7870e3c4e8804a008a0ded44aeddefcca840a316a7d0",
+          "url": "https://github.com/alexzandada/hydrogel-electrode-platform/releases/download/t020-four-post-v2.4/four-post-v2.4-complete.zip"
+        },
+        {
+          "name": "four-post-v2.4-print-stl-mm.zip",
+          "size": 156852,
+          "sha256": "289e25c59fb8f61cf3873c286dd9b3233a801acb4330604bf15ec26add44183e",
+          "url": "https://github.com/alexzandada/hydrogel-electrode-platform/releases/download/t020-four-post-v2.4/four-post-v2.4-print-stl-mm.zip"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 192,
+          "sha256": "e1dfa971787c8c3ae956a240e71ff35cb514050f1fdc3704484bfcb49babc8bd",
+          "url": "https://github.com/alexzandada/hydrogel-electrode-platform/releases/download/t020-four-post-v2.4/SHA256SUMS.txt"
+        }
+      ]
+    }
+  ]
+}

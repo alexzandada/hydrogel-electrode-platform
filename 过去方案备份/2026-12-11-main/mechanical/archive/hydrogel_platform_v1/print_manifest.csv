@@ -1,0 +1,32 @@
+﻿STL file,Quantity,Role,Bounding box mm,Solid PETG mass g each,Notes
+P01_wet_base.stl,1,140 x 104 mm wet stage; rod anchors and cable clamps,140.0 x 107.0 x 13.0,160.43,
+P02_lower_wiring_guard.stl,1,Open-bottom dry terminal guard; use 10 mm metal standoffs,108.0 x 50.0 x 9.8,9.55,
+P03_lower_electrode_cassette_5.stl,1,5 independent 5 x 5 mm contacts; 2 mm coupon assumption,104.0 x 46.0 x 6.0,35.46,
+P04_upper_electrode_cassette_14.stl,1,2 x 7 independent contacts; print wet face upward,104.0 x 46.0 x 6.0,34.41,
+P05_upper_wiring_guard.stl,1,Front and rear terminal exits; 12 mm metal load-bearing standoffs,108.0 x 50.0 x 11.8,8.47,
+P06_moving_platen.stl,1,Guided upper carrier; clamping force travels through hard stops,134.0 x 92.0 x 6.0,91.76,
+P07_sample_locator_75x25.stl,1,0.8 mm stencil; do not compress gel against this frame,85.0 x 35.0 x 0.8,1.05,
+P08_fixed_stop_34p3mm.stl,4,Four equal sleeves; measure actual height after printing,12.0 x 12.0 x 34.3,4.13,"Use 0.1 mm layer height, solid; calibrate metal face gap."
+P09_gap_gauge_0p2mm.stl,4,Four identical C gauges define nominal electrode gap,11.492 x 12.0 x 0.2,0.02,Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured.
+P09_gap_gauge_0p5mm.stl,4,Four identical C gauges define nominal electrode gap,11.492 x 12.0 x 0.5,0.05,Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured.
+P09_gap_gauge_1mm.stl,4,Four identical C gauges define nominal electrode gap,11.492 x 12.0 x 1.0,0.1,Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured.
+P09_gap_gauge_2mm.stl,4,Four identical C gauges define nominal electrode gap,11.492 x 12.0 x 2.0,0.19,Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured.
+P09_gap_gauge_3mm.stl,4,Four identical C gauges define nominal electrode gap,11.492 x 12.0 x 3.0,0.29,Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured.
+P09_gap_gauge_4mm.stl,4,Four identical C gauges define nominal electrode gap,11.492 x 12.0 x 4.0,0.39,Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured.
+P09_gap_gauge_5mm.stl,4,Four identical C gauges define nominal electrode gap,11.492 x 12.0 x 5.0,0.48,Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured.
+P09_gap_gauge_6mm.stl,4,Four identical C gauges define nominal electrode gap,11.492 x 12.0 x 6.0,0.58,Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured.
+P09_gap_gauge_7mm.stl,4,Four identical C gauges define nominal electrode gap,11.492 x 12.0 x 7.0,0.67,Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured.
+P09_gap_gauge_8mm.stl,4,Four identical C gauges define nominal electrode gap,11.492 x 12.0 x 8.0,0.77,Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured.
+P09_gap_gauge_9mm.stl,4,Four identical C gauges define nominal electrode gap,11.492 x 12.0 x 9.0,0.87,Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured.
+P09_gap_gauge_10mm.stl,4,Four identical C gauges define nominal electrode gap,11.492 x 12.0 x 10.0,0.96,Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured.
+P10_M4_hand_knob.stl,4,Capture standard M4 hex nut in top pocket,22.0 x 22.0 x 10.0,4.25,
+P11_strain_clamp_8mm.stl,5,Use soft silicone liner; do not crush electrode wires,22.0 x 10.0 x 5.0,0.94,
+P12_dry_electronics_bay.stl,1,Modular 140 x 100 x 50 dry bay; measured board selection still required,140.0 x 100.0 x 50.0,172.59,
+P13_dry_bay_lid.stl,1,Remove for patching; not an IP-rated enclosure,146.0 x 106.0 x 3.0,55.93,
+P14_joining_strap.stl,2,Joins wet and dry modules across 5 mm open gap,16.0 x 24.0 x 3.0,1.38,
+P15_passive_19channel_patch_tray.stl,1,19 upright WAGO 221-412; validate one connector cradle before full printing,118.0 x 78.0 x 6.55,39.73,Wire ports upward. Use silicone tape/row zip ties as retainers; do not obstruct levers.
+P16_optional_PCB_sled.stl,1,Alternative to P15; two continuous Y slots for edge-support rails,118.0 x 86.0 x 3.0,36.01,PCB 30-100 x20-64x1.6mm;3mm edge keepout;8mm bottom clearance. Fit actual board before use.
+P17_PCB_crossrail.stl,2,Slide Y; use edge clips sliding in X,86.0 x 14.0 x 8.0,7.33,
+P18_PCB_edge_clip.stl,4,1.6mm PCB; M3x12 nylon screw plus1mm washer into sliding nut,8.0 x 12.5 x 5.6,0.35,
+P19_fit_test_coupon.stl,1,"PRINT FIRST: electrode recess, M2 bore, M3 CSK, M4 clearance, WAGO cradle",42.0 x 32.0 x 6.0,9.27,
+P20_front_cable_comb.stl,3,Fits the 12 mm open front notches; lid traps the insert,15.6 x 6.5 x 20.0,1.24,

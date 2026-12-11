@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="980" viewBox="0 0 1500 980"><defs><style>text{font-family:"PingFang SC","Heiti SC",Arial,sans-serif;fill:#17354a}.title{font-size:32px;font-weight:600}.sub{font-size:18px}.h{font-size:23px;font-weight:600}.p{font-size:19px}.s{font-size:16px}.dim{stroke:#46677d;stroke-width:1.5;fill:none}</style></defs><rect width="1500" height="980" fill="#f2f6f9"/>
+<text class="title" x="45" y="60" text-anchor="start">V2.7 旧电极板共用接口</text>
+<text class="sub" x="45" y="98" text-anchor="start">两种水凝胶使用同一套旧阵列；75 x 50不采用云端方案B展开布局</text>
+<rect x="35" y="135" width="690" height="750" fill="white" stroke="#d0dce5" rx="14"/>
+<text class="h" x="390" y="183" text-anchor="middle">上板 / 14电极</text>
+<rect x="121.20000000000005" y="234.0" width="537.5999999999999" height="392.0" fill="#edf5ef" stroke="#3c7c65" />
+<rect x="180.0" y="290.0" width="420.0" height="280.0" fill="none" stroke="#248f89" stroke-dasharray="6 4"/>
+<rect x="180.0" y="360.0" width="420.0" height="140.0" fill="none" stroke="#6a72b8" stroke-dasharray="3 3"/>
+<circle cx="177.20000000000002" cy="558.8" r="22.4" fill="none" stroke="#98a4ad"/>
+<circle cx="177.20000000000002" cy="558.8" r="8.959999999999999" fill="white" stroke="#486b83"/>
+<circle cx="177.20000000000002" cy="301.20000000000005" r="22.4" fill="none" stroke="#98a4ad"/>
+<circle cx="177.20000000000002" cy="301.20000000000005" r="8.959999999999999" fill="white" stroke="#486b83"/>
+<circle cx="602.8" cy="558.8" r="22.4" fill="none" stroke="#98a4ad"/>
+<circle cx="602.8" cy="558.8" r="8.959999999999999" fill="white" stroke="#486b83"/>
+<circle cx="602.8" cy="301.20000000000005" r="22.4" fill="none" stroke="#98a4ad"/>
+<circle cx="602.8" cy="301.20000000000005" r="8.959999999999999" fill="white" stroke="#486b83"/>
+<rect x="216.4" y="466.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="222.0" y="459.0" text-anchor="middle">T01</text>
+<rect x="272.4" y="466.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="278.0" y="459.0" text-anchor="middle">T02</text>
+<rect x="328.4" y="466.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="334.0" y="459.0" text-anchor="middle">T03</text>
+<rect x="384.4" y="466.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="390.0" y="459.0" text-anchor="middle">T04</text>
+<rect x="440.4" y="466.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="446.0" y="459.0" text-anchor="middle">T05</text>
+<rect x="496.4" y="466.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="502.0" y="459.0" text-anchor="middle">T06</text>
+<rect x="552.4" y="466.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="558.0" y="459.0" text-anchor="middle">T07</text>
+<rect x="216.4" y="382.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="222.0" y="375.0" text-anchor="middle">T08</text>
+<rect x="272.4" y="382.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="278.0" y="375.0" text-anchor="middle">T09</text>
+<rect x="328.4" y="382.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="334.0" y="375.0" text-anchor="middle">T10</text>
+<rect x="384.4" y="382.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="390.0" y="375.0" text-anchor="middle">T11</text>
+<rect x="440.4" y="382.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="446.0" y="375.0" text-anchor="middle">T12</text>
+<rect x="496.4" y="382.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="502.0" y="375.0" text-anchor="middle">T13</text>
+<rect x="552.4" y="382.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="558.0" y="375.0" text-anchor="middle">T14</text>
+<text class="p" x="390" y="683" text-anchor="middle">PCB 96  x  70；机械参考板厚 2.00</text>
+<text class="p" x="390" y="720" text-anchor="middle">孔距 76  x  46</text>
+<text class="p" x="390" y="758" text-anchor="middle">青框 75 x 50；紫框 75 x 25</text>
+<text class="s" x="390" y="796" text-anchor="middle">编号为空间标识，需对照原电气映射</text>
+<rect x="755" y="135" width="690" height="750" fill="white" stroke="#d0dce5" rx="14"/>
+<text class="h" x="1110" y="183" text-anchor="middle">下板 / 5电极</text>
+<rect x="841.2" y="234.0" width="537.5999999999999" height="392.0" fill="#edf5ef" stroke="#3c7c65" />
+<rect x="900.0" y="290.0" width="420.0" height="280.0" fill="none" stroke="#248f89" stroke-dasharray="6 4"/>
+<rect x="900.0" y="360.0" width="420.0" height="140.0" fill="none" stroke="#6a72b8" stroke-dasharray="3 3"/>
+<circle cx="874.8" cy="592.4" r="22.4" fill="none" stroke="#98a4ad"/>
+<circle cx="874.8" cy="592.4" r="8.959999999999999" fill="white" stroke="#486b83"/>
+<circle cx="874.8" cy="267.6" r="22.4" fill="none" stroke="#98a4ad"/>
+<circle cx="874.8" cy="267.6" r="8.959999999999999" fill="white" stroke="#486b83"/>
+<circle cx="1345.2" cy="592.4" r="22.4" fill="none" stroke="#98a4ad"/>
+<circle cx="1345.2" cy="592.4" r="8.959999999999999" fill="white" stroke="#486b83"/>
+<circle cx="1345.2" cy="267.6" r="22.4" fill="none" stroke="#98a4ad"/>
+<circle cx="1345.2" cy="267.6" r="8.959999999999999" fill="white" stroke="#486b83"/>
+<rect x="936.4" y="424.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="942.0" y="417.0" text-anchor="middle">B01</text>
+<rect x="1020.4" y="424.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="1026.0" y="417.0" text-anchor="middle">B02</text>
+<rect x="1104.4" y="424.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="1110.0" y="417.0" text-anchor="middle">B03</text>
+<rect x="1188.4" y="424.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="1194.0" y="417.0" text-anchor="middle">B04</text>
+<rect x="1272.4" y="424.4" width="11.2" height="11.2" fill="#d6a765" stroke="#9e6d28" />
+<text class="s" x="1278.0" y="417.0" text-anchor="middle">B05</text>
+<text class="p" x="1110" y="683" text-anchor="middle">PCB 96  x  70；机械参考板厚 2.00</text>
+<text class="p" x="1110" y="720" text-anchor="middle">孔距 84  x  58</text>
+<text class="p" x="1110" y="758" text-anchor="middle">青框 75 x 50；紫框 75 x 25</text>
+<text class="s" x="1110" y="796" text-anchor="middle">编号为空间标识，需对照原电气映射</text>
+<text class="p" x="45" y="931" text-anchor="start">当前EDA主孔有 +0.254 Y 偏移、叠层约1.6：采用移板与0.4垫片场景核对，不改电气文件。</text>
+</svg>

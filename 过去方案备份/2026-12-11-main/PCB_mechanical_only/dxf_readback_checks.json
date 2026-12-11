@@ -1,0 +1,24 @@
+{
+  "checks_passed": true,
+  "independent_parser": "ezdxf 1.4.5",
+  "boards": [
+    {
+      "file": "PCB_lower5_mechanical_mm.dxf",
+      "audit_errors": 0,
+      "audit_fixes": 0,
+      "units_mm": true,
+      "pogo_holes": 5,
+      "mount_features": "3 circles and 1 exact 2-arc + 2-line obround",
+      "outline_vertices": 6
+    },
+    {
+      "file": "PCB_upper14_mechanical_mm.dxf",
+      "audit_errors": 0,
+      "audit_fixes": 0,
+      "units_mm": true,
+      "pogo_holes": 14,
+      "mount_features": "3 circles and 1 exact 2-arc + 2-line obround",
+      "outline_vertices": 6
+    }
+  ]
+}

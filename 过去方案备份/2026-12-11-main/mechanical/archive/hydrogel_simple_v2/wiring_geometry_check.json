@@ -1,0 +1,7 @@
+{
+  "method": "All tube surface vertices of19 independent OD1.5mm reference wires tested against five transformed assembly solids using BVH nearest oriented face; interior threshold0.0002mm. This is a CAD routing check, not physical bend-radius or packing validation.",
+  "checked_wires": 19,
+  "tube_vertices": 5624,
+  "wire_print_penetrations": [],
+  "gap_mm": 6
+}

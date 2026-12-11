@@ -1,0 +1,649 @@
+{
+  "status": "ALL_EXPORTED_PARTS_WATERTIGHT_SINGLE_COMPONENT",
+  "units": "STL coordinates are millimetres; Blender geometry is metres with metric display",
+  "scope": "Geometric/manifold/dimension checks only. No physical print, leakage, load or electrical validation.",
+  "unique_STL_count": 31,
+  "parts": [
+    {
+      "file": "P01_wet_base.stl",
+      "quantity": 1,
+      "role": "140 x 104 mm wet stage; rod anchors and cable clamps",
+      "bbox_mm": [
+        140.0,
+        107.0,
+        13.0
+      ],
+      "triangles": 5348,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 126.3228,
+      "solid_PETG_mass_g": 160.43,
+      "notes": ""
+    },
+    {
+      "file": "P02_lower_wiring_guard.stl",
+      "quantity": 1,
+      "role": "Open-bottom dry terminal guard; use 10 mm metal standoffs",
+      "bbox_mm": [
+        108.0,
+        50.0,
+        9.8
+      ],
+      "triangles": 304,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 7.5223,
+      "solid_PETG_mass_g": 9.55,
+      "notes": ""
+    },
+    {
+      "file": "P03_lower_electrode_cassette_5.stl",
+      "quantity": 1,
+      "role": "5 independent 5 x 5 mm contacts; 2 mm coupon assumption",
+      "bbox_mm": [
+        104.0,
+        46.0,
+        6.0
+      ],
+      "triangles": 2954,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 27.9196,
+      "solid_PETG_mass_g": 35.46,
+      "notes": ""
+    },
+    {
+      "file": "P04_upper_electrode_cassette_14.stl",
+      "quantity": 1,
+      "role": "2 x 7 independent contacts; print wet face upward",
+      "bbox_mm": [
+        104.0,
+        46.0,
+        6.0
+      ],
+      "triangles": 5460,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 27.0947,
+      "solid_PETG_mass_g": 34.41,
+      "notes": ""
+    },
+    {
+      "file": "P05_upper_wiring_guard.stl",
+      "quantity": 1,
+      "role": "Front and rear terminal exits; 12 mm metal load-bearing standoffs",
+      "bbox_mm": [
+        108.0,
+        50.0,
+        11.8
+      ],
+      "triangles": 320,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 6.6659,
+      "solid_PETG_mass_g": 8.47,
+      "notes": ""
+    },
+    {
+      "file": "P06_moving_platen.stl",
+      "quantity": 1,
+      "role": "Guided upper carrier; clamping force travels through hard stops",
+      "bbox_mm": [
+        134.0,
+        92.0,
+        6.0
+      ],
+      "triangles": 2012,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 72.248,
+      "solid_PETG_mass_g": 91.76,
+      "notes": ""
+    },
+    {
+      "file": "P07_sample_locator_75x25.stl",
+      "quantity": 1,
+      "role": "0.8 mm stencil; do not compress gel against this frame",
+      "bbox_mm": [
+        85.0,
+        35.0,
+        0.8
+      ],
+      "triangles": 288,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.8291,
+      "solid_PETG_mass_g": 1.05,
+      "notes": ""
+    },
+    {
+      "file": "P08_fixed_stop_34p3mm.stl",
+      "quantity": 4,
+      "role": "Four equal sleeves; measure actual height after printing",
+      "bbox_mm": [
+        12.0,
+        12.0,
+        34.3
+      ],
+      "triangles": 324,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 3.2515,
+      "solid_PETG_mass_g": 4.13,
+      "notes": "Use 0.1 mm layer height, solid; calibrate metal face gap."
+    },
+    {
+      "file": "P09_gap_gauge_0p2mm.stl",
+      "quantity": 4,
+      "role": "Four identical C gauges define nominal electrode gap",
+      "bbox_mm": [
+        11.492,
+        12.0,
+        0.2
+      ],
+      "triangles": 236,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.0152,
+      "solid_PETG_mass_g": 0.02,
+      "notes": "Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured."
+    },
+    {
+      "file": "P09_gap_gauge_0p5mm.stl",
+      "quantity": 4,
+      "role": "Four identical C gauges define nominal electrode gap",
+      "bbox_mm": [
+        11.492,
+        12.0,
+        0.5
+      ],
+      "triangles": 236,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.0379,
+      "solid_PETG_mass_g": 0.05,
+      "notes": "Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured."
+    },
+    {
+      "file": "P09_gap_gauge_1mm.stl",
+      "quantity": 4,
+      "role": "Four identical C gauges define nominal electrode gap",
+      "bbox_mm": [
+        11.492,
+        12.0,
+        1.0
+      ],
+      "triangles": 236,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.0758,
+      "solid_PETG_mass_g": 0.1,
+      "notes": "Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured."
+    },
+    {
+      "file": "P09_gap_gauge_2mm.stl",
+      "quantity": 4,
+      "role": "Four identical C gauges define nominal electrode gap",
+      "bbox_mm": [
+        11.492,
+        12.0,
+        2.0
+      ],
+      "triangles": 236,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.1516,
+      "solid_PETG_mass_g": 0.19,
+      "notes": "Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured."
+    },
+    {
+      "file": "P09_gap_gauge_3mm.stl",
+      "quantity": 4,
+      "role": "Four identical C gauges define nominal electrode gap",
+      "bbox_mm": [
+        11.492,
+        12.0,
+        3.0
+      ],
+      "triangles": 236,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.2274,
+      "solid_PETG_mass_g": 0.29,
+      "notes": "Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured."
+    },
+    {
+      "file": "P09_gap_gauge_4mm.stl",
+      "quantity": 4,
+      "role": "Four identical C gauges define nominal electrode gap",
+      "bbox_mm": [
+        11.492,
+        12.0,
+        4.0
+      ],
+      "triangles": 236,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.3033,
+      "solid_PETG_mass_g": 0.39,
+      "notes": "Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured."
+    },
+    {
+      "file": "P09_gap_gauge_5mm.stl",
+      "quantity": 4,
+      "role": "Four identical C gauges define nominal electrode gap",
+      "bbox_mm": [
+        11.492,
+        12.0,
+        5.0
+      ],
+      "triangles": 240,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.3791,
+      "solid_PETG_mass_g": 0.48,
+      "notes": "Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured."
+    },
+    {
+      "file": "P09_gap_gauge_6mm.stl",
+      "quantity": 4,
+      "role": "Four identical C gauges define nominal electrode gap",
+      "bbox_mm": [
+        11.492,
+        12.0,
+        6.0
+      ],
+      "triangles": 240,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.4549,
+      "solid_PETG_mass_g": 0.58,
+      "notes": "Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured."
+    },
+    {
+      "file": "P09_gap_gauge_7mm.stl",
+      "quantity": 4,
+      "role": "Four identical C gauges define nominal electrode gap",
+      "bbox_mm": [
+        11.492,
+        12.0,
+        7.0
+      ],
+      "triangles": 240,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.5307,
+      "solid_PETG_mass_g": 0.67,
+      "notes": "Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured."
+    },
+    {
+      "file": "P09_gap_gauge_8mm.stl",
+      "quantity": 4,
+      "role": "Four identical C gauges define nominal electrode gap",
+      "bbox_mm": [
+        11.492,
+        12.0,
+        8.0
+      ],
+      "triangles": 240,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.6065,
+      "solid_PETG_mass_g": 0.77,
+      "notes": "Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured."
+    },
+    {
+      "file": "P09_gap_gauge_9mm.stl",
+      "quantity": 4,
+      "role": "Four identical C gauges define nominal electrode gap",
+      "bbox_mm": [
+        11.492,
+        12.0,
+        9.0
+      ],
+      "triangles": 240,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.6823,
+      "solid_PETG_mass_g": 0.87,
+      "notes": "Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured."
+    },
+    {
+      "file": "P09_gap_gauge_10mm.stl",
+      "quantity": 4,
+      "role": "Four identical C gauges define nominal electrode gap",
+      "bbox_mm": [
+        11.492,
+        12.0,
+        10.0
+      ],
+      "triangles": 240,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.7581,
+      "solid_PETG_mass_g": 0.96,
+      "notes": "Print only chosen sets; 0.2/0.5 mm shims are optional and must be measured."
+    },
+    {
+      "file": "P10_M4_hand_knob.stl",
+      "quantity": 4,
+      "role": "Capture standard M4 hex nut in top pocket",
+      "bbox_mm": [
+        22.0,
+        22.0,
+        10.0
+      ],
+      "triangles": 204,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 3.346,
+      "solid_PETG_mass_g": 4.25,
+      "notes": ""
+    },
+    {
+      "file": "P11_strain_clamp_8mm.stl",
+      "quantity": 5,
+      "role": "Use soft silicone liner; do not crush electrode wires",
+      "bbox_mm": [
+        22.0,
+        10.0,
+        5.0
+      ],
+      "triangles": 512,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat upper face on bed, groove/heel up; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.7416,
+      "solid_PETG_mass_g": 0.94,
+      "notes": ""
+    },
+    {
+      "file": "P12_dry_electronics_bay.stl",
+      "quantity": 1,
+      "role": "Modular 140 x 100 x 50 dry bay; measured board selection still required",
+      "bbox_mm": [
+        140.0,
+        100.0,
+        50.0
+      ],
+      "triangles": 3970,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 135.8974,
+      "solid_PETG_mass_g": 172.59,
+      "notes": ""
+    },
+    {
+      "file": "P13_dry_bay_lid.stl",
+      "quantity": 1,
+      "role": "Remove for patching; not an IP-rated enclosure",
+      "bbox_mm": [
+        146.0,
+        106.0,
+        3.0
+      ],
+      "triangles": 2640,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 44.0399,
+      "solid_PETG_mass_g": 55.93,
+      "notes": ""
+    },
+    {
+      "file": "P14_joining_strap.stl",
+      "quantity": 2,
+      "role": "Joins wet and dry modules across 5 mm open gap",
+      "bbox_mm": [
+        16.0,
+        24.0,
+        3.0
+      ],
+      "triangles": 408,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 1.0873,
+      "solid_PETG_mass_g": 1.38,
+      "notes": ""
+    },
+    {
+      "file": "P15_passive_19channel_patch_tray.stl",
+      "quantity": 1,
+      "role": "19 upright WAGO 221-412; validate one connector cradle before full printing",
+      "bbox_mm": [
+        118.0,
+        78.0,
+        6.55
+      ],
+      "triangles": 4294,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 31.2867,
+      "solid_PETG_mass_g": 39.73,
+      "notes": "Wire ports upward. Use silicone tape/row zip ties as retainers; do not obstruct levers."
+    },
+    {
+      "file": "P16_optional_PCB_sled.stl",
+      "quantity": 1,
+      "role": "Alternative to P15; two continuous Y slots for edge-support rails",
+      "bbox_mm": [
+        118.0,
+        86.0,
+        3.0
+      ],
+      "triangles": 1084,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 28.3576,
+      "solid_PETG_mass_g": 36.01,
+      "notes": "PCB 30-100 x20-64x1.6mm;3mm edge keepout;8mm bottom clearance. Fit actual board before use."
+    },
+    {
+      "file": "P17_PCB_crossrail.stl",
+      "quantity": 2,
+      "role": "Slide Y; use edge clips sliding in X",
+      "bbox_mm": [
+        86.0,
+        14.0,
+        8.0
+      ],
+      "triangles": 718,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 5.7738,
+      "solid_PETG_mass_g": 7.33,
+      "notes": ""
+    },
+    {
+      "file": "P18_PCB_edge_clip.stl",
+      "quantity": 4,
+      "role": "1.6mm PCB; M3x12 nylon screw plus1mm washer into sliding nut",
+      "bbox_mm": [
+        8.0,
+        12.5,
+        5.6
+      ],
+      "triangles": 476,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat upper face on bed, groove/heel up; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.2779,
+      "solid_PETG_mass_g": 0.35,
+      "notes": ""
+    },
+    {
+      "file": "P19_fit_test_coupon.stl",
+      "quantity": 1,
+      "role": "PRINT FIRST: electrode recess, M2 bore, M3 CSK, M4 clearance, WAGO cradle",
+      "bbox_mm": [
+        42.0,
+        32.0,
+        6.0
+      ],
+      "triangles": 1188,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 7.3018,
+      "solid_PETG_mass_g": 9.27,
+      "notes": ""
+    },
+    {
+      "file": "P20_front_cable_comb.stl",
+      "quantity": 3,
+      "role": "Fits the 12 mm open front notches; lid traps the insert",
+      "bbox_mm": [
+        15.6,
+        6.5,
+        20.0
+      ],
+      "triangles": 582,
+      "manifold": true,
+      "components": 1,
+      "print_orientation": "flat base on bed; STL is already oriented in mm and at Z0",
+      "volume_cm3": 0.9784,
+      "solid_PETG_mass_g": 1.24,
+      "notes": ""
+    }
+  ],
+  "fit_checks": {
+    "electrode_count_top": 14,
+    "electrode_count_bottom": 5,
+    "top_centres_mm": [
+      [
+        -30,
+        -5
+      ],
+      [
+        -20,
+        -5
+      ],
+      [
+        -10,
+        -5
+      ],
+      [
+        0,
+        -5
+      ],
+      [
+        10,
+        -5
+      ],
+      [
+        20,
+        -5
+      ],
+      [
+        30,
+        -5
+      ],
+      [
+        -30,
+        5
+      ],
+      [
+        -20,
+        5
+      ],
+      [
+        -10,
+        5
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        20,
+        5
+      ],
+      [
+        30,
+        5
+      ]
+    ],
+    "bottom_centres_mm": [
+      [
+        -20,
+        0
+      ],
+      [
+        -10,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        20,
+        0
+      ]
+    ],
+    "nominal_contact_gap_mm": 6.0,
+    "actual_CAD_contact_gap_mm": 6.0,
+    "min_locator_to_upper_cassette_clearance_mm": 0.5,
+    "stop_sleeve_to_rim_clearance_mm": 1,
+    "coupon_seat_side_clearance_mm": 0.1499999999999999,
+    "M2_rear_thread_projection_mm": 5.6,
+    "M2_stack_mm": 4.29,
+    "M2_remaining_thread_mm": 1.31,
+    "dry_footprint_mm": [
+      140,
+      100
+    ],
+    "patch_body_envelope_mm": [
+      13.5,
+      9,
+      19
+    ],
+    "patch_top_z_mm": 31,
+    "patch_wire_loop_top_z_mm": 46,
+    "dry_lid_bottom_z_mm": 50,
+    "patch_wire_to_lid_clearance_mm": 4,
+    "optional_PCB_bottom_clearance_mm": 8,
+    "optional_PCB_max_size_mm": [
+      100,
+      64,
+      1.6
+    ],
+    "PCB_clip_toe_overlap_mm": 2.5,
+    "PCB_rail_max_adjustment_centre_mm": 36.7,
+    "PCB_depth64_required_rail_centre_mm": 36
+  }
+}

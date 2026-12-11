@@ -1,0 +1,39 @@
+{
+  "zip_crc_valid": true,
+  "sha256": "05f602fd3117d048b215f34e6e0af1e594a10c5ae489817596c1e3f00d9a55d3",
+  "bytes": 275328,
+  "folded_latest_native_records": true,
+  "pcb_record_counts": {
+    "DOCHEAD": 1,
+    "META": 1,
+    "PRIMITIVE": 70,
+    "CANVAS": 1,
+    "LAYER": 260,
+    "LAYER_PHYS": 9,
+    "ACTIVE_LAYER": 1,
+    "RULE_TEMPLATE": 1,
+    "RULE": 16,
+    "SILK_OPTS": 2,
+    "D3_ATTRIBUTE": 1,
+    "PREFERENCE": 1,
+    "PANELIZE": 1,
+    "NET": 19,
+    "PAD_NET": 97,
+    "COMPONENT": 58,
+    "ATTR": 174,
+    "POLY": 1,
+    "STRING": 2,
+    "ELE_PLACEHOLDER": 14,
+    "LINE": 322,
+    "VIA": 10,
+    "FILL": 38
+  },
+  "fill_layer_counts": {
+    "1": 14,
+    "5": 14,
+    "2": 5,
+    "6": 5
+  },
+  "schematic_native_texts": 18,
+  "contains_19_copper_extensions_and_19_mask_openings": true
+}

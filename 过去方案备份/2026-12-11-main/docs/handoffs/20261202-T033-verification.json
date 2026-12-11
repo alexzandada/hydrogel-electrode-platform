@@ -1,0 +1,79 @@
+{
+  "task": "T033",
+  "base_main": "a1be7a6ace75eabc17e2ff11e4f72d985a251ac9",
+  "preserved_deliveries": [
+    {
+      "source": "39a2cb50424e25fe174d1258e9306cd4c5fb5389",
+      "path": "software/epx1",
+      "files": 35,
+      "git_blobs_and_modes": "unchanged",
+      "source_is_ancestor": true
+    },
+    {
+      "source": "ab7b7d3ce9c59ad63e1a2fe1ad3a4a061202c24e",
+      "path": "software/fxt1",
+      "files": 47,
+      "git_blobs_and_modes": "unchanged",
+      "source_is_ancestor": true
+    },
+    {
+      "source": "e0a56c5a4367d73efab9a192ced8132d24d0685c",
+      "path": "electronics/releases/2026-11-22-hydrogel-simulator-test-board",
+      "files": 64,
+      "git_blobs_and_modes": "unchanged",
+      "source_is_ancestor": true
+    },
+    {
+      "source": "8f6f8299e8194ad9a1e0e1d1ea4138eb3c1718b3",
+      "path": "outputs/T028",
+      "files": 65,
+      "git_blobs_and_modes": "unchanged",
+      "source_is_ancestor": true
+    },
+    {
+      "source": "a1be7a6ace75eabc17e2ff11e4f72d985a251ac9",
+      "path": "software/mac",
+      "files": 53,
+      "git_blobs_and_modes": "unchanged",
+      "source_is_ancestor": true
+    }
+  ],
+  "checksums": {
+    "software/mac": 52,
+    "software/epx1/firmware/prebuilt": 1,
+    "software/fxt1/firmware/prebuilt": 2,
+    "outputs/T028/four-post-v2-7-modular": 59,
+    "electronics/releases/2026-11-22-hydrogel-simulator-test-board": 61
+  },
+  "zip_crc": [
+    "electronics/releases/2026-11-22-hydrogel-simulator-test-board/仿水凝胶测试板子.epro2",
+    "electronics/releases/2026-11-22-hydrogel-simulator-test-board/仿水凝胶测试板子_完整工程.zip",
+    "outputs/T028/水凝胶平台_V2.7_75x25_75x50_完整包.zip",
+    "outputs/T028/水凝胶平台_V2.7_整套STL_mm.zip",
+    "outputs/T028/水凝胶平台_V2.7_旧机升级_加宽托片.zip"
+  ],
+  "python_tests": {
+    "mac": 52,
+    "windows_epx1": 21,
+    "fxt1": 19,
+    "total": 92
+  },
+  "native_tests": [
+    "CRC known vectors and 3000 randomized frames",
+    "current limit rounding 1..1000 mA",
+    "FXT1 inverse DAC trim, range, startup, deadband"
+  ],
+  "baseline_original_v3_files": 49,
+  "github": {
+    "pr": 22,
+    "state": "MERGED",
+    "merge_commit": "49fe45b98034f3a4d2e9cb929e61ccf91944f3f6",
+    "uploaded_commit": "5664ed85babbb0526ef5e42da4fc21757117f2ce",
+    "whole_repository_files_verified": 764,
+    "all_blob_and_modes_match": true,
+    "original_prs_merged": [
+      17,
+      18
+    ]
+  }
+}

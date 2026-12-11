@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>电阻测试板 · 主板联调</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><div class="brand"><span class="mark">↗</span><span>PNN <b>LAB</b></span><span class="divider"></span><span>电阻测试板</span></div><span id="connection" class="status">等待连接</span></header>
+    <section class="connect-bar" aria-label="设备连接"><div class="port-select"><label for="port">USB 串口</label><select id="port"><option value="">正在读取…</option></select><button class="text-button" id="refresh" title="刷新串口">刷新</button></div><button id="connect" class="dark">连接主控</button><span class="connect-hint" id="device-note">烧录 FXT1 专用固件后连接</span><details class="preview-tools"><summary>离线预览</summary><button id="demo" class="outline">连接模拟器</button></details></section>
+    <div id="error" role="alert" hidden></div>
+    <div class="workspace">
+      <section class="controls panel">
+        <div class="section-head"><h2>选择测试方式</h2><span>一次一项</span></div>
+        <div id="modes" role="group" aria-label="测试方式"><div class="modes">
+          <button data-mode="single" class="selected" aria-pressed="true"><b>手动点测</b><span>选择下面的端口</span></button>
+          <button data-mode="scan" aria-pressed="false"><b>逐路扫描</b><span>T01 → T14</span></button>
+          <button data-mode="voltages" aria-pressed="false"><b>电压核对</b><span>自选档位 / 随机抽测 · T01</span></button>
+        </div><details class="extra-tests" id="extra-tests"><summary>更多检查</summary><div class="modes">
+          <button data-mode="groups" aria-pressed="false"><b>通道分组</b><span>按当前接线依次测量</span></button>
+          <button data-mode="pattern" aria-pressed="false"><b>图案切换</b><span>奇数 / 偶数 / 全开</span></button>
+        </div></details></div>
+        <div class="voltage-setting" id="voltage-setting"><label for="voltage">目标电压（V）</label><input id="voltage" type="number" min="3" max="9" step="0.5" value="5"></div>
+        <div class="sequence-setting" id="sequence-setting" hidden><label for="voltage-list">核对电压（V，按顺序）</label><input id="voltage-list" type="text" value="3, 5, 7, 9" maxlength="160" inputmode="decimal"><div class="sequence-actions"><button id="random-voltages" class="text-button">随机 6 档</button><button id="standard-voltages" class="text-button">恢复 3 / 5 / 7 / 9 V</button></div></div>
+        <p id="load-note" class="plan-note" role="status">每步通电 1 秒</p>
+        <div id="route-controls">
+        <div class="section-head port-heading"><h2>激励端口</h2><div><button id="all" class="text-button">全选</button><button id="clear" class="text-button">清空</button></div></div>
+        <div id="upper" class="upper-grid" aria-label="激励端口"></div>
+        <div class="section-head port-heading"><h2>回流端口</h2><span>默认全开</span></div>
+        <div id="lower" class="lower-grid" aria-label="回流端口"></div>
+        </div>
+        <div class="start-row"><button id="start" class="primary" disabled>开始测试 <span>→</span></button><button id="stop" class="stop" disabled>停止</button></div>
+        <p class="operation">每步通电 1 秒，结束自动关断。目标 3～9 V，上冲保护最高 9.5 V。</p>
+      </section>
+      <section class="readout">
+        <div class="summary"><div><span>测试状态</span><strong id="stage">等待开始</strong></div><div><span id="vexc-label">VEXC 读数</span><strong id="vexc">— <small>V</small></strong></div><div><span>本轮进度</span><strong id="progress">—</strong><span id="step-name"></span></div></div>
+        <div class="panel chart-panel"><div class="section-head"><div><h2>五路电流</h2><p id="units">名义换算 mA · 已减去关断基线</p></div><span class="live-dot" id="source-label">等待数据</span></div><div class="plot-wrap"><canvas id="plot" role="img" tabindex="0" aria-label="五路电流与理论值曲线，移动鼠标或轻触查看电流，左右方向键移动指针"></canvas><div id="plot-labels" class="plot-labels" aria-label="五路曲线指针" hidden></div><div id="plot-tooltip" class="plot-tooltip" hidden></div><div id="plot-empty">连接主控开始测试<br><span>也可以先用模拟预览查看效果</span></div></div><div class="chart-key"><span>━━ 实线为采样换算</span><span>┄┄ 虚线为理论值</span><span>移动指针或轻触查看数值</span></div></div>
+        <details class="panel channel-panel"><summary>实时电流明细</summary><div class="channel-head"><span>回流 / 采样通道</span><span>采样换算</span><span id="theory-heading">理论值 @ 5 V</span></div><div id="channels"></div></details>
+      </section>
+    </div>
+    <section class="panel result-panel" id="result" hidden><div class="section-head"><div><h2>本轮结果</h2><p id="result-detail"></p></div><a id="download" class="outline" href="/api/download?name=samples.csv" download="fixture_samples.csv">下载 CSV ↓</a></div><div class="table-wrap"><table><thead><tr id="result-head"><th>步骤</th><th>CH0</th><th>CH1</th><th>CH2</th><th>CH3</th><th>CH4</th></tr></thead><tbody id="results"></tbody></table></div><details class="result-metadata"><summary>数据文件与测量说明</summary><p class="directory" id="directory"></p><p class="wiring">VEXC 为板载公共激励回读，电流按默认跳帽和名义电阻换算，尚未独立标定。自动检查按默认跳帽接线执行。</p></details></section>
+    <footer><span id="detail" role="status">停止按钮和主控 USER 键均可结束测试</span></footer>
+  </main>
+</body>
+</html>
