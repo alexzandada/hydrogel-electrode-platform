@@ -1,0 +1,142 @@
+[
+  {
+    "file": "01_H080_G160_R2.3mf",
+    "objects": [
+      {
+        "file": "D01_M4.stl",
+        "qty": 1
+      },
+      {
+        "file": "W01_G160.stl",
+        "qty": 1
+      },
+      {
+        "file": "R2_T09.stl",
+        "qty": 1
+      },
+      {
+        "file": "R2_B05.stl",
+        "qty": 1
+      }
+    ],
+    "instance_count": 4,
+    "slicer": "Bambu Studio",
+    "printer": "Bambu Lab A1",
+    "nozzle_mm": "0.4",
+    "filament": "PETG",
+    "layer_mm": "0.16",
+    "wall_loops": 4,
+    "infill_percent": 30.0,
+    "slicer_warning": "",
+    "estimate_minutes": 296.0,
+    "estimate_g": 66.9
+  },
+  {
+    "file": "02_R2_only.3mf",
+    "objects": [
+      {
+        "file": "R2_T09.stl",
+        "qty": 1
+      },
+      {
+        "file": "R2_B05.stl",
+        "qty": 1
+      }
+    ],
+    "instance_count": 2,
+    "slicer": "Bambu Studio",
+    "printer": "Bambu Lab A1",
+    "nozzle_mm": "0.4",
+    "filament": "PETG",
+    "layer_mm": "0.16",
+    "wall_loops": 4,
+    "infill_percent": 30.0,
+    "slicer_warning": "",
+    "estimate_minutes": 92.2,
+    "estimate_g": 17.8
+  },
+  {
+    "file": "03_S14.3mf",
+    "objects": [
+      {
+        "file": "S14.stl",
+        "qty": 1
+      }
+    ],
+    "instance_count": 1,
+    "slicer": "Bambu Studio",
+    "printer": "Bambu Lab A1",
+    "nozzle_mm": "0.4",
+    "filament": "PETG",
+    "layer_mm": "0.16",
+    "wall_loops": 4,
+    "infill_percent": 30.0,
+    "slicer_warning": "",
+    "estimate_minutes": 101.4,
+    "estimate_g": 26.9
+  },
+  {
+    "file": "04_C25_S20.3mf",
+    "objects": [
+      {
+        "file": "C25_W100.stl",
+        "qty": 1
+      },
+      {
+        "file": "S20.stl",
+        "qty": 1
+      }
+    ],
+    "instance_count": 2,
+    "slicer": "Bambu Studio",
+    "printer": "Bambu Lab A1",
+    "nozzle_mm": "0.4",
+    "filament": "PETG",
+    "layer_mm": "0.16",
+    "wall_loops": 4,
+    "infill_percent": 30.0,
+    "slicer_warning": "",
+    "estimate_minutes": 46.3,
+    "estimate_g": 13.3
+  },
+  {
+    "file": "05_C25_W150.3mf",
+    "objects": [
+      {
+        "file": "C25_W150.stl",
+        "qty": 1
+      }
+    ],
+    "instance_count": 1,
+    "slicer": "Bambu Studio",
+    "printer": "Bambu Lab A1",
+    "nozzle_mm": "0.4",
+    "filament": "PETG",
+    "layer_mm": "0.16",
+    "wall_loops": 4,
+    "infill_percent": 30.0,
+    "slicer_warning": "",
+    "estimate_minutes": 33.4,
+    "estimate_g": 8.6
+  },
+  {
+    "file": "06_G25.3mf",
+    "objects": [
+      {
+        "file": "G25_Grip.stl",
+        "qty": 1
+      }
+    ],
+    "instance_count": 1,
+    "slicer": "Bambu Studio",
+    "printer": "Bambu Lab A1",
+    "nozzle_mm": "0.4",
+    "filament": "PETG",
+    "layer_mm": "0.16",
+    "wall_loops": 4,
+    "infill_percent": 30.0,
+    "slicer_warning": "",
+    "estimate_minutes": 24.0,
+    "estimate_g": 5.1
+  }
+]

@@ -4,7 +4,7 @@
 |---|---|
 | T037 整理 GitHub 工作区 | 已把旧工程归档，当前入口按机械、硬件和软件分区 |
 | T038 V3.4 稀疏网格机械建模基准 | 用户确认；机械 Markdown 交付，待 CAD 建模与实物核对 |
-| 新转接板和线束 | 待核对现有主控接口及逐路通道映射 |
-| 首件验收 | 待打印、干装、湿装及联调验证 |
+| [T041 H080 机械硬件](handoffs/20261221-T041-h080-hardware.md) | 交付九个分件、六盘、V3.5 双板及接线表，完成数字复核 |
+| 实物复核 | R2 逐孔试滑，G160 夹持和 14 路干态导通测试后再做湿态联调 |
 
-[原任务清单](../过去方案备份/2026-12-11-before-clean-start/TASKS.md) · [当前机械方案](../mechanical/open-top-graphite/V3.4-mechanical-design.md)
+[原任务清单](../过去方案备份/2026-12-11-before-clean-start/TASKS.md) · [当前机械方案](../mechanical/H080/README.md)
