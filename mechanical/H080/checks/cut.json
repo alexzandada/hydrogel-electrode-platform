@@ -1,0 +1,32 @@
+{
+  "C25_W100": {
+    "slot": 1.0,
+    "centre": 25.6,
+    "gauge": 25,
+    "tests": [
+      {
+        "wire": 0.4,
+        "nominal_blank_if_kerf_equals_wire": 25.4
+      },
+      {
+        "wire": 0.5,
+        "nominal_blank_if_kerf_equals_wire": 25.35
+      },
+      {
+        "wire": 0.6,
+        "nominal_blank_if_kerf_equals_wire": 25.3
+      }
+    ]
+  },
+  "C25_W150": {
+    "slot": 1.5,
+    "centre": 25.85,
+    "gauge": 25,
+    "tests": [
+      {
+        "wire": 1.0,
+        "nominal_blank_if_kerf_equals_wire": 25.35
+      }
+    ]
+  }
+}

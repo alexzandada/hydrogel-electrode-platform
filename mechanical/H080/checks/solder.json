@@ -1,0 +1,36 @@
+{
+  "T09": {
+    "count": 9,
+    "hole_y": [
+      7.5,
+      15.0,
+      22.5,
+      30.0,
+      37.5,
+      45.0,
+      52.5,
+      60.0,
+      67.5
+    ],
+    "nominal_interference_mm3": 0,
+    "minimum_hook_to_pad_mm": 2.87
+  },
+  "B05": {
+    "count": 5,
+    "hole_y": [
+      7.5,
+      22.5,
+      37.5,
+      52.5,
+      67.5
+    ],
+    "nominal_interference_mm3": 0,
+    "minimum_hook_to_pad_mm": 2.87
+  },
+  "minimum_vertical_passage_mm": 10.58,
+  "rail_test_displacement_per_side_mm": 0.78,
+  "clip_overlap_mm": 0.49,
+  "nominal_tip_compression_mm": 0.34,
+  "thermal_test": false,
+  "cycle_test": false
+}

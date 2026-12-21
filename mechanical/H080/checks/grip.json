@@ -1,0 +1,36 @@
+{
+  "length": 52.4,
+  "entry_max_diameter": 2.333,
+  "free_gap": 1.08,
+  "straight_contact_length": 19.15,
+  "tests": [
+    {
+      "rod_d": 1.7,
+      "passage_interference_mm3": 0.0,
+      "radial_travel_each_side_mm": 0.448,
+      "residual_gap_mm": 0.184,
+      "nominal_contact_checked": true
+    },
+    {
+      "rod_d": 1.8,
+      "passage_interference_mm3": 0.0,
+      "radial_travel_each_side_mm": 0.377,
+      "residual_gap_mm": 0.326,
+      "nominal_contact_checked": true
+    },
+    {
+      "rod_d": 1.9,
+      "passage_interference_mm3": 0.0,
+      "radial_travel_each_side_mm": 0.306,
+      "residual_gap_mm": 0.467,
+      "nominal_contact_checked": true
+    },
+    {
+      "rod_d": 2.0,
+      "passage_interference_mm3": 0.0,
+      "radial_travel_each_side_mm": 0.236,
+      "residual_gap_mm": 0.608,
+      "nominal_contact_checked": true
+    }
+  ]
+}

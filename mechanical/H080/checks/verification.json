@@ -1,0 +1,124 @@
+{
+  "models": {
+    "C25_W100": {
+      "extents_mm": [
+        69.0,
+        26.0,
+        10.6
+      ],
+      "step_mm3": 8992.986,
+      "rebuilt_stl_delta_mm3": 0.0
+    },
+    "C25_W150": {
+      "extents_mm": [
+        69.0,
+        26.0,
+        10.6
+      ],
+      "step_mm3": 8954.44,
+      "rebuilt_stl_delta_mm3": 0.0
+    },
+    "D01_M4": {
+      "extents_mm": [
+        76.0,
+        89.0,
+        41.5
+      ],
+      "step_mm3": 29472.04,
+      "rebuilt_stl_delta_mm3": 0.0
+    },
+    "G25_Grip": {
+      "extents_mm": [
+        52.4,
+        17.2,
+        9.2
+      ],
+      "step_mm3": 4957.044,
+      "rebuilt_stl_delta_mm3": 0.0
+    },
+    "R2_B05": {
+      "extents_mm": [
+        8.2,
+        85.7,
+        14.2
+      ],
+      "step_mm3": 8570.71,
+      "rebuilt_stl_delta_mm3": 0.0
+    },
+    "R2_T09": {
+      "extents_mm": [
+        8.2,
+        85.7,
+        14.2
+      ],
+      "step_mm3": 8026.173,
+      "rebuilt_stl_delta_mm3": 0.0
+    },
+    "S14": {
+      "extents_mm": [
+        61.16,
+        88.2,
+        13.61
+      ],
+      "step_mm3": 25948.431,
+      "rebuilt_stl_delta_mm3": 0.00072
+    },
+    "S20": {
+      "extents_mm": [
+        40.2,
+        24.0,
+        12.482
+      ],
+      "step_mm3": 5472.521,
+      "rebuilt_stl_delta_mm3": 0.0
+    },
+    "W01_G160": {
+      "extents_mm": [
+        96.0,
+        87.0,
+        6.25
+      ],
+      "step_mm3": 22014.417,
+      "rebuilt_stl_delta_mm3": 0.0
+    }
+  },
+  "plates": {
+    "01_H080_G160_R2.3mf": [
+      "D01_M4.stl",
+      "W01_G160.stl",
+      "R2_T09.stl",
+      "R2_B05.stl"
+    ],
+    "02_R2_only.3mf": [
+      "R2_T09.stl",
+      "R2_B05.stl"
+    ],
+    "03_S14.3mf": [
+      "S14.stl"
+    ],
+    "04_C25_S20.3mf": [
+      "C25_W100.stl",
+      "S20.stl"
+    ],
+    "05_C25_W150.3mf": [
+      "C25_W150.stl"
+    ],
+    "06_G25.3mf": [
+      "G25_Grip.stl"
+    ]
+  },
+  "boards": {
+    "T09": {
+      "contacts": 9,
+      "drills": 20,
+      "max_xy_diameter_error_mm": 2.0000000000131024e-05,
+      "guide_free_pin_overlap_mm3": 0.0
+    },
+    "B05": {
+      "contacts": 5,
+      "drills": 12,
+      "max_xy_diameter_error_mm": 1.0000000003174137e-05,
+      "guide_free_pin_overlap_mm3": 0.0
+    }
+  }
+}

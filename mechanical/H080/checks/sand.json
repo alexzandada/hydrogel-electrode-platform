@@ -1,0 +1,164 @@
+[
+  {
+    "d": 1.7,
+    "abrasive": 0.15,
+    "tip_flat": 1.7,
+    "tip_x": 1.114
+  },
+  {
+    "d": 1.7,
+    "abrasive": 0.15,
+    "tip_flat": 0.8,
+    "tip_x": 0.106
+  },
+  {
+    "d": 1.7,
+    "abrasive": 0.15,
+    "tip_flat": 0.4,
+    "tip_x": -0.342
+  },
+  {
+    "d": 1.7,
+    "abrasive": 0.3,
+    "tip_flat": 1.7,
+    "tip_x": 1.526
+  },
+  {
+    "d": 1.7,
+    "abrasive": 0.3,
+    "tip_flat": 0.8,
+    "tip_x": 0.518
+  },
+  {
+    "d": 1.7,
+    "abrasive": 0.3,
+    "tip_flat": 0.4,
+    "tip_x": 0.07
+  },
+  {
+    "d": 1.7,
+    "abrasive": 0.5,
+    "tip_flat": 1.7,
+    "tip_x": 2.075
+  },
+  {
+    "d": 1.7,
+    "abrasive": 0.5,
+    "tip_flat": 0.8,
+    "tip_x": 1.067
+  },
+  {
+    "d": 1.7,
+    "abrasive": 0.5,
+    "tip_flat": 0.4,
+    "tip_x": 0.619
+  },
+  {
+    "d": 1.8,
+    "abrasive": 0.15,
+    "tip_flat": 1.8,
+    "tip_x": 1.019
+  },
+  {
+    "d": 1.8,
+    "abrasive": 0.15,
+    "tip_flat": 0.8,
+    "tip_x": -0.101
+  },
+  {
+    "d": 1.8,
+    "abrasive": 0.15,
+    "tip_flat": 0.4,
+    "tip_x": -0.549
+  },
+  {
+    "d": 1.8,
+    "abrasive": 0.3,
+    "tip_flat": 1.8,
+    "tip_x": 1.431
+  },
+  {
+    "d": 1.8,
+    "abrasive": 0.3,
+    "tip_flat": 0.8,
+    "tip_x": 0.311
+  },
+  {
+    "d": 1.8,
+    "abrasive": 0.3,
+    "tip_flat": 0.4,
+    "tip_x": -0.137
+  },
+  {
+    "d": 1.8,
+    "abrasive": 0.5,
+    "tip_flat": 1.8,
+    "tip_x": 1.981
+  },
+  {
+    "d": 1.8,
+    "abrasive": 0.5,
+    "tip_flat": 0.8,
+    "tip_x": 0.861
+  },
+  {
+    "d": 1.8,
+    "abrasive": 0.5,
+    "tip_flat": 0.4,
+    "tip_x": 0.413
+  },
+  {
+    "d": 2.0,
+    "abrasive": 0.15,
+    "tip_flat": 2.0,
+    "tip_x": 0.829
+  },
+  {
+    "d": 2.0,
+    "abrasive": 0.15,
+    "tip_flat": 0.8,
+    "tip_x": -0.514
+  },
+  {
+    "d": 2.0,
+    "abrasive": 0.15,
+    "tip_flat": 0.4,
+    "tip_x": -0.962
+  },
+  {
+    "d": 2.0,
+    "abrasive": 0.3,
+    "tip_flat": 2.0,
+    "tip_x": 1.242
+  },
+  {
+    "d": 2.0,
+    "abrasive": 0.3,
+    "tip_flat": 0.8,
+    "tip_x": -0.102
+  },
+  {
+    "d": 2.0,
+    "abrasive": 0.3,
+    "tip_flat": 0.4,
+    "tip_x": -0.55
+  },
+  {
+    "d": 2.0,
+    "abrasive": 0.5,
+    "tip_flat": 2.0,
+    "tip_x": 1.791
+  },
+  {
+    "d": 2.0,
+    "abrasive": 0.5,
+    "tip_flat": 0.8,
+    "tip_x": 0.447
+  },
+  {
+    "d": 2.0,
+    "abrasive": 0.5,
+    "tip_flat": 0.4,
+    "tip_x": -0.001
+  }
+]
